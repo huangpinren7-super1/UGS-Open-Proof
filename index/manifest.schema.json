@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/index/manifest.schema.json",
+  "title": "UGS-Open-Proof manifest record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["record_id", "path", "kind", "target_claim", "status", "original_status"],
+  "properties": {
+    "record_id": {"type": "string", "minLength": 1},
+    "path": {"type": "string", "minLength": 1},
+    "kind": {"type": "string", "enum": ["derivation", "receipt", "script", "crosswalk", "formalization", "other"]},
+    "target_claim": {"type": "string"},
+    "status": {"type": "string", "enum": ["verified", "scoped", "partial", "open", "superseded", "withdrawn", "not-assessed"]},
+    "original_status": {"type": "string", "minLength": 1},
+    "deps": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "source_repository": {"type": "string"},
+    "source_path": {"type": "string"},
+    "source_commit": {"type": "string"},
+    "source_version": {"type": "string"},
+    "sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+    "notes": {"type": "string"}
+  }
+}

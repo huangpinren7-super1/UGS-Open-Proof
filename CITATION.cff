@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use or adapt materials from this archive, cite the specific record and version, and preserve the attribution required by LICENSE."
+title: "UGS-Open-Proof"
+authors:
+  - family-names: "Huang"
+    given-names: "Ace"
+    alias: "Ace Huang@Azure Stars 2026"
+version: "0.1.0"
+date-released: "2026-12-12"
+url: "https://github.com/huangpinren7-super1/UGS-Open-Proof"
+license: "LicenseRef-Ace-Huang-Attribution-Source-Retention-1.0"
