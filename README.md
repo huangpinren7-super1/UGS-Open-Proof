@@ -61,7 +61,7 @@ See [the verification walkthrough](docs/verification-walkthrough.md) and [proven
 
 ## Release state
 
-The first UGS-Mv0.1 paper-specific proof batch is imported: 91 original proof/receipt files and one crosswalk are indexed by 92 manifest records with SHA-256 checksums. The source DOCX remains the user-uploaded attachment and is identified by its SHA-256 in the crosswalk; it is not mirrored in this public repository. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
+The first UGS-Mv0.1 paper-specific proof batch is imported: 113 original proof/receipt files and one crosswalk are indexed by 114 manifest records with SHA-256 checksums. The source DOCX remains the user-uploaded attachment and is identified by its SHA-256 in the crosswalk; it is not mirrored in this public repository. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
 
 ## Citation
 

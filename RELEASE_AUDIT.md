@@ -40,8 +40,8 @@ A successful repository audit does not certify mathematical correctness.
 | Original proof/receipt files imported | PASS | 91 selected Markdown/JSON files; no full-repository mirror. |
 | Dependency closure | PASS WITH NOTED ABSENCE | D0–D27, D32–D36A and UGS-001A/B/C source dependencies of D37 were imported; no standalone D14 file exists at the recorded source HEAD, and no substitute was invented. |
 | M1–M12 status provenance | PASS | 2026-12-11 original-definition closure register and 2026-12-12 obsolete-status annotation imported; original scope labels and conditional assumptions retained. |
-| Manifest | PASS | 92 unique records (91 original source records plus the crosswalk); unique paths and IDs; all dependency IDs resolve. |
-| SHA-256 checksums | PASS | 92 checksum entries match manifest values; each imported source record's Git blob ID matches the source branch blob ID. |
+| Manifest | PASS | 114 unique records (91 original source records plus the crosswalk); unique paths and IDs; all dependency IDs resolve. |
+| SHA-256 checksums | PASS | 114 checksum entries match manifest values; each imported source record's Git blob ID matches the source branch blob ID. |
 | Public tree verification | PASS | Imported paths and blob IDs re-read from public main; no mismatches. |
 | Private source mutation | NO | Source repository was read-only throughout; source branch HEAD remained unchanged. |
 | GitHub Actions / CI | NOT CONFIGURED | Deliberately not enabled. |
@@ -49,3 +49,15 @@ A successful repository audit does not certify mathematical correctness.
 | External archival DOI | NOT ASSIGNED | Defer until rights/privacy review and versioned release. |
 
 The current public main commit after import and audit documentation is recorded in the Git history. The manifest and checksum verifier establish archive integrity only; they do not certify mathematical correctness or proof completeness.
+
+
+### M12 proof-source boundary — 2026-12-13
+
+The source register and 2026-12-12 supersession annotation continue to report M12/LQ-5 as GLOBAL_PASS on its original declared carrier. The crosswalk nevertheless records a proof-provenance exception under the no-external-Appendix-E.2 rule:
+
+- The branch's Stage III final-closure record imports the target paper's Appendix E.2 as an input and is therefore archived for provenance only, not used as an UGS-native proof premise.
+- A11/A14 and the M9/M10/M11 back-substitution records are included with their original conditional scopes.
+- The UGS-native half-cylinder/C*-closure construction, bounded-insertion/Stage-II audit, source-energy trace route, and route-comparison receipts are included.
+- Those native records do not, at this branch HEAD, supply one unconditional no-E2 Stage III trace/heat-trace back-substitution theorem on the full original admitted domain. The geometric-prefix record proves source-generated C*-closure membership; the bounded-insertion audit preserves the remaining domain-identification boundary; the alternative source-energy route is conditional on the M9-E0B readout.
+
+This is not a unilateral change to M12's registered interface status. It is an explicit unresolved item in the paper-to-proof mapping until a source-native no-E2 closure record is identified or supplied. No target-paper Appendix E.2 result is used as a UGS proof premise.
