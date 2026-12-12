@@ -8,11 +8,12 @@ Canonical public archive: <https://github.com/huangpinren7-super1/UGS-Open-Proof
 
 UGS-Open-Proof is a curated, versioned public archive for proof materials selected for publication alongside specific UGS papers. It is intended to make the published supporting materials inspectable, citable, independently reviewable, reproducible where applicable, and suitable for later formalization (including Lean).
 
-This repository is **not** a mirror of the private research repository. Only materials explicitly selected for a publication release will be imported. No proof materials have been imported in this initial framework release.
+This repository is **not** a mirror of the private research repository. Only materials explicitly selected for a publication release are imported. The first paper-specific batch is the curated UGS-Mv0.1 proof/dependency set; see the crosswalk below.
 
 ## Current scope
 
 - Establish archive structure, provenance rules, citation metadata, and integrity checks.
+- Import the first paper-specific set: 91 original proof/receipt records supporting UGS-Mv0.1, plus its paper-to-proof crosswalk.
 - Preserve source identity, record identifiers, dependency relations, version/commit provenance, and original status labels.
 - Keep original proof records distinct from editorial guides, crosswalks, and formalizations.
 - Record the precise scope and limitations of every published claim.
@@ -40,7 +41,7 @@ It must also retain or provide the canonical repository URL, identify the source
 | `index/checksums.sha256` | SHA-256 checksums for archived files |
 | `docs/` | Reader and verification guidance |
 
-Directories may contain only a README until selected materials are imported.
+See the [UGS-Mv0.1 paper-to-proof crosswalk](proofs/crosswalks/UGS-Mv0.1_Paper-Proof-Dependency-Crosswalk.md) for theorem locations, exact source records, dependencies, and scope/status boundaries.
 
 ## Reading proof status
 
@@ -60,7 +61,7 @@ See [the verification walkthrough](docs/verification-walkthrough.md) and [proven
 
 ## Release state
 
-This is the initial archive framework. The proof inventory is intentionally empty; paper-specific proof import, per-file rights review, and external archival DOI assignment are pending. No GitHub Actions or CI workflow is configured.
+The first UGS-Mv0.1 paper-specific proof batch is imported: 91 original proof/receipt files and one crosswalk are indexed by 92 manifest records with SHA-256 checksums. The source DOCX remains the user-uploaded attachment and is identified by its SHA-256 in the crosswalk; it is not mirrored in this public repository. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
 
 ## Citation
 
