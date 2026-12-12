@@ -1,0 +1,216 @@
+{
+  "schema": "ugs-d4-raw-parent-channel-owner-receipt-ledger/1.0",
+  "date": "2026-11-27",
+  "canonical_source": {
+    "mother_source_id": "sha256:40aaf8e4c7a1a2f34668caf7101e5a3bbc63bb4910e549fa480d476def1e51f",
+    "context": "M_D/pi_*/N=101/p=0/W2.w2",
+    "measure": "nu3^Y=nu2^Y Q3|1,2^Y",
+    "denominator": "D3(Y)=D_W2^(3)(Y)",
+    "residual_mass_zeroed": false,
+    "residual_renormalized": false
+  },
+  "owner_canonicalization": {
+    "algorithm": "SHA-256(UTF-8(json.dumps([namespace,address],ensure_ascii=false,sort_keys=true,separators=(',',':'))))[:20]",
+    "source_algorithm": "CCE-214_W2_Chained_Two_Birth_Active_Continuation_Audit.py::source_ids.short",
+    "d3_offset": {
+      "cce230_local_id": "CCE230.REL.d3.9170c347bc42700acca4",
+      "namespace": "CCE-214.REL",
+      "address": {
+        "diagram": "W2.w2/N101/pi_*",
+        "parent_label": "d2",
+        "child_label": "d3",
+        "primitive_offset": "ell3=x_d3^0-x_d2^0"
+      },
+      "recomputed_hash20": "43c2f52483a83027278d",
+      "canonical_token": "REL@43c2f52483a83027278d",
+      "matches": [
+        "FINAL-084",
+        "FINAL-086",
+        "FINAL-087"
+      ],
+      "status": "PASS_RECONSTRUCTED_ADDRESS_ALIAS"
+    },
+    "d3_velocity": {
+      "cce230_local_id": "CCE230.BIRTH.V.d3.8449c3fe8d581ae92fc5",
+      "namespace": "CCE-214.VEL",
+      "address": {
+        "diagram": "W2.w2/N101/pi_*",
+        "parent_label": "d2",
+        "child_label": "d3",
+        "primitive_offset": "ell3=x_d3^0-x_d2^0",
+        "primitive_velocity": "v3"
+      },
+      "recomputed_hash20": "3a2322b67b711aea1fd8",
+      "canonical_token": "BIRTH.V@3a2322b67b711aea1fd8",
+      "matches": [
+        "CCE-294 correction receipt",
+        "FINAL-084",
+        "FINAL-086",
+        "FINAL-087"
+      ],
+      "status": "PASS_RECONSTRUCTED_ADDRESS_ALIAS"
+    },
+    "caveat": "Canonical owner token address is deterministically reproduced; CCE-230 local namespace IDs are not themselves the canonical token strings. d3 occurrence-level source_variable_id/fingerprint remains unresolved and is not invented."
+  },
+  "third_parent": {
+    "filtration": "F2=sigma(Y_D,ell1,v1,ell2,v2,all d1/d2 occurrences and pointers)",
+    "parent": "(Y,theta1,theta2) = b->d1->d2",
+    "fresh_mark": "theta3=(ell3,v3)",
+    "child_initial_position": "x_d3^0=x_d2^0+ell3",
+    "forbidden_set_formula": "F2(Y,theta1,theta2)=F(Y) union B(x_d1^0,epsilon) union B(x_d2^0,epsilon)",
+    "local_visible_labels": [
+      "a0",
+      "a1",
+      "b",
+      "c",
+      "d1",
+      "d2"
+    ],
+    "local_centres": {
+      "a0": [
+        0,
+        0,
+        0
+      ],
+      "a1": [
+        -2,
+        0,
+        0
+      ],
+      "b": [
+        1,
+        0,
+        0
+      ],
+      "c": [
+        0,
+        1.4,
+        0
+      ],
+      "d1": [
+        1.7,
+        0.8,
+        0
+      ],
+      "d2": [
+        2.7,
+        0.9,
+        0
+      ]
+    },
+    "base_source_FY_full_coordinates": "OPEN_NOT_SERIALIZED",
+    "full_F2_payload": "OPEN_NOT_SERIALIZED",
+    "status": {
+      "parent_field_binding": "PASS_LOCAL",
+      "forbidden_set_formula_binding": "PASS_FORMULA",
+      "local_visible_label_register": "PASS_LOCAL",
+      "full_F2_serialization": "OPEN"
+    }
+  },
+  "third_patch": {
+    "L_epsilon": "epsilon*((1,1/10,0)+[-1e-4,1e-4]^3)",
+    "patch": "A3=x_d2^0+L_epsilon",
+    "local_patch_centre": [
+      3.7,
+      1,
+      0
+    ],
+    "half_width_epsilon": 0.0001,
+    "diameter_squared_over_epsilon_squared": "3/25000000",
+    "single_occupancy": "PASS"
+  },
+  "paired_channels": {
+    "T": {
+      "parent_event": "e12_T",
+      "parent_geometry_id": "occ:f8849d7f4b9969a66481bf2c",
+      "parent_d2_pointer": "C:occ:f8849d7f4b9969a66481bf2c:d2",
+      "d3_incoming_pointer": "physical-line:d3:birth-mark",
+      "successor_event": "e23_T:T:C",
+      "successor_geometry_id": "occ:bd5d775bd1f93b40aedf52e4",
+      "outgoing_d2_pointer": "C:occ:bd5d775bd1f93b40aedf52e4:d2",
+      "outgoing_d3_pointer": "C:occ:bd5d775bd1f93b40aedf52e4:d3"
+    },
+    "P": {
+      "parent_event": "e12_P",
+      "parent_geometry_id": "occ:1981b30e4ec31fd6a9c8fd08",
+      "parent_d2_pointer": "C:occ:1981b30e4ec31fd6a9c8fd08:d2",
+      "d3_incoming_pointer": "physical-line:d3:birth-mark",
+      "successor_event": "e23_P:P:C",
+      "successor_geometry_id": "occ:9c2fb251f920e27b7222d0c1",
+      "outgoing_d2_pointer": "C:occ:9c2fb251f920e27b7222d0c1:d2",
+      "outgoing_d3_pointer": "C:occ:9c2fb251f920e27b7222d0c1:d3"
+    },
+    "shared_source_mark": [
+      "ell3",
+      "v3"
+    ],
+    "shared_owner_tokens": [
+      "REL@43c2f52483a83027278d",
+      "BIRTH.V@3a2322b67b711aea1fd8"
+    ],
+    "primitive_integrations": 1,
+    "cce271_native_active_parent_ids": "OPEN",
+    "cce271_native_successor_slot_ids": "OPEN",
+    "bridge_key_status": "PASS_LOCAL_W2_BRIDGE_KEY"
+  },
+  "old_owner_patch_containment": {
+    "method": "distance from each CCE-230 local centre to cube A3, accounting for halfwidth 1e-4 epsilon in each coordinate",
+    "minimum_distance_over_epsilon": {
+      "a0": 3.832630952752952,
+      "a1": 5.786938743411754,
+      "b": 2.8791075040713574,
+      "c": 3.721448645353043,
+      "d1": 2.0098656721283636,
+      "d2": 1.004878112011601
+    },
+    "all_strictly_greater_than_one": true,
+    "local_old_owner_incidence": [],
+    "status": "PASS_LOCAL_SIX_LABEL_AUDIT",
+    "full_M_base_old_owner_census": "OPEN"
+  },
+  "joint_pushforward": {
+    "common_patch_assumption": "A_iT=A_iP=A3=x_d2^0+L_epsilon",
+    "incidence_block": [
+      "iT",
+      "iP"
+    ],
+    "only_nonempty_partial_partition_for_identical_patches": "{{iT,iP}}",
+    "kernel": "K_TP(s,.) = (q3|1,2(.|s) restricted to ell3 in L_epsilon) pushed forward by Phi_TP",
+    "transducer": "one (ell3,v3) -> paired T/P e23 occurrences and pointer updates",
+    "primitive_integration_count": 1,
+    "empty_patch_probability": "Z_epsilon(F2(s) union A3(s))/Z_epsilon(F2(s))",
+    "outside_patch_marks": "remain in complementary source restriction; empty patch does not mean no third-generation mark globally",
+    "status": "PASS_LOCAL_CONDITIONAL",
+    "conditionals_open": [
+      "raw CCE-271 patch-constructor receipt",
+      "native active-parent/slot IDs",
+      "full F2 serialization",
+      "all-parent joint destination row"
+    ]
+  },
+  "residual_contract": {
+    "module": "XB03K",
+    "destination_fields": [
+      "source ID",
+      "canonical owner token",
+      "first-failed gate",
+      "raw payload",
+      "typed residual tag"
+    ],
+    "incomplete_outputs": "preserved as typed residual; not silently classified as no-birth/neutral and not zeroed/renormalized",
+    "all_parent_residual_row": "OPEN"
+  },
+  "five_work_items": {
+    "1_owner_token_migration": "PASS_RECONSTRUCTED_ADDRESS_ALIAS",
+    "2_F2_and_visible_labels": "PASS_LOCAL_FORMULA_AND_LABELS; FULL_SERIALIZATION_OPEN",
+    "3_TP_channel_and_patch": "PASS_LOCAL_W2_BRIDGE_KEY; CCE271_NATIVE_IDS/PATCH_RECEIPT_OPEN",
+    "4_old_owner_containment": "PASS_LOCAL_SIX_LABEL_AUDIT; FULL_M_BASE_CENSUS_OPEN",
+    "5_joint_pushforward_and_residual": "PASS_LOCAL_CONDITIONAL; ALL_PARENT_ROW_OPEN"
+  },
+  "next_gate": "UGS-001D5 — Full Parent Payload and Native Frontier Materialization",
+  "execution": {
+    "github_actions": false,
+    "runner": false,
+    "hcws_files_modified": false
+  }
+}

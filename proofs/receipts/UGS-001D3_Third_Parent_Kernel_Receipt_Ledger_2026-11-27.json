@@ -1,0 +1,152 @@
+{
+  "schema": "ugs-d3-third-parent-kernel-receipt-ledger/1.0",
+  "date": "2026-11-27",
+  "canonical_source": {
+    "mother_source_id": "sha256:40aaf8e4c7a1a2f34668caf7101e5a3bbc63bb4910e549fa480d476def1e51f",
+    "context": "M_D/pi_*/N=101/p=0/W2.w2",
+    "measure": "nu3^Y=nu2^Y Q3|1,2^Y",
+    "outer_denominator": "D3(Y)=D_W2^(3)(Y)",
+    "third_parent": "(Y,theta1,theta2) = b->d1->d2"
+  },
+  "cce268_to_cce230_to_xb03j": {
+    "verdict": "PASS_PATCH_RESTRICTION_FORMULA_AND_TOWER_MATCH; RAW_PROVENANCE_OPEN",
+    "fields": {
+      "parent_filtration": "F2=sigma(Y_D,ell1,v1,ell2,v2,all d1/d2 occurrences and pointers)",
+      "forbidden_set": "F2(Y,theta1,theta2), exact serialized visible-label set not recovered",
+      "parent_anchor": "x_d2^0(Y,theta1,theta2)",
+      "candidate_patch": "A3=x_d2^0+L_epsilon",
+      "fresh_mark": "theta3=(ell3,v3)",
+      "child_initial_position": "x_d3^0=x_d2^0+ell3",
+      "conditional_kernel": "Q3|1,2^Y",
+      "complete_row": "full birth/no-birth occupancy-reveal row for one prescribed successor patch; no-birth means that patch is empty, not that all third-generation marks are absent",
+      "outer_denominator": "D3(Y), not D_W2^(2)"
+    },
+    "cce230_local_owner_ids": {
+      "offset": "CCE230.REL.d3.9170c347bc42700acca4",
+      "velocity": "CCE230.BIRTH.V.d3.8449c3fe8d581ae92fc5",
+      "status": "LOCAL_NAMESPACE_ONLY; upstream token crosswalk explicitly unclaimed"
+    },
+    "xb03_canonical_owner": {
+      "offset": "REL@43c2f52483a83027278d",
+      "velocity": "BIRTH.V@3a2322b67b711aea1fd8",
+      "source_variable_id": "OPEN_NULL_IN_FINAL086/087",
+      "status": "CANONICAL_IN_XB03; CCE230_MIGRATION_RECEIPT_OPEN"
+    },
+    "gates": {
+      "formula_and_tower": "PASS_PATCH_RESTRICTION",
+      "parent_role": "PASS_STRUCTURAL",
+      "raw_F2_payload": "OPEN",
+      "owner_token_migration": "OPEN",
+      "numeric_18d_selector": "OPEN",
+      "full_Q3_all_marks_history_partition": "OPEN_NOT_CLAIMED"
+    },
+    "nonclaim": "H3 is not the full Q3 row over all third-birth marks unless Q3 support is exactly the prescribed patch; marks outside the patch remain in complementary source restriction/residual."
+  },
+  "cce271_to_xb03j_final087": {
+    "verdict": "PASS_STRUCTURAL_CHANNEL_AND_OWNER_MAP; RAW_FRONTIER_RECEIPTS_OPEN",
+    "channels": {
+      "iT": {
+        "type": "(active-parent-ID,successor-slot-ID)",
+        "branch": "e23_T"
+      },
+      "iP": {
+        "type": "(active-parent-ID,successor-slot-ID)",
+        "branch": "e23_P"
+      },
+      "intended_common_patch": "A_iT=A_iP=x_d2^0+L_epsilon",
+      "incidence_block": [
+        "iT",
+        "iP"
+      ],
+      "fresh_primitive_owner": "d3",
+      "primitive_integrations": 1,
+      "joint_outputs": [
+        "e23_T",
+        "e23_P"
+      ]
+    },
+    "evidence": {
+      "final087": "same canonical d3 owner used by e23_T and e23_P; one primitive integration",
+      "cce230": "same fresh (ell3,v3) mark drives T/P occurrences",
+      "cce271": "finite frontier theorem permits overlapping/equal patches and one owner block for multiple channels"
+    },
+    "gates": {
+      "structural_channel_map": "PASS",
+      "owner_once_incidence": "PASS_CONDITIONAL_ON_COMMON_PATCH",
+      "raw_active_parent_ids": "OPEN",
+      "raw_successor_slot_ids": "OPEN",
+      "patch_constructor_receipt": "OPEN",
+      "old_owner_to_patch_containment_table": "OPEN"
+    },
+    "warning": "Active parent is not automatically an old owner occupying its successor patch; old-owner status requires geometric centre-in-patch containment."
+  },
+  "transfer_map": [
+    {
+      "donor": "CCE-268",
+      "property": "full birth/no-birth row",
+      "recipient": "XB03J Q3",
+      "transfer": "same parent, F2, A3, conditional partition ratio, complete residual row",
+      "status": "FORMULA_PASS_RAW_F2_OPEN"
+    },
+    {
+      "donor": "CCE-230",
+      "property": "actual ordered Q3 and D3 tower",
+      "recipient": "CCE-268 H3",
+      "transfer": "third-prefix and insertion-kernel identification",
+      "status": "FORMULA_PASS_OWNER_MIGRATION_OPEN"
+    },
+    {
+      "donor": "CCE-271",
+      "property": "joint partial-set-partition owner kernel",
+      "recipient": "XB03L T/P paired branches",
+      "transfer": "one incidence block {iT,iP} -> one shared d3 owner",
+      "status": "STRUCTURAL_PASS_PATCH_RECEIPT_OPEN"
+    },
+    {
+      "donor": "FINAL-087",
+      "property": "paired T/P pointers and shared canonical owner",
+      "recipient": "CCE-271 concrete frontier",
+      "transfer": "event branches to parent/successor-slot channels",
+      "status": "LOCAL_POINTER_PASS_RAW_CHANNEL_IDS_OPEN"
+    },
+    {
+      "donor": "XB03K",
+      "property": "typed history-or-residual totalization",
+      "recipient": "CCE-268/271 outputs",
+      "transfer": "incomplete pointer/alias/suffix -> typed residual",
+      "status": "TRANSFER_RULE_PASS_ALL_PARENT_ROW_OPEN"
+    },
+    {
+      "donor": "XB03J",
+      "property": "sole D3 denominator",
+      "recipient": "CCE-268/271 kernels",
+      "transfer": "integrate complete row against nu2^Y, no local renormalization",
+      "status": "CRITERION_PASS_PARENT_MAP_OPEN"
+    },
+    {
+      "donor": "CCE-267",
+      "property": "canonical owner-once/RN",
+      "recipient": "CCE-271 incidence blocks",
+      "transfer": "canonicalize owner before branch occurrence expansion",
+      "status": "D3_TOKEN_JOIN_PASS_ALL_OLD_OWNER_INCIDENCE_OPEN"
+    }
+  ],
+  "theorem_transfer_criterion": {
+    "interface": "Borel morphism Phi:S_recipient->S_donor",
+    "must_preserve": [
+      "mother source identity",
+      "parent measure",
+      "conditional denominator as parent function",
+      "canonical primitive-owner equivalence",
+      "joint branch bundle",
+      "typed residual destination"
+    ],
+    "conclusion": "Only then transfer Borelness, row stochasticity, owner-once cost, or same-denominator conservation for the mapped restriction; patch-local row stochasticity does not imply global Q3 history exhaustion."
+  },
+  "next_gate": "UGS-001D4 — Raw Parent/Channel/Owner Receipt Closure",
+  "execution": {
+    "github_actions": false,
+    "runner": false,
+    "hcws_files_modified": false
+  }
+}
