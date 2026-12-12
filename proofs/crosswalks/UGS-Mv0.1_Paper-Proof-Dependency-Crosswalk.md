@@ -1,12 +1,12 @@
 # Paper–Proof–Dependency Crosswalk
 
-**Paper:** docs/UGS-Mv0.1.docx  
-**Paper identity:** Git blob fcb6409105d1dd38b659a5b1e48f53f1e048d89d (206,560 bytes; 287 pages).  
+**Paper:** user-uploaded attachment UGS-Mv0.1.docx (not present in the current public main tree)  
+**Paper identity:** SHA-256 0fe10421abd8ea6b0a60fd45e91914be688f2dd9d206d4435098a0a996663632 (206,439 bytes; 287 pages).  
 **Author attribution:** Ace Huang@Azure Stars 2026
 
 ## 1. Source authority and import boundary
 
-The paper was read from the uploaded DOCX, not reconstructed from its abstract or an earlier draft. The parsed document contains 2,178 paragraphs; its equations are ordinary document text rather than embedded Word equation objects. The theorem inventory below follows the paper's own numbering and section structure.
+The paper was read from the uploaded DOCX attachment, not reconstructed from its abstract or an earlier draft. Its SHA-256 and byte length above identify this exact attachment; it is not currently mirrored as a DOCX in the public repository. The parsed document contains 2,178 paragraphs; its equations are ordinary document text rather than embedded Word equation objects. The theorem inventory below follows the paper's own numbering and section structure.
 
 The authoritative private source snapshot used for this crosswalk is:
 
