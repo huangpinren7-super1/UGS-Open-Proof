@@ -5,7 +5,7 @@
 **论文 Git blob：** `4eac32896355d6c780733a4572db6617947a169a`  
 **私有源仓库：** `huangpinren7-super1/SCG-HCWS-Research`  
 **源分支：** `research/cce-088-first-connector-bridge`  
-**本轮读取的源分支 HEAD：** `1e8dd6f70356f07467854eeaa88451f92ad85275`  
+**本轮读取的源分支 HEAD：** `3f531819504e766f85a0a3f80b9a71f3da0ae461`  
 **公开目的地：** `huangpinren7-super1/UGS-Open-Proof`, branch `main`
 
 > 本交叉索引以公开库中的 1.35 中文正式论文为唯一论文基准。其正文和技术证明章节与私有源分支对应文件逐字节一致；下列证明章节也是从该分支按文件原样导入。索引状态和校验和仅说明档案、来源及文件完整性，不构成数学正确性的独立认证。
