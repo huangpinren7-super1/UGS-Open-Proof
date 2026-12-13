@@ -4329,7 +4329,7 @@ S_{\rm tot}[e,\omega,v;s]
 对第二项分部积分： 
 \[
 P_{IJ}\wedge D_\omega\delta\omega^{IJ}
-=D_\omega P_{IJ}\wedge\delta\omega^{IJ}
+=-D_\omega P_{IJ}\wedge\delta\omega^{IJ}
 +d(P_{IJ}\wedge\delta\omega^{IJ}),
 \tag{17.59}
 \]
@@ -4357,7 +4357,10 @@ T_H^{\mu\nu}\delta g_{\mu\nu},
 \]
  在度量扇区中，帕拉蒂尼–霍尔斯特变分采用本章固定约定： 
 \[
-\delta S_{\rm PH}|{\rm metric} =\frac1{2\kappa{\rm UGS}} \int_M\sqrt{-g}, G^{\mu\nu}\delta g_{\mu\nu} +\text{联络方程} +\text{M6边界变分}.
+\left.\delta S_{\rm PH}\right|_{\rm metric}
+=\frac1{2\kappa_{\rm UGS}}
+\int_M\sqrt{-g}\,G^{\mu\nu}\delta g_{\mu\nu}
++\text{联络方程项}+\text{M6边界变分}.
 \tag{17.63}
 \]
  把(17.61)与(17.63)代入(17.57)，对全部准入的源可实现的度量切向量作驻定的变分，得到 
