@@ -39,19 +39,19 @@ Introduction: From State Transition to Endogenous Generation
 1.1 The Research Problem
 A common recursive model can be written as
 \[ x_{n+1}=F_n(x_n,\xi_{n+1}). \]
-However, this expression by itself does not guarantee recursive closure. If the next source entry still depends on an unrecorded primitive-source identity, history order, owner attribution, parent context, local conditional denominator, geometric pointer, or unrealized branch, then (x_n) is not a complete state that determines the future. The system must still retrieve information from external records or introduce undeclared rules temporarily at each step.
-The UGS structure investigates a stronger question: UGS is a mathematical structure that we have designed to be capable of self-observation and complete recursion. Does there exist a complete state (X_n) such that all source and historical information required for the next step is contained in (X_n) together with its fixed primitive-source context; the next source entry is determined by a measurable internal observation of (X_n); and the same source-local generation constructor turns the current state and a source mark into a complete successor? If the answer is yes, recursion is no longer a state update driven by an external observer, but an internally self-observing, repeatedly applied, indefinitely endogenous generation law. “Endogenous” has a strict measurable meaning in this paper: the primitive source and its measure are fixed data of the mathematical model; endogeneity means that the conditional entry at the next step is determined by a Borel observation of the current complete state.
+However, this expression by itself does not guarantee recursive closure. If the next source entry still depends on an unrecorded primitive-source identity, history order, owner attribution, parent context, local conditional denominator, geometric pointer, or unrealized branch, then \(x_n\) is not a complete state that determines the future. The system must still retrieve information from external records or introduce undeclared rules temporarily at each step.
+The UGS structure investigates a stronger question: UGS is a mathematical structure that we have designed to be capable of self-observation and complete recursion. Does there exist a complete state \(X_n\) such that all source and historical information required for the next step is contained in \(X_n\) together with its fixed primitive-source context; the next source entry is determined by a measurable internal observation of \(X_n\); and the same source-local generation constructor turns the current state and a source mark into a complete successor? If the answer is yes, recursion is no longer a state update driven by an external observer, but an internally self-observing, repeatedly applied, indefinitely endogenous generation law. “Endogenous” has a strict measurable meaning in this paper: the primitive source and its measure are fixed data of the mathematical model; endogeneity means that the conditional entry at the next step is determined by a Borel observation of the current complete state.
 
 1.2 Three Levels That Must Not Be Confused
 The UGS structure contains three distinct groups of structures:
 1) Physical–informational two-layer evolution. Physical successors, no-birth outcomes, terminal outcomes, stopped outcomes, defects, unresolved outcomes, and other typed residuals are distinct destinations in the complete mother kernel. Informational history may continue to exist even when a physical branch stops.
 2) Geometric–informational dual paths. The geometric readout extracts from the complete state the Lorentzian metric, frame coframe, event charts, null boundaries, and boundary phase space. The informational readout retains history, owner genealogy, residuals, conditional kernels, and Radon–Nikodym data. The two share the same source state but have different output types.
-3) Discrete recursion–continuous physical time. (n) denotes the recursive generation depth of the primitive structure; physical time (t), by contrast, arises from the subsequently fixed cut cylinder, Hamiltonian, and strongly continuous unitary group.
+3) Discrete recursion–continuous physical time. \(n\) denotes the recursive generation depth of the primitive structure; physical time \(t\), by contrast, arises from the subsequently fixed cut cylinder, Hamiltonian, and strongly continuous unitary group.
 These three distinctions constitute the type discipline for all proofs in this paper.
 
 Basic Measurable Structure and Complete State
 2.1 Primitive-Source Context
-Let ((\mathsf S,\mathcal B_{\mathsf S})) be a standard Borel source space, and let (\mu) be the specified primitive source measure. A source record carries provenance and normalization data (\mathfrak d), including primitive identity, the original denominator, conditional fibers, applicable Radon–Nikodym derivatives, and their provenance relations. We call
+Let \((\mathsf S,\mathcal B_{\mathsf S})\) be a standard Borel source space, and let \(\mu\) be the specified primitive source measure. A source record carries provenance and normalization data \(\mathfrak d\), including primitive identity, the original denominator, conditional fibers, applicable Radon–Nikodym derivatives, and their provenance relations. We call
 \[ \mathfrak S=(\mathsf S,\mathcal B_{\mathsf S},\mu,\mathfrak d) \]
 the primitive-source context.
 Conditional denominators in different contexts must not be regarded as identical merely because their symbolic forms look similar. The corresponding Radon–Nikodym derivatives may be compared only after a common dominating measure, an actual measure decomposition, and a genuine overlap relation have been established.
@@ -60,20 +60,20 @@ Conditional denominators in different contexts must not be regarded as identical
 According to the definitions above, at level (n), the complete state of UGS is
 \[ X_n= \bigl( S_n,O_n,H_n^{\rm act},R_n^{\rm typed}, \Gamma_n,P_n,I_n,K_n,D_n \bigr). \tag{2.1} \]
 Its components are as follows:
-(S_n): primitive/mother-source identity, source context, and source parameters;
-(O_n): internal-observation state, which determines the information required for the next source entry;
-(H_n^{\rm act}): realized physical history, event order, and first-root records;
-(R_n^{\rm typed}): typed residuals such as no-birth, terminal, stopped, unresolved, defect, detached, and pending-restart outcomes;
-(\Gamma_n): primitive-owner registry, recording owner identity, generational genealogy, and the owner-to-appearance association;
-(P_n): pointers, segments, roots, charts, and geometric localization data;
-(I_n): active frontier and incidence structure;
-(K_n): complete continuation kernel dependent on the parent state;
-(D_n): original denominator, conditional-fiber normalization, and Radon–Nikodym provenance chain.
-Let (\pi_{\rm act}) denote the projection retaining only the active physical configuration. In general, (\pi_{\rm act}) is not injective and need not be a sufficient statistic for future transitions. Even if two states have the same active physical configuration, they may have different owner genealogies, historical prefixes, residual records, or conditional denominators, and therefore different future distributions. Any state reduction must be justified by a measurable factorization, predictive sufficiency, or an appropriate lumpability theorem.
+\(S_n\): primitive/mother-source identity, source context, and source parameters;
+\(O_n\): internal-observation state, which determines the information required for the next source entry;
+\(H_n^{\rm act}\): realized physical history, event order, and first-root records;
+\(R_n^{\rm typed}\): typed residuals such as no-birth, terminal, stopped, unresolved, defect, detached, and pending-restart outcomes;
+\(\Gamma_n\): primitive-owner registry, recording owner identity, generational genealogy, and the owner-to-appearance association;
+\(P_n\): pointers, segments, roots, charts, and geometric localization data;
+\(I_n\): active frontier and incidence structure;
+\(K_n\): complete continuation kernel dependent on the parent state;
+\(D_n\): original denominator, conditional-fiber normalization, and Radon–Nikodym provenance chain.
+Let \(\pi_{\rm act}\) denote the projection retaining only the active physical configuration. In general, \(\pi_{\rm act}\) is not injective and need not be a sufficient statistic for future transitions. Even if two states have the same active physical configuration, they may have different owner genealogies, historical prefixes, residual records, or conditional denominators, and therefore different future distributions. Any state reduction must be justified by a measurable factorization, predictive sufficiency, or an appropriate lumpability theorem.
 
 2.3 Six Primitive Self-State Closure Conditions
 The admissible carrier of UGS satisfies the following six construction conditions:
-(Condition C1) Internal source entry. There exist a standard Borel observation space (V), a Borel map (\mathcal O:X\to V), and a probability kernel (\Lambda) from (V) to a standard Borel mark space (Z). The next-source-entry law at state (x) is (\Lambda(\mathcal O(x),dz)).
+(Condition C1) Internal source entry. There exist a standard Borel observation space \(V\), a Borel map \(\mathcal O:X\to V\), and a probability kernel \(\Lambda\) from \(V\) to a standard Borel mark space \(Z\). The next-source-entry law at state \(x\) is \(\Lambda(\mathcal O(x),dz)\).
 (Condition C2) Recursive invariance. Every admissible successor belongs to the same type-complete state space or is explicitly assigned to an extended typed destination. No successor outside the state space may be discarded.
 (Condition C3) Generation of the admissible family. The declared source family is generated by primitive seeds, permitted Borel observations, finite recursive operations, and specified countable closure operations.
 (Condition C4) Destination completeness. The one-step destination space is the measurable, disjoint, and exhaustive union of physical successors and all classes of typed residuals.
@@ -136,7 +136,7 @@ Each primitive owner's source weight is therefore counted once, at its first reg
 In the structure introduced above, the informational and physical structures are two separate paths. Complete history is not identical to the sequence of physical events that have been realized. A typed residual may have no current physical successor and yet continue to preserve the primitive source, owner, parent, temporal order, pointers/roots/segments, original denominator, and applicable continuation information. A residual may continue to evolve under the same mother kernel, or may terminate according to its genuine type. The fact that a residual can be retained does not mean that every residual must continue indefinitely.
 
 3.3 Primitive Denominators and Radon–Nikodym Cocycles
-Let (\mu_c,\mu_d) be measures on two source charts that are mutually absolutely continuous on their genuine common-source overlap. Define
+Let \((\mu_c,\mu_d)\) be measures on two source charts that are mutually absolutely continuous on their genuine common-source overlap. Define
 \[ \rho_{cd}=\frac{d\mu_c}{d(\mu_d\circ\chi_{cd})}. \]
 On a genuine triple overlap, the Radon–Nikodym chain rule gives
 \[ \rho_{ce} =\rho_{cd}\,(\rho_{de}\circ\chi_{cd}) \quad\text{almost everywhere}. \tag{3.2} \]
@@ -167,7 +167,7 @@ Under the standard Borel chart, genuine common-source overlap, source-preserving
 Proof. Under a common dominating measure, the Radon–Nikodym chain rule holds on triple overlaps. The source-preserving bijection ensures that the same primitive source point is merely re-expressed in two charts, rather than replaced by a new source. Since $Q_{d|c}$ is a conditional probability kernel, it pushes the parent law forward to the child law; unless reversibility and measure equivalence are separately proved, it is not a chart map. Thus the chart cocycle and directed generation must be kept distinct. Q.E.D.
 
 3.4 Parent-State/Suffix Measure Decomposition and Its Order Independence
-This decomposition completes the interface between source-chart descent and the parent-state conditional kernel. Let (M) be an admissible parent variable, (\beta_0(dM)) its base measure, (D(M)>0) the actual parent-state denominator, and (\bar\mu^M(d\eta)) a suffix-source measure kernel measurable with respect to (M). Define the parent-state marginal measure and conditional suffix law by
+This decomposition completes the interface between source-chart descent and the parent-state conditional kernel. Let \(M\) be an admissible parent variable, \(\beta_0(dM)\) its base measure, \(D(M)>0\) the actual parent-state denominator, and \(\bar\mu^M(d\eta)\) a suffix-source measure kernel measurable with respect to \(M\). Define the parent-state marginal measure and conditional suffix law by
 \[ \kappa^M(d\eta)=\frac{\bar\mu^M(d\eta)}{D(M)}, \qquad \beta(dM)=D(M)\,\beta_0(dM). \tag{3.4} \]
 Then the same joint source measure can be written as
 \[ \Pi(dM,d\eta) =\beta(dM)\,\kappa^M(d\eta) =\beta_0(dM)\,\bar\mu^M(d\eta). \tag{3.5} \]
@@ -175,22 +175,22 @@ The $D(M)$ used in (3.4)–(3.5) is the original actual parent-state denominator
 Order independence of the decomposition follows from applying Tonelli/Fubini and uniqueness of measure disintegration to the same joint measure. It does not mean that one may replace $D(M)$, renormalize residuals, or commute dynamical updates on different parent states.
 
 Proposition 3.3 (Order-Independent Measure Decomposition of the Same Joint Source Measure).
-If the kernels and maps above are all Borel measurable and the corresponding integrals are defined, then the pushforward measure obtained by first disintegrating (\Pi) with respect to the parent state and then integrating over the suffix is the same as that obtained by first using the suffix representation of the joint source measure and then projecting onto the parent state.
+If the kernels and maps above are all Borel measurable and the corresponding integrals are defined, then the pushforward measure obtained by first disintegrating \(\Pi\) with respect to the parent state and then integrating over the suffix is the same as that obtained by first using the suffix representation of the joint source measure and then projecting onto the parent state.
 
-Proof. Both orders of operation act on the same joint measure (\Pi), not on two parent-state conditional laws that may be freely substituted for one another. For nonnegative measurable or integrable functions, the Fubini–Tonelli theorem permits the relevant order of integration to be exchanged. Uniqueness of measure disintegration on standard Borel spaces then identifies the joint target measures produced by the two constructions as the same measure. The pointwise denominator $D(M)$ in (3.4) remains part of the parent-state conditional law. In the joint expression (3.5), it is paired with the parent-state marginal weight; this does not mean that another denominator may be substituted inside the conditional law. Nor does order independence of measure disintegration imply that physical update operators, nonlinear generators, or conditional evolutions on different parent states commute. Q.E.D.
+Proof. Both orders of operation act on the same joint measure \(\Pi\), not on two parent-state conditional laws that may be freely substituted for one another. For nonnegative measurable or integrable functions, the Fubini–Tonelli theorem permits the relevant order of integration to be exchanged. Uniqueness of measure disintegration on standard Borel spaces then identifies the joint target measures produced by the two constructions as the same measure. The pointwise denominator $D(M)$ in (3.4) remains part of the parent-state conditional law. In the joint expression (3.5), it is paired with the parent-state marginal weight; this does not mean that another denominator may be substituted inside the conditional law. Nor does order independence of measure disintegration imply that physical update operators, nonlinear generators, or conditional evolutions on different parent states commute. Q.E.D.
 
 Finite Paths, Prefix Consistency, and Countable Recursion
-Given an initial probability law (\nu_0) and complete probability kernels (K_0,\ldots,K_{n-1}), the finite-path law is
+Given an initial probability law \(\nu_0\) and complete probability kernels \(K_0,\ldots,K_{n-1}\), the finite-path law is
 \[ \mathbb P_n(dx_0,\ldots,dx_n) =\nu_0(dx_0)\prod_{j=0}^{n-1}K_j(x_j,dx_{j+1}). \tag{4.1} \]
 Since each row is normalized on the complete destination space, integrating out the final coordinate recovers the preceding-level path law.
 
 Theorem 4.1 (Finite-Path Prefix Consistency).
-For every (n\ge1), the marginal law of (\mathbb P_n) on the first (n) coordinates equals (\mathbb P_{n-1}).
+For every \(n\ge1\), the marginal law of \(\mathbb P_n\) on the first \(n\) coordinates equals \(\mathbb P_{n-1}\).
 
-Proof. Integrate (4.1) with respect to (x_n). Since (K_{n-1}(x_{n-1},X)=1), the final kernel integrates to 1, and the remaining product is exactly (\mathbb P_{n-1}). Repeated integration gives marginal consistency for every shorter prefix. Q.E.D.
+Proof. Integrate (4.1) with respect to \(x_n\). Since \(K_{n-1}(x_{n-1},X)=1\), the final kernel integrates to 1, and the remaining product is exactly \(\mathbb P_{n-1}\). Repeated integration gives marginal consistency for every shorter prefix. Q.E.D.
 
 Theorem 4.2 (Countable Recursive Path-Extension Theorem: From Finite Levels to the Limit).
-Suppose (X_n) are standard Borel spaces, (\nu_0) is a probability law, and each (K_n) is a complete probability kernel. Then there exists a unique countable-path probability measure (\mathbb P_\infty) whose finite-dimensional marginals are given by (4.1).
+Suppose \(X_n\) are standard Borel spaces, \(\nu_0\) is a probability law, and each \(K_n\) is a complete probability kernel. Then there exists a unique countable-path probability measure \(\mathbb P_\infty\) whose finite-dimensional marginals are given by (4.1).
 
 Proof. Define the probability of each finite-coordinate cylinder set by (4.1). Theorem 4.1 ensures that this value does not depend on a representation that extends the cylinder set to a higher finite depth. The standard Borel condition permits the successive use of conditional probability kernels; the Ionescu–Tulcea extension theorem then constructs a unique probability measure on the product path space. Its finite-dimensional marginals follow directly from the construction. If any row is only a physical subprobability kernel, the complete-probability premise of the extension theorem does not hold. One must first restore the complete row of typed destinations, rather than silently renormalizing the physical subkernel. Q.E.D.
 
@@ -204,9 +204,9 @@ and the informational readout
 The former defines Lorentzian geometry and a boundary complex only on carriers with the required regularity, source-local event charts, and geometric reception conditions. The latter retains history, owners, residuals, kernels, denominators, and predictive information.
 
 Theorem 4.3 (Separation of the Two Projections).
-(\Pi_{\rm geo}) and (\Pi_{\rm info}) are distinct typed readouts of the same complete state. The geometric boundary is a subobject determined by geometric construction and boundary certificates; the information spine preserves complete history and residual data. Unless an additional injectivity or reconstruction theorem is supplied, they are not identical and cannot replace one another.
+\(\Pi_{\rm geo}\) and \(\Pi_{\rm info}\) are distinct typed readouts of the same complete state. The geometric boundary is a subobject determined by geometric construction and boundary certificates; the information spine preserves complete history and residual data. Unless an additional injectivity or reconstruction theorem is supplied, they are not identical and cannot replace one another.
 
-Proof. The domain of (\Pi_{\rm geo}) requires regular Lorentzian data, embeddable event charts, and boundary structure; (\Pi_{\rm info}) is instead a measurable readout of the history and residual components of the complete state. The geometric readout does not turn residuals of the geometry-unavailable type into spacetime points; nor does the informational readout turn every historical item into a geometric edge. The two have a common input but different codomains, so no general equality statement is available. Q.E.D.
+Proof. The domain of \(\Pi_{\rm geo}\) requires regular Lorentzian data, embeddable event charts, and boundary structure; \(\Pi_{\rm info}\) is instead a measurable readout of the history and residual components of the complete state. The geometric readout does not turn residuals of the geometry-unavailable type into spacetime points; nor does the informational readout turn every historical item into a geometric edge. The two have a common input but different codomains, so no general equality statement is available. Q.E.D.
 
 
 
