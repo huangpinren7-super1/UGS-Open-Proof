@@ -853,15 +853,60 @@ UGS不会把已失去正则嵌入的线段装入同一正则图册，而是按�
 
 M4接收之前章节已经生成的同一度规、余基标架、事件图表与截断零超曲面片线段；M5接收M2/M3/M4的同源几何和精确零/端帽/角点复形。
 
-M6：一阶变分、边缘模与约化边界相空间 16.1 M6：帕拉蒂尼–霍尔斯特变分、边缘扩张与约化二形式 固定伊米尔齐参数(\gamma)与作用量约定，令 [P_{I J}=\frac{1}{2\kappa}\left(\star+\gamma^{-1}\right){I J K L}e^K\wedgee^L,\qquadL{\rmPH}=P_{IJ}\wedgeF^{IJ}(\omega).\tag{16.1}]
+M6：一阶变分、边缘模与约化边界相空间 16.1 M6：帕拉蒂尼–霍尔斯特变分、边缘扩张与约化二形式 固定伊米尔齐参数 \(\gamma\)，并将未缩放双形式定义为
+\[
+P_{IJ}(e)=\frac12\epsilon_{KLIJ}e^K\wedge e^L+\gamma^{-1}e_I\wedge e_J
+=(*_\eta+\gamma^{-1})(e\wedge e)_{IJ}.
+\]
+全文作用量约定统一为
+\[
+L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ}(\omega).
+\tag{16.1}
+\]
+独立变分 \((e,\omega)\) 给出
+\[
+\delta L_{\rm PH}=E_e\cdot\delta e+E_\omega\cdot\delta\omega
++d\theta_{\rm PH}(\delta),\qquad
+\theta_{\rm PH}(\delta)=\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ}.
+\tag{16.2}
+\]
+相应流为
+\[
+\varpi_{\rm PH}(\delta_1,\delta_2)
+=\frac1{2\kappa}\left(
+\delta_1P_{IJ}\wedge\delta_2\omega^{IJ}
+-\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}
+\right).
+\tag{16.3}
+\]
+在壳上线性化解上 \(d\varpi_{\rm PH}=0\)，故对由两张同调超曲面与侧边界组成的区域，斯托克斯定理给出
+\[
+\int_{\Sigma_2}\varpi_{\rm PH}
+-\int_{\Sigma_1}\varpi_{\rm PH}
++\int_{\mathcal B}\varpi_{\rm PH}=0.
+\tag{16.4}
+\]
+这是完整一阶切向流；仅在仿射族中 \(\delta\omega=0\) 的受限拉回可以为零，不能据此令完整流为零。M5 的法向／屏幕分解确定参考边界标架丛。相对洛伦兹标架 \(v\) 是扩展相空间坐标而非新随机源。扩展势为
+\[
+\Theta_\Sigma^{\rm ext}
+=\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}
++\frac1{2\kappa}\int_{\partial\Sigma}
+P_{IJ}(\delta v\,v^{-1})^{IJ}.
+\tag{16.5}
+\]
+对场独立洛伦兹参数 \(\lambda\)，角点荷
+\[
+Q_S[\lambda]=-\frac1{2\kappa}\int_S P_{IJ}\lambda^{IJ}
+\tag{16.6}
+\]
+由扩展势的收缩得到，故在声明的积分性域上可积；毛雷尔–嘉当恒等式给出洛伦兹代数。在共同界面两侧诱导定向相反时，
+\[
+Q_{S_L}[\lambda]+Q_{S_R}[\lambda]=0,
+\tag{16.7}
+\]
+对角联合约束为第一类。若势代表改变为 \(\theta\mapsto\theta+dY\)，斯托克斯给出体内势改变量 \(+\int_SY\)；配对边缘代表元同时改变 \(-\int_SY\)，故总扩展势、其场空间导数和荷／联合系统不变。未配对的 \(dY\) 或新增独立边界作用不在本结论内。本文所允许的 \(Y\) 是定义在声明的场空间／边界图册上的场空间一形式，其取值为时空二形式，并具有足够的场变量正则性，使 \(dY\)、其在准入切向上的变分、边界拉回及角点积分均有定义；其定义域须与固定的 M6 变分代表元、M5 边界嵌入及相应切向空间相容。允许的代表变换不是任意形式上的 \(dY\)：体内势的变化 \(\int_{\partial\Sigma}Y\) 必须由边缘／角点代表元的反向项精确补偿。只有在该配对条件成立时，总扩展势、其场空间微分、荷与联合约束才保持不变。未配对的 \(dY\) 平移及新增独立边界作用不在本定理范围内。
 
-独立变分((e,\omega))给出 [\deltaL_{\rmPH}=E_e\cdot\deltae+E_\omega\cdot\delta\omega+d\theta_{\rmPH}(\delta),\qquad\theta_{\rmPH}(\delta)=P_{IJ}\wedge\delta\omega^{IJ}.\tag{16.2}] 相应流为 [\varpi_{\rmPH}(\delta_1,\delta_2)=\delta_1P_{IJ}\wedge\delta_2\omega^{IJ}-\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}.\tag{16.3}] 在壳上线性化解上(d\varpi_{\rmPH}=0)，故对由两张同调超曲面与侧边界组成的区域，斯托克斯定理给出\int_{\Sigma_2}\varpi_{\rmPH}-\int_{\Sigma_1}\varpi_{\rmPH}+\int_{\mathcalB}\varpi_{\rmPH}=0.\tag{16.4}是完整一阶切向流； 仅在仿射族中(\delta\omega=0)的受限拉回可以为零，不能据此令完整流为零。 M5的法向/屏幕分解确定参考边界标架丛。 相对洛伦兹标架(v)是扩展相空间坐标而非新随机源。 扩展势含有 [\Theta_\Sigma^{\rmext}=\int_\SigmaP_{IJ}\wedge\delta\omega^{IJ}+\int_{\partial\Sigma}P_{IJ}(\delta{v},v^{-1})^{IJ},\tag{16.5}] 其中常数系数沿(16.1)约定固定。 对场独立洛伦兹参数(\lambda)，角点荷[Q_S[\lambda]=-\int_SP_{IJ}\lambda^{IJ}\tag{16.6}]由(16.5)收缩得到，故可积；毛雷尔–嘉当恒等式给出洛伦兹代数。
-
-在共同界面两侧诱导定向相反时， [Q_{S_L}[\lambda]+Q_{S_R}[\lambda]=0,\tag{16.7}] 对角联合约束为第一类。
-
-若势代表改变为(\theta\mapsto\theta+dY)，斯托克斯给出体内势改变量(+\int_SY)；配对边缘代表元同时改变(-\int_SY)，故总扩展势、其场空间导数和荷／联合系统不变。未配对的(dY)或新增独立边界作用不在本结论内。 本文所允许的 Y 是定义在声明的场空间/边界图册上的 场空间一形式， 其取值为 时空二形式，并具有足够的场变量正则性，使 dY、其在准入切向上的变分、边界拉回及角点积分均有定义。 其定义域须与固定的 M6 变分的 代表元、M5 边界嵌入及相应切向空间相容。 允许的代表变换不是任意形式上的 dY：体内势 的变化 \int_{\partial\Sigma}Y 必须由 边缘／角点 代表元 的反向项精确补偿。只有在该配对条件成立时，总扩展势、其 场空间微分、荷 与 联合约束 才保持不变。未配对的 dY 平移及新增独立边界作用不在本定理范围内。
-
-定理16.1（M6）。 在M6原始声明的仿射平坦正则洛伦兹载体及其M3/M5边界复形上，(16.1)–(16.7)给出联络/标架余基变分、完整一阶协变流、洛伦兹边缘扩张、可积角点荷、相反定向联合约束和配对-代表元不变性； 约化后二形式的闭性、非退化性及边界兼容性按原始约化载体成立。 该证明不表示任意非平坦辐射UGS背景均已构造。
+定理16.1（M6）。在M6原始声明的仿射平坦正则洛伦兹载体及其M3/M5边界复形上，(16.1)–(16.7)给出联络／标架余基变分、完整一阶协变流、洛伦兹边缘扩张、可积角点荷、相反定向联合约束和配对代表元不变性；约化后二形式的闭性、非退化性及边界兼容性按原始约化载体成立。该证明不表示任意非平坦辐射UGS背景均已构造。
 
 16.2M6详细证明：内生一阶相空间、洛伦兹边缘模与边界荷（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
 
@@ -1171,7 +1216,7 @@ d
 
 令(z_=e_0+a_+x(a_))，则 [P\mathscrR_1(z_)=0,\qquadQ\mathscrR_1(z_)=0,] 故[\mathscrR_1(z_)=(P+Q)\mathscrR_1(z_)=0.\tag{17.12}] 此处(Y_{\rmM6,完整的})包含完整边缘、移动的-边界、角点、联合、界面与配对-代表元接收；独立联络方程由准入非退化无挠嘉当重建恢复。 故(17.12)是完整乘积-空间零，不只是约化标量的临界点。
 
-为使该论证成为完全可复核的巴拿赫-空间定理，后续的分析论证应明确给出(X_{\rmgf})、(Y)的具体完成范数、(L_0)的闭定义域、弗雷德霍姆指标、投影有界性、(\widetildeN)的连续可微阶数、值域选择器的正则性，以及(17.10)的统一常数。现有证明构造已经给出了抽象弗雷德霍姆分解、舒尔下界、值域选择器与度为一见证，还为在同一处列出统一索伯列夫指数，留待后续完成。
+本节所用的弗雷德霍姆／Lyapunov–Schmidt 结构严格限于原始 M7 \(\lambda=1\) 度为一见证所登记的规范固定巴拿赫载体及其完整陪域分解；它不是由形式场方程自动推出的普遍性质。本文不另行指定一个适用于所有背景的 Sobolev 指数，也不把该定理外推到其他函数空间。证明所需的逻辑数据是：闭定义域上的线性化算子及其有界 Fredholm 分解、互补投影 \(P/Q\)、闭核球上的 \(C^2\) 非线性余项、值域方程的正则选择器、统一正 Schur 下界和边界非零度条件。原始 \(\lambda=1\) 回代定理给出 \(P\mathscr R_1=0\) 与 \(Q\mathscr R_1=0\)，故得到完整乘积陪域零点。本文在此处调用该已登记的 M7 定理，而不声称重新证明任意 Sobolev 完成上的 Fredholm 性；其适用域以原始定理的规范固定 Banach 实现为准。
 
 17.1.3同一父子矩形、独立负响应与牛顿归一化 最终回代不是把一个有限子-父差分直接命名为导数。 它使用同一源根、同一父子端点、同一完整子输出、同一原始物理时间参数及同一N3切向方向构成两端矩形。 竖直边是实际源箭头的完整PH/联络/阿尔诺维特–德西特–米斯纳（阿尔诺维特–德西特–米斯纳）/M6接收； 水平边是原始M11端帽-流参数(\tau=\tau_L)。 并不要求在离散新生坐标之间、人为插入一条连续路径。
 
@@ -2160,7 +2205,7 @@ H
 
 由闭二次的形式的下半连续性，(20.52)延拓至相应形式定义域。 于是 [\boxed{\operatorname{spec}(H)\subseteq[E_0,\infty),\qquadP_H((-\infty,E_0))=0.}\tag{20.53}]
 
-§20.4.3有限能量窗与有限谱投影 对(\Lambda>E_0)，定义[P_\Lambda=P_H([E_0,\Lambda]).\tag{20.54}]它是有限能量窗的正交谱的投影。 M12的有限的-菱形谱的有限性条件给出 [\boxed{ \operatorname{rank}P_\Lambda=N_\Lambda<\infty }\tag{20.55}]对所声明的有限因果菱形载体和准入的截断(\Lambda)成立。
+§20.4.3有限能量窗与有限谱投影 对(\Lambda>E_0)，定义[P_\Lambda=P_H([E_0,\Lambda]).\tag{20.54}]它是有限能量窗的正交谱的投影。 只有在同一有限因果菱形物理 Hilbert 载体上另行满足有限谱重数定理的准入条件时，才有 [\boxed{ \operatorname{rank}P_\Lambda=N_\Lambda<\infty }\tag{20.55}]。该有限秩结论是有限因果菱形谱重数定理的独立输入，不由 Stone 谱定理、谱下界或原始迹的局部有限性推出；若只使用原始 LQ-5，则正文仅主张有界谱窗的原始迹有限，不把它改写为有限秩。
 
 其有限性不是从任意自伴算子的谱定理自动得来，而是使用了M3/M4的有限因果菱形/有限聚焦载体、M5端帽/角点边界数据、M6荷/轨道量子化与M9/M10的有限的-菱形希尔伯特实现的共同结论。
 
@@ -2546,7 +2591,7 @@ v\in\ker D\pi_{\rm red}
 \]
 这就是所需的核等式。其反向包含不是由 first-class 性质单独推出，而是由 M6 原始约化定理所给出的完整约化形式非退化性，以及约化映射的规范轨道纤维性质共同推出。
 
-因此，未约化扩展预辛形式可以有非零核；其核在准入约束面上恰由规范轨道切空间给出，取规范商后得到闭且非退化的 \(\Omega_{\rm red}^{M6}\)。M8 H4 使用的正是这一完整约化形式，包含 bulk、edge、moving-cut、corner、joint、interface 与 paired-\(dY\) 各项。该结论不扩展为任意有限非平坦 UGS 背景的构造，也不把形式一阶切向空间全部认定为 UGS 源生方向。
+因此，未约化扩展预辛形式可以有非零核；其核在准入约束面上恰由规范轨道切空间给出，取规范商后得到闭且非退化的 \(\Omega_{\rm red}^{M6}\)。M8 H4 使用的正是这一完整约化形式，包含 bulk、edge、moving-cut、corner、joint、interface 与 paired-\(dY\) 各项。该结论不扩展为任意有限非平坦 UGS 背景的构造，也不把形式一阶切向空间全部认定为 UGS 源生方向。这里的非退化首先是约化二形式的弱非退化（代数核为零）；只有在相应拓扑切空间上，Riesz 映射由该二形式诱导为有界同构时，才可称为强非退化。本文不把有限维共同商上的强非退化结论外推到任意无限维完备化。
 
 原始证明材料：[第八章 M6 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-08-M6-Phase-Space-Edge-Modes-Boundary-Charges.md)；[M6 同源协变相空间与边界闭包](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M6_Same_Source_Covariant_Phase_Space_and_Boundary_Closure_2026-11-29.md)；[M6 原始命题与证明材料](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/original-propositions/GBC-U2-M6_Original_Proposition_Global_Closure_and_Independent_Audit_Package_2026-11-30.md)；[M8 H4/H5 最终共同商回代](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M8-H4-H5-FINAL-COMMON-QUOTIENT-BACKSUBSTITUTION-AND-ORIGINAL-CLOSURE-2026-12-10.md)。
 
