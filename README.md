@@ -38,12 +38,13 @@ It must also retain or provide the canonical repository URL, identify the source
 | `proofs/receipts/` | Verification receipts and computational evidence |
 | `proofs/scripts/` | Source scripts and reproducibility instructions |
 | `proofs/crosswalks/` | Paper-to-proof and interface crosswalks |
+| `proofs/audits/` | Manuscript-level claim/premise audits and equation errata |
 | `proofs/formalizations/` | Lean and other formal proof-assistant developments |
 | `index/manifest.jsonl` | Machine-readable inventory of imported records |
 | `index/checksums.sha256` | SHA-256 checksums for archived files |
 | `docs/` | Reader and verification guidance |
 
-See the [UGS 1.35 Chinese paper-to-proof crosswalk](proofs/crosswalks/UGS-1.35-CN-Paper-Proof-Dependency-Crosswalk.md) for the current manuscript's theorem locations, detailed proof chapters, exact source records, dependencies, and scope/status boundaries. The [UGS-Mv0.1 crosswalk](proofs/crosswalks/UGS-Mv0.1_Paper-Proof-Dependency-Crosswalk.md) is retained as a historical archive map.
+See the [UGS 1.35 Chinese paper-to-proof crosswalk](proofs/crosswalks/UGS-1.35-CN-Paper-Proof-Dependency-Crosswalk.md) for the current manuscript's theorem locations, detailed proof chapters, exact source records, dependencies, and scope/status boundaries. The [final mathematical claim–premise audit](proofs/audits/UGS-1.35-CN-Final-Mathematical-Claim-Premise-Consistency-Audit.md) and [equation-integrity errata](proofs/audits/UGS-1.35-CN-Equation-Integrity-Errata.md) record manuscript-level issues without changing the original theorem status. The [UGS-Mv0.1 crosswalk](proofs/crosswalks/UGS-Mv0.1_Paper-Proof-Dependency-Crosswalk.md) is retained as a historical archive map.
 
 ## Reading proof status
 
@@ -63,7 +64,7 @@ See [the verification walkthrough](docs/verification-walkthrough.md) and [proven
 
 ## Release state
 
-The current publication baseline is the full Chinese 1.35 manuscript in `docs/`, accompanied by seven detailed source chapters for M1–M12 in `proofs/paper-chapters/` and the selected foundational/interface derivations in `proofs/derivations/` and `proofs/receipts/`. The 2026-12-13 UGS-native M12 Stage III proof and provenance corrigendum control original LQ-5; Appendix E.2 remains only a preserved historical/alternative route. The 1.35 crosswalk, manifest, and SHA-256 index map the paper to the public proof package. These integrity records do not certify mathematical correctness, and the archive is not a Lean-verified formalization. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
+The current archive baseline is the full Chinese 1.35 manuscript in `docs/`, accompanied by seven detailed source chapters for M1–M12 in `proofs/paper-chapters/`, selected foundational/interface derivations in `proofs/derivations/` and `proofs/receipts/`, and a final manuscript-level consistency audit. The audit found 130 tagged equation blocks in the Chinese manuscript that omit an equality present in the same-tag English 1.35 counterpart, plus symbol/tag and unmatched-label issues. The main manuscript remains unchanged pending an explicit correction pass; consult `proofs/audits/` before relying on equation-level rendering. The 2026-12-13 UGS-native M12 Stage III proof and provenance corrigendum control original LQ-5; Appendix E.2 remains only a preserved historical/alternative route. The 1.35 crosswalk, audit record, manifest, and SHA-256 index map the paper to the public proof package. These integrity records do not certify mathematical correctness, and the archive is not a Lean-verified formalization. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
 
 ## Citation
 
