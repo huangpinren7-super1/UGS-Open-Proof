@@ -8,12 +8,13 @@ Canonical public archive: <https://github.com/huangpinren7-super1/UGS-Open-Proof
 
 UGS-Open-Proof is a curated, versioned public archive for proof materials selected for publication alongside specific UGS papers. It is intended to make the published supporting materials inspectable, citable, independently reviewable, reproducible where applicable, and suitable for later formalization (including Lean).
 
-This repository is **not** a mirror of the private research repository. Only materials explicitly selected for a publication release are imported. The first paper-specific batch is the curated UGS-Mv0.1 proof/dependency set; see the crosswalk below. Subsequent, explicitly versioned corrections are added as provenance-preserving supplements rather than silent rewrites.
+This repository is **not** a mirror of the private research repository. Only materials explicitly selected for the 1.35 publication release are imported. The earlier UGS-Mv0.1 archive and its crosswalk remain preserved as historical materials; the current 1.35 paper-to-proof map is separately versioned and does not silently rewrite that earlier archive.
 
 ## Current scope
 
 - Establish archive structure, provenance rules, citation metadata, and integrity checks.
-- Import the first paper-specific set: 91 original proof/receipt records supporting UGS-Mv0.1, plus its paper-to-proof crosswalk.
+- Publish the complete 1.35 Chinese manuscript and seven detailed technical proof chapters covering M1–M12.
+- Preserve and index the foundational UGS derivations and selected M1–M12 proof records, including the controlling UGS-native M12 Stage III proof.
 - Preserve source identity, record identifiers, dependency relations, version/commit provenance, and original status labels.
 - Keep original proof records distinct from editorial guides, crosswalks, and formalizations.
 - Record the precise scope and limitations of every published claim.
@@ -33,6 +34,7 @@ It must also retain or provide the canonical repository URL, identify the source
 | Path | Purpose |
 |---|---|
 | `proofs/derivations/` | Selected original derivations and proof records |
+| `proofs/paper-chapters/` | Full detailed proof chapters corresponding to paper Chapters 6–12 (M1–M12) |
 | `proofs/receipts/` | Verification receipts and computational evidence |
 | `proofs/scripts/` | Source scripts and reproducibility instructions |
 | `proofs/crosswalks/` | Paper-to-proof and interface crosswalks |
@@ -41,7 +43,7 @@ It must also retain or provide the canonical repository URL, identify the source
 | `index/checksums.sha256` | SHA-256 checksums for archived files |
 | `docs/` | Reader and verification guidance |
 
-See the [UGS-Mv0.1 paper-to-proof crosswalk](proofs/crosswalks/UGS-Mv0.1_Paper-Proof-Dependency-Crosswalk.md) for theorem locations, exact source records, dependencies, and scope/status boundaries.
+See the [UGS 1.35 Chinese paper-to-proof crosswalk](proofs/crosswalks/UGS-1.35-CN-Paper-Proof-Dependency-Crosswalk.md) for the current manuscript's theorem locations, detailed proof chapters, exact source records, dependencies, and scope/status boundaries. The [UGS-Mv0.1 crosswalk](proofs/crosswalks/UGS-Mv0.1_Paper-Proof-Dependency-Crosswalk.md) is retained as a historical archive map.
 
 ## Reading proof status
 
@@ -61,7 +63,7 @@ See [the verification walkthrough](docs/verification-walkthrough.md) and [proven
 
 ## Release state
 
-The first UGS-Mv0.1 paper-specific proof batch remains archived with its original source identities. A 2026-12-13 M12 addendum adds the controlling UGS-native Stage III proof and proof-provenance corrigendum as two separately indexed records; the historical Appendix-E.2 alternative and earlier intermediate receipts remain preserved and are explicitly classified in the crosswalk. The manifest and SHA-256 index include the addendum. The source DOCX remains the user-uploaded attachment and is identified by its SHA-256 in the crosswalk; it is not mirrored in this public repository. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
+The current publication baseline is the full Chinese 1.35 manuscript in `docs/`, accompanied by seven detailed source chapters for M1–M12 in `proofs/paper-chapters/` and the selected foundational/interface derivations in `proofs/derivations/` and `proofs/receipts/`. The 2026-12-13 UGS-native M12 Stage III proof and provenance corrigendum control original LQ-5; Appendix E.2 remains only a preserved historical/alternative route. The 1.35 crosswalk, manifest, and SHA-256 index map the paper to the public proof package. These integrity records do not certify mathematical correctness, and the archive is not a Lean-verified formalization. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
 
 ## Citation
 
