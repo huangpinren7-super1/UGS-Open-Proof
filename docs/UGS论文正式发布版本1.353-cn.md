@@ -7495,45 +7495,96 @@ M11/M12的几何输入可以回溯到M4/M5，而不是把有限希尔伯特空�
 
 本章最后指出两项类型纪律： 离散(n)只标记UGS递归深度，物理(t)来自M3/M5柱集与M6哈密顿量； UGS原始标量路径测度、希尔伯特投影值的谱测度与欧几里得收缩半群属于三种不同对象，不能合并为一个“总测度”或同一个演化核。
 
-定理20.8A（M11原始物理时间演化与斯通生成元）。 在原始声明的固定切面物理的-时间定义域上， 原始时间平移构成强连续酉一参数群 
+**定理20.8A（M11 原始物理时间演化与 Stone 生成元）。** 在原始声明的固定切面物理时间定义域上，时间平移构成强连续酉一参数群
 \[
-U_\σ(t+s)=U_\σ(t)U_\σ(s),\quadU_\σ(0)=I,\quadU_\σ(t)^*=U_\σ(-t).
+U_\Sigma(t+s)=U_\Sigma(t)U_\Sigma(s),\qquad
+U_\Sigma(0)=I,\qquad
+U_\Sigma(t)^*=U_\Sigma(-t).
+\tag{20.72}
 \]
-由斯通定理存在唯一自伴生成元(widehatH_\σ)， 使
+由 Stone 定理，存在唯一自伴生成元 \(\widehat H_\Sigma\)，使
 \[
-U_\σ(t)=e^{-it\widehatH_\σ/\hbar}.
+U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
+\tag{20.73}
 \]
- 其物理哈密顿量回代必须保留完整移动的-嵌入与边界项， 包括几何移动项\((-\Theta_t(\partial_t\iota_t))\) 以及独立的\((partial_t\chi_t^{pot})\)；不能将几何边界映射与标量势混同。 故
+其物理 Hamiltonian 回代保留完整的移动嵌入与边界项，包括几何移动项
+\(-\Theta_t(\partial_t\iota_t)\) 以及独立的标量势导数
+\(\partial_t\chi_t^{\rm pot}\)。因此，M11 在其原始声明的物理时间定义域上闭合；更强的 Borel 标量化或更广泛的相位提升路线不是原始 M11 的必要条件。
+
+**定理20.8B（M12 原始 LQ-5 三阶段闭合与同一谱测度）。** 固定原始切面 \(\Sigma\)、物理 Hilbert 空间 \(\mathcal H_\Sigma^{\rm phys}\)、M11 Stone 生成元 \(\widehat H_\Sigma\) 及原始 Lorentzian 迹 \(\tau_L\)。三个阶段均在同一载体上完成。
+
+1. **阶段 I——有限下谱支撑。** 同一物理 Hilbert 空间上的闭二次型恒等式为
 \[
-oxed{M11=\mathrm{全局的_PASS}}
-\]
-在原始已声明的物理的-时间定义域上成立。
-
-定理20.8B（M12原始原始谱—迹条件三阶段闭合与同一谱测度）。固定原始切割(σ)、物理希尔伯特(mathcalH_\σ^{phys})、M11斯通生成元(widehatH_\σ)及原始洛伦兹迹\((au_L)\)。三个阶段在同一载体上组合：
-
-阶段一—有限下谱支撑： 
-\[
-\mathfrak e_\σ=\mathfrak q_{\mathrm{斯通},\σ}-c_\σ\langle\cdot,\cdot\rangle,qquad\widehatH_\σ\gec_\σI,quadc_\σ>-\infty.
-\]
-
-
-阶段二—全部原始准入的兼容的配对有限： 
-\[
-\forall(F,G)\in\mathfrak D_{\mathrm{准入的}},\quad\left|\zeta_L!\left(\operatorname{cl}\σ(F^\伴随G)\right)\right|<\infty.
-\]
-
-
-阶段三—原始同迹谱投影读出： 
-\[
-\nu\σ(B)=\overline\tau_{L,\σ}\bigl(\mathbf1_B(\widehatH_\σ)\bigr)
-\]
-在原始谱投影／迹读出域上定义为正测度； 由阶段一支撑于\(([c_\σ,\infty)\))，并与原始紧的-能量涂抹的谱配对恒等式一致。
-
-因此原始原始谱—迹条件的谱配对与全部准入的兼容的配对有限性闭合：
-\[
-oxed{M12_{\mathrm{原始的\ LQ5}}=\mathrm{全局的_PASS}.}
+\mathfrak e_\Sigma
+=\mathfrak q_{{\rm Stone},\Sigma}
+-c_\Sigma\langle\cdot,\cdot\rangle,\qquad
+\widehat H_\Sigma\ge c_\Sigma I,\qquad c_\Sigma>-\infty.
+\tag{20.74}
 \]
 
+2. **阶段 II——全部原始准入兼容配对有限。** 对原始 admitted 配对定义域，
+\[
+\forall(F,G)\in\mathfrak D_{\rm admitted},\qquad
+\left|\zeta_L\!\left(\operatorname{cl}_\Sigma(F^\dagger G)\right)\right|<\infty.
+\tag{20.75}
+\]
+
+3. **阶段 III——UGS-native admitted Hilbert-algebra 与同一 Stone-PVM 迹读出。** 固定原始准入切割 \(*\)-代数 \(\mathcal A_{0,\Sigma}^{\rm adm}\)，定义
+\[
+\tau_{0,\Sigma}(a)
+=\zeta_L(\operatorname{cl}_\Sigma a).
+\tag{20.76}
+\]
+M9 提供原始正性、迹／切割重关联恒等式及 dagger/gluing 兼容性；阶段 II 给出原始有限配对核心上的
+\[
+\tau_{0,\Sigma}(a^*a)<\infty.
+\tag{20.77}
+\]
+M8 的原始有界乘子作用使左右乘法在 \(L^2(\tau_{0,\Sigma})\) 完成上有界。M11 的原始紧能量截断网
+\[
+e_m=\chi_m(\widehat H_\Sigma),\qquad
+0\le\chi_m\le1,\qquad
+\chi_m(E)\uparrow1\quad(E\ge c_\Sigma)
+\tag{20.78}
+\]
+在每个有限 admitted word 上构成局部单位。因此原始准入代数在其 \(L^2\) 完成中形成 Hilbert-algebra core。由标准 Hilbert-algebra 定理，左 von Neumann 闭包上存在典范的忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。
+
+M8/M9 的 cylinder/gluing 乘法兼容性使同一个 M11 群属于该左表示；因此同一个 \(\widehat H_\Sigma\) affiliated with 该代数，且对每个 Borel 集 \(B\)，
+\[
+P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
+\in\mathcal M_\Sigma^L.
+\tag{20.79}
+\]
+原始 admitted 紧能量涂抹配对的正 Radon 表示与表示唯一性给出
+\[
+\boxed{
+\nu_\Sigma(B)
+=\overline\tau_{L,\Sigma}
+\!\left(\mathbf1_B(\widehat H_\Sigma)\right).
+}
+\tag{20.80}
+\]
+由阶段 I，\(\operatorname{supp}\nu_\Sigma\subseteq[c_\Sigma,\infty)\)；由阶段 II，全部原始 admitted compatible pairings 有限。对有界能量窗，选取在该窗上恒等于一的紧支撑能量截断，即得原始迹有限。该构造没有引入替代迹、归一化概率期望或额外的实例化门槛，也没有调用目标论文 Appendix E.2 的证明过程。
+
+因此，原始 LQ-5 的谱配对、有限有界谱窗与全部 admitted compatible pairing 有限性闭合：
+\[
+\boxed{
+M12_{\rm original\ LQ5}=\mathrm{CLOSED}.
+}
+\tag{20.81}
+\]
+
+**热迹范围。** 本定理不声称 \(\tau_L(I_{\mathcal H})<\infty\)，也不声称任意无限维 sector 或任意 cut 的无截断 Euclidean heat trace 有限。谱定理给出的
+\[
+\overline\tau_{L,\Sigma}
+\!\left(e^{-\beta\widehat H_\Sigma/\hbar}\right)
+=\int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)
+\in[0,\infty]
+\tag{20.82}
+\]
+是扩展值恒等式；其有限性需要另行证明同一原始 \(\tau_L\) 上的 UGS-native uniform Laplace/thermal bound。该更强有限热迹命题不属于原始 M12/LQ-5 的验收条件，亦不从目标论文 Appendix E.2 借入有限性假设。
+
+**控制性依据：** 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native Hilbert-algebra 与同一 Stone-PVM 读出。上游输入是 M8 原始 bounded-multiplier／同载体表示、M9 原始 \(\zeta_L/\tau_L\) 正迹配对及 M11 同一 fixed-cut Stone 群。
 
 §20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 \((L^2)\) 完成 固定原始准入切割\((\Sigma)\)。令[\mathcal A_{0,\Sigma}^{\rmadm}]为原始准入切割*-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值：
 \[
