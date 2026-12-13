@@ -6971,7 +6971,7 @@ e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.
 
 该路线依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。因此 (20.22) 不作为原始 M12/LQ-5 的证明前提。更强的正则字阶乘尾只在其认证 Radon–Nikodym 子域内作为精化使用，不替代完整类型化母律估计。
 
-定理20.2（M12 原始谱—迹闭合）。阶段 I 的全物理 Hilbert 下谱界、阶段 II 的全部原始 admitted compatible pairings 有限性，以及阶段 III 的原始 Hilbert-algebra／忠实正规半有限迹与同一 Stone-PVM 读出，共同给出原始 LQ-5：原始谱配对恒等式及有界能量窗的有限 \(\tau_L\)-迹。该结论不把 \(\tau_L\) 换成概率期望，不要求 \(\tau_L(I)<\infty\)，也不声称无截断 Euclidean heat trace 无条件有限。式 (20.22) 仅作为满足 M9-E0B 与初始指数矩条件时的更强热迹估计，不属于原始 LQ-5 的闭合条件。
+定理20.2（M12 原始谱—迹闭合）。阶段 I 的全物理 Hilbert 下谱界、阶段 II 的全部原始准入兼容配对有限性，以及阶段 III 的原始 Hilbert-algebra／忠实正规半有限迹与同一 Stone-PVM 读出，共同给出原始 LQ-5：原始谱配对恒等式及有界能量窗的有限 \(\tau_L\)-迹。该结论不把 \(\tau_L\) 换成概率期望，不要求 \(\tau_L(I)<\infty\)，也不声称无截断 Euclidean heat trace 无条件有限。式 (20.22) 仅作为满足 M9-E0B 与初始指数矩条件时的更强热迹估计，不属于原始 LQ-5 的闭合条件。
 
 20.3M11–M12详细证明：连续物理时间、斯通生成元与谱收缩（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
 
@@ -7522,12 +7522,12 @@ U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
 
 2. **阶段 II——全部原始准入兼容配对有限。** 对原始 admitted 配对定义域，
 \[
-\forall(F,G)\in\mathfrak D_{\rm admitted},\qquad
+\forall(F,G)\in\mathfrak D_{\mathrm{admitted}},\qquad
 \left|\zeta_L\!\left(\operatorname{cl}_\Sigma(F^\dagger G)\right)\right|<\infty.
 \tag{20.75}
 \]
 
-3. **阶段 III——UGS-native admitted Hilbert-algebra 与同一 Stone-PVM 迹读出。** 固定原始准入切割 \(*\)-代数 \(\mathcal A_{0,\Sigma}^{\rm adm}\)，定义
+3. **阶段 III——UGS-native admitted Hilbert-algebra 与同一 Stone-PVM 迹读出。** 固定原始准入切割 \(*\)-代数 \(\mathcal A_{0,\Sigma}^{\mathrm{adm}}\)，定义
 \[
 \tau_{0,\Sigma}(a)
 =\zeta_L(\operatorname{cl}_\Sigma a).
@@ -7547,13 +7547,13 @@ e_m=\chi_m(\widehat H_\Sigma),\qquad
 \]
 在每个有限 admitted word 上构成局部单位。因此原始准入代数在其 \(L^2\) 完成中形成 Hilbert-algebra core。由标准 Hilbert-algebra 定理，左 von Neumann 闭包上存在典范的忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。
 
-M8/M9 的 cylinder/gluing 乘法兼容性使同一个 M11 群属于该左表示；因此同一个 \(\widehat H_\Sigma\) affiliated with 该代数，且对每个 Borel 集 \(B\)，
+M8/M9 的柱集／粘合乘法兼容性使同一个 M11 群属于该左表示；因此同一个 \(\widehat H_\Sigma\) affiliated with 该代数，且对每个 Borel 集 \(B\)，
 \[
 P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
 \in\mathcal M_\Sigma^L.
 \tag{20.79}
 \]
-原始 admitted 紧能量涂抹配对的正 Radon 表示与表示唯一性给出
+原始准入紧能量涂抹配对的正 Radon 表示与表示唯一性给出
 \[
 \boxed{
 \nu_\Sigma(B)
@@ -7562,12 +7562,12 @@ P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
 }
 \tag{20.80}
 \]
-由阶段 I，\(\operatorname{supp}\nu_\Sigma\subseteq[c_\Sigma,\infty)\)；由阶段 II，全部原始 admitted compatible pairings 有限。对有界能量窗，选取在该窗上恒等于一的紧支撑能量截断，即得原始迹有限。该构造没有引入替代迹、归一化概率期望或额外的实例化门槛，也没有调用目标论文 Appendix E.2 的证明过程。
+由阶段 I，\(\operatorname{supp}\nu_\Sigma\subseteq[c_\Sigma,\infty)\)；由阶段 II，全部原始准入兼容配对有限。对有界能量窗，选取在该窗上恒等于一的紧支撑能量截断，即得原始迹有限。该构造没有引入替代迹、归一化概率期望或额外的实例化门槛，也没有调用目标论文 Appendix E.2 的证明过程。
 
 因此，原始 LQ-5 的谱配对、有限有界谱窗与全部 admitted compatible pairing 有限性闭合：
 \[
 \boxed{
-M12_{\rm original\ LQ5}=\mathrm{CLOSED}.
+\text{原始 M12/LQ-5 的三阶段谱—迹闭合成立}.
 }
 \tag{20.81}
 \]
@@ -7686,7 +7686,7 @@ e_ma=ae_m=a.
 \[
 \boxed{
 \mathcal M_\Sigma^L
-=\{L(a):a\in\mathcal A_{0,\Sigma}^{\rm adm}\}''
+=\{L(a):a\in\mathcal A_{0,\Sigma}^{\mathrm{adm}}\}''
 \subseteq\mathcal B(\mathcal H_{2,\Sigma}).
 }
 \tag{26.12}
@@ -7790,9 +7790,9 @@ e^{-\beta\widehat H_\Sigma/\hbar}
 
 但该路线以同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩为前提；M9 原始 R/G/P 结构定理的成立并不自动推出 M9-E0B。故 (26.21) 是条件性强化热迹估计，不是原始 M12/LQ-5 的必要输入。原始 LQ-5 的同迹 PVM 读出和有界谱窗有限迹由 Stage III 独立闭合；无截断热迹有限性不由此自动推出。
 
-本文严格区分三项有限性：有限谱秩：对能量窗 \Delta，投影 P_\Sigma(\Delta)\) 的像空间维数有限，即 \operatorname{rank}P_\Sigma(\Delta)\)<\infty。
-有限迹：在给定正规半有限迹 \overline\tau_{L,\Sigma} 下，某个正算子或投影满足 \overline\tau_{L,\Sigma}(A)<\infty。在半有限迹下，有限迹不自动意味着有限秩。
-有限热迹：\overline\(\tau_L(e^{-\beta\widehat H_\Sigma/\hbar})\)<\infty，这是对整个谱按 Boltzmann 权重积分的额外结论，不能由每个紧能量窗有限迹或某个谱投影有限秩单独推出。
+本文严格区分三项有限性：有限谱秩：对能量窗 \Delta，投影 \(P_\Sigma(\Delta)\) 的像空间维数有限，即 \(\operatorname{rank}P_\Sigma(\Delta)<\infty\)。
+有限迹：在给定正规半有限迹 \(\overline\tau_{L,\Sigma}\) 下，某个正算子或投影满足 \(\overline\tau_{L,\Sigma}(A)<\infty\)。在半有限迹下，有限迹不自动意味着有限秩。
+有限热迹：\(\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})<\infty\)，这是对整个谱按玻尔兹曼权重积分的额外结论，不能由每个紧能量窗有限迹或某个谱投影有限秩单独推出。
 M12 有限因果菱形定理 给出的有限秩结论只在其声明的 有限因果菱形 准入载体 与能量窗上成立；半有限迹和热迹按各自的原始定义域与一致控制估计使用。本文不把有限谱秩、有限迹和无截断热迹写成同一个结论。
 
 
@@ -8166,7 +8166,7 @@ M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生�
    \[
    \tau_{0,\Sigma}(a)=\zeta_L(\operatorname{cl}_\Sigma a).
    \]
-   阶段 II 给出原始有限配对核心；M8 bounded-multiplier 作用给出左右乘法在 \(L^2(\tau_{0,\Sigma})\) 完成上的有界性；M11 compact-energy cutoff net 在每个有限 admitted word 上构成局部单位。标准 Hilbert-algebra 定理遂给出左 von Neumann 闭包上的典范忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。由 M8/M9 的 cylinder/gluing 乘法兼容性，同一个 M11 Stone 生成元隶属于该左表示，故
+   阶段 II 给出原始有限配对核心；M8 bounded-multiplier 作用给出左右乘法在 \(L^2(\tau_{0,\Sigma})\) 完成上的有界性；M11 compact-energy cutoff net 在每个有限 admitted word 上构成局部单位。标准 Hilbert-algebra 定理遂给出左 von Neumann 闭包上的典范忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。由 M8/M9 的柱集／粘合乘法兼容性，同一个 M11 Stone 生成元隶属于该左表示，故
    \[
    P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),\qquad
    \boxed{\nu_\Sigma(B)=
