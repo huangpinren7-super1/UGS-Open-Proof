@@ -830,13 +830,37 @@ The forward inclusion follows from the causal speed bound; the reverse inclusion
 
 The preceding three interface statements are readouts of one complete UGS state, one primitive source, one owner genealogy, one parent-dependent continuation kernel, and one recursive constructor. We now give the source and geometric steps that underlie the detailed proof beginning with (14.43).
 
+The unified recursive constructor is
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),\qquad
+K_n(X_n,B)=
+\int\mathbf1_{\{\mathbb G_n(X_n,\xi)\in B\}}
+\,\Lambda(\mathcal O_n(X_n),d\xi).
+\tag{14.12}
+\]
+The source-native construction has the dependency order
+\[
+\boxed{
+\text{complete UGS self-observation and recursion}
+\longrightarrow
+\text{source-native geometric germ and actual successor velocity}
+\longrightarrow
+\text{Lorentzian cone and metric}
+\longrightarrow
+\text{oriented coframe and Plebanski branch}
+\longrightarrow
+\text{finite causal diamond and boundary complex}.
+}
+\tag{14.13}
+\]
+
 #### 14.4.1. The Complete State, Owner Segment, and Actual Velocity Readout
 
 Use the authoritative complete-state dictionary
 \[
 X_n=(S_n,O_n,H_n^{\mathrm{act}},R_n^{\mathrm{typed}},
 \Gamma_n,P_n,I_n,K_n,D_n).
-\tag{14.12}
+\tag{14.14}
 \]
 The components retain, respectively, primitive/mother-source identity and provenance; internal observation; active history; typed residual/history spine; primitive-owner registry and genealogy; physical pointers, affine segments, roots, charts, and geometric data; active frontier and incidence data; the parent-dependent continuation kernel; and the original source measure, conditioning denominator, and RN provenance.
 
@@ -846,20 +870,20 @@ X_n\xrightarrow{\mathcal O_n}V_n
 \xrightarrow{\Lambda(V_n,d\xi)}\xi_{n+1}
 \xrightarrow{\mathbb G_n}X_{n+1}
 \xrightarrow{\mathcal O_{n+1}}V_{n+1},
-\tag{14.13}
+\tag{14.15}
 \]
 equivalently,
 \[
 X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),\qquad
 \xi_{n+1}\sim\Lambda(\mathcal O_n(X_n),d\xi),
-\tag{14.14}
+\tag{14.16}
 \]
 with complete one-step kernel
 \[
 K_n(x,B)=
 \int\mathbf 1_{\{\mathbb G_n(x,\xi)\in B\}}
 \,\Lambda(\mathcal O_n(x),d\xi).
-\tag{14.15}
+\tag{14.17}
 \]
 Its target is the complete physical-plus-typed-residual destination space. If that space is written as the measurable disjoint union
 \[
@@ -868,14 +892,14 @@ Its target is the complete physical-plus-typed-residual destination space. If th
 \mathsf X_{n+1}^{\mathrm{phys}}
 \sqcup
 \mathsf X_{n+1}^{\mathrm{typed}},
-\tag{14.16}
+\tag{14.18}
 \]
 then
 \[
 K_n(x,\mathsf X_{n+1}^{\mathrm{phys}})
 +
 K_n(x,\mathsf X_{n+1}^{\mathrm{typed}})=1.
-\tag{14.17}
+\tag{14.19}
 \]
 All geometric quantities below must be traceable to these complete-state components or to their proved Borel readouts.
 
@@ -884,7 +908,7 @@ The three interfaces share four rules: the same primitive source and actual succ
 On a registered regular source cell, let \(o\) be an active primitive owner. The internal-observation lemma supplies the parent-state affine segment
 \[
 L_o(t)=a_o+t v_o,\qquad t\in I_o,
-\tag{14.18}
+\tag{14.20}
 \]
 where \((a_o,v_o,I_o)\) are derived from the source/owner/segment genealogy in \(X_n\). In particular, \(v_o\) is read from the same primitive mark through the actual segment converter; it is not an externally prescribed coordinate velocity.
 
@@ -894,7 +918,7 @@ For each successor mark \(z\), let \(v_n(X_n,z)\in\mathbb R^3\) be the source-lo
 =
 K_n\!\left(X_n,\{z:v_n(X_n,z)\in A\}\right),
 \qquad A\in\mathcal B(\mathbb R^3).
-\tag{14.19}
+\tag{14.21}
 \]
 On a registered Borel source cell \(A_0(X_n)\), use the unnormalized restriction
 \[
@@ -902,13 +926,13 @@ On a registered Borel source cell \(A_0(X_n)\), use the unnormalized restriction
 =
 (v_n(X_n,\cdot))_*
 \bigl(K_n(X_n,\cdot)|_{A_0(X_n)}\bigr).
-\tag{14.20}
+\tag{14.22}
 \]
 The future tangent direction read from the actual velocity mark is
 \[
 \delta_{X_n}(z)=(1,v_n(X_n,z))
 \in\mathbb R\oplus\mathbb R^3.
-\tag{14.21}
+\tag{14.23}
 \]
 Thus the source-local future cone is
 \[
@@ -917,7 +941,7 @@ C_{X_n,A_0}^{+}
 \overline{\operatorname{cone\,conv}}
 \left\{(1,v):
 v\in\operatorname{supp}\lambda_{X_n,A_0}\right\}.
-\tag{14.22}
+\tag{14.24}
 \]
 Only genuinely admitted successor marks enter this construction. The cone is a geometric readout of the complete UGS recursion.
 
@@ -929,7 +953,7 @@ The geometric germ converts recursive history, first-root ordering, exclusion co
 =
 \operatorname{Germ}_{x_o(\tau)}
 \bigl(\mathcal S_n(\alpha_{\mathrm{src},n},\tau,\Gamma)\bigr).
-\tag{14.23}
+\tag{14.25}
 \]
 Here \(\alpha_{\mathrm{src},n}\) records only common parent-state source data: the primitive parent mark, owner genealogy, branch-invariant pointer/segment genealogy, and generation depth. The section \(\mathcal S_n\) is taken in the specified primitive physical-position coordinates. Its constraints are jointly determined by the parent affine segment, first-root inequalities, hard-core/exclusion provenance, and owner/segment genealogy.
 
@@ -939,7 +963,7 @@ On the registered regular finite semialgebraic source-cell stratification, the g
 =
 \mathsf U_n^{\mathrm{geom}}
 \circ(\mathsf J_n,\mathrm{id}_{z_{n+1}}).
-\tag{14.24}
+\tag{14.26}
 \]
 Thus the change in a genuine parent-to-child geometric germ is a derived update of the original UGS constructor. If the source/owner/segment provenance needed by the extractor is incomplete, or the source cell lies on a tied, tangential, or near-alias nonregular stratum, no smooth germ is fabricated; that part remains in its existing typed geometric-unavailable residual.
 
@@ -949,7 +973,7 @@ The D16 geometric-projection naturality theorem completes the passage from a ger
 =
 \mathsf{Sel}_{\mathrm{rat}}\circ
 \mathsf{Cell}_n\circ\mathsf J_n.
-\tag{14.25}
+\tag{14.27}
 \]
 An abstract germ alone does not determine an actual patch of fixed scale. The actual carrier is supplied by the same parent-state source cell/chart, and the first eligible box is selected from a previously fixed rational compact-box basis. On a registered regular source cell with nonempty interior, this selection is unique and Borel and satisfies the required diameter bound. This distinction is essential for M3: the entire diamond must lie in one actual event chart, not merely in an abstract tangent fibre.
 
@@ -963,49 +987,49 @@ The primitive A0 mother-source is the hard-sphere grand-canonical measure
 \mathbf1_{\mathcal D_N^\epsilon}
 \prod_{j=1}^{N}f_0(x_j,v_j)\,dx_j\,dv_j,
 \qquad \mu=\epsilon^{-2},
-\tag{14.26}
+\tag{14.29}
 \]
 where
 \[
 \mathcal D_N^\epsilon
 =
 \{(x_1,\ldots,x_N):|x_i-x_j|>\epsilon,\ i\ne j\}.
-\tag{14.27}
+\tag{14.30}
 \]
 The original normalization denominator is
 \[
 \mathcal Z_\epsilon(\varnothing)\in(0,\infty).
-\tag{14.28}
+\tag{14.31}
 \]
 In the genuine \(N=1\) sector the hard-core condition is empty, and
 \[
 d\mathbb G_{\epsilon,1}(x,v)
 =
 \mu f_0(x,v)\,dx\,dv.
-\tag{14.29}
+\tag{14.32}
 \]
 Choose a registered source point \(z_*=(x_*,v_*)\) such that
 \[
 f_0(x_*,v_*)>0.
-\tag{14.30}
+\tag{14.33}
 \]
 Continuity gives an open neighborhood \(U\) and \(c_0>0\) with
 \[
 f_0(x,v)\geq c_0>0
 \qquad ((x,v)\in U).
-\tag{14.31}
+\tag{14.34}
 \]
 Choose a rational position box \(Q_x\), rational velocity center \(v_c\in\mathbb Q^3\), and rational radius \(r>0\) such that
 \[
 \overline Q_x\times\overline B_r(v_c)\subset U.
-\tag{14.32}
+\tag{14.35}
 \]
 Define the Borel subcell of the same A0 mother-source by
 \[
 \Omega_{\mathrm{cone}}
 =
 \{N=1,\ x\in Q_x,\ v\in B_r(v_c)\}.
-\tag{14.33}
+\tag{14.36}
 \]
 Equations (14.29)–(14.32) imply
 \[
@@ -1017,7 +1041,7 @@ f_0(x,v)\,dx\,dv\\
 &\geq
 \mu c_0|Q_x|\frac{4\pi r^3}{3}>0.
 \end{aligned}
-\tag{14.34}
+\tag{14.37}
 \]
 Under the original grand-canonical normalization,
 \[
@@ -1025,7 +1049,7 @@ Under the original grand-canonical normalization,
 =
 \frac{\mathbb G_\epsilon(\Omega_{\mathrm{cone}})}
 {\mathcal Z_\epsilon(\varnothing)}>0.
-\tag{14.35}
+\tag{14.38}
 \]
 Equation (14.35) uses exactly the original A0 partition denominator; the selected cone cell is not separately normalized.
 
@@ -1036,7 +1060,7 @@ The full source measure decomposes as
 \mathbb G_\epsilon|_{\Omega_{\mathrm{cone}}}
 +
 \mathbb G_\epsilon|_{\Omega_{\mathrm{cone}}^c}.
-\tag{14.36}
+\tag{14.39}
 \]
 The second term retains every other \(N=1\) mark, every \(N\ne1\) sector, and all their source identities and masses. Selecting a positive-mass subcell neither removes its complement nor relabels it as a zero-mass error.
 
@@ -1046,13 +1070,13 @@ For fixed \(x\in Q_x\), strict positivity of the velocity density on \(B_r(v_c)\
 \mathcal L(v\mid x,\Omega_{\mathrm{cone}})
 =
 \overline B_r(v_c).
-\tag{14.37}
+\tag{14.40}
 \]
 This is the actual support of the original \(f_0\), not a Gaussian envelope or an external energy bound. In the \(N=1\) single-owner free-flight branch there are no pair collisions, C-events, or O-events. The actual physical segment is
 \[
 X(t)=x_0+tv,\qquad
 x_0\in Q_x,\quad v\in B_r(v_c).
-\tag{14.38}
+\tag{14.41}
 \]
 Each primitive velocity mark therefore gives an actual future tangent vector \((1,v)\). Taking the closed positive cone gives
 \[
@@ -1065,7 +1089,7 @@ Each primitive velocity mark therefore gives an actual future tangent vector \((
 \{(\tau,\xi):
 \tau\geq0,\ |\xi-v_c\tau|\leq r\tau\}.
 \end{aligned}
-\tag{14.39}
+\tag{14.42}
 \]
 For \(\tau>0\), the second equality follows by setting \(v=\xi/\tau\); for \(\tau=0\), the closed-cone condition forces \(\xi=0\). Conversely, every \(v\in B_r(v_c)\) generates the ray \(\tau(1,v)\), and taking the closure gives the stated cone.
 
