@@ -7475,20 +7475,20 @@ U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
 \tag{20.74}
 \]
 
-2. **阶段 II——全部原始准入兼容配对有限。** 对原始 admitted 配对定义域，
+2. **阶段 II——全部原始准入兼容配对有限。** 对原始准入配对定义域，
 \[
 \forall(F,G)\in\mathfrak D_{\mathrm{admitted}},\qquad
 \left|\zeta_L\!\left(\operatorname{cl}_\Sigma(F^\dagger G)\right)\right|<\infty.
 \tag{20.75}
 \]
 
-3. **阶段 III——UGS-native admitted Hilbert-algebra 与同一 Stone-PVM 迹读出。** 固定原始准入切割 \(*\)-代数 \(\mathcal A_{0,\Sigma}^{\mathrm{adm}}\)，定义
+3. **阶段 III——UGS 原生准入希尔伯特代数与同一 Stone 投影值谱测度的迹读出。** 固定原始准入切割 \(*\)-代数 \(\mathcal A_{0,\Sigma}^{\mathrm{adm}}\)，定义
 \[
 \tau_{0,\Sigma}(a)
 =\zeta_L(\operatorname{cl}_\Sigma a).
 \tag{20.76}
 \]
-M9 提供原始正性、迹／切割重关联恒等式及 dagger/gluing 兼容性；阶段 II 给出原始有限配对核心上的
+M9 提供原始正性、迹／切割重关联恒等式及 dagger/gluing 兼容性；阶段 II 给出原始准入有限配对核心上的
 \[
 \tau_{0,\Sigma}(a^*a)<\infty.
 \tag{20.77}
@@ -7500,9 +7500,9 @@ e_m=\chi_m(\widehat H_\Sigma),\qquad
 \chi_m(E)\uparrow1\quad(E\ge c_\Sigma)
 \tag{20.78}
 \]
-在每个有限 admitted word 上构成局部单位。因此原始准入代数在其 \(L^2\) 完成中形成 Hilbert-algebra core。由标准 Hilbert-algebra 定理，左 von Neumann 闭包上存在典范的忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。
+在每个有限准入字 上构成局部单位。因此原始准入代数在其 \(L^2\) 完成中形成 希尔伯特代数核心。由标准希尔伯特代数定理，左冯·诺伊曼闭包上存在典范的忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。
 
-M8/M9 的柱集／粘合乘法兼容性使同一个 M11 群属于该左表示；因此同一个 \(\widehat H_\Sigma\) affiliated with 该代数，且对每个 Borel 集 \(B\)，
+M8/M9 的柱集／粘合乘法兼容性使同一个 M11 群属于该左表示；因此同一个 \(\widehat H_\Sigma\) 与该代数关联，且对每个博雷尔集 \(B\)，
 \[
 P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
 \in\mathcal M_\Sigma^L.
@@ -8121,7 +8121,7 @@ M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生�
    \[
    \tau_{0,\Sigma}(a)=\zeta_L(\operatorname{cl}_\Sigma a).
    \]
-   阶段 II 给出原始有限配对核心；M8 bounded-multiplier 作用给出左右乘法在 \(L^2(\tau_{0,\Sigma})\) 完成上的有界性；M11 compact-energy cutoff net 在每个有限 admitted word 上构成局部单位。标准 Hilbert-algebra 定理遂给出左 von Neumann 闭包上的典范忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。由 M8/M9 的柱集／粘合乘法兼容性，同一个 M11 Stone 生成元隶属于该左表示，故
+   阶段 II 给出原始准入有限配对核心；M8 bounded-multiplier 作用给出左右乘法在 \(L^2(\tau_{0,\Sigma})\) 完成上的有界性；M11 compact-energy cutoff net 在每个有限准入字 上构成局部单位。标准希尔伯特代数定理遂给出左冯·诺伊曼闭包上的典范忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。由 M8/M9 的柱集／粘合乘法兼容性，同一个 M11 Stone 生成元隶属于该左表示，故
    \[
    P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),\qquad
    \boxed{\nu_\Sigma(B)=
