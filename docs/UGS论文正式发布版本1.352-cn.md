@@ -2042,7 +2042,7 @@ e^{-\beta\widehat H_\Sigma/\hbar}\right)
 +\epsilon^{-2}M_0\right).
 \tag{20.22}
 \]
-该路线依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 闭合本身不蕴含 M9-E0B。因此 (20.22) 不作为原始 M12/LQ-5 的证明前提。更强的正则字阶乘尾只在其认证 Radon–Nikodym 子域内作为精化使用，不替代完整类型化母律估计。
+该路线依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。因此 (20.22) 不作为原始 M12/LQ-5 的证明前提。更强的正则字阶乘尾只在其认证 Radon–Nikodym 子域内作为精化使用，不替代完整类型化母律估计。
 
 定理20.2（M12 原始谱—迹闭合）。阶段 I 的全物理 Hilbert 下谱界、阶段 II 的全部原始 admitted compatible pairings 有限性，以及阶段 III 的原始 Hilbert-algebra／忠实正规半有限迹与同一 Stone-PVM 读出，共同给出原始 LQ-5：原始谱配对恒等式及有界能量窗的有限 \(\tau_L\)-迹。该结论不把 \(\tau_L\) 换成概率期望，不要求 \(\tau_L(I)<\infty\)，也不声称无截断 Euclidean heat trace 无条件有限。式 (20.22) 仅作为满足 M9-E0B 与初始指数矩条件时的更强热迹估计，不属于原始 LQ-5 的闭合条件。
 
@@ -2652,7 +2652,7 @@ M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生�
 
 因此，原始 M12/LQ-5 的闭合结论是：全物理 Hilbert 下谱界、原始 admitted compatible pairings 有限、同一原始 \(\tau_L\) 对同一 Stone-PVM 的读出，以及有界谱窗有限迹。它不要求 \(\tau_L(I_{\mathcal H})<\infty\)，也不要求任意无界谱扇区的无截断 Euclidean heat trace 有限。
 
-原稿式 (20.22)、(26.21) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为**条件性强化路线**：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 闭合本身不蕴含 M9-E0B。故不得把该条件性估计写成原始 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。原始 M12 的 Stage I–III 不受这一更强热迹边界影响，仍按其原始定义闭合。
+原稿式 (20.22)、(26.21) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为**条件性强化路线**：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。故不得把该条件性估计写成原始 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。原始 M12 的 Stage I–III 不受这一更强热迹边界影响，仍满足其原始定义。
 
 原始材料：[M12 UGS-native Stage III 与同一 Stone-PVM 读出](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-UGS-NATIVE-STAGE-III-HILBERT-ALGEBRA-AND-STONE-PVM-READOUT-2026-12-13.md)；[M12 Stage II 全部原始配对有限性](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-SECOND-STAGE-ALL-ADMITTED-PAIRINGS-FINITE-TRACE-IDEAL-COMPOSITION-2026-12-10.md)；[第十二章 M11/M12 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)。
 
