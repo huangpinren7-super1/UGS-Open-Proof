@@ -2398,20 +2398,7 @@ H_{\rm full}(h,0,u_0;n_\sigma)
 
 在这里，我们对于斯坦福论文的非零剪切准确指出了： 我们已经构造了局部非零剪切几何，但是完整母源上的统一非平坦度规/光学场不能由窄条件分量的KKT导数直接替代，因此在使用上要注意计算方法。
 
-§15.3.6非零剪切子载体与完整母源的范围及边界兼容 本节的非零剪切构造应理解为完整 UGS 母核上的一个已登记、源条件化的正则子载体，而不是把该子载体的条件支持等同于完整母核的全部支持。 记完整状态 
-X
- 上的完整条件核为 
-K
-(
-X
-,
-⋅
-)
-，注册的非零剪切条件事件为 
-E
-s
-h
-，并记其条件化载体为 
+§15.3.6非零剪切子载体与完整母源的范围及边界兼容 本节的非零剪切构造应理解为完整 UGS 母核上的一个已登记、源条件化的正则子载体，而不是把该子载体的条件支持等同于完整母核的全部支持。 记完整状态 \(X\) 上的完整条件核为 \(K(X,\cdot)\)，注册的非零剪切条件事件为 \(E_{\rm sh}\)，并记其条件化载体为 
 \[
 \mathcal C_{\rm sh}(X)=\operatorname{supp}K(X,\cdot\mid E_{\rm sh}).
 \]
@@ -3897,15 +3884,12 @@ S_{\rm PH}[e,\omega]
 
 第五步（牛顿提取与N3条件校准）。 在同一个度量切向\((\Phi_u=Ju)\)上，若同根场方程\((G=\kappa_{UGS}T_H)\)与源身份同时成立，则 
 \[
-\mathcal A_{\rm GC}(s)
-=-\log Z_\epsilon(F_s)
-=\inf_Q\left\{D(Q\Vert m)+\mathbb E_QH_s\right\}.
+\langle G,Ju\rangle=-2\kappa_{\rm UGS}D_u\mathcal A_{\rm GC}.
 \]
  对\((D_u\mathcal A_{GC}\ne0)\)，形式上得
 \[
-\mathcal A_{\rm GC}(s)
-=-\log Z_\epsilon(F_s)
-=\inf_Q\left\{D(Q\Vert m)+\mathbb E_QH_s\right\}.
+G_N=\frac{\kappa_{\rm UGS}}{8\pi}
+=-\frac{\langle G,Ju\rangle}{16\pi D_u\mathcal A_{\rm GC}}.
 \]
  这是同根提取公式与表示不变性。 N3成立的最终证明。 在完整完整递归闭合定理条件的概率律满足均方微分、有限费歇尔极限等条件时，完整递归得分鞅 
 \[
