@@ -778,7 +778,7 @@ For a general admitted regular state, the velocity pushforward is the Borel push
 
 **Theorem 14.1 (M1).** On the original M1-admitted regular Lorentzian carrier, source-local velocity support generates a Borel Lorentzian cone and metric. Its inertia, time orientation, and source-measure positivity follow from (14.2)–(14.6), and it transforms by pullback under genuine same-source chart re-expression. On a genuine child state, \(c,r,g\) are recomputed; parent geometry is not frozen.
 
-### 14.2. M2: Coframe, Simplicity, and Orientation
+### M2 Interface Summary — Coframe, Simplicity, and Orientation
 
 The coframe in (14.6) is invertible. Let the internal metric be \(\eta=\operatorname{diag}(-1,1,1,1)\), fix \(\epsilon_{0123}=+1\), and define
 \[
@@ -797,7 +797,7 @@ and the orientation tensor and Hodge-dual branch are preserved. This is a same-s
 
 **Theorem 14.2 (M2).** On the original M2-admitted regular Lorentzian carrier, (14.6)–(14.8) give an invertible, oriented, time-oriented coframe and a fixed simplicity branch. The branch is invariant under genuine same-source \(SO^+(1,3)\) overlaps.
 
-### 14.3. M3: Rational Time Selector and Exact Finite Causal Diamond
+### M3 Interface Summary — Rational Time Selector and Exact Finite Causal Diamond
 
 Let the owner-affine anchor of the same regular state be \((t_0,x_0,v_o)\), let the source chart have positive margin \(m>0\) and scale \(\epsilon\), and let \((c,r)\) be the M1 cone parameters. Fix an enumeration \((q_j)\) of the positive rationals and define
 \[
@@ -826,7 +826,7 @@ The forward inclusion follows from the causal speed bound; the reverse inclusion
 
 **Theorem 14.3 (M3).** For every M3-admitted regular state with positive chart-patch margin, (14.9)–(14.11) construct a finite causal diamond wholly contained in one source chart, with two null sheets, two spacelike caps, and a common positive-area corner. Its time width and boundary data are recomputed on every genuine child state.
 
-### 14.4. Detailed Source-Native Proof of M1–M3
+
 
 The preceding three interface statements are readouts of one complete UGS state, one primitive source, one owner genealogy, one parent-dependent continuation kernel, and one recursive constructor. We now give the source and geometric steps that underlie the detailed proof beginning with (14.43).
 
@@ -854,7 +854,7 @@ The source-native construction has the dependency order
 \tag{14.13}
 \]
 
-#### 14.4.1. The Complete State, Owner Segment, and Actual Velocity Readout
+#### 14.1.1. Complete UGS State, Owner Segment, and Actual Velocity Readout
 
 Use the authoritative complete-state dictionary
 \[
@@ -950,7 +950,7 @@ v\in\operatorname{supp}\lambda_{X_n,A_0}\right\}.
 \]
 Only genuinely admitted successor marks enter this construction. The cone is a geometric readout of the complete UGS recursion.
 
-#### 14.4.2. The Local Geometric Germ and the Actual Source Patch
+#### 14.1.2. The Local Geometric Germ and the Actual Source Patch
 
 The geometric germ converts recursive history, first-root ordering, exclusion constraints, and owner genealogy into a local geometric carrier in physical position-direction space. The internal-observation lemma defines
 \[
@@ -982,7 +982,7 @@ The D16 geometric-projection naturality theorem completes the passage from a ger
 \]
 An abstract germ alone does not determine an actual patch of fixed scale. The actual carrier is supplied by the same parent-state source cell/chart, and the first eligible box is selected from a previously fixed rational compact-box basis. On a registered regular source cell with nonempty interior, this selection is unique and Borel and satisfies the required diameter bound. This distinction is essential for M3: the entire diamond must lie in one actual event chart, not merely in an abstract tangent fibre.
 
-#### 14.4.3. A0 Positive-Mass Source Cell and Exact Velocity Support
+#### 14.2.1. A0 Positive-Mass Source Cell and Original Source Denominator
 
 The primitive A0 mother-source is the hard-sphere grand-canonical measure
 \[
@@ -1068,6 +1068,8 @@ The full source measure decomposes as
 \tag{14.39}
 \]
 The second term retains every other \(N=1\) mark, every \(N\ne1\) sector, and all their source identities and masses. Selecting a positive-mass subcell neither removes its complement nor relabels it as a zero-mass error.
+
+#### 14.2.2. Actual Velocity Support and Exact Future Cone
 
 For fixed \(x\in Q_x\), strict positivity of the velocity density on \(B_r(v_c)\) gives the exact support
 \[
