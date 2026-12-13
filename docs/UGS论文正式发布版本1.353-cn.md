@@ -4808,7 +4808,7 @@ Q\mathfrak F_7(R_\star;z_\star)=0
 i\hbar\,\partial_\tau\Delta_{d_2}\mathsf T
 =\Delta_{d_2}\mathsf H_{\rm M11}.
 \]
-终局同矩形定理在同一实际父子 on-shell \(C^2\) 解族、同一完整 M6 接收与同一原始 M11 共同核心上，直接证明作用量值混合恒等式
+终局同矩形定理在同一实际父子 壳上 \(C^2\) 解族、同一完整 M6 接收与同一原始 M11 共同核心上，直接证明作用量值混合恒等式
 \[
 \partial_\tau\mathscr A_{d_2}(\tau)
 =\Delta_{d_2}\mathsf H_{\rm M11}(\tau),
@@ -4848,7 +4848,7 @@ R_{2|1}(h;d_2)
 0<-\log R_{2|1}\le\mu<\infty.
 \]
 
-**DRA-01 到原始 N3 负响应。** 在同一父子两端的 on-shell \(C^2\) 族上，DRA-01 路径恒等式右侧的PH体区与独立联络Euler残差按各自场方程为零；完整M6接收仍保留在左侧。因此
+**DRA-01 到原始 N3 负响应。** 在同一父子两端的 壳上 \(C^2\) 族上，DRA-01 路径恒等式右侧的PH体区与独立联络Euler残差按各自场方程为零；完整M6接收仍保留在左侧。因此
 \[
 0=\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}}{2\kappa_\star}
 -\log R_{2|1}
