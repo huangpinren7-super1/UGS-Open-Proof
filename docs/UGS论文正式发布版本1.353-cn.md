@@ -6751,15 +6751,13 @@ U
 (
 t
 )
- 为酉算子，该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，再由 [ |\((U_\Sigma(t)-I)\)\Psi|^2
-2|\Psi|^2 -2\operatorname{Re}\langle\Psi,U_\Sigma(t)\Psi\rangle ] 得到 
-t
-→
-0
- 时的强连续性。群律继而给出任意 
-t
-0
- 处的强连续性。
+ 为酉算子，该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，由酉性与稠密性，该矩阵系数连续性先延拓为全 Hilbert 空间上的弱连续性。由酉性有
+\[
+\|(U_\Sigma(t)-I)\Psi\|^2
+=2\|\Psi\|^2-2\operatorname{Re}\langle\Psi,U_\Sigma(t)\Psi\rangle
+\longrightarrow0\qquad(t\to0),
+\]
+故在零时刻强连续；群律继而给出任意 \(t_0\) 处的强连续性。
 
 20.2 M12同一物理希尔伯特、下谱界、原始迹与欧几里得热界 M12的证明必须在同一个切割、同一个物理希尔伯特空间、同一个M11斯通生成元与同一个原始未归一化\((\tau_L)\)上完成。 M9与M11的原始闭合结果作为输入继承，不以归一化UGS路径概率替代\((\tau_L)\)。
 
@@ -6810,7 +6808,7 @@ H
 \]
  这一步使用原始M9切割配对与M11涂抹函数闭包； 不声称每个裸的圆柱幺正都属于\((L^1(\tau_L))\)，也不把有限配对误写成\((\tau_L(I)<\infty)\)。
 
-阶段三：希尔伯特代数、忠实正规半有限迹与同一投影值测度（投影值测度）。 在原始准入切割*-代数上，使用正性、(20.8)与原始局部-单位/截断族构造希尔伯特代数完备化。 左冯·诺伊曼闭包承载原始\((\tau_L)\)的忠实法向半有限的扩张\((\overline\tau_L)\)。 同一个M11生成元隶属于该表示代数。令 
+阶段三：希尔伯特代数、忠实正规半有限迹与同一投影值测度（投影值测度）。 在原始准入切割*-代数上，使用正性、(20.8)与原始局部-单位/截断族构造希尔伯特代数完备化。 左冯·诺伊曼闭包承载原始\((\tau_L)\)的忠实法向半有限的扩张\((\overline\tau_{L,\Sigma})\)。 同一个M11生成元隶属于该表示代数。令 
 \[
 P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),
 \qquad
@@ -7586,21 +7584,20 @@ M12_{\rm original\ LQ5}=\mathrm{CLOSED}.
 
 **控制性依据：** 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native Hilbert-algebra 与同一 Stone-PVM 读出。上游输入是 M8 原始 bounded-multiplier／同载体表示、M9 原始 \(\zeta_L/\tau_L\) 正迹配对及 M11 同一 fixed-cut Stone 群。
 
-§20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 \((L^2)\) 完成 固定原始准入切割\((\Sigma)\)。令[\mathcal A_{0,\Sigma}^{\rmadm}]为原始准入切割*-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值：
+§20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 \((L^2)\) 完成 固定原始准入切割\((\Sigma)\)。令\(\mathcal A_{0,\Sigma}^{\mathrm{adm}}\)为原始准入切割\(*\)-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值：
 \[
 \tau_{0,\Sigma}(a)
 :=\zeta_L(\operatorname{cl}_\Sigma a).
 \tag{26.1}
 \]
-M9的正性/迹的恒等式与M12阶段II给出
+M9 的正性／迹恒等式与 M12 阶段 II 给出：对原始准入有限配对域中的每个 \(a\)，
 \[
-\tau{0,\Sigma}(a^*a)<\infty
+\tau_{0,\Sigma}(a^*a)<\infty.
 \]
-对原始准入有限配对域中的(a)成立。
 
 定义有限平方可积理想及零范数理想
 \[
-\mathfrak n_{2,\Sigma}{a\in\mathcal A_{0,\Sigma}^{\rmadm}:\tau_{0,\Sigma}(a^*a)<\infty},
+\mathfrak n_{2,\Sigma}=\left\{a\in\mathcal A_{0,\Sigma}^{\mathrm{adm}}:\tau_{0,\Sigma}(a^*a)<\infty\right\},
 \]
 
 \[
@@ -7629,7 +7626,7 @@ M9的正性/迹的恒等式与M12阶段II给出
 \]
  这里的零范数商空间是量子希尔伯特表示层的零向量商，不是UGS源状态、所有者、历史或类型化残差的删除。
 
-§20.9.2 左右乘法的实际估计 对\((a\in\mathcal A_{0,\Sigma}^{\rmadm})\)，原始M8有界-乘子作用给出
+§20.9.2 左右乘法的实际估计 对\((a\in\mathcal A_{0,\Sigma}^{\mathrm{adm}})\)，原始M8有界-乘子作用给出
 \[
 \|a\|_{\rm mult}<\infty,\qquad
 a^*a\le\|a\|_{\rm mult}^{\,2}1.
@@ -7646,7 +7643,7 @@ a^*a\le\|a\|_{\rm mult}^{\,2}1.
 \end{aligned}
 \tag{26.6}
 \]
- 故左乘法(L(a)x=ax)唯一延拓为\((\mathcal H{2,\Sigma})\)上的有界算子，并有
+ 故左乘法(L(a)x=ax)唯一延拓为\((\mathcal H_{2,\Sigma})\)上的有界算子，并有
 \[
 \boxed{\|L(a)\|\le\|a\|_{\rm mult}.}
 \tag{26.7}
@@ -7667,9 +7664,13 @@ a^*a\le\|a\|_{\rm mult}^{\,2}1.
 =\langle b,a^*c\rangle_2.
 \tag{26.9}
 \]
-所以准入代数在\((\mathcal H{2,\Sigma})\)中满足希尔伯特代数的对合、乘法伴随与左右正则表示条件。
+所以准入代数在\((\mathcal H_{2,\Sigma})\)中满足希尔伯特代数的对合、乘法伴随与左右正则表示条件。
 
-§20.9.3 局部单位与稠密性 取原始M11能量截断 [0\le\chi_m\le1,\qquad\chi_m(E)\uparrow1\(\quad(E\geE_{0,\Sigma})\),]并定义
+§20.9.3 局部单位与稠密性 取原始 M11 能量截断函数族 \(\chi_m\)，满足
+\[
+0\le\chi_m(E)\le1,\qquad \chi_m(E)\uparrow1\quad(E\ge E_{0,\Sigma}),
+\]
+并定义
 \[
 e_m=\chi_m(\widehat H_\Sigma).
 \tag{26.10}
@@ -7735,7 +7736,7 @@ P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
 \]
  由正常性与谱定理，\((\nu_\Sigma)\)是扩展值博雷尔测度；与原始M9/M11拉东配对 
 \[
-Q_\Sigma(g,h)=\int\overline{g(E)}h(E),d\nu_\Sigma(E)
+Q_\Sigma(g,h)=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)
 \]
  在全部原始准入紧能量涂抹函数域上一致。由正拉东表示唯一性， 
 \[
@@ -7789,8 +7790,8 @@ e^{-\beta\widehat H_\Sigma/\hbar}
 
 但该路线以同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩为前提；M9 原始 R/G/P 结构定理的成立并不自动推出 M9-E0B。故 (26.21) 是条件性强化热迹估计，不是原始 M12/LQ-5 的必要输入。原始 LQ-5 的同迹 PVM 读出和有界谱窗有限迹由 Stage III 独立闭合；无截断热迹有限性不由此自动推出。
 
-本文严格区分三项有限性：有限谱秩：对能量窗 \Delta，投影 P_\({\widehat H_\Sigma}(\Delta)\) 的像空间维数有限，即 \operatorname{rank}P_\({\widehat H_\Sigma}(\Delta)\)<\infty。
-有限迹：在给定正规半有限迹 \overline\tau_L 下，某个正算子或投影满足 \overline\tau_L(A)<\infty。在半有限迹下，有限迹不自动意味着有限秩。
+本文严格区分三项有限性：有限谱秩：对能量窗 \Delta，投影 P_\Sigma(\Delta)\) 的像空间维数有限，即 \operatorname{rank}P_\Sigma(\Delta)\)<\infty。
+有限迹：在给定正规半有限迹 \overline\tau_{L,\Sigma} 下，某个正算子或投影满足 \overline\tau_{L,\Sigma}(A)<\infty。在半有限迹下，有限迹不自动意味着有限秩。
 有限热迹：\overline\(\tau_L(e^{-\beta\widehat H_\Sigma/\hbar})\)<\infty，这是对整个谱按 Boltzmann 权重积分的额外结论，不能由每个紧能量窗有限迹或某个谱投影有限秩单独推出。
 M12 有限因果菱形定理 给出的有限秩结论只在其声明的 有限因果菱形 准入载体 与能量窗上成立；半有限迹和热迹按各自的原始定义域与一致控制估计使用。本文不把有限谱秩、有限迹和无截断热迹写成同一个结论。
 
