@@ -4066,7 +4066,7 @@ g^\star
 
 \[
 e^0=r\,dt,\qquad
-e^i=r\,L^{-1}{}^i{}_j(dx^j-c^jdt),
+e^i=r\,L^{-T}{}^i{}_j(dx^j-c^jdt),
 \qquad L^TL=Q,
 \tag{17.29}
 \]
@@ -4125,7 +4125,8 @@ A_Q
 =\frac{\rho_gr^2}{2}
 \left[
 HT_H^{\rm sp}H
--\operatorname{sym}(HT_H^{0\cdot},Hc)
+-(HT_H^{0\cdot})(Hc)^T
+-(Hc)(HT_H^{0\cdot})^T
 +T_H^{00}(Hc)(Hc)^T
 \right],
 \tag{17.36}
@@ -4162,7 +4163,8 @@ T_H^{0i}
 T_H^{ij}
 =Q\left[
 \frac{2A_Q}{\rho_gr^2}
-+\operatorname{sym}\left(\frac{a_c}{\rho_gr^2},Hc\right)
++\frac{a_c}{\rho_gr^2}(Hc)^T
++(Hc)\frac{a_c^T}{\rho_gr^2}
 +T_H^{00}(Hc)(Hc)^T
 \right]Q.}
 \tag{17.40}
@@ -4182,7 +4184,7 @@ D\mathcal A_{\rm GC}[u]
 
 §17.3.1从M2简单性分支构造约束像 标架余基构造定理固定对偶普莱班斯基分支 
 \[
-B_-=\Phi_-(e)=\eta(e\wedge e).
+B_-=\Phi_-(e)=*_{\eta}(e\wedge e).
 \tag{17.42}
 \]
  环境空间独立的双向量-取值的二-形式纤维是 
@@ -4193,16 +4195,17 @@ B_-=\Phi_-(e)=\eta(e\wedge e).
 \]
  在声明的正则非退化的UGS洛伦兹分支上， 洛伦兹-饱和的像 
 \[
-\widehat{\mathscr S}- ={\Lambda\cdot\Phi-(e): e\text{ 非退化}}
+\widehat{\mathscr S}_-
+=\{\Lambda\cdot\Phi_-(e): e\text{ 非退化}\}
 \tag{17.44}
 \]
  的维数为16，余维为20。 其完整光滑的消失理想有一个秩-20正则共法向表示 
 \[
-\mathcal C_-:\mathscr B_{\rm reg}\to\mathcal E_-,
+\mathcal C_-:\mathscr B_{\rm reg}\longrightarrow\mathcal E_-,
 \qquad \operatorname{rank}D\mathcal C_-=20,
 \tag{17.45}
 \]
- 满足\((\mathcal C_-^{-1}(0)=\widehat{\mathscrS}_-)\)于该正则分支。 这里使用了完整理想/共法向丛。 本文的 constrained B-作用 与 M6 P-作用 等价，只在 M2 已固定的对偶 普莱班斯基 分支、非退化 余基标架、实非零 Barbero–Immirzi 参数及声明的 洛伦兹 internal convention 下成立。 记该分支上的简单性约束映射为 
+ 满足\((\mathcal C_-^{-1}(0)=\widehat{\mathscr S}_-)\)于该正则分支。 这里使用了完整理想/共法向丛。 本文的 constrained B-作用 与 M6 P-作用 等价，只在 M2 已固定的对偶 普莱班斯基 分支、非退化 余基标架、实非零 Barbero–Immirzi 参数及声明的 洛伦兹 internal convention 下成立。 记该分支上的简单性约束映射为 
 S
 (
 B
@@ -4213,21 +4216,21 @@ B
 
 §17.3.2普莱班斯基到帕拉蒂尼–霍尔斯特的可逆线性映射 M6的动量双向量为 
 \[
-P(e)=\eta(e\wedge e)+\gamma^{-1}(e\wedge e).
+P(e)=*_{\eta}(e\wedge e)+\gamma^{-1}(e\wedge e).
 \tag{17.46}
 \]
  在(17.42)的分支上， 
 \[
-P=B-\gamma^{-1}\eta B
+P=B-\gamma^{-1}*_{\eta}B
 =:J_\gamma B,\qquad
-J_\gamma=I-\gamma^{-1}\eta.
+J_\gamma=I-\gamma^{-1}*_{\eta}.
 \tag{17.47}
 \]
- 洛伦兹内部霍奇星算子满足\((\eta^2=-I)\)， 因此对实非零因米尔齐参数参数， 
+ 洛伦兹内部霍奇星算子满足\((*_{\eta}^2=-I)\)， 因此对实非零因米尔齐参数参数， 
 \[
 \boxed{
 J_\gamma^{-1}
-=\frac{I+\gamma^{-1}\eta}{1+\gamma^{-2}}.}
+=\frac{I+\gamma^{-1}*_{\eta}}{1+\gamma^{-2}}.}
 \tag{17.48}
 \]
  所以\((B\mapstoP)\)在环境空间双向量纤维上可逆， 而不仅仅在简单性像切向上可逆。
@@ -5315,12 +5318,15 @@ K_{k:n}(x_k,\cdot)
 J_{ji}=\frac{d\nu_j}{d((\Xi_{ij})_*\nu_i)}.
 \tag{18.35}
 \]
-定义对应的RN密度。 对三个重叠图册\((U_i,U_j,U_k)\)，拉东–尼科迪姆链规则给出
+定义对应的RN密度。 对三个重叠图册\((U_i,U_j,U_k)\)，令\(\Xi_{ik}=\Xi_{jk}\circ\Xi_{ij}\)。按定义，\(J_{ji}\) 是\(U_j\)上的密度，\(J_{kj}\)与\(J_{ki}\)是\(U_k\)上的密度。拉东–尼科迪姆链规则因此给出
 \[
-\boxed{J_{ki}=J_{kj}\circ\Xi_{ij}\,J_{ji},}
+\boxed{
+J_{ki}(z)=J_{kj}(z)\,J_{ji}\!\left(\Xi_{jk}^{-1}(z)\right),
+\qquad z\in U_k,\quad \nu_k\text{-几乎处处}.
+}
 \tag{18.36}
 \]
-（按\((i\to j\to k)\)的变换方向理解）。 这就是源-图册正的余循环。
+这就是源图册正余循环。
 
 若(h)是一条跨图册的完整历史，路径密度按每一步的RN因子相乘；中间图册的\((J_{ji})\)与逆向表示中的因子相消。 故切面在已注册重叠中移动或改变坐标，不会改变完整路径测度的值。
 
@@ -7082,7 +7088,7 @@ H_{\rm M6}^{\rm red}[\xi]\psi,
 
 §20.2.3幺正性：M9正性、M8相位与M6通量平衡 对正向与反向柱集，M9希尔伯特内部的乘积、M8归一化的相位提升和M6相反定向联合接收给出
 \[
-U_{\rm cyl}(\tau)^*U_{\rm cyl}(-\tau)=I,
+U_{\rm cyl}(\tau)^*=U_{\rm cyl}(-\tau),
 \tag{20.34}
 \]
 且
