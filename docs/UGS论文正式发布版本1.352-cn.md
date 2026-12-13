@@ -2033,9 +2033,18 @@ M9原始同源对角迹读出与阶段I的同载体能量恒等式共同识别[\
 
 由条件延森， [\inte^{\eta\overline{\mathcalE}\Sigma},d\Lambda\Sigma^\tau\leM_\eta.\tag{20.20}]再由马尔可夫不等式， [\nu_\Sigma([c_\Sigma+R,\infty))\lee^{-\etaR}M_\eta,\qquadR\ge0.\tag{20.21}]故得到同一物理斯通谱测度的全局指数尾支配，而非仅在某个局部事件-字上的估计。
 
-对原始截断族(0\le\chi_m\le1)与任意(\beta>0)，(20.18)–(20.19)给出[\begin{aligned}&\tau_L!\left(\chi_m(\widehatH_\Sigma)^2e^{-\beta\widehatH_\Sigma/\hbar}\right)&\quad\lee^{-\betac_\Sigma/\hbar}\Lambda_\Sigma^\tau(\Omega_\infty)\lee^{-\betac_\Sigma/\hbar+\epsilon^{-2}M_0}.\end{aligned}\tag{20.22}] 该界对(m)一致，正是原始M12热条款的一致(\tau_L)-界；不需要另找一个半圆柱专属准入实例。 更强的正则字阶乘尾只在其认证拉东–尼科迪姆子域内作为精化使用，不替代完整类型化母律估计。
+**热迹范围限定。** 原始 M12/LQ-5 的 Stage I–III 已给出下谱界、原始 admitted compatible pairings 有限、同一原始 \(\tau_L\) 对同一 Stone-PVM 的读出，以及有界谱窗有限迹。它不要求无截断 Euclidean heat trace 有限。若将下式作为更强的无截断热迹估计使用，则它属于条件性 source-energy thermal route：
+\[
+\sup_m\tau_L\!\left(\chi_m(\widehat H_\Sigma)^2
+e^{-\beta\widehat H_\Sigma/\hbar}\right)
+\leq
+\exp\!\left(-\frac{\beta c_\Sigma}{\hbar}
++\epsilon^{-2}M_0\right).
+\tag{20.22}
+\]
+该路线依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 闭合本身不蕴含 M9-E0B。因此 (20.22) 不作为原始 M12/LQ-5 的证明前提。更强的正则字阶乘尾只在其认证 Radon–Nikodym 子域内作为精化使用，不替代完整类型化母律估计。
 
-定理20.2（M12）。 阶段I的全物理希尔伯特下谱界、阶段II的全部原始准入兼容配对有限性、阶段三的原始希尔伯特代数/忠实正规半有限迹与同一投影值测度（投影值测度）读出，以及(20.11)–(20.22)的完整-源能量支配共同给出M12原始谱-迹/热闭包。 此结论不把(\tau_L)换成概率期望，不要求(\tau_L(I)<\infty)。
+定理20.2（M12 原始谱—迹闭合）。阶段 I 的全物理 Hilbert 下谱界、阶段 II 的全部原始 admitted compatible pairings 有限性，以及阶段 III 的原始 Hilbert-algebra／忠实正规半有限迹与同一 Stone-PVM 读出，共同给出原始 LQ-5：原始谱配对恒等式及有界能量窗的有限 \(\tau_L\)-迹。该结论不把 \(\tau_L\) 换成概率期望，不要求 \(\tau_L(I)<\infty\)，也不声称无截断 Euclidean heat trace 无条件有限。式 (20.22) 仅作为满足 M9-E0B 与初始指数矩条件时的更强热迹估计，不属于原始 LQ-5 的闭合条件。
 
 20.3M11–M12完整证明卷：连续物理时间、斯通生成元与谱收缩（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
 
@@ -2235,9 +2244,16 @@ L
 §20.9.6 热迹的正确范围 对(\beta\ge0)，谱定理给出扩展值恒等式 [\overline\tau_{L,\Sigma} (e^{-\beta\widehat H_\Sigma/\hbar})
 \int e^{-\beta E/\hbar},d\nu_\Sigma(E) \in[0,\infty].\tag{26.20}] 阶段II的紧能量窗有限性并不单独推出(26.20)有限；还需要原始原始谱—迹条件声明的全局一致控制函数。
 
-目前发现的UGS源能量定理已经给出 [\sup_m\tau_L!\left(\chi_m(\widehatH_\Sigma)^2e^{-\beta\widehatH_\Sigma/\hbar}\right)\le\exp!\left(-\frac{\betac_\Sigma}{\hbar}+\epsilon^{-2}M_0\right),\tag{26.21}] 其源端使用同一未归一化(\tau_L)-诱导的对角测度、A0巨正则质量与完整源能量指数矩，不以归一化路径概率替换原始迹。
-
-(26.21)是原始M12热条款的统一截断界。 本文不声称[\tau_L(I_{\mathcalH_\Sigma})<\infty]或任意无限维扇区、任意切割的无截断热迹自动有限；有限欧几里得热迹只在明确声明的有限-热-迹扇区内验收。
+更强的 source-energy thermal route 可写为
+\[
+\sup_m\tau_L\!\left(\chi_m(\widehat H_\Sigma)^2
+e^{-\beta\widehat H_\Sigma/\hbar}\right)
+\leq
+\exp\!\left(-\frac{\beta c_\Sigma}{\hbar}
++\epsilon^{-2}M_0\right).
+\tag{26.21}
+\]
+但该路线以同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩为前提；M9 原始 R/G/P GLOBAL_PASS 并不自动推出 M9-E0B。故 (26.21) 是条件性强化热迹估计，不是原始 M12/LQ-5 的必要输入。原始 LQ-5 的同迹 PVM 读出和有界谱窗有限迹由 Stage III 独立闭合；无截断热迹有限性不由此自动推出。
 
 本文严格区分三项有限性：有限谱秩：对能量窗 \Delta，投影 P_{\widehat H_\Sigma}(\Delta) 的像空间维数有限，即 \operatorname{rank}P_{\widehat H_\Sigma}(\Delta)<\infty。
 有限迹：在给定正规半有限迹 \overline\tau_L 下，某个正算子或投影满足 \overline\tau_L(A)<\infty。在半有限迹下，有限迹不自动意味着有限秩。
