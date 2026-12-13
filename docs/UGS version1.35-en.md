@@ -456,7 +456,7 @@ G_N=\frac{\kappa_\star}{8\pi}
 
 **Proof.** Positive definiteness of the Fisher form guarantees that \(A_{u_{\mathrm{N3}}}\) is finite and strictly positive. Admissibility of \(u_{\mathrm{N3}}\) and the common source-to-metric map ensure that the source and geometric responses act on the same tangent direction, rather than on two unrelated directions. The independent geometric calculation gives \(B_{u_{\mathrm{N3}}}>0\), hence \(C_{u_{\mathrm{N3}}}=-B_{u_{\mathrm{N3}}}\). Substitution into the first identity yields \(\kappa_\star=B_{u_{\mathrm{N3}}}/(2A_{u_{\mathrm{N3}}})\), which is finite and strictly positive. Under a change of admissible representation, the source and geometric pairing transform together under the same map, so their ratio is invariant. The key point is that both \(A_{u_{\mathrm{N3}}}\) and \(B_{u_{\mathrm{N3}}}\) are computed independently of the undetermined \(\kappa_\star\); the unknown coupling is therefore not substituted back into a circular definition. Q.E.D.
 
-## Chapter 10. M8 Interface: Diffeomorphisms, Cut/Gl uing Naturality, and Amplitude Phases
+## Chapter 10. M8 Interface: Diffeomorphisms, Cut/Gluing Naturality, and Amplitude Phases
 
 ### 10.1. The Original Five-Part Structure
 
