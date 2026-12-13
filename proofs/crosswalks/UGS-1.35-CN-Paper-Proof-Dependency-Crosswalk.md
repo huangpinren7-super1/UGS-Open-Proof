@@ -102,3 +102,12 @@ M12 的 Stage III 控制性证明是公开记录：
 - `scripts/verify_manifest.py` 可检查清单结构、依赖引用和文件校验和；只有实际运行并记录输出后，才可声称该脚本验证通过。
 - 目前公开的是完整书面证明章节与选定的原始推导/收据，不是 Lean 形式化证明。SHA-256 或状态标签均不能代替数学审稿。
 - 私有研究仓库没有被修改；公开库只接收本交叉索引明确列出的论文及证明材料。
+
+## 5. 1.35 最终数学主张—证明前提审查与正文公式勘误
+
+- 最终审查记录：`proofs/audits/UGS-1.35-CN-Final-Mathematical-Claim-Premise-Consistency-Audit.md`。
+- 公式校正清单：`proofs/audits/UGS-1.35-CN-Equation-Integrity-Errata.md`。
+- 本轮按当前源分支完整 `CCE test/` tree 检索：manifest 中 123 条私有来源路径全部存在；没有发现除 D14 之外的缺失独立来源文件。D14 仍是源仓库本身未提供的文件，不作拼凑。
+- M1–M12 原始接口的控制性证明映射未发现需重新打开 GLOBAL_PASS 的前提冲突。M7 以终局 N3 对角极化文件为控制依据；M12 原始 Stage III 以 UGS-native Hilbert-algebra/PVM 证明及 2026-12-13 provenance corrigendum 为控制依据，Appendix E.2 不作为原始 LQ-5 前提。
+- 中文 1.35 与同版英文稿逐式比较，发现 130 个同号公式块在中文稿缺少英文对应式中明确存在的等号；另有 80 个中文公式标签未能与英文稿同号匹配，以及 `\\端帽`/`\\星`/公式标签转录问题。勘误清单只提供参照，不自动改写正式论文。
+- 本轮不更改 M1–M12 原始状态，不修改私有源仓库，不运行 GitHub Actions、CI 或 `verify_manifest.py`。
