@@ -4808,12 +4808,13 @@ Q\mathfrak F_7(R_\star;z_\star)=0
 i\hbar\,\partial_\tau\Delta_{d_2}\mathsf T
 =\Delta_{d_2}\mathsf H_{\rm M11}.
 \]
-终局同矩形定理在实际 complete-child \(C^2\) 场输出与同一完整 M6 接收上，给出同一作用量值原函数的父子回代
+终局同矩形定理在同一实际父子 on-shell \(C^2\) 解族、同一完整 M6 接收与同一原始 M11 共同核心上，直接证明作用量值混合恒等式
 \[
-\mathscr A_{d_2}(\tau)=i\hbar\Delta_{d_2}\mathsf T(\tau),
+\partial_\tau\mathscr A_{d_2}(\tau)
+=\Delta_{d_2}\mathsf H_{\rm M11}(\tau),
 \qquad \mathscr R_{d_2}(0)=0.
 \]
-因此
+这一等式不是单由 \(C^2\) 链式法则推出；它是同一实际父子解族、原始 M11 生成元与完整 M6 接收在同一作用量值原函数上的终局回代。
 \[
 \begin{aligned}
 \mathfrak E_{\rm mix}(\tau)
