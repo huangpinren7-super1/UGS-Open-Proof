@@ -6716,7 +6716,7 @@ U
 (
 t
 )
- 为酉算子，该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，由酉性与稠密性，该矩阵系数连续性先延拓为全 Hilbert 空间上的弱连续性。由酉性有
+ 为酉算子，该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，由酉性与稠密性，该矩阵系数连续性先延拓为全 希尔伯特空间上的弱连续性。由酉性有
 \[
 \|(U_\Sigma(t)-I)\Psi\|^2
 =2\|\Psi\|^2-2\operatorname{Re}\langle\Psi,U_\Sigma(t)\Psi\rangle
@@ -6787,26 +6787,26 @@ P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),
 \]
 有界能量窗的有限性与准入紧能量涂抹函数的谱配对由阶段II/三的原始迹理想证明给出。
 
-20.2.2 原始源能量测度与 Stone 谱测度的识别
+20.2.2 原始源能量测度与 斯通谱测度的识别
 
 本节涉及三种不同测度对象，必须保持类型区分：
 \[
 \nu_{3Y}:\text{UGS 完整路径／源历史的原始测度},\qquad
-P_{\widehat H_\Sigma}:\text{物理 Hilbert 空间上的 Stone 投影值谱测度};
+P_{\widehat H_\Sigma}:\text{物理 希尔伯特空间上的 斯通投影值谱测度};
 \]
 \[
 \nu_\Sigma(B)
 =\overline\tau_{L,\Sigma}\!\left(P_{\widehat H_\Sigma}(B)\right):
-\text{原始 Lorentzian 迹对 Stone 谱投影的扩展值标量读出}.
+\text{原始 洛伦兹迹对 Stone 谱投影的扩展值标量读出}.
 \]
-源能量与 Stone 谱测度的识别，不是把 \(\nu_{3Y}\) 直接等同于 \(P_{\widehat H_\Sigma}\)，也不是把归一化路径概率期望等同于原始迹 \(\tau_L\)。其严格含义是：在同一个原始切割、同一个物理 Hilbert 空间、同一个 Stone 生成元和同一个原始未归一化迹上，源侧能量可观测量的推前／条件期望测度，与扩张迹 \(\overline\tau_{L,\Sigma}\) 对谱投影的读出，在原始准入紧能量涂抹函数域上具有相同积分。由该共同测试函数域上的表示唯一性，得到相应博雷尔谱读出测度的识别。
+源能量与 斯通谱测度的识别，不是把 \(\nu_{3Y}\) 直接等同于 \(P_{\widehat H_\Sigma}\)，也不是把归一化路径概率期望等同于原始迹 \(\tau_L\)。其严格含义是：在同一个原始切割、同一个物理 希尔伯特空间、同一个 斯通生成元和同一个原始未归一化迹上，源侧能量可观测量的推前／条件期望测度，与扩张迹 \(\overline\tau_{L,\Sigma}\) 对谱投影的读出，在原始准入紧能量涂抹函数域上具有相同积分。由该共同测试函数域上的表示唯一性，得到相应博雷尔谱读出测度的识别。
 
 对任意博雷尔集 \(B\)，只有在投影 \(P_{\widehat H_\Sigma}(B)\) 属于所构造的左冯·诺伊曼代数、且扩张迹在该投影上有定义时，才写
 \[
 \nu_\Sigma(B)
 =\overline\tau_{L,\Sigma}\!\left(P_{\widehat H_\Sigma}(B)\right).
 \]
-该测度一般允许取 \(+\infty\)，是扩展值测度；其支撑下界来自同一物理 Hilbert 空间上的谱下界。
+该测度一般允许取 \(+\infty\)，是扩展值测度；其支撑下界来自同一物理 希尔伯特空间上的谱下界。
 
 构造-层级源能量支配：A0命题已经成立的巨正则源律为 
 \[
@@ -6894,7 +6894,7 @@ c_\Sigma+\overline{\mathcal E}_\Sigma(\omega)\in B\}\bigr),
 \]
 故得到同一物理斯通谱测度的全局指数尾支配，而非仅在某个局部事件-字上的估计。
 
-**热迹范围限定。** 原始 M12/LQ-5 的 阶段 I–III 已给出下谱界、原始 admitted compatible pairings 有限、同一原始 \(\tau_L\) 对同一 Stone-PVM 的读出，以及有界谱窗有限迹。它不要求无截断 Euclidean heat trace 有限。若将下式作为更强的无截断热迹估计使用，则它属于条件性 source-energy thermal route：
+**热迹范围限定。** 原始 M12/LQ-5 的 阶段 I–III 已给出下谱界、原始 准入兼容配对 有限、同一原始 \(\tau_L\) 对同一 斯通投影值谱测度 的读出，以及有界谱窗有限迹。它不要求无截断 Euclidean heat trace 有限。若将下式作为更强的无截断热迹估计使用，则它属于条件性 源能量热迹路线：
 
 \[
 \begin{aligned}
@@ -6913,7 +6913,7 @@ e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.
 
 该路线依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。因此 (20.22) 不作为原始 M12/LQ-5 的证明前提。更强的正则字阶乘尾只在其认证 Radon–Nikodym 子域内作为精化使用，不替代完整类型化母律估计。
 
-定理20.2（M12 原始谱—迹闭合）。阶段 I 的全物理 Hilbert 下谱界、阶段 II 的全部原始准入兼容配对有限性，以及阶段 III 的原始 Hilbert-algebra／忠实正规半有限迹与同一 Stone-PVM 读出，共同给出原始 LQ-5：原始谱配对恒等式及有界能量窗的有限 \(\tau_L\)-迹。该结论不把 \(\tau_L\) 换成概率期望，不要求 \(\tau_L(I)<\infty\)，也不声称无截断 Euclidean heat trace 无条件有限。式 (20.22) 仅作为满足 M9-E0B 与初始指数矩条件时的更强热迹估计，不属于原始 LQ-5 的闭合条件。
+定理20.2（M12 原始谱—迹闭合）。阶段 I 的全物理 Hilbert 下谱界、阶段 II 的全部原始准入兼容配对有限性，以及阶段 III 的原始 希尔伯特代数／忠实正规半有限迹与同一 斯通投影值谱测度 读出，共同给出原始 LQ-5：原始谱配对恒等式及有界能量窗的有限 \(\tau_L\)-迹。该结论不把 \(\tau_L\) 换成概率期望，不要求 \(\tau_L(I)<\infty\)，也不声称无截断 Euclidean heat trace 无条件有限。式 (20.22) 仅作为满足 M9-E0B 与初始指数矩条件时的更强热迹估计，不属于原始 LQ-5 的闭合条件。
 
 20.3M11–M12详细证明：连续物理时间、斯通生成元与谱收缩（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
 
@@ -7435,7 +7435,7 @@ M11/M12的几何输入可以回溯到M4/M5，而不是把有限希尔伯特空�
 
 本章最后指出两项类型纪律： 离散(n)只标记UGS递归深度，物理(t)来自M3/M5柱集与M6哈密顿量； UGS原始标量路径测度、希尔伯特投影值的谱测度与欧几里得收缩半群属于三种不同对象，不能合并为一个“总测度”或同一个演化核。
 
-**定理20.8A（M11 原始物理时间演化与 Stone 生成元）。** 在原始声明的固定切面物理时间定义域上，时间平移构成强连续酉一参数群
+**定理20.8A（M11 原始物理时间演化与 斯通生成元）。** 在原始声明的固定切面物理时间定义域上，时间平移构成强连续酉一参数群
 \[
 U_\Sigma(t+s)=U_\Sigma(t)U_\Sigma(s),\qquad
 U_\Sigma(0)=I,\qquad
@@ -7449,11 +7449,11 @@ U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
 \]
 其物理 Hamiltonian 回代保留完整的移动嵌入与边界项，包括几何移动项
 \(-\Theta_t(\partial_t\iota_t)\) 以及独立的标量势导数
-\(\partial_t\chi_t^{\rm pot}\)。因此，M11 在其原始声明的物理时间定义域上闭合；更强的 Borel 标量化或更广泛的相位提升路线不是原始 M11 的必要条件。
+\(\partial_t\chi_t^{\rm pot}\)。因此，M11 在其原始声明的物理时间定义域上闭合；更强的 博雷尔标量化或更广泛的相位提升路线不是原始 M11 的必要条件。
 
-**定理20.8B（M12 原始 LQ-5 三阶段闭合与同一谱测度）。** 固定原始切面 \(\Sigma\)、物理 Hilbert 空间 \(\mathcal H_\Sigma^{\rm phys}\)、M11 Stone 生成元 \(\widehat H_\Sigma\) 及原始 Lorentzian 迹 \(\tau_L\)。三个阶段均在同一载体上完成。
+**定理20.8B（M12 原始 LQ-5 三阶段闭合与同一谱测度）。** 固定原始切面 \(\Sigma\)、物理 希尔伯特空间 \(\mathcal H_\Sigma^{\rm phys}\)、M11 斯通生成元 \(\widehat H_\Sigma\) 及原始 洛伦兹迹 \(\tau_L\)。三个阶段均在同一载体上完成。
 
-1. **阶段 I——有限下谱支撑。** 同一物理 Hilbert 空间上的闭二次型恒等式为
+1. **阶段 I——有限下谱支撑。** 同一物理 希尔伯特空间上的闭二次型恒等式为
 \[
 \mathfrak e_\Sigma
 =\mathfrak q_{{\rm Stone},\Sigma}
@@ -7469,7 +7469,7 @@ U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
 \tag{20.75}
 \]
 
-3. **阶段 III——UGS 原生准入希尔伯特代数与同一 Stone 投影值谱测度的迹读出。** 固定原始准入切割 \(*\)-代数 \(\mathcal A_{0,\Sigma}^{\mathrm{adm}}\)，定义
+3. **阶段 III——UGS 原生准入希尔伯特代数与同一 斯通投影值谱测度的迹读出。** 固定原始准入切割 \(*\)-代数 \(\mathcal A_{0,\Sigma}^{\mathrm{adm}}\)，定义
 \[
 \tau_{0,\Sigma}(a)
 =\zeta_L(\operatorname{cl}_\Sigma a).
@@ -7522,9 +7522,9 @@ P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
 \in[0,\infty]
 \tag{20.82}
 \]
-是扩展值恒等式；其有限性需要另行证明同一原始 \(\tau_L\) 上的 UGS-native uniform Laplace/thermal bound。该更强有限热迹命题不属于原始 M12/LQ-5 的验收条件，亦不从目标论文 Appendix E.2 借入有限性假设。
+是扩展值恒等式；其有限性需要另行证明同一原始 \(\tau_L\) 上的 UGS-native 一致拉普拉斯／热迹界。该更强有限热迹命题不属于原始 M12/LQ-5 的验收条件，亦不从目标论文 Appendix E.2 借入有限性假设。
 
-**控制性依据：** 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native Hilbert-algebra 与同一 Stone-PVM 读出。上游输入是 M8 原始 bounded-multiplier／同载体表示、M9 原始 \(\zeta_L/\tau_L\) 正迹配对及 M11 同一 fixed-cut Stone 群。
+**控制性依据：** 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native 希尔伯特代数 与同一 斯通投影值谱测度 读出。上游输入是 M8 原始 bounded-multiplier／同载体表示、M9 原始 \(\zeta_L/\tau_L\) 正迹配对及 M11 同一 fixed-cut Stone 群。
 
 §20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 \((L^2)\) 完成 固定原始准入切割\((\Sigma)\)。令\(\mathcal A_{0,\Sigma}^{\mathrm{adm}}\)为原始准入切割\(*\)-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值：
 \[
@@ -7714,7 +7714,7 @@ P_\Sigma(B)=0
 \]
  阶段II的紧能量窗有限性并不单独推出(26.20)有限；还需要原始原始谱—迹条件声明的全局一致控制函数。
 
-更强的 source-energy thermal route 可写为
+更强的 源能量热迹路线 可写为
 
 \[
 \sup_m
@@ -7730,7 +7730,7 @@ e^{-\beta\widehat H_\Sigma/\hbar}
 \tag{26.21}
 \]
 
-但该路线以同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩为前提；M9 原始 R/G/P 结构定理的成立并不自动推出 M9-E0B。故 (26.21) 是条件性强化热迹估计，不是原始 M12/LQ-5 的必要输入。原始 LQ-5 的同迹 PVM 读出和有界谱窗有限迹由 Stage III 独立闭合；无截断热迹有限性不由此自动推出。
+但该路线以同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩为前提；M9 原始 R/G/P 结构定理的成立并不自动推出 M9-E0B。故 (26.21) 是条件性强化热迹估计，不是原始 M12/LQ-5 的必要输入。原始 LQ-5 的同迹 PVM 读出和有界谱窗有限迹由 阶段 III 独立闭合；无截断热迹有限性不由此自动推出。
 
 本文严格区分三项有限性：有限谱秩：对能量窗 \Delta，投影 \(P_\Sigma(\Delta)\) 的像空间维数有限，即 \(\operatorname{rank}P_\Sigma(\Delta)<\infty\)。
 有限迹：在给定正规半有限迹 \(\overline\tau_{L,\Sigma}\) 下，某个正算子或投影满足 \(\overline\tau_{L,\Sigma}(A)<\infty\)。在半有限迹下，有限迹不自动意味着有限秩。
@@ -8087,7 +8087,7 @@ J=\mathsf A\mathsf P^{-1}.
 
 13日修订
 
-M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生成元和同一原始未归一化迹 \(\tau_L\) 分为三步：
+M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 斯通生成元和同一原始未归一化迹 \(\tau_L\) 分为三步：
 
 1. **阶段 I（下谱界）。** 在原始物理 Hilbert 上，复用非负源能量压缩形式与已闭合的同载体闭二次型恒等式
    \[
@@ -8102,13 +8102,13 @@ M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生�
    \]
    此处不能仅凭 Stone 自伴性推出下界。
 
-2. **阶段 II（原始配对有限）。** M9 原始正性/迹恒等式、M11 原始 compact-energy smearing 闭包、共同 cut-Hilbert Cauchy–Schwarz 估计及 M10 原始独立乘法性，给出全部原始 admitted compatible pairings 的有限性。该结论限于原始 admitted pairing domain，不表示任意裸柱集或任意全算子代数元素都具有有限迹。
+2. **阶段 II（原始配对有限）。** M9 原始正性/迹恒等式、M11 原始 compact-energy smearing 闭包、共同 cut-Hilbert Cauchy–Schwarz 估计及 M10 原始独立乘法性，给出全部原始 准入兼容配对 的有限性。该结论限于原始 准入配对定义域，不表示任意裸柱集或任意全算子代数元素都具有有限迹。
 
 3. **阶段 III（同一原始迹的 PVM 读出）。** 在原始 admitted cut \(*\)-代数上定义
    \[
    \tau_{0,\Sigma}(a)=\zeta_L(\operatorname{cl}_\Sigma a).
    \]
-   阶段 II 给出原始准入有限配对核心；M8 bounded-multiplier 作用给出左右乘法在 \(L^2(\tau_{0,\Sigma})\) 完成上的有界性；M11 compact-energy cutoff net 在每个有限准入字 上构成局部单位。标准希尔伯特代数定理遂给出左冯·诺伊曼闭包上的典范忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。由 M8/M9 的柱集／粘合乘法兼容性，同一个 M11 Stone 生成元隶属于该左表示，故
+   阶段 II 给出原始准入有限配对核心；M8 有界乘子 作用给出左右乘法在 \(L^2(\tau_{0,\Sigma})\) 完成上的有界性；M11 compact-energy cutoff net 在每个有限准入字 上构成局部单位。标准希尔伯特代数定理遂给出左冯·诺伊曼闭包上的典范忠实正规半有限迹 \(\overline\tau_{L,\Sigma}\)，且其在原始有限迹核心上与 \(\tau_L\) 一致。由 M8/M9 的柱集／粘合乘法兼容性，同一个 M11 斯通生成元隶属于该左表示，故
    \[
    P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),\qquad
    \boxed{\nu_\Sigma(B)=
@@ -8127,11 +8127,11 @@ M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生�
   \]
   这是对整个无界谱的 Laplace 积分有限性的更强断言，不能由每个有界谱窗有限迹推出。
 
-因此，原始 M12/LQ-5 的闭合结论是：全物理 Hilbert 下谱界、原始 admitted compatible pairings 有限、同一原始 \(\tau_L\) 对同一 Stone-PVM 的读出，以及有界谱窗有限迹。它不要求 \(\tau_L(I_{\mathcal H})<\infty\)，也不要求任意无界谱扇区的无截断 Euclidean heat trace 有限。
+因此，原始 M12/LQ-5 的闭合结论是：全物理 Hilbert 下谱界、原始 准入兼容配对 有限、同一原始 \(\tau_L\) 对同一 斯通投影值谱测度 的读出，以及有界谱窗有限迹。它不要求 \(\tau_L(I_{\mathcal H})<\infty\)，也不要求任意无界谱扇区的无截断 Euclidean heat trace 有限。
 
 原稿式 (20.22)、(26.21) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为**条件性强化路线**：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。故不得把该条件性估计写成原始 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。原始 M12 的 阶段 I–III 不受这一更强热迹边界影响，仍满足其原始定义。
 
-原始材料：[M12 UGS-native Stage III 与同一 Stone-PVM 读出](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-UGS-NATIVE-STAGE-III-HILBERT-ALGEBRA-AND-STONE-PVM-READOUT-2026-12-13.md)；[M12 Stage II 全部原始配对有限性](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-SECOND-STAGE-ALL-ADMITTED-PAIRINGS-FINITE-TRACE-IDEAL-COMPOSITION-2026-12-10.md)；[第十二章 M11/M12 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)。
+原始材料：[M12 UGS-native 阶段 III 与同一 斯通投影值谱测度 读出](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-UGS-NATIVE-STAGE-III-HILBERT-ALGEBRA-AND-STONE-PVM-READOUT-2026-12-13.md)；[M12 阶段 II 全部原始配对有限性](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-SECOND-STAGE-ALL-ADMITTED-PAIRINGS-FINITE-TRACE-IDEAL-COMPOSITION-2026-12-10.md)；[第十二章 M11/M12 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)。
 
 ### 26.6.5 M6 仿射平坦背景与 M7 物理根的兼容性
 
@@ -8296,7 +8296,7 @@ Hilbert 向量与左正则表示来自先前已建立的 cut-core representation
 
 原始依据：[M9 原始 source-native cut-generator、M8 line section 与 \(\tau_L\) 定理](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M9-ORIGINAL-GLOBAL-CLOSURE-01_SourceNative_CutGenerator_M8LineSection_and_OriginalTauL_Theorem_2026-12-05.md)；[第十一章 M9–M10 正性、GNS 与因子化](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-11-M9-M10-Positivity-GNS-Factorization.md)。
 
-### 26.6.11 M11：强连续性、稠密核心与 Stone 生成元
+### 26.6.11 M11：强连续性、稠密核心与 斯通生成元
 
 13日修订
 
@@ -8320,7 +8320,7 @@ t\longmapsto
 -2\operatorname{Re}\langle\psi,T_\Sigma(t)\psi\rangle
 \longrightarrow0
 \]
-先对 \(\psi\in\mathcal D_{\rm cyl}\) 成立；再由 \(\mathcal D_{\rm cyl}\) 在 \(\mathcal H_\Sigma\) 中稠密及 \(\|T_\Sigma(t)\|=1\)，延拓到全 Hilbert 空间，得到强连续性。Stone 定理遂给出唯一自伴生成元 \(\widehat H_\Sigma\)。
+先对 \(\psi\in\mathcal D_{\rm cyl}\) 成立；再由 \(\mathcal D_{\rm cyl}\) 在 \(\mathcal H_\Sigma\) 中稠密及 \(\|T_\Sigma(t)\|=1\)，延拓到全 希尔伯特空间，得到强连续性。Stone 定理遂给出唯一自伴生成元 \(\widehat H_\Sigma\)。
 
 M6 哈密顿量的识别首先是共同核心域上的算子等式
 \[
@@ -8335,7 +8335,7 @@ M6 哈密顿量的识别首先是共同核心域上的算子等式
 \]
 因此正文不把共同定义域上的逐点等式与闭包相等混为一谈；移动嵌入边界项和 \(\partial_t\chi_t\) 项均保留。
 
-原始依据：[第十二章 M11–M12 Stone 生成元与谱测度](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)；[M11 强连续酉动力学与自伴生成元]\((https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11_Strongly_Continuous_Unitary_Dynamics_and_Self_Adjoint_Generator_2026-11-29.md)\)；[M3/M5 固定端帽柱集几何实现](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11-M12-M3M5-FIXED-CAP-CYLINDER-GEOMETRIC-REALIZATION-THEOREM-2026-12-08.md)。
+原始依据：[第十二章 M11–M12 斯通生成元与谱测度](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)；[M11 强连续酉动力学与自伴生成元]\((https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11_Strongly_Continuous_Unitary_Dynamics_and_Self_Adjoint_Generator_2026-11-29.md)\)；[M3/M5 固定端帽柱集几何实现](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11-M12-M3M5-FIXED-CAP-CYLINDER-GEOMETRIC-REALIZATION-THEOREM-2026-12-08.md)。
 
 
 参考文献 
