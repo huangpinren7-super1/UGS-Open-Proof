@@ -8613,7 +8613,7 @@ D^2(F\circ\Phi)[u,v]
 
 | 外部结果 | 版本与出处 | 本文中的适用条件及使用位置 |
 |---|---|---|
-| 概率核的可数乘积扩张（Ionescu–Tulcea 定理） | C. T. Ionescu-Tulcea, “Mesures dans les espaces produits,” *Rendiconti del Seminario Matematico della Università e del Politecnico di Torino*, 8 (1949), 208–211。 | 需要初始概率律、可测状态空间及逐步概率核；给出具有指定有限维边缘的可数路径律。本文先证明完整核的可测性与前缀一致性，再用于定理4.2，不负责补造缺失的物理后继。 |
+| 概率核的可数乘积扩张（Ionescu–Tulcea 定理） | C. T. Ionescu-Tulcea, “Mesures dans les espaces produits,” *Atti della Accademia Nazionale dei Lincei. Rendiconti, Classe di Scienze Fisiche, Matematiche e Naturali*, Serie VIII, 7 (1949), 208–211。 | 需要初始概率律、可测状态空间及逐步概率核；给出具有指定有限维边缘的可数路径律。本文先证明完整核的可测性与前缀一致性，再用于定理4.2，不负责补造缺失的物理后继。 |
 | Radon–Nikodym 定理及链式法则 | V. I. Bogachev, *Measure Theory*, Vol. I–II, Springer, 2007，关于绝对连续测度、RN 导数及测度变换的章节。 | 需在共同可测空间上有相应的 \(\sigma\)-有限测度，并在定义域上满足绝对连续；链式余循环还需真实三重重叠与映射方向一致。本文定理3.2只在真实同源 R1 重叠上使用，不用于未经证明可逆性的 R3 父子更新。 |
 | Tonelli／Fubini 定理 | 同上，*Measure Theory*, Vol. I, Springer, 2007，乘积测度与积分交换部分。 | Tonelli 用于非负可测被积函数；Fubini 用于满足相应绝对可积条件的函数。本文命题3.3及全源不交质量分解在这些条件满足时交换积分次序。 |
 | 斯通单参数酉群定理 | M. H. Stone, “On One-Parameter Unitary Groups in Hilbert Space,” *Annals of Mathematics* 33 (1932), 643–648。 | 强连续的一参数酉群 \(T(t)\) 在复希尔伯特空间上唯一确定自伴生成元。本文 M11 先在稠密不变核心上证明矩阵系数连续，再借助酉性和稠密性延拓为强连续；离散递归指标本身不充当该连续参数。 |
