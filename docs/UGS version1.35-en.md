@@ -4602,15 +4602,15 @@ Here \(G_N=\kappa_{\rm UGS}/(8\pi)\) is the fixed Newtonian weak-field conventio
 
 **Theorem 17.8 (Closure of the Original M7 N3 Diagonal Polarization and Finite Positive Newton Coupling).** Fix the original common source–history–atlas carrier root \(R_\star\), common quotient space, and original N3 direction. The established same-root source/PH first-variation identity is
 \[
-C_{\rm N3}=-2\kappa_\star A_{\rm N3}. \tag{9.8.1}
+C_{\rm N3}=-2\kappa_\star A_{\rm N3}. \tag{9.4.1}
 \]
 The independent Fisher–Riesz positive response and M8/M6 diagonal-polarization response satisfy
 \[
-A_{\rm N3}>0,\qquad B_{\rm N3}>0. \tag{9.8.2}
+A_{\rm N3}>0,\qquad B_{\rm N3}>0. \tag{9.4.2}
 \]
 The final substitution from the same parent/child on-shell \(C^2\) rectangle, complete M6 reception, and independent negative sign gives
 \[
-C_{\rm N3}=-B_{\rm N3}<0. \tag{9.8.3}
+C_{\rm N3}=-B_{\rm N3}<0. \tag{9.4.3}
 \]
 Therefore
 \[
@@ -4619,7 +4619,7 @@ Therefore
 \qquad
 G_N=\frac{\kappa_\star}{8\pi}
 =\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
-\in(0,\infty).} \tag{9.8.4}
+\in(0,\infty).} \tag{9.4.4}
 \]
 
 The nonempty physical state required by the original M7 definition is supplied by the existing \((\lambda=1)\) Lyapunov–Schmidt/degree exact \((P/Q)\) back-substitution:
@@ -4627,7 +4627,7 @@ The nonempty physical state required by the original M7 definition is supplied b
 P\mathfrak F_7(R_\star;z_\star)=0,\qquad
 Q\mathfrak F_7(R_\star;z_\star)=0
 \Longrightarrow
-\mathfrak F_7(R_\star;z_\star)=0. \tag{9.8.5}
+\mathfrak F_7(R_\star;z_\star)=0. \tag{9.4.5}
 \]
 The complete residual includes PH, independent connection, ADM, and complete M6 reception. Existence of this physical state does not depend on an additional R3 full-field-action natural bijection.
 
@@ -5456,14 +5456,14 @@ Consequently, the conjunction of the original H1–H5 conditions gives
 \boxed{
 H1\land H2\land H3\land H4\land H5
 \Longrightarrow \text{endogenous M8 amplitude closure}.
-} \tag{10.8.1}
+} \tag{18.84}
 \]
 
 #### 18.2.36. Completion of the Common Quotient Space
 
 Fix the common source–field tangent \(\mathcal T_\star\) of original M8 H4 and use the original common-kernel condition
 \[
-K_F=\ker T_F=K_{\rm PH}=\ker T_{\rm PH}. \tag{25.1}
+K_F=\ker T_F=K_{\rm PH}=\ker T_{\rm PH}. \tag{18.85}
 \]
 Define the algebraic quotient
 \[
@@ -5472,9 +5472,9 @@ Define the algebraic quotient
 with Fisher inner product
 \[
 G_F([u],[v])
-=\operatorname{Re}\langle T_Fu,T_Fv\rangle. \tag{25.2}
+=\operatorname{Re}\langle T_Fu,T_Fv\rangle. \tag{18.86}
 \]
-Strict positivity in H4 ensures that (25.2) is nondegenerate on the quotient.
+Strict positivity in H4 ensures that (18.86) is nondegenerate on the quotient.
 
 Its natural Hilbert completion is
 \[
@@ -5482,7 +5482,7 @@ Its natural Hilbert completion is
 \mathcal H_F:=\overline{\mathcal Q_\star}^{\,|\cdot|_F},
 \qquad
 |[u]|_F^2=G_F([u],[u]).
-} \tag{25.3}
+} \tag{18.87}
 \]
 This is the actual completion-space definition of the original Fisher quotient.
 
@@ -5490,24 +5490,24 @@ Let \(\overline\Omega_\star\) be the pullback of the complete M6 reduced two-for
 \[
 C_\Omega<\infty,\qquad
 |\overline\Omega_\star(u,v)|
-\le C_\Omega|u|_F|v|_F. \tag{25.4}
+\le C_\Omega|u|_F|v|_F. \tag{18.88}
 \]
 The Riesz representation theorem gives a unique bounded operator
 \(\mathsf A\in\mathcal B(\mathcal H_F)\) satisfying
 \[
-G_F(\mathsf Au,v)=\overline\Omega_\star(u,v). \tag{25.5}
+G_F(\mathsf Au,v)=\overline\Omega_\star(u,v). \tag{18.89}
 \]
 Antisymmetry of \(\overline\Omega_\star\) implies
 \[
 \mathsf A^*=-\mathsf A,\qquad
-\|\mathsf A\|\le C_\Omega. \tag{25.6}
+\|\mathsf A\|\le C_\Omega. \tag{18.90}
 \]
 
 #### 18.2.37. Strongly Nondegenerate Case: A Bounded Polarization Operator on the Full Domain
 
 If the reduced form on the original M8 common quotient is a strong symplectic form, so that its Riesz operator \(\mathsf A\) is bounded and invertible, define
 \[
-\alpha_\star:=\|\mathsf A^{-1}\|^{-1}>0. \tag{25.7}
+\alpha_\star:=\|\mathsf A^{-1}\|^{-1}>0. \tag{18.91}
 \]
 Then \(-\mathsf A^2=\mathsf A^*\mathsf A\) is bounded, positive, and self-adjoint. Thus
 \(\mathsf P=(-\mathsf A^2)^{1/2}\) is its unique bounded positive self-adjoint square root, and
@@ -5516,29 +5516,29 @@ Then \(-\mathsf A^2=\mathsf A^*\mathsf A\) is bounded, positive, and self-adjoin
 \alpha_\star I\le\mathsf P\le C_\Omega I,
 \qquad
 \sigma(\mathsf P)\subseteq[\alpha_\star,C_\Omega].
-} \tag{25.8}
+} \tag{18.92}
 \]
 Consequently,
 \[
 D(\mathsf P)=D(\mathsf A)=\mathcal H_F,
 \qquad
-D(\mathsf P^{-1})=\mathcal H_F. \tag{25.9}
+D(\mathsf P^{-1})=\mathcal H_F. \tag{18.93}
 \]
 The complex structure
 \[
-J=\mathsf A\mathsf P^{-1} \tag{25.10}
+J=\mathsf A\mathsf P^{-1} \tag{18.94}
 \]
 is bounded on all of \(\mathcal H_F\) and satisfies
 \[
-J^*=-J,\qquad J^2=-I. \tag{25.11}
+J^*=-J,\qquad J^2=-I. \tag{18.95}
 \]
 The Kähler/Fisher-compatible form is
 \[
 G_K(u,v)=\overline\Omega_\star(u,Jv)
-=G_F(u,\mathsf Pv). \tag{25.12}
+=G_F(u,\mathsf Pv). \tag{18.96}
 \]
 
-Thus, in a strongly nondegenerate realization, the M8 polarization operator is not an unbounded operator whose Sobolev domain must be guessed separately: its natural domain is the entire Fisher Hilbert completion. What future research must still supply are the continuity constant in (25.4) and the coercivity/spectral-gap constant in (25.7).
+Thus, in a strongly nondegenerate realization, the M8 polarization operator is not an unbounded operator whose Sobolev domain must be guessed separately: its natural domain is the entire Fisher Hilbert completion. What future research must still supply are the continuity constant in (18.88) and the coercivity/spectral-gap constant in (18.91).
 
 #### 18.2.38. Weakly Nondegenerate Case: The Domain of \(\mathsf P^{-1}\) Cannot Be Omitted
 
@@ -5548,11 +5548,11 @@ If one can prove only that \(\mathsf A\) is bounded, skew-adjoint, and injective
 \]
 is still bounded, positive, and self-adjoint, but \(0\) may belong to its continuous spectrum. In this case,
 \[
-D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P \tag{25.13}
+D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P \tag{18.97}
 \]
 is generally only a dense subspace, and cannot be written as all of \(\mathcal H_F\). The complex structure supplied by polar decomposition must first be defined on its natural dense domain, after which a bounded extension must be proved. Moreover, the norm of \(G_K\) need not be equivalent to the Fisher norm.
 
-Therefore, if the unbounded notation \(\mathsf P^{-1}\) is used, one must also provide (25.13), closedness/self-adjointness, control of the zero spectrum, and conditions for extension of the polar decomposition. One cannot infer a strict global spectral gap merely from \(\operatorname{rad}(\overline\Omega_\star)=0\).
+Therefore, if the unbounded notation \(\mathsf P^{-1}\) is used, one must also provide (18.97), closedness/self-adjointness, control of the zero spectrum, and conditions for extension of the polar decomposition. One cannot infer a strict global spectral gap merely from \(\operatorname{rad}(\overline\Omega_\star)=0\).
 
 #### 18.2.39. Scope Distinction Between the Finite-Dimensional N3 Reading and the Complete M8 Quotient
 
@@ -5561,17 +5561,17 @@ For the M7 N3 direction, the dimension of the original quotient space \(\mathcal
 \sigma(\mathsf P|_{\mathcal Q_\star^{N3}})
 =\{\lambda_1,\ldots,\lambda_d\},
 \qquad
-\min_j\lambda_j>0. \tag{25.14}
+\min_j\lambda_j>0. \tag{18.98}
 \]
 On the registered ten-dimensional source–field linear basis
 \(\Gamma_\star u_A=(u_A,[v_A])\), if the finite-dimensional Fisher Gram matrix \(G^\star=(G^\star_{AB})\) and the complete M6 reduced two-form matrix \(\Omega^\star=(\Omega^\star_{AB})\) have both been evaluated on the same admitted domain, the executable expression for the polarization matrix is
 \[
 A^\star=(G^\star)^{-1}\Omega^\star,\qquad
-P^\star=\bigl(-(A^\star)^2\bigr)^{1/2}. \tag{25.15}
+P^\star=\bigl(-(A^\star)^2\bigr)^{1/2}. \tag{18.99}
 \]
 Its domain is all of \(\mathbb R^{10}\). If \(G^\star>0\) and \(\Omega^\star\) is nondegenerate, then \(\lambda_{\min}(P^\star)>0\).
 
-Equation (25.14) states only that a spectral gap exists on this finite-dimensional N3 quotient; it does not provide a numerical value of \(\lambda_{\min}\), nor does it automatically prove that the complete M8 common quotient is finite-dimensional or has a uniform global spectral gap. The M7 quantity \(B_{N3}=G_F(v_{N3},\mathsf Pv_{N3})>0\) is a positive scalar reading in the same direction; a positive reading in one direction is not enlarged into an operator lower bound on the entire Hilbert space.
+Equation (18.98) states only that a spectral gap exists on this finite-dimensional N3 quotient; it does not provide a numerical value of \(\lambda_{\min}\), nor does it automatically prove that the complete M8 common quotient is finite-dimensional or has a uniform global spectral gap. The M7 quantity \(B_{N3}=G_F(v_{N3},\mathsf Pv_{N3})>0\) is a positive scalar reading in the same direction; a positive reading in one direction is not enlarged into an operator lower bound on the entire Hilbert space.
 
 #### 18.2.40. External Theorem and the Boundary of UGS Responsibility
 
@@ -5585,7 +5585,7 @@ Thus the external mathematical chain introduced for M8 is explicit:
 \Longrightarrow
 \text{bounded polar decomposition/Kähler-structure operator}.
 \]
-UGS must supply the common kernel (25.1), continuity (25.4), and strong nondegeneracy or the corresponding weak polar-decomposition conditions.
+UGS must supply the common kernel (18.85), continuity (18.88), and strong nondegeneracy or the corresponding weak polar-decomposition conditions.
 
 The external polarization theory is introduced here. It supports the use of standard tools such as Hilbert completion, Riesz representation, the distinction between strong and weak symplectic forms, closed-operator domains, and stability of spectral projections. The objects \(\mathcal H_F\), the Riesz/polarization operator, the full-domain strongly nondegenerate case, and the operator domain in the weak case are all specified by the formulas in the text. Any global coercivity constant or spectral gap may be stated numerically only after it has actually been proved on the same complete quotient.
 
