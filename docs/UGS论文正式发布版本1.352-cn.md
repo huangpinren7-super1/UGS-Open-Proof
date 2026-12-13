@@ -12,7 +12,7 @@ https://github.com/huangpinren7-super1/UGS-Open-Proof/tree/main
 本文会将这些接口与斯坦福引力论文逐项对照，并说明 UGS数学结构是如何提供其一阶引力、零边界、边缘模、约化相空间、振幅、希尔伯特表示及谱论构造所需的上游数学输入，实现了其论文中所提到的假设输入部分。 斯坦福引力论文中的有限时钟投影、指定高斯制备、非零剪切辐射分支、边际俘获黑洞情形和单圈半经典极限仍按其各自结果所需的附加条件使用。 本文的主要结论是 UGS 数学结构从上游内生独立的构造了这些输入接口，而不是声称仅凭 M1–M12数学接口，即可无条件推出斯坦福引力论文的每一项结论，具体证明过程以该论文内容为准。
 
 全文阅读路径说明 
-本文按“基础对象—接口定理—逐项证明—下游应用”的顺序撰写和阅读。第一部分定义UGS结构的可测空间、完整状态、源测度、所有者谱系、历史与残差，并说明几何边界和预测性信息脊柱的区别；第二部分给出 M1–M12 数学接口的统一接口原则、依赖关系和定理地图；第三部分逐项说明这十二接口的数学构造；第四部分集中给出完整的技术证明；第五部分讨论这些已建立的上游结构如何进入目标零锥引力量子化论文。附录保存源测度基础引理、接口证明矩阵、斯坦福引力论文方程映射、符号表及外部分析工具的适用边界。本次我们还特别公开与本论文相关的全部原始证明文件，便于大家复核本文中无法全部写入的具体推导和证明内容，详情见Github链接：。
+本文按“基础对象—接口定理—逐项证明—下游应用”的顺序撰写和阅读。第一部分定义UGS结构的可测空间、完整状态、源测度、所有者谱系、历史与残差，并说明几何边界和预测性信息脊柱的区别；第二部分给出 M1–M12 数学接口的统一接口原则、依赖关系和定理地图；第三部分逐项说明这十二接口的数学构造；第四部分集中给出完整的技术证明；第五部分讨论这些已建立的上游结构如何进入目标零锥引力量子化论文。附录保存源测度基础引理、接口证明矩阵、斯坦福引力论文方程映射、符号表及外部分析工具的适用边界。本文所引用的基础证明与技术推导材料作为配套证明文献列出；正文给出主要定义、定理及必要推导。
 
 本文涉及证明范围声明 
 在各接口原始声明的准入载体、共同定义域与正则性条件下， 本文从 UGS 已证明的完整源—历史—几何递归结构出发， 构造了M1–M12 十二项上游数学接口。 这里的“内生”是指接口对象由同一 UGS 完整状态、母核、所有者谱系、原始测度与递归后继经已证明的源本地构造器生成；并不表示所有外部变分泛函、物理常数或 斯坦福 下游结果均由概率递归单独推出。 PH 接口参数按其声明的作用量约定使用，有限时钟、高斯制备、非零剪切辐射分支、边际俘获黑洞与半经典单圈极限等仍按相应下游定理的专属条件处理。 本文的主要成果是： UGS 为目标零锥引力量子化提供了可追溯的上游几何、边界变分、振幅、希尔伯特 表示、连续时间与谱结构输入；斯坦福 论文再在其原始附加条件成立时完成相应下游推导。 本文不声称仅凭 M1–M12 即无条件推出 斯坦福 论文的每一项物理结论。
@@ -577,7 +577,7 @@ M1 度量唯一地按显式余基标架 (14.74) 因子分解；余基标架非�
 
 因此，之前的 M4–M5 的约束已经明确： M4 只能在这里构造的两张截断零超曲面片上计算光学的几何； M5 只能从这里已经确定的零超曲面片、类空端帽、角点与同源特征的数据出发组织特征初值。
 
-定理 14.10（M1–M3 在各自原始几何载体上的全局闭合）。 在本章声明范围内的UGS内生生成的洛伦兹几何的载体、全局几何提升引理洛伦兹-准入的正则载体及UGS内生生成的正则洛伦兹事件芽载体上，M1、M2、M3数学接口均满足其原始定义闭合。
+定理 14.10（M1–M3 在各自原始几何载体上的全局闭合）。 在本章声明范围内的UGS内生生成的洛伦兹几何的载体、全局几何提升引理洛伦兹-准入的正则载体及UGS内生生成的正则洛伦兹事件芽载体上，M1、M2、M3数学接口均在各自声明载体上成立。
 
 证明链不变且已完整：M1 由 A0 正质量 源本地 速度 单元、内部观察引理 仿射 线段、实际 后继-核 推前 与 全局几何提升引理 的 博雷尔 几何 读出 得到 洛伦兹 方向锥、二次型及可数递归提升；M2 在同一 准入的 载体 上给出可逆定向 余基标架、时间定向与固定 对偶普莱班斯基 简单性分支，并满足已验证的同源 R1 重叠 自然性；M3 由 内部观察引理/D16 的实际 线段、源单元 局部片 裕度 和可数有理时间选择器构造完整包含于同一事件图表的有限因果菱形，随后由完整状态递归与 有限到可数递归定理–完整递归闭合定理/有限到可数演化定理 提升到声明的可数递归载体。
 
@@ -591,7 +591,7 @@ M4–M5：零锥光学、剪切聚焦与特征边界 15.1 M4：光学张量、�
 
 定理15.2（M5）。 在原始仿射平坦特征/端帽/角点定义域上，M5数据包满足零-端帽与零—零匹配，并唯一确定其M2仿射平坦度量参数。
 
-15.3M4–M5完整证明卷：内生光学几何、剪切聚焦与特征初值（详细证明）
+15.3M4–M5详细证明：内生光学几何、剪切聚焦与特征初值（详细证明）
 
 定理15.3（UGS完整递归上的光学—特征几何派生）。
 
@@ -631,7 +631,7 @@ M6变分子引理对有限源—图册载体(d_2)的流-事件位置纤维直接
 
 M4与M5的几何构造由上一章中给出的UGS内生生成的正则洛伦兹事件芽载体承载。 M4A在仿射平坦源分支上给出两张M3零超曲面片的光学的几何；M5A在同一几何类中给出完整特征的/端帽/角点数据组及其重建。 有限源—图册载体流-事件位置(d_2)帕尔姆纤维则提供非平坦源-条件化的几何、非零外尔剪切与剪切-历史时钟贡献。 固定新生位置与流-事件位置分别由其原始条件分布描述，所有输出均保持各自源来源链。 内部观察引理拉回、e23关联与有限到可数演化定理前沿按各自实际几何对象的定义使用。
 
-本章证明依据：有限因果菱形构造定理/有限到可数因果菱形提升定理、M4A与M4审计、M5A与M5审计、内部观察引理–递归投影自然性引理、生成转移定理、M6变分子引理/3E/3F/3G/3H及M8的H2假设拉回/e23关联修正；原章§15.1–§15.7提供全部完整表达式。
+本章证明依据：有限因果菱形构造定理/有限到可数因果菱形提升定理、M4A与M4证明、M5A与M5证明、内部观察引理–递归投影自然性引理、生成转移定理、M6变分子引理/3E/3F/3G/3H及M8的H2假设拉回/e23关联修正；原章§15.1–§15.7提供全部完整表达式。
 
 前一章已经从UGS原始自观察循环出发，证明了同一个完整状态如何产生源本地洛伦兹锥、M2余基标架、内部观察引理/D16事件图册，以及M3有限因果菱形。
 
@@ -863,7 +863,7 @@ M6：一阶变分、边缘模与约化边界相空间 16.1 M6：帕拉蒂尼–�
 
 定理16.1（M6）。 在M6原始声明的仿射平坦正则洛伦兹载体及其M3/M5边界复形上，(16.1)–(16.7)给出联络/标架余基变分、完整一阶协变流、洛伦兹边缘扩张、可积角点荷、相反定向联合约束和配对-代表元不变性； 约化后二形式的闭性、非退化性及边界兼容性按原始约化载体成立。 该证明不表示任意非平坦辐射UGS背景均已构造。
 
-16.2M6完整证明卷：内生一阶相空间、洛伦兹边缘模与边界荷（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
+16.2M6详细证明：内生一阶相空间、洛伦兹边缘模与边界荷（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
 
 定理16.2（UGS内生帕拉蒂尼–霍尔斯特边界相空间与M6接收）。
 
@@ -1073,7 +1073,7 @@ UGS的M6D从同一M5角点的(P|_S)和相反的诱导的定向推导(16.62)–(1
 
 定理16.7（M6在完整声明仿射平坦正则载体上的全局闭合）。 在M2仿射平坦正则洛伦兹载体及同源M3/M5边界复形上，完整M6约化的二-形式及其体区、边缘、移动的-切割、角点、联合、接口和配对的-(dY)接收代表元满足原始定义要求的闭性、非退化性与边界兼容性；其完整递归闭合定理递归路径律上的载体全局提升成立。
 
-M6的原始定义闭合并不要求非平坦／辐射扩展，也不声称每一个形式一阶切方向都由UGS源生成。帕拉蒂尼–霍尔斯特泛函及其(κ,γ)仍是外部论文所声明的数据，本定理不声称从UGS单独推导出该泛函或参数。 17. M7：完整物理态、绝对响应与有限正牛顿耦合
+M6原始接口定理的成立并不要求非平坦／辐射扩展，也不声称每一个形式一阶切方向都由UGS源生成。帕拉蒂尼–霍尔斯特泛函及其(κ,γ)仍是外部论文所声明的数据，本定理不声称从UGS单独推导出该泛函或参数。 17. M7：完整物理态、绝对响应与有限正牛顿耦合
 
 §16.9.6 M6 预辛核与规范约化 记 
 T
@@ -1210,7 +1210,7 @@ N
 
 定理17.1（M7）。 在原始M7准入共同源/PH/M6载体上，(17.12)与(17.13a)–(17.13j)分别给出非空完整壳上物理态与有限严格正牛顿耦合。 本结论按原始同根、共同切向与完整接收成立。
 
-17.2M7完整证明卷： 内生源作用量、物理零点与牛顿耦合归一化（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。 本节从同一UGS母源出发，依次构造源-作用量微分、希尔伯特张量、约束(B)-作用量、M6(P(e))-作用量、同根物理解与牛顿耦合的绝对响应公式。
+17.2M7详细证明： 内生源作用量、物理零点与牛顿耦合归一化（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。 本节从同一UGS母源出发，依次构造源-作用量微分、希尔伯特张量、约束(B)-作用量、M6(P(e))-作用量、同根物理解与牛顿耦合的绝对响应公式。
 
 定理17.2（UGS同源作用量—希尔伯特响应—M6一阶场方程链）。 设完整UGS源状态(X)与原始GC律、共同源—历史—图册载体根、完整递归闭合定理完整的条件的递归固定。 设在同一准入的正则载体上，源构造器(s\mapstog(s))可微，M6帕拉蒂尼–霍尔斯特接收已在对应定义域定义。令 [\mathcalA_{GC}(s)=-\logZ_\epsilon(F_s)=\inf_Q{D(Q\Vertm)+\mathbbE_QH_s}.] 则原始吉布斯源协向量经(J=D_sg)唯一表示为度量余切的希尔伯特张量(T_H)； 在M2对偶简单性分支上的独立的受约束的(B)-作用量与M6(P(e))-作用量在声明正则分支上变分等价； 完整源-耦合的PH方程与同根物理零点可在相应固定根上陈述。 牛顿耦合的绝对归一化由同根、同切向、同配对下的源响应与几何响应之比确定； 其严格正性由独立几何响应(C_{N3}<0)与源侧费歇尔–里斯响应(A_{N3}>0)共同确定。
 
@@ -1483,7 +1483,7 @@ H5的相对整性条件为 [[\overline\Omega_\star/(2\pi\hbar)]{\rmrel}\inH^2(\m
 
 定理18.1（M8）。 在H1–H5原始前提条件的共同准入载体上，(18.1)–(18.10)给出费歇尔正商空间、M6极化/凯勒结构、预量子线丛、完整曲率及原始准入群胚的归一化的相位余循环；与M9的原始(\tau_L)切割-配对自然兼容。 M8的结论是原始定理8.1的条件性全局闭合，不要求额外典范-根数值实例、逐所有者计算、任意全箭头枚举或某一种均方微分（均方微分）证明路线作为新公理。
 
-18.2M8 完整证明卷：内生微分同胚协变、切割／粘合与振幅自然性（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。 本节给出M8原始五假设、完整证明链与振幅自然性的主定理。
+18.2M8 详细证明：内生微分同胚协变、切割／粘合与振幅自然性（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。 本节给出M8原始五假设、完整证明链与振幅自然性的主定理。
 
 定理18.2（UGS完整历史上的M8振幅自然性）。
 
@@ -1720,7 +1720,7 @@ M9–M10：洛伦兹配对正性、GNS与独立不交并因子化 19.1M9：原�
 
 19.2M10：独立字面不交乘积律与振幅因子化 设((\mathcalM,\mathcalN))为原始M10准入对：两组件字面不交，源/边界系统独立，无共享动力学变量、无跨相互作用，且处于原始有限闭合的配对定义域。 于是初始律和每一步核满足 [\nu_{A\sqcupB}=\nu_A\otimes\nu_B,\qquadK_{A\sqcupB}=K_A\otimesK_B.\tag{19.5}] 对有限圆柱指示函数用托内利定理归纳，得到每个有限深度乘积律；前缀一致性与唯一可数扩张给出 [\mathbb P_\infty^{A\sqcup B} =\mathbb P_\infty^A\otimes\mathbb P_\infty^B.\tag{19.6}] 独立典范边界数据的辛形式为直和，希尔伯特／GNS完备化为[\mathcalH_{A\sqcupB}\cong\mathcalH_A\widehat\otimes\mathcalH_B.\tag{19.7}] 对原始有限闭合的配对/迹定义域，算子赋值为(a_A\otimesa_B)，并由迹乘法性 [\tau_L(a_A\otimesa_B)=\tau_L(a_A)\tau_L(a_B)\tag{19.8}]得到 [\zeta_L(\mathcalM\sqcup\mathcalN)\zeta_L(\mathcalM)\zeta_L(\mathcalN),\qquad\zeta_L(\varnothing)=1.\tag{19.9}] 空配边的单位对象是(\mathbbC)，不意味着任意无限维希尔伯特恒等式算子的迹等于一。
 
-定理19.2（M10）。对每一对原始准入独立字面不交有限-配对配边，(19.5)–(19.9)给出完整源/路径乘积、希尔伯特张量与原始洛伦兹振幅因子化。 19.3M9–M10完整证明卷：内生正性、GNS表示与张量因子化（详细证明） 本章相关数学结构：完整递归闭合定理；M8的振幅自然性构造–01D；M9的原始切割—迹定理；M9的切割表示对应；M9的源生切割GNS表示；M10的原始定义回代；M10不交并因子化。
+定理19.2（M10）。对每一对原始准入独立字面不交有限-配对配边，(19.5)–(19.9)给出完整源/路径乘积、希尔伯特张量与原始洛伦兹振幅因子化。 19.3M9–M10详细证明：内生正性、GNS表示与张量因子化（详细证明） 本章相关数学结构：完整递归闭合定理；M8的振幅自然性构造–01D；M9的原始切割—迹定理；M9的切割表示对应；M9的源生切割GNS表示；M10的原始定义回代；M10不交并因子化。
 
 前一章已经建立了UGS完整历史上的可测协变、切割测度分解、条件核结合律、源-图册拉东–尼科迪姆余循环，以及在各自准入的定义域上的对应结合子、M6边界自然性和相位群胚结构。
 本章接续这一输入，完成两个不同但相互衔接的量子接口： M9：原始洛伦兹振幅的实性/伴随、反射-粘合配对与任意有限准入的制备族的格拉姆半正定性，并将该正配对置于既有切割-GNS/希尔伯特表示中； M10：对原始定义中的独立字面不交协边配对，构造同源UGS乘积路径律、边界希尔伯特张量、乘积GNS表示／零商空间、不交并算子赋值和原始闭合的-振幅迹因子化。
@@ -2046,7 +2046,7 @@ e^{-\beta\widehat H_\Sigma/\hbar}\right)
 
 定理20.2（M12 原始谱—迹闭合）。阶段 I 的全物理 Hilbert 下谱界、阶段 II 的全部原始 admitted compatible pairings 有限性，以及阶段 III 的原始 Hilbert-algebra／忠实正规半有限迹与同一 Stone-PVM 读出，共同给出原始 LQ-5：原始谱配对恒等式及有界能量窗的有限 \(\tau_L\)-迹。该结论不把 \(\tau_L\) 换成概率期望，不要求 \(\tau_L(I)<\infty\)，也不声称无截断 Euclidean heat trace 无条件有限。式 (20.22) 仅作为满足 M9-E0B 与初始指数矩条件时的更强热迹估计，不属于原始 LQ-5 的闭合条件。
 
-20.3M11–M12完整证明卷：连续物理时间、斯通生成元与谱收缩（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
+20.3M11–M12详细证明：连续物理时间、斯通生成元与谱收缩（详细证明） 证明所依赖的数学结构包括完整递归、有限到可数演化、共同源—场—相位对应及其自然性定理。
 
 本节将固定切面柱集群、斯通表示、投影值谱测度与正收缩半群组织为连续算子论链条。连续性、谱下界与有限能量窗分别以其对应希尔伯特载体和形式定义域表述。
 
@@ -2253,7 +2253,7 @@ e^{-\beta\widehat H_\Sigma/\hbar}\right)
 +\epsilon^{-2}M_0\right).
 \tag{26.21}
 \]
-但该路线以同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩为前提；M9 原始 R/G/P GLOBAL_PASS 并不自动推出 M9-E0B。故 (26.21) 是条件性强化热迹估计，不是原始 M12/LQ-5 的必要输入。原始 LQ-5 的同迹 PVM 读出和有界谱窗有限迹由 Stage III 独立闭合；无截断热迹有限性不由此自动推出。
+但该路线以同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩为前提；M9 原始 R/G/P 结构定理的成立并不自动推出 M9-E0B。故 (26.21) 是条件性强化热迹估计，不是原始 M12/LQ-5 的必要输入。原始 LQ-5 的同迹 PVM 读出和有界谱窗有限迹由 Stage III 独立闭合；无截断热迹有限性不由此自动推出。
 
 本文严格区分三项有限性：有限谱秩：对能量窗 \Delta，投影 P_{\widehat H_\Sigma}(\Delta) 的像空间维数有限，即 \operatorname{rank}P_{\widehat H_\Sigma}(\Delta)<\infty。
 有限迹：在给定正规半有限迹 \overline\tau_L 下，某个正算子或投影满足 \overline\tau_L(A)<\infty。在半有限迹下，有限迹不自动意味着有限秩。
@@ -2367,6 +2367,8 @@ M12：闭的形式定义域、物理-希尔伯特压缩、忠实正规半有限�
 
 ### 26.6.1 M7：同根父子 \(C^2\) 矩形与 N3 独立负响应
 
+13日修订
+
 固定原始源根
 \[
 R_\star=(M_D,\pi_\star,N=101,p=0,\mathrm{W2.w2}),
@@ -2455,52 +2457,102 @@ G_N=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}\in(0,\infty).
 
 原始证明材料：[M7 N3 原始对角极化闭合与有限正 Newton 耦合](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-N3-ORIGINAL-DIAGONAL-POLAR-CLOSURE-AND-FINITE-POSITIVE-NEWTON-COUPLING-2026-12-11.md)；[第九章 M7 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-09-M7-Newton-Coupling-Absolute-Calibration.md)。
 
-### 26.6.2 M6：扩展预辛形式、规范核与约化二形式
+### 26.6.2 M6：扩展预辛形式的规范核与约化非退化性
 
-必须区分三个对象：未约化扩展场空间上的预辛形式、其规范零方向，以及规范约化后的二形式。由 M6 固定的扩展势
+13日修订
+
+由 M6B 的扩展势
 \[
 \Theta_\Sigma^{\rm ext}
 =\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}
 +\frac1{2\kappa}\int_{\partial\Sigma}
 P_{IJ}(\delta v\,v^{-1})^{IJ}
 \]
-定义
+定义扩展预辛形式
 \[
 \Omega_\Sigma^{\rm ext}=\delta\Theta_\Sigma^{\rm ext}.
 \]
-\(\Omega_\Sigma^{\rm ext}\) 是预辛形式；边缘模的引入本身不等于完成规范约化，也不能仅由角荷代数或联合约束为第一类便推出其在未约化空间上非退化。
+它定义在未约化扩展场空间 \(\mathcal F_{\rm ext}\) 上。边缘模的引入并不使该形式自动非退化。
 
-在原始 M6 约化载体上，记规范约化映射为
+令
 \[
+i:\mathcal C_{\rm adm}\hookrightarrow\mathcal F_{\rm ext},
+\qquad
 \pi_{\rm red}:\mathcal C_{\rm adm}\longrightarrow
-\mathcal P_{\rm red}^{M6}.
+\mathcal P_{\rm red}^{M6}
+=\mathcal C_{\rm adm}/\mathcal G_{\rm adm}
 \]
-M6 原始约化定理的结论是完整约化二形式
+分别为准入约束面的嵌入和 M6 规范约化映射。以下等式均在 M6 所声明的正则仿射平坦载体及其准入约化图册上成立。
+
+**第一步：规范轨道包含于预辛退化核。** M6B 的同步 bulk–edge Lorentz 作用保持扩展势的规范形式，并给出
+\[
+T_x(\mathcal G_{\rm adm}\!\cdot x)
+\subseteq
+\operatorname{rad}\bigl(i^*\Omega_\Sigma^{\rm ext}\bigr)_x.
+\]
+M6C 给出边界 Lorentz 动量映射
+\[
+Q_S[\lambda]=-\frac1{2\kappa}\int_S P_{IJ}\lambda^{IJ}
+\]
+及其可积性和 Lorentz 代数；M6D 由共享界面的相反诱导定向得到对角约束
+\[
+\mathcal J_S[\lambda]
+=Q_{S_L}[\lambda]+Q_{S_R}[\lambda]=0,
+\qquad
+\{\mathcal J_S[\lambda],\mathcal J_S[\mu]\}
+=\mathcal J_S[[\lambda,\mu]].
+\]
+因此约束面沿准入对角规范作用保持不变，规范轨道确为约束面上的切向分布。这里的包含关系来自同步 bulk–edge 规范作用，不是从角荷代数单独推断出的非退化性。
+
+**第二步：约化形式的非退化性给出反向包含。** M6 原始约化定理及第八章定理 8.8 给出完整约化二形式 \(\Omega_{\rm red}^{M6}\)，满足
 \[
 \pi_{\rm red}^{*}\Omega_{\rm red}^{M6}
-=\left.\Omega_\Sigma^{\rm ext}\right|_{\mathcal C_{\rm adm}}
+=i^*\Omega_\Sigma^{\rm ext},
+\qquad
+d\Omega_{\rm red}^{M6}=0,
+\qquad
+\operatorname{rad}(\Omega_{\rm red}^{M6})=\{0\}.
 \]
-在规范等价类上良定义，且
+并且 \(\pi_{\rm red}\) 是按准入规范轨道取商的正则约化映射。若
+\(v\in T_x\mathcal C_{\rm adm}\) 满足
+\[
+i^*\Omega_\Sigma^{\rm ext}(v,w)=0
+\quad\text{对所有 }w\in T_x\mathcal C_{\rm adm},
+\]
+则由拉回恒等式，
+\[
+\Omega_{\rm red}^{M6}
+(D\pi_{\rm red}v,D\pi_{\rm red}w)=0
+\quad\text{对所有 }w.
+\]
+在正则约化图册上 \(D\pi_{\rm red}\) 满射，故
+\[
+\Omega_{\rm red}^{M6}
+(D\pi_{\rm red}v,\cdot)=0.
+\]
+约化形式非退化遂给出 \(D\pi_{\rm red}v=0\)。而 \(\pi_{\rm red}\) 的纤维正是准入规范轨道，因此
+\[
+v\in\ker D\pi_{\rm red}
+=T_x(\mathcal G_{\rm adm}\!\cdot x).
+\]
+结合第一步，得到
 \[
 \boxed{
-d\Omega_{\rm red}^{M6}=0,\qquad
-\operatorname{rad}(\Omega_{\rm red}^{M6})=\{0\}.
-}
-\]
-这里的非退化性属于约化后的 \(\Omega_{\rm red}^{M6}\)，不是未约化 \(\Omega_\Sigma^{\rm ext}\) 的断言。M8 H4 所使用的正是这一完整约化形式，并保留 bulk、edge、moving-cut、corner、joint、interface 与 paired-\(dY\) 各项。
-
-**公开证明材料的精确边界。** 当前公开归档的第八章与 M6-SC-001 给出了 \(\Theta^{\rm ext}\)、协变流、边缘项、角荷、相反定向联合约束、配对 \(dY\) 补偿及完整 M6 约化非退化性的定理结论；第十章 M8 H4 回代明确把完整 M6 reduced two-form 作为已闭合输入。第八章同时明确指出扩展预辛形式不因引入 edge mode 就自动非退化。因此本文不把局部角荷计算冒充为规范核计算，也不重新开启 M6 原始接口。需要如实注明：当前公开归档尚未单独展示一份逐步计算
-\[
 \operatorname{rad}\!\left(
 \left.\Omega_\Sigma^{\rm ext}\right|_{\mathcal C_{\rm adm}}
-\right)
-=T\mathcal G_{\rm adm}
+\right)_x
+=T_x(\mathcal G_{\rm adm}\!\cdot x).
+}
 \]
-的独立核证明文件；本文对该核等式的证明责任是引用 M6 原始约化定理，而不是声称它已由第八章的边缘荷代数单独推出。若将来要求在本篇正文内展开该核计算，应补入该原始证明文件，而不是新增 M6 闭合条件。
+这就是所需的核等式。其反向包含不是由 first-class 性质单独推出，而是由 M6 原始约化定理所给出的完整约化形式非退化性，以及约化映射的规范轨道纤维性质共同推出。
 
-原始材料：[第八章 M6 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-08-M6-Phase-Space-Edge-Modes-Boundary-Charges.md)；[M6 同源协变相空间与边界闭包](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M6_Same_Source_Covariant_Phase_Space_and_Boundary_Closure_2026-11-29.md)；[M6 原始命题与约化闭包登记](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/receipts/GBC-U2-M6_Original_Proposition_Global_Closure_and_Independent_Audit_Package_2026-11-30.md)。
+因此，未约化扩展预辛形式可以有非零核；其核在准入约束面上恰由规范轨道切空间给出，取规范商后得到闭且非退化的 \(\Omega_{\rm red}^{M6}\)。M8 H4 使用的正是这一完整约化形式，包含 bulk、edge、moving-cut、corner、joint、interface 与 paired-\(dY\) 各项。该结论不扩展为任意有限非平坦 UGS 背景的构造，也不把形式一阶切向空间全部认定为 UGS 源生方向。
+
+原始证明材料：[第八章 M6 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-08-M6-Phase-Space-Edge-Modes-Boundary-Charges.md)；[M6 同源协变相空间与边界闭包](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M6_Same_Source_Covariant_Phase_Space_and_Boundary_Closure_2026-11-29.md)；[M6 原始命题与证明材料](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/original-propositions/GBC-U2-M6_Original_Proposition_Global_Closure_and_Independent_Audit_Package_2026-11-30.md)；[M8 H4/H5 最终共同商回代](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M8-H4-H5-FINAL-COMMON-QUOTIENT-BACKSUBSTITUTION-AND-ORIGINAL-CLOSURE-2026-12-10.md)。
 
 ### 26.6.3 M8：完整共同商上的极化及其定义域
+
+13日修订
 
 在同一固定源根的 source-field tangent \(\mathcal T_\star^{sf}\) 上，令
 \[
@@ -2556,6 +2608,8 @@ J=\mathsf A\mathsf P^{-1}.
 
 ### 26.6.4 M12：有限谱窗、原始迹读出与热迹边界
 
+13日修订
+
 M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生成元和同一原始未归一化迹 \(\tau_L\) 分为三步：
 
 1. **阶段 I（下谱界）。** 在原始物理 Hilbert 上，复用非负源能量压缩形式与已闭合的同载体闭二次型恒等式
@@ -2600,9 +2654,11 @@ M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生�
 
 原稿式 (20.22)、(26.21) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为**条件性强化路线**：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 闭合本身不蕴含 M9-E0B。故不得把该条件性估计写成原始 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。原始 M12 的 Stage I–III 不受这一更强热迹边界影响，仍按其原始定义闭合。
 
-原始材料：[M12 UGS-native Stage III 与同一 Stone-PVM 读出](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-UGS-NATIVE-STAGE-III-HILBERT-ALGEBRA-AND-STONE-PVM-READOUT-2026-12-13.md)；[M12 Stage III 证明来源勘误](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/receipts/GBC-U2-M12-LQ5-UGS-NATIVE-STAGE-III-PROOF-PROVENANCE-CORRIGENDUM-2026-12-13.md)；[M12 Stage II 全部原始配对有限性](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-SECOND-STAGE-ALL-ADMITTED-PAIRINGS-FINITE-TRACE-IDEAL-COMPOSITION-2026-12-10.md)；[第十二章 M11/M12 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)。
+原始材料：[M12 UGS-native Stage III 与同一 Stone-PVM 读出](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-UGS-NATIVE-STAGE-III-HILBERT-ALGEBRA-AND-STONE-PVM-READOUT-2026-12-13.md)；[M12 Stage II 全部原始配对有限性](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-SECOND-STAGE-ALL-ADMITTED-PAIRINGS-FINITE-TRACE-IDEAL-COMPOSITION-2026-12-10.md)；[第十二章 M11/M12 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)。
 
 ### 26.6.5 M6 仿射平坦背景与 M7 物理根的兼容性
+
+13日修订
 
 M6 的原始 UGS 背景是 M2 生成的仿射平坦正则 Lorentzian carrier：
 \[
