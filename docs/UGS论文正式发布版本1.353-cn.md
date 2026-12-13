@@ -6510,7 +6510,11 @@ B=\widehat a_{\mathcal N}\in\mathcal L^1(\mathcal H_B),
 \]
  (19.53)–(19.56)给出标准迹-类/有限的-维数的实现。
 
-在原始M10定义域上，标量语义保持为 [\(\zeta_L(\mathcal M)\)\(\tau_L(\widehat{a}_{\mathcal M})\)] 及其M9切割-配对表示。 结合(19.52)与原始有限的闭合配对迹恒等式，得到 
+在原始 M10 定义域上，标量语义保持为
+\[
+\zeta_L(\mathcal M)=\tau_L(\widehat a_{\mathcal M}),
+\]
+及其 M9 切割配对表示。 结合(19.52)与原始有限的闭合配对迹恒等式，得到 
 \[
 \begin{aligned}
 \zeta_L(\mathcal M\sqcup\mathcal N)
@@ -6524,17 +6528,11 @@ B=\widehat a_{\mathcal N}\in\mathcal L^1(\mathcal H_B),
 \]
 
 
-M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配对定义域 上使用。若采用标准 迹类实现，可由 
-A
-∈
-L
-1
-(
-H
-A
-)
-、$B\in\mathcal L^\(1(\mathcal H_B)\)$ 推出 [ \(\operatorname{Tr}(A\otimes B)\)
-\operatorname{Tr}(A)\operatorname{Tr}(B). ] 但这只是一个标准实现，原始 M10 的结论来自 UGS 原始 迹乘法定理，不在本文证明；不能从源质量有限、Gram 正性或 希尔伯特 张量积的存在，推断任意闭合算子均为 迹类。 空 协边 的 
+M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配对定义域 上使用。若采用标准迹类实现，且 \(A\in\mathcal L^1(\mathcal H_A)\)、\(B\in\mathcal L^1(\mathcal H_B)\)，则 \(A\otimes B\) 属于迹类，并满足
+\[
+\operatorname{Tr}(A\otimes B)=\operatorname{Tr}(A)\operatorname{Tr}(B).
+\]
+但这只是一个标准实现，原始 M10 的结论来自 UGS 原始 迹乘法定理，不在本文证明；不能从源质量有限、Gram 正性或 希尔伯特 张量积的存在，推断任意闭合算子均为 迹类。 空 协边 的 
 ζ
 L
 (
@@ -6606,7 +6604,13 @@ C
 
 证明。第1–2项由定理19.3及§19.4得到；第3项由(19.35)–(19.37)；第4项由(19.39)–(19.51)；第5–6项由(19.52)–(19.61)。 两个定理的量词分别保持为M9原始准入的制备类与M10原始独立的有限的闭合配对配对，不互相扩大。 证毕。
 
-§19.11.1洛伦兹闭合标量与源期望读出 本章的M9标量是原始洛伦兹\((\zeta_L)\)，其配对由\((\tau_L)\)给出：[\(\zeta_L(\mathcal M)\)\(\tau_L(J(\mathcal M))\)\langle\Psi_\(\Sigma(J(\mathcal M))\),\Psi_\Sigma(1)\rangle.] 若采用源-期望表示 
+§19.11.1 洛伦兹闭合标量与源期望读出 本章的 M9 标量是原始洛伦兹闭合标量 \(\zeta_L\)，其配对由原始迹 \(\tau_L\) 给出：
+\[
+\zeta_L(\mathcal M)
+=\tau_L\!\left(J_{s,\Sigma}(\mathcal M)\right)
+=\operatorname{Ev}_{\tau_L}\!\left(\Psi_\Sigma(J_{s,\Sigma}(\mathcal M))\right).
+\]
+若采用源期望表示 
 \[
 \zeta_L(\mathcal M)
 =\int_{\Omega_\infty}a_{\mathcal M}\,d\mathbb P_\infty,
