@@ -3266,7 +3266,7 @@ P_{IJ}(\delta v,v^{-1})^{IJ}.}
 +\frac12P_{IJ}[\chi,\chi]^{IJ}\right).}
 \tag{16.49}
 \]
- 它与体区\((\deltaP\wedge\delta\omega)\)项共同构成扩展的预辛形式。 此处不要求预辛形式已经非退化。
+ 它与体区\((\delta P\wedge\delta\omega)\)项共同构成扩展的预辛形式。 此处不要求预辛形式已经非退化。
 
 对场-独立的边界参数
 \[
