@@ -2297,7 +2297,6 @@ g_{s'}=g_s,\quad
 
 ### 15.5.3. Non-Identity of the Internal-Observation Pullback to M5 and the Finite-to-Countable Evolution Frontier
 
-For the registered \(N=101\), T/P source cell, the internal-observation lemma/M5 direct-pullback audit for the M8 H2 hypothesis proves that the M3 selector margin places the entire M5 null/cap/corner boundary in the same internal-observation lemma/D16 chart, and gives an exact formula for the internal-observation preimage of both null sheets.
 
 The internal-observation/M5 pullback theorem proves the exact representation of the existing M5 boundary in the internal-observation chart. It does not prove that every subsequent event pairing is received by that M5 boundary. If a reception/endpoint argument requires \(e_{23}\) as an actual boundary input, a same-event, source-preserving M6 boundary realization is separately required; the current M5 diamond cannot be artificially extended to cover that pairing.
 
