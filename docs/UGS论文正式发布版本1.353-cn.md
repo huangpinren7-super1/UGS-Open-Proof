@@ -5971,7 +5971,7 @@ J_\Sigma(\mathcal M_1)^\dagger J_\Sigma(\mathcal M_2)
 \]
  伴随兼容性给实性，(19.2a)给反射粘合，(19.4)给有限格拉姆正性。 GNS商空间只在量子表示层对零范数向量取商，不改变UGS源记录或残差质量。 定理19.1（M9）。原始源本地切割-生成元对全部原始准入制备的覆盖与(19.2a)–(19.4)的既有切割-核心域恒等式组合，给出原始M9实性、反射粘合与有限格拉姆正性全局闭合。
 
-19.2M10：独立字面不交乘积律与振幅因子化 设\(((\mathcal M,\mathcal N))\)为原始M10准入对：两组件字面不交，源/边界系统独立，无共享动力学变量、无跨相互作用，且处于原始有限闭合的配对定义域。 于是初始律和每一步核满足 
+19.2M10：独立字面不交乘积律与振幅因子化 设\(((\mathcal M,\mathcal N))\)为原始M10准入对 \((\mathcal M,\mathcal N)\)：两组件字面不交，源/边界系统独立，无共享动力学变量、无跨相互作用，且处于原始有限闭合的配对定义域。 于是初始律和每一步核满足 
 \[
 \nu_{A\sqcup B}=\nu_A\otimes\nu_B,
 \qquad
@@ -5990,7 +5990,7 @@ K_{A\sqcup B}=K_A\otimes K_B.
 \cong\mathcal H_A\widehat\otimes\mathcal H_B.
 \tag{19.7}
 \]
- 对原始有限闭合的配对/迹定义域，算子赋值为\((a_A\otimesa_B)\)，并由迹乘法性 
+ 对原始有限闭合的配对/迹定义域，算子赋值为\(\widehat a_A\otimes\widehat a_B\)，并由迹乘法性 
 \[
 \tau_L(a_A\otimes a_B)
 =\tau_L(a_A)\tau_L(a_B)
@@ -6478,7 +6478,7 @@ A=\widehat a_{\mathcal M}\in\mathcal L^1(\mathcal H_A),
 B=\widehat a_{\mathcal N}\in\mathcal L^1(\mathcal H_B),
 \tag{19.53}
 \]
- 则\((A\otimesB)\)是迹-类，且 
+ 则\((A\otimes B)\)是迹-类，且 
 \[
 \boxed{
 \operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}(A\otimes B)
