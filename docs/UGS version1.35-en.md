@@ -723,6 +723,353 @@ The UGS structure can generate the mathematical interfaces M1–M12 endogenously
 
 ## Chapter 14. Detailed Proof of M1–M3: Endogenous Spacetime, Oriented Coframe, and Finite Causal Diamond
 
+### 14.1. M1: Positive-Mass Source Cell, Exact Direction Cone, and Lorentzian Metric
+
+Let the original, unnormalized grand-canonical source measure be
+\[
+\mathfrak G_\epsilon
+=
+\sum_{N\geq 0}\frac{\mu^N}{N!}
+\mathbf 1_{\mathcal D_N^\epsilon}
+\prod_{j=1}^{N}f_0(x_j,v_j)\,dx_j\,dv_j,
+\qquad \mu=\epsilon^{-2}.
+\tag{14.1}
+\]
+Its original partition denominator is \(Z_\epsilon\in(0,\infty)\). In the \(N=1\) sector the hard-core exclusion condition is vacuous. Choose a genuine source point \((x_*,v_*)\) with \(f_0(x_*,v_*)>0\). By continuity, there are a rational position box \(Q\), a velocity center \(c\in\mathbb Q^3\), a radius \(r>0\), and \(a_0>0\) such that
+\[
+f_0(x,v)\geq a_0
+\quad\text{on }\overline Q\times\overline B_r(c).
+\tag{14.2}
+\]
+Consequently,
+\[
+\mathfrak G_\epsilon
+\bigl(\{N=1,\ x\in Q,\ v\in B_r(c)\}\bigr)
+\geq
+\mu a_0|Q|\frac{4\pi r^3}{3}>0.
+\tag{14.3}
+\]
+Normalization uses only the original \(Z_\epsilon\). The selected event therefore has strictly positive mass under the original source law, while the measure of its complement remains intact.
+
+On this genuine one-owner free-flight branch,
+\[
+X(t)=x_0+tv,\qquad v\in B_r(c),
+\]
+and the future direction cone is
+\[
+\mathcal C^+
+=
+\{(\tau,\xi):\tau\geq0,\ |\xi-c\tau|\leq r\tau\}.
+\tag{14.4}
+\]
+Define
+\[
+g=-r^2dt^2+\sum_{i=1}^{3}(dx^i-c^i\,dt)^2.
+\tag{14.5}
+\]
+In the coordinate basis \((dt,dx^1,dx^2,dx^3)\), set
+\[
+e^0=r\,dt,\qquad e^i=dx^i-c^i\,dt,\quad i=1,2,3.
+\tag{14.6}
+\]
+Then \(g=-(e^0)^2+\sum_i(e^i)^2\). The coframe matrix is block upper-triangular with determinant \(r>0\); hence \(g\) is nondegenerate, has signature \((-,+,+,+)\), and is time-oriented by \(e^0(\partial_t)=r>0\). Since \(c,r\) are constant in this affine chart, its Levi-Civita connection and Riemann tensor vanish. This proves flatness only on the stated affine-flat source branch.
+
+For a general admitted regular state, the velocity pushforward is the Borel pushforward of the complete conditional kernel. On the regular layer of the standard Borel carrier, the support multifunction is Effros–Borel. Fixing a countable rational closed-ball basis and selecting the first ball satisfying the support and positive-margin conditions gives Borel parameters \(c(x),r(x)\). Thus (14.5) defines a Borel metric readout on the declared regular carrier.
+
+**Theorem 14.1 (M1).** On the original M1-admitted regular Lorentzian carrier, source-local velocity support generates a Borel Lorentzian cone and metric. Its inertia, time orientation, and source-measure positivity follow from (14.2)–(14.6), and it transforms by pullback under genuine same-source chart re-expression. On a genuine child state, \(c,r,g\) are recomputed; parent geometry is not frozen.
+
+### 14.2. M2: Coframe, Simplicity, and Orientation
+
+The coframe in (14.6) is invertible. Let the internal metric be \(\eta=\operatorname{diag}(-1,1,1,1)\), fix \(\epsilon_{0123}=+1\), and define
+\[
+\Sigma^{IJ}=e^I\wedge e^J,\qquad
+B^{IJ}=\frac12\epsilon^{IJ}{}_{KL}\,e^K\wedge e^L.
+\tag{14.7}
+\]
+Then \(B\) lies in the fixed dual-Plebanski branch and satisfies the corresponding quadratic simplicity identities. Invertibility excludes the degenerate tetrad branch; positive determinant and the future orientation of \(e^0\) exclude arbitrary orientation and time-orientation reversals.
+
+On two genuine overlapping charts of the same physical source point, if \(e'=\Lambda e\) with \(\Lambda\in SO^+(1,3)\), then
+\[
+g'=g,\qquad B'=\Lambda B\Lambda^{-1},
+\tag{14.8}
+\]
+and the orientation tensor and Hodge-dual branch are preserved. This is a same-source overlap statement. A parent-to-child update is not (14.8): the coframe selector is rerun on the complete child state.
+
+**Theorem 14.2 (M2).** On the original M2-admitted regular Lorentzian carrier, (14.6)–(14.8) give an invertible, oriented, time-oriented coframe and a fixed simplicity branch. The branch is invariant under genuine same-source \(SO^+(1,3)\) overlaps.
+
+### 14.3. M3: Rational Time Selector and Exact Finite Causal Diamond
+
+Let the owner-affine anchor of the same regular state be \((t_0,x_0,v_o)\), let the source chart have positive margin \(m>0\) and scale \(\epsilon\), and let \((c,r)\) be the M1 cone parameters. Fix an enumeration \((q_j)\) of the positive rationals and define
+\[
+T=\min\left\{q_j>0:
+[t_0-q_j/2,t_0+q_j/2]\subset I_o,\quad
+\frac{q_j}{2\epsilon}(|c-v_o|+r)<m
+\right\}.
+\tag{14.9}
+\]
+Because \(t_0\) is an interior point of \(I_o\) and \(m>0\), sufficiently small positive rationals satisfy the conditions. The candidate tests are Borel predicates, so the first admissible index gives a Borel \(T\).
+
+Set \(x_c(t)=x_0+c(t-t_0)\), \(t_\pm=t_0\pm T/2\), and \(p=(t_-,x_c(t_-))\), \(q=(t_+,x_c(t_+))\). The margin inequality in (14.9) controls both center drift and cone radius; hence the entire closed diamond, not merely its center line, lies in the same event chart. With \(y=x-ct-\mathrm{const}\), the metric becomes
+\[
+g=-r^2dt^2+|dy|^2.
+\tag{14.10}
+\]
+The resulting causal diamond is
+\[
+J^+(p)\cap J^-(q)
+=
+\left\{t_-\leq t\leq t_+,\quad
+|y|\leq r\min(t-t_-,t_+-t)\right\}.
+\tag{14.11}
+\]
+The forward inclusion follows from the causal speed bound; the reverse inclusion follows by the straight causal segments of the constant-coefficient metric. The two null-sheet generators may be chosen as \(k_\pm=(1,c\pm rn)\), \(n\in S^2\), and satisfy \(g(k_\pm,k_\pm)=0\). The truncated caps at \(t=t_\pm\) have \(dt=0\) and positive-definite induced Euclidean metric. Their common corner is the sphere \(S^2\) of radius \(L=rT/2\), with area \(4\pi L^2>0\). The embeddings, endpoints, area, and incidence data are Borel state functionals.
+
+**Theorem 14.3 (M3).** For every M3-admitted regular state with positive chart-patch margin, (14.9)–(14.11) construct a finite causal diamond wholly contained in one source chart, with two null sheets, two spacelike caps, and a common positive-area corner. Its time width and boundary data are recomputed on every genuine child state.
+
+### 14.4. Detailed Source-Native Proof of M1–M3
+
+The preceding three interface statements are readouts of one complete UGS state, one primitive source, one owner genealogy, one parent-dependent continuation kernel, and one recursive constructor. We now give the source and geometric steps that underlie the detailed proof beginning with (14.43).
+
+#### 14.4.1. The Complete State, Owner Segment, and Actual Velocity Readout
+
+Use the authoritative complete-state dictionary
+\[
+X_n=(S_n,O_n,H_n^{\mathrm{act}},R_n^{\mathrm{typed}},
+\Gamma_n,P_n,I_n,K_n,D_n).
+\tag{14.12}
+\]
+The components retain, respectively, primitive/mother-source identity and provenance; internal observation; active history; typed residual/history spine; primitive-owner registry and genealogy; physical pointers, affine segments, roots, charts, and geometric data; active frontier and incidence data; the parent-dependent continuation kernel; and the original source measure, conditioning denominator, and RN provenance.
+
+One feedback step is
+\[
+X_n\xrightarrow{\mathcal O_n}V_n
+\xrightarrow{\Lambda(V_n,d\xi)}\xi_{n+1}
+\xrightarrow{\mathbb G_n}X_{n+1}
+\xrightarrow{\mathcal O_{n+1}}V_{n+1},
+\tag{14.13}
+\]
+equivalently,
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),\qquad
+\xi_{n+1}\sim\Lambda(\mathcal O_n(X_n),d\xi),
+\tag{14.14}
+\]
+with complete one-step kernel
+\[
+K_n(x,B)=
+\int\mathbf 1_{\{\mathbb G_n(x,\xi)\in B\}}
+\,\Lambda(\mathcal O_n(x),d\xi).
+\tag{14.15}
+\]
+Its target is the complete physical-plus-typed-residual destination space. If that space is written as the measurable disjoint union
+\[
+\mathsf X_{n+1}
+=
+\mathsf X_{n+1}^{\mathrm{phys}}
+\sqcup
+\mathsf X_{n+1}^{\mathrm{typed}},
+\tag{14.16}
+\]
+then
+\[
+K_n(x,\mathsf X_{n+1}^{\mathrm{phys}})
++
+K_n(x,\mathsf X_{n+1}^{\mathrm{typed}})=1.
+\tag{14.17}
+\]
+All geometric quantities below must be traceable to these complete-state components or to their proved Borel readouts.
+
+The three interfaces share four rules: the same primitive source and actual successor kernel generate every geometric quantity; each primitive owner is counted once; source restrictions, pushforwards, and chart representations retain their original denominators and RN cocycles; and a genuine parent-to-child update triggers recomputation on the complete child state. By contrast, a genuine R1 re-expression of the same physical state obeys the corresponding chart naturality.
+
+On a registered regular source cell, let \(o\) be an active primitive owner. The internal-observation lemma supplies the parent-state affine segment
+\[
+L_o(t)=a_o+t v_o,\qquad t\in I_o,
+\tag{14.18}
+\]
+where \((a_o,v_o,I_o)\) are derived from the source/owner/segment genealogy in \(X_n\). In particular, \(v_o\) is read from the same primitive mark through the actual segment converter; it is not an externally prescribed coordinate velocity.
+
+For each successor mark \(z\), let \(v_n(X_n,z)\in\mathbb R^3\) be the source-local velocity readout. The genuine parent-dependent continuation kernel defines its pushforward measure by
+\[
+\lambda_{X_n}(A)
+=
+K_n\!\left(X_n,\{z:v_n(X_n,z)\in A\}\right),
+\qquad A\in\mathcal B(\mathbb R^3).
+\tag{14.19}
+\]
+On a registered Borel source cell \(A_0(X_n)\), use the unnormalized restriction
+\[
+\lambda_{X_n,A_0}
+=
+(v_n(X_n,\cdot))_*
+\bigl(K_n(X_n,\cdot)|_{A_0(X_n)}\bigr).
+\tag{14.20}
+\]
+The future tangent direction read from the actual velocity mark is
+\[
+\delta_{X_n}(z)=(1,v_n(X_n,z))
+\in\mathbb R\oplus\mathbb R^3.
+\tag{14.21}
+\]
+Thus the source-local future cone is
+\[
+C_{X_n,A_0}^{+}
+=
+\overline{\operatorname{cone\,conv}}
+\left\{(1,v):
+v\in\operatorname{supp}\lambda_{X_n,A_0}\right\}.
+\tag{14.22}
+\]
+Only genuinely admitted successor marks enter this construction. The cone is a geometric readout of the complete UGS recursion.
+
+#### 14.4.2. The Local Geometric Germ and the Actual Source Patch
+
+The geometric germ converts recursive history, first-root ordering, exclusion constraints, and owner genealogy into a local geometric carrier in physical position-direction space. The internal-observation lemma defines
+\[
+\mathsf J_n(\alpha_{\mathrm{src},n},\tau,\Gamma)
+=
+\operatorname{Germ}_{x_o(\tau)}
+\bigl(\mathcal S_n(\alpha_{\mathrm{src},n},\tau,\Gamma)\bigr).
+\tag{14.23}
+\]
+Here \(\alpha_{\mathrm{src},n}\) records only common parent-state source data: the primitive parent mark, owner genealogy, branch-invariant pointer/segment genealogy, and generation depth. The section \(\mathcal S_n\) is taken in the specified primitive physical-position coordinates. Its constraints are jointly determined by the parent affine segment, first-root inequalities, hard-core/exclusion provenance, and owner/segment genealogy.
+
+On the registered regular finite semialgebraic source-cell stratification, the germ extractor is Borel. The internal-observation recursion-square theorem gives
+\[
+\mathsf J_{n+1}\circ\mathsf A_n
+=
+\mathsf U_n^{\mathrm{geom}}
+\circ(\mathsf J_n,\mathrm{id}_{z_{n+1}}).
+\tag{14.24}
+\]
+Thus the change in a genuine parent-to-child geometric germ is a derived update of the original UGS constructor. If the source/owner/segment provenance needed by the extractor is incomplete, or the source cell lies on a tied, tangential, or near-alias nonregular stratum, no smooth germ is fabricated; that part remains in its existing typed geometric-unavailable residual.
+
+The D16 geometric-projection naturality theorem completes the passage from a germ to an actual chart:
+\[
+\mathsf{Patch}_n
+=
+\mathsf{Sel}_{\mathrm{rat}}\circ
+\mathsf{Cell}_n\circ\mathsf J_n.
+\tag{14.25}
+\]
+An abstract germ alone does not determine an actual patch of fixed scale. The actual carrier is supplied by the same parent-state source cell/chart, and the first eligible box is selected from a previously fixed rational compact-box basis. On a registered regular source cell with nonempty interior, this selection is unique and Borel and satisfies the required diameter bound. This distinction is essential for M3: the entire diamond must lie in one actual event chart, not merely in an abstract tangent fibre.
+
+#### 14.4.3. A0 Positive-Mass Source Cell and Exact Velocity Support
+
+The primitive A0 mother-source is the hard-sphere grand-canonical measure
+\[
+\mathbb G_\epsilon
+=
+\sum_{N\geq0}\frac{\mu^N}{N!}
+\mathbf1_{\mathcal D_N^\epsilon}
+\prod_{j=1}^{N}f_0(x_j,v_j)\,dx_j\,dv_j,
+\qquad \mu=\epsilon^{-2},
+\tag{14.26}
+\]
+where
+\[
+\mathcal D_N^\epsilon
+=
+\{(x_1,\ldots,x_N):|x_i-x_j|>\epsilon,\ i\ne j\}.
+\tag{14.27}
+\]
+The original normalization denominator is
+\[
+\mathcal Z_\epsilon(\varnothing)\in(0,\infty).
+\tag{14.28}
+\]
+In the genuine \(N=1\) sector the hard-core condition is empty, and
+\[
+d\mathbb G_{\epsilon,1}(x,v)
+=
+\mu f_0(x,v)\,dx\,dv.
+\tag{14.29}
+\]
+Choose a registered source point \(z_*=(x_*,v_*)\) such that
+\[
+f_0(x_*,v_*)>0.
+\tag{14.30}
+\]
+Continuity gives an open neighborhood \(U\) and \(c_0>0\) with
+\[
+f_0(x,v)\geq c_0>0
+\qquad ((x,v)\in U).
+\tag{14.31}
+\]
+Choose a rational position box \(Q_x\), rational velocity center \(v_c\in\mathbb Q^3\), and rational radius \(r>0\) such that
+\[
+\overline Q_x\times\overline B_r(v_c)\subset U.
+\tag{14.32}
+\]
+Define the Borel subcell of the same A0 mother-source by
+\[
+\Omega_{\mathrm{cone}}
+=
+\{N=1,\ x\in Q_x,\ v\in B_r(v_c)\}.
+\tag{14.33}
+\]
+Equations (14.29)–(14.32) imply
+\[
+\begin{aligned}
+\mathbb G_\epsilon(\Omega_{\mathrm{cone}})
+&=
+\mu\int_{Q_x\times B_r(v_c)}
+f_0(x,v)\,dx\,dv\\
+&\geq
+\mu c_0|Q_x|\frac{4\pi r^3}{3}>0.
+\end{aligned}
+\tag{14.34}
+\]
+Under the original grand-canonical normalization,
+\[
+\mathbb P_\epsilon(\Omega_{\mathrm{cone}})
+=
+\frac{\mathbb G_\epsilon(\Omega_{\mathrm{cone}})}
+{\mathcal Z_\epsilon(\varnothing)}>0.
+\tag{14.35}
+\]
+Equation (14.35) uses exactly the original A0 partition denominator; the selected cone cell is not separately normalized.
+
+The full source measure decomposes as
+\[
+\mathbb G_\epsilon
+=
+\mathbb G_\epsilon|_{\Omega_{\mathrm{cone}}}
++
+\mathbb G_\epsilon|_{\Omega_{\mathrm{cone}}^c}.
+\tag{14.36}
+\]
+The second term retains every other \(N=1\) mark, every \(N\ne1\) sector, and all their source identities and masses. Selecting a positive-mass subcell neither removes its complement nor relabels it as a zero-mass error.
+
+For fixed \(x\in Q_x\), strict positivity of the velocity density on \(B_r(v_c)\) gives the exact support
+\[
+\operatorname{supp}
+\mathcal L(v\mid x,\Omega_{\mathrm{cone}})
+=
+\overline B_r(v_c).
+\tag{14.37}
+\]
+This is the actual support of the original \(f_0\), not a Gaussian envelope or an external energy bound. In the \(N=1\) single-owner free-flight branch there are no pair collisions, C-events, or O-events. The actual physical segment is
+\[
+X(t)=x_0+tv,\qquad
+x_0\in Q_x,\quad v\in B_r(v_c).
+\tag{14.38}
+\]
+Each primitive velocity mark therefore gives an actual future tangent vector \((1,v)\). Taking the closed positive cone gives
+\[
+\begin{aligned}
+\mathcal C_{v_c,r}^{+}
+&=
+\overline{\operatorname{cone}}
+\{(1,v):v\in B_r(v_c)\}\\
+&=
+\{(\tau,\xi):
+\tau\geq0,\ |\xi-v_c\tau|\leq r\tau\}.
+\end{aligned}
+\tag{14.39}
+\]
+For \(\tau>0\), the second equality follows by setting \(v=\xi/\tau\); for \(\tau=0\), the closed-cone condition forces \(\xi=0\). Conversely, every \(v\in B_r(v_c)\) generates the ray \(\tau(1,v)\), and taking the closure gives the stated cone.
+
+
 ### 14.2.3. Lorentzian Inertia and Vacuum Property
 
 Define the quadratic form
