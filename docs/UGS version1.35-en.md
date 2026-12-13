@@ -6556,7 +6556,9 @@ Then \(\nu_\Sigma\) is the spectral readout of the same original trace on the pr
 \]
 Finiteness on bounded energy windows and spectral pairings of admitted compact energy-smearing functions are supplied by the original trace-ideal proof in Stages II–III.
 
-### 20.2.2. Identification of the Original Source-Energy Measure and the Stone Spectral Measure
+### 20.2.2. Optional Conditional Source-Energy Domination (Not Part of Original M12/LQ-5)
+
+**Scope and hypotheses.** The source-energy/thermal domination route in this subsection is a stronger optional result, not a premise or acceptance condition of original M12/LQ-5. Its global diagonal readout requires the additional same-source, same-cut M9-E0B realization, and its exponential estimate requires the initial exponential moment (20.15). M9 original reality/reflection-gluing/Gram positivity (R/G/P) does not by itself imply M9-E0B. Accordingly, the identifications and bounds (20.18)–(20.22) below are asserted only when both additional hypotheses hold. They are not used in Theorem 20.2 or in the original M12/LQ-5 closure. Without them, the spectral readout remains the extended-valued trace measure defined in Stage III, and no untruncated heat-trace finiteness is claimed.
 
 Three different measure objects appear above and must remain type-distinct:
 
@@ -6668,9 +6670,9 @@ e^{-\beta c_\Sigma/\hbar}
 e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.
 \end{aligned} \tag{20.22}
 \]
-This bound is uniform in \(m\) and is exactly the uniform \(\tau_L\)-bound in the original M12 heat clause; no separate half-cylinder-specific admitted instance is needed. Stronger regular-word factorial tails are used only as refinements on their certified Radon–Nikodym subdomains and do not replace the complete typed mother-law estimate.
+This bound is uniform in \(m\) on the additional M9-E0B/initial-moment domain. It is an optional conditional estimate for the truncated heat operators, not a clause or proof premise of original M12/LQ-5. Stronger regular-word factorial tails are likewise refinements on their certified Radon–Nikodym subdomains and do not replace the complete typed mother-law estimate.
 
-**Theorem 20.2 (M12).** The global physical-Hilbert spectral lower bound of Stage I, finiteness of all original admitted compatible pairings in Stage II, the original Hilbert-algebra/faithful-normal-semifinite-trace and same projection-valued-measure readout in Stage III, and complete-source energy domination (20.11)–(20.22) together give the original M12 spectral–trace/heat closure. This conclusion does not replace \(\tau_L\) by a probability expectation and does not require \(\tau_L(I)<\infty\).
+**Theorem 20.2 (Original M12/LQ-5 Spectral–Trace Closure).** On the same original cut, physical Hilbert space, M11 Stone generator, and original unnormalized \(\tau_L\), Stage I's global spectral lower bound, Stage II's finiteness of every original admitted compatible pairing, and Stage III's UGS-native admitted Hilbert-algebra/faithful-normal-semifinite-trace construction with the same Stone-PVM readout establish the original M12/LQ-5 requirements: the spectral pairing (20.9)–(20.10), finite bounded spectral windows, and the originally admitted compatible contractions. This proof uses the M8/M9/M11 and Stage-II inputs stated above; it does not require M9-E0B, the optional initial exponential moment (20.15), or the source-energy domination route (20.11)–(20.22). It does not assert an untruncated Euclidean heat-trace bound, does not replace \(\tau_L\) by normalized path probability, and does not require \(\tau_L(I)<\infty\).
 
 ### 20.3. Complete M11–M12 Proof Volume: Continuous Physical Time, Stone Generators, and Spectral Contraction (Detailed Proof)
 
@@ -7506,7 +7508,7 @@ For \(\beta\ge0\), the spectral theorem gives the extended-valued identity
 \int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)
 \in[0,\infty]. \tag{26.20}
 \]
-Finiteness on compact energy windows in Stage II alone does not imply that (26.20) is finite; the global uniform control function declared by the original spectral–trace condition of M12 is also needed.
+Finiteness on compact energy windows does not by itself imply that (26.20) is finite. Such finiteness is a stronger optional conclusion, not part of original M12/LQ-5; it requires a separate UGS-native uniform Laplace/thermal majorant on the same original \(\tau_L\) carrier (for example, through the additional M9-E0B and initial-moment hypotheses stated in §20.2.2).
 
 The UGS source-energy theorem already found gives
 \[
@@ -7523,7 +7525,7 @@ e^{-\beta\widehat H_\Sigma/\hbar}
 \]
 Its source-side argument uses the same diagonal measure induced by the unnormalized \(\tau_L\), the A0 grand-canonical mass, and the complete source-energy exponential moment; it does not replace the original trace by normalized path probability.
 
-Equation (26.21) is the uniform truncation bound in the original M12 heat clause. This paper does not claim
+Equation (26.21), when its additional hypotheses hold, is a conditional uniform truncation bound. It is not part of original M12/LQ-5. This paper does not claim
 \[
 \tau_L(I_{\mathcal H_\Sigma})<\infty
 \]
@@ -7535,7 +7537,7 @@ This paper strictly distinguishes three notions of finiteness:
 2. **Finite trace:** under a specified normal semifinite trace \(\overline\tau_L\), a positive operator or projection satisfies \(\overline\tau_L(A)<\infty\). For a semifinite trace, finite trace does not automatically imply finite rank.
 3. **Finite heat trace:** \(\overline\tau_L(e^{-\beta\widehat H_\Sigma/\hbar})<\infty\), an additional conclusion involving integration over the entire spectrum with Boltzmann weights. It does not follow merely from finite trace on every compact energy window or finite rank of one spectral projection.
 
-The finite-rank conclusion of the M12 finite-causal-diamond theorem holds only on its declared finite-causal-diamond admitted carrier and energy windows; semifinite trace and heat trace are used on their respective original domains and with their uniform control estimates. This paper does not write finite spectral rank, finite trace, and untruncated heat-trace finiteness as a single conclusion.
+The finite-rank conclusion of the M12 finite-causal-diamond theorem holds only on its declared finite-causal-diamond admitted carrier and energy windows. The semifinite trace is used on its original domain. Any stronger heat-trace finiteness claim must be separately established under its own UGS-native hypotheses; it is not part of original M12/LQ-5. This paper does not identify finite spectral rank, finite trace, and untruncated heat-trace finiteness as equivalent or as one joint conclusion.
 
 ## Part V. Contributions of M1–M12 as Endogenously Generated Interfaces to the Gravity-Quantization Paper
 
