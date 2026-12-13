@@ -4225,12 +4225,154 @@ The complete residual includes PH, independent connection, ADM, and complete M6 
 
 The next mathematical interface, M8, starts from the same-source source/metric/PH/M6 variational objects fixed in this chapter. It proves diffeomorphism covariance, naturality on cut and gluing arrows, source/history correspondence, and boundary-phase compatibility. M8 arrows and cocycles act on the complete UGS history carrier; geometric gluing occurs only on actual certificate-authenticated overlaps and boundary-incidence domains.
 
-## 17.3. M7: Banach Realization, Fredholm Domains, and Lyapunov–Schmidt Estimates
+## 18. M8: Diffeomorphism Covariance, Cut/Gluing Naturality, and Amplitude Closure
 
-### 17.3.1. Complete Residual and Its Correct Product-Space Type
+### 18.1. Original H1–H5 Hypotheses, Common Reduced Space, and Phase-Line Transfer
 
-Fix the original source root and original admissible common carrier of M7. Let \(\mathscr V_{\mathrm{gf}}^{\mathrm{sm}}\) be the space of smooth admissible field variations satisfying the fixed gauge slice, nondegenerate coframe, declared torsion-free branch, and complete M6 boundary-trace conditions. Its elements include both coframe/metric variations and independent connection variations. On the already established metric-only, no-spin, nondegenerate torsion-free branch, the connection component may be eliminated by Cartan reconstruction, but its Euler equation must be recovered by that equivalent reconstruction and cannot simply be deleted.
+The original M8 theorem is a conditional global-amplitude theorem with five hypotheses:
 
+- **H1:** finiteness of the original tensor/Hilbert observables;
+- **H2:** the source/Hilbert/flow identity with complete reception;
+- **H3:** the same-source on-shell PH/ADM/M6 state;
+- **H4:** equality of the kernels of the complete Fisher form and the PH gauge/zero map on the same source–field tangent, together with a compatible polarization induced by the complete M6 reduced two-form;
+- **H5:** relative integrality, a prequantum line bundle, and connection-preserving lifts/normalized cocycle for the original admitted groupoid.
+
+The proof obligation here is to establish all five hypotheses on the same UGS source root, common reduced domain, M6 receiving structure, and admitted groupoid. The connection-preserving lifts in H5 apply only to reversible arrows admitted by original M8: genuine same-source re-expression, admitted cut matching, and permitted atlas/frame/diffeomorphism transformations. A parent-to-child R3 update is not promoted to a reversible groupoid arrow.
+
+Let \(\mathcal T_\star\) be the common admitted source–field tangent. The original H4 kernel condition is
+\[
+K_F=\ker T_F=K_{\rm PH}=\ker T_{\rm PH}.
+\tag{18.1}
+\]
+Define the common quotient
+\[
+\mathcal Q_\star=\mathcal T_\star/K_F
+=\mathcal T_\star/K_{\rm PH}.
+\tag{18.2}
+\]
+The complete Fisher form
+\[
+G_F(u,v)=\operatorname{Re}\langle T_Fu,T_Fv\rangle
+\tag{18.3}
+\]
+is well-defined and strictly positive on \(\mathcal Q_\star\): changing \(u\) by \(k\in K_F\) does not change \(T_Fu\), and \(G_F([u],[u])=0\) implies \([u]=0\).
+
+The complete M6 reduced two-form \(\Omega_{\rm red}^{\rm M6}\) includes the bulk, edge, moving-cut, corner, joint, interface, and paired-boundary representatives. Pulled back to \(\mathcal Q_\star\) by the original common reduced-base identification, it satisfies
+\[
+d\overline\Omega_\star=0,\qquad
+\operatorname{rad}(\overline\Omega_\star)=\{0\}.
+\tag{18.4}
+\]
+The original M9 \(R/G/P\) and \(\tau_L\) cut-pairing are independent closed inputs for H5 line-section/cut evaluation; they are not repackaged as a third H4 kernel condition.
+
+On the Fisher Hilbert completion, the Riesz representation defines a skew-adjoint operator \(\mathsf A\) by
+\[
+G_F(\mathsf Au,v)=\overline\Omega_\star(u,v).
+\tag{18.5}
+\]
+On the original bounded/invertible polarization domain, set
+\[
+\mathsf P=(-\mathsf A^2)^{1/2},\qquad
+J=\mathsf A\mathsf P^{-1}.
+\tag{18.6}
+\]
+Then \(J^2=-I\), and
+\[
+G_K(u,v)=\overline\Omega_\star(u,Jv)
+=G_F(u,\mathsf Pv)>0.
+\tag{18.7}
+\]
+
+The H5 relative-integrality condition is
+\[
+\left[\frac{\overline\Omega_\star}{2\pi\hbar}\right]_{\rm rel}
+\in H^2(\mathcal Q,\partial_{\rm rel}\mathcal Q_\star;\mathbb Z).
+\tag{18.8}
+\]
+It therefore gives a Hermitian prequantum line bundle \(L\) and connection \(\nabla\) satisfying
+\[
+F_\nabla=-\frac{i}{\hbar}\overline\Omega_\star.
+\tag{18.9}
+\]
+For each allowed arrow of the original admitted cut/gluing/diffeomorphism groupoid, take a connection-preserving lift. The discrepancy between the lifts of two composable arrows is a scalar \(c(g,f)\in U(1)\), and associativity gives
+\[
+c(g,f)c(gf,h)=c(f,h)c(g,fh).
+\tag{18.10}
+\]
+Identity arrows give the normalized cocycle.
+
+**Theorem 18.1 (M8).** On the common admitted carrier of the original H1–H5 hypotheses, equations (18.1)–(18.10) give the Fisher-positive quotient, the M6 polarization/Kähler structure, the prequantum line bundle, its complete curvature, and a normalized phase cocycle for the original admitted groupoid. These structures are naturally compatible with the original M9 \(\tau_L\) cut-pairing. This is the conditional global closure of the original M8 theorem; it does not require an additional canonical-root numerical instance, owner-by-owner computation, enumeration of arbitrary arrows, or a new mean-square differentiability route as an extra axiom.
+
+### 18.1.1. Complete State and One-Step Generation
+
+This chapter starts from the complete state of the complete recursive-closure theorem:
+\[
+X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
+\Gamma_n,P_n,I_n,K_n,D_n).
+\tag{18.12}
+\]
+The original source/mother-source identity is retained by \(S_n\), internal observation by \(O_n\), active history by \(H_n^{\rm act}\), typed history/residuals by \(R_n^{\rm typed}\), owner registry/genealogy by \(\Gamma_n\), physical pointers/roots/segments/charts by \(P_n\), frontier view by \(I_n\), parent-dependent continuation kernel by \(K_n\), and context-dependent measure/denominator provenance chain by \(D_n\).
+
+One complete recursive step remains
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),\qquad
+\xi_{n+1}\sim\Lambda(\mathcal O_n(X_n),d\xi).
+\tag{18.13}
+\]
+Its complete transition law is
+\[
+K_n(X_n,B)=\int
+\mathbf1_{\{\mathbb G_n(X_n,\xi)\in B\}}
+\Lambda(\mathcal O_n(X_n),d\xi).
+\tag{18.14}
+\]
+The destination space is not restricted to physical births, but is
+\[
+\mathsf X_{n+1}
+=\mathsf X_{n+1}^{\rm phys}\sqcup
+\mathsf X_{n+1}^{\rm typed},
+\tag{18.15}
+\]
+with
+\[
+K_n(X_n,\mathsf X_{n+1}^{\rm phys})
++K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1.
+\tag{18.16}
+\]
+Thus an M8 cut does not delete historical mass that has not entered a particular geometric local patch, nor renormalize typed residuals into geometric states.
+
+### 18.1.2. Two Boundary Readouts: Information-History Boundary and Geometric-Incidence Boundary
+
+Let the complete countable-depth information/history spine be
+\[
+\mathsf H_\infty^{\rm info}
+=\varprojlim_n(\mathsf H_n^{\rm info},p_{m,n}).
+\tag{18.17}
+\]
+It retains physical, no-birth, terminal, stopped, unresolved, defective, and pending-restart histories. Future observable information can be read through its conditional expectations, source filtration, and mother-kernel continuation law.
+
+By contrast, the geometric boundary must be certified by the actual internal-observation/D16 parent-state geometric germ, M3/M5 boundary incidence, overlaps, orientations, corners, and selector certificates. Denote it by
+\[
+\mathsf B_{\rm geom}^{\rm cert}
+\hookrightarrow\mathsf H_\infty^{\rm info}.
+\tag{18.18}
+\]
+This is an inclusion, not an equality. The history spine is the complete information carrier; the certificate-authenticated geometric-incidence trace is the subobject that can be interpreted as an actual geometric boundary. A typed residual may retain predictive information and continue, but does not thereby become a null sheet. An M5 corner is a geometric readout of complete history and does not replace its source/owner/history record. Prefix compatibility on the information path is not a gluing theorem for arbitrary geometric boundaries.
+
+### 18.2.1. Simultaneous Action of an Admitted Diffeomorphism
+
+Let \(f\) be an admitted spacetime diffeomorphism. It cannot act on the bulk metric while freezing the boundary embedding or frame. The correct transformation is
+\[
+g\longmapsto f^*g,\qquad
+X[g]\longmapsto X[f^*g]=f^{-1}\circ X[g],
+\tag{18.19}
+\]
+with the relational boundary geometry transformed simultaneously. Consequently, the boundary metric, coframe, and geometric observables induced by the relational embedding are invariant under the synchronized transformation:
+\[
+X[f^*g]^*(f^*g)=X[g]^*g.
+\tag{18.20}
+\]
+If only the bulk is transformed while \(X\) and the physical edge frame are held fixed, this is no longer a pure re-expression. It is a genuine edge displacement/normal-frame variation carrying M6 charge, and must be included in the physical boundary response. M8 diffeomorphism invariance does not treat such genuine edge motion as gauge redundancy.
 
 ### 18.2.2. R1 and R3 Are Arrows of Different Types
 
