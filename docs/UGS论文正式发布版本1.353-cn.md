@@ -2421,7 +2421,7 @@ M5 在仿射平坦分支上的唯一结论，仍只按其原始声明的仿射�
 \[
 \begin{aligned}
 \mathfrak C_5(s)=\bigl(&\mathcal H_s^-,\mathcal H_s^+,
-\Sigma_s^-,\Sigma_s^+,S_s;\
+\Sigma_s^-,\Sigma_s^+,S_s;\\
 &q^\pm,\varrho_\pm,\Theta_\pm,\sigma^\pm,
 \kappa_\pm,\zeta^\pm,\underline\chi^\pm;\\
 &h^\pm,K^\pm,u^\pm,\nu^\pm;
