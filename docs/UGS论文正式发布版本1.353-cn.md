@@ -8456,6 +8456,186 @@ M6 哈密顿量的识别首先是共同核心域上的算子等式
 原始依据：[第十二章 M11–M12 斯通生成元与谱测度](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)；[M11 强连续酉动力学与自伴生成元]\((https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11_Strongly_Continuous_Unitary_Dynamics_and_Self_Adjoint_Generator_2026-11-29.md)\)；[M3/M5 固定端帽柱集几何实现](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11-M12-M3M5-FIXED-CAP-CYLINDER-GEOMETRIC-REALIZATION-THEOREM-2026-12-08.md)。
 
 
+
+## 附录A　规范数学命题、符号与原始证明来源交叉索引
+
+本索引将正文中的数学对象、正式定理编号与原始证明材料对应起来。**正式定理编号和公式编号是论文内部的首要引用方式；D37、SW1–SW7、DRA-01、EXT1–W2–618D 等名称是原始理论与证明档案中的来源标识，不取代正文定理编号。**首次出现时应按本附录给出的定义理解；后续数学论证优先引用相应的正文定理、命题及公式。项目标识只用于追溯原始构造和更完整的证明材料。
+
+### A.1　基础对象与正式定理编号
+
+| 对象或结果 | 首次定义／正式位置 | 数学含义及后续引用方式 |
+|---|---|---|
+| 本原源上下文 \(\mathfrak S\) | §2.1，式(2.1)之前 | 由标准博雷尔源空间、其可测结构、原始源测度及来源／归一化数据组成；其中的条件分母和 RN 来源链属于源数据，不可仅按符号相似性互换。 |
+| 完整状态 \(X_n\) | §2.2，式(2.1) | \(X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},\Gamma_n,P_n,I_n,K_n,D_n)\)。它同时保留本原源身份、内部观察、活动历史、类型化残差、所有者登记、几何指针、活动前沿、完整延续核及原始分母／RN 来源数据。 |
+| 观察—入口—生成构造器及完整核 \(K\) | §2.3–§2.4，式(2.2)；定理2.1 | \(\mathcal O\) 是内部博雷尔观察，\(\Lambda\) 是观察值上的源入口概率核，\(\mathbb G\) 是完整后继构造器；\(K(x,B)=\int\mathbf1_B(\mathbb G(x,z))\Lambda(\mathcal O(x),dz)\)。定理2.1证明该式定义概率转移核。 |
+| PSC-1–PSC-6；正文简写 C1–C6 | §2.3 | 六项准入条件依次是内部源入口、递归不变性、准入族生成、目的地完备性、测度完整性、可测与投射正则性。PSC 是原始自状态闭合原则的来源标识；正文的 C1–C6 是其逐项数学简写，不是另加的假设组。 |
+| 完整物理—残差目的地 \(Y\) | §2.5，式(2.3)–(2.4)；定理2.2 | 一步目的空间是物理后继与无新生、终止、停止、缺陷、未决及其他类型化残差目的地的可测不交并。完整核在该并集上的总质量为一；不得把物理子核重新归一化后冒充原始完整母核。 |
+| 所有者与出现项 | §3.1，式(3.1)；定理3.1 | 所有者是本原源身份，出现项是其在事件、图册或作用槽中的一次记录。多对一关联 \(\iota\) 将出现项映射到所有者；同一所有者的 T/P 别名和重复出现不产生新的本原源因子。 |
+| 图册 RN 密度与余循环 | §3.3，式(3.2)–(3.3)；定理3.2 | \(\rho_{cd}=d\mu_c/d(\mu_d\circ\chi_{cd})\) 只在真实共同源重叠、保源可逆映射及互绝对连续条件下定义；三重重叠上的乘法链式法则构成 RN 余循环。父到子的条件核是有向扩张，不自动成为可逆图册过渡。 |
+| 父态—后缀联合测度 | §3.4，式(3.4)–(3.5)；命题3.3 | \(\Pi(dM,d\eta)=\beta(dM)\kappa^M(d\eta)=\beta_0(dM)\bar\mu^M(d\eta)\)。两种积分次序处理的是同一联合测度；顺序无关不允许替换实际分母或删除残差。 |
+| 有限前缀律与可数路径律 | §4.1–§4.2，式(4.1)；定理4.1–4.2 | 有限路径律由同一初始律和完整概率核逐步构造，并满足前缀投影一致性；在标准博雷尔空间和概率核条件下，得到唯一的可数路径概率测度。 |
+| 几何读出与信息脊柱读出 | §4.3；定理4.3 | 两者是同一完整状态的不同类型投影。几何读出不等于完整历史；信息读出也不能替代几何边界。除非另有单射性或重建定理，二者不可互换。 |
+
+### A.2　M1–M12 的正式定理地图
+
+M1–M12 是十二项接口的名称；每项接口的适用载体、定义域和条件均由对应定理正文给出。引用时应优先使用下表的正式编号，而不是只写“M7”“H4”或某个项目文件名。
+
+| 接口 | 接口对象 | 首要正式定理 | 完整技术证明章节 |
+|---|---|---|---|
+| M1 | 源本地洛伦兹锥与度量 | 定理6.1；定理14.6 | 第六章 |
+| M2 | 定向标架余基与固定对偶简单性分支 | 定理6.2；定理14.7 | 第六章 |
+| M3 | 有限源本地因果菱形 | 定理6.3；定理14.8 | 第六章 |
+| M4 | 零锥光学、膨胀、剪切与焦散排除 | 定理7.1；定理15.1及其后续条件分支命题 | 第七章 |
+| M5 | 特征数据、端帽与角点完备性 | 定理7.2；定理15.2 | 第七章 |
+| M6 | 一阶相空间、边缘模、角点荷、界面接收与约化 | 定理8.1–8.4；第16节相应命题 | 第八章 |
+| M7 | 完整物理零点与有限正牛顿耦合 | 定理9.1；定理17.1及定理17.8 | 第九章 |
+| M8 | 微分同胚、切割／粘合自然性与相位余循环 | 定理10.1；定理18.1及定理18.5 | 第十章 |
+| M9 | 原始洛伦兹配对正性与 GNS 表示 | 定理11.1；定理19.1 | 第十一章 |
+| M10 | 原始准入域上的独立字面不交并因子化 | 定理11.2；定理19.2 | 第十一章 |
+| M11 | 连续物理时间、强连续酉群与斯通生成元 | 定理12.1；定理20.1 | 第十二章 |
+| M12 | 谱测度、原始迹、有限谱窗与有限收缩 | 定理12.2；定理20.6 | 第十二章 |
+
+其中三个容易被单独引用的编号，其精确内容如下：
+
+1. **定理14.6（M1 全局洛伦兹几何接口）**：在全局几何提升引理所规定的洛伦兹准入正则载体上，由完整状态、实际后继核和内部观察所确定的仿射线段构造博雷尔未来洛伦兹锥及二次型输出；在已验证的同源 R1 重叠上自然，在真实 R3 更新时对完整子状态重新计算，并可随完整递归路径律作可数提升。该定理不把一个正质量局部源单元等同于完整条件核的全部支持。
+2. **定理17.8（M7 原始 N3 对角极化闭合与有限正牛顿耦合）**：在同一原始根、同一可识别商、同一 N3 方向和完整 M6 接收上，源侧响应 \(A_{\rm N3}>0\)，几何侧响应 \(C_{\rm N3}=-B_{\rm N3}<0\)，且同根一阶变分给出 \(C_{\rm N3}=-2\kappa_\star A_{\rm N3}\)。因此
+   \[
+   \kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}\in(0,\infty),
+   \qquad
+   G_N=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}\in(0,\infty).
+   \]
+   这里的负号由同根父子 \(C^2\) 矩形、DRA-01 定向恒等式及完整 PH/M6 接收独立给出，不是由预设耦合常数正性推出。
+3. **定理20.6（M12 谱下界、有限谱投影与有限收缩）**：在 M11 已给出同一物理希尔伯特空间上的自伴斯通生成元，且 M12 的二次型下界和有限谱重数条件在该载体上成立时，谱定理给出投影值测度；二次型估计给出谱下界；有限谱重数给出准入有限能量窗的有限秩谱投影；对平移后的指数函数作谱演算得到正收缩，并由谱投影单调趋于恒等得到完整演化的强算子收敛。有限秩结论依赖定理所列的有限谱重数条件，不由自伴性单独推出。
+
+### A.3　H1–H5 与其他内部标识的定义
+
+**H1–H5 是 M8 原始定理的五项共同前提，而不是五个额外接口。** 它们必须在同一个源根、共同约化切向、完整 M6 接收和准入群胚上同时成立。
+
+| 标识 | 完整含义 | 在正文中的作用 |
+|---|---|---|
+| H1 | 原始张量／希尔伯特可观测量在其准入物理载体上的有限性及所需可测、积分正则性 | 保证完整观测量与费歇尔数据在声明域内有定义。 |
+| H2 | 源侧／希尔伯特侧流与完整端点接收的分布恒等式 | 将同一源、所有者、根和分母上的体区流与 M6 接收匹配。 |
+| H3 | 同根源到场的壳上切向提升 | 将准入源方向送入 PH、独立联络、ADM 约束及完整 M6 接收的共同线性化解空间。 |
+| H4 | 同一约化切空间上的费歇尔形式与 PH 规范／零方向具有相同核，并与完整 M6 约化二形式兼容 | 给出共同商空间上的正度量和非退化辛形式。 |
+| H5 | 相对整性、预量子线丛及准入可逆箭头的保连接提升 | 给出相位线输运和归一化 \(U(1)\) 群胚二余循环；不把有向 R3 更新改成可逆箭头。 |
+
+**D37——完整状态自递归闭合定理。** D37 是原始理论中的完整状态／递归闭合结果标识，不是一个额外状态分量。它以完整状态 \(X_n\)、同一源本地博雷尔生成构造器及完整物理—残差核为对象，建立有限深度路径律、前缀投影一致性和可数路径扩张之间的连接。其在本文中的正式数学落点是定理2.1、定理2.2、定理4.1–4.3；其中定理4.2给出可数路径测度扩张，定理4.3区分几何与信息两种读出。D37 不意味着所有类型化残差都必须转化为物理后继，也不意味着任意有限物理碰撞树可自动无限延长。
+
+**EXT1–W2–618D——共同源图册与注册纤维实例。** 这是一个源实例／图册标识，不是新的公理或接口定理。EXT1 与 W2 表示已登记的源上下文及其坐标表示；618D 表示对应的注册高维源坐标图册（其坐标分块按原始记录为 \(606+6+6\)）。在声明的共同源纤维上，图册之间的 R1 关系是同一物理源的保源重表达；实际父到子插入则是有向 R3 更新。该实例保留固定源根、原始源测度、所有者谱系、父态条件核、各自分母、RN／余面积来源链以及全部类型化目的地。它是 M7 同根父子矩形和 M8 同源自然性证明中使用的具体源载体，不代表所有源上下文彼此可逆或具有同一分母。
+
+**N3——M7 的原始对角响应方向。** N3 不是独立的接口编号，而是 M7 在原始费歇尔—里斯可识别商空间上选出的规范响应方向。记源作用协向量为 \(a_\star\)，费歇尔算子为 \(I_\star\)，则在商空间上
+\[
+v_{\rm N3}=I_\star^\sharp a_\star
+\quad\text{（坐标表示中等价地写作 }I_\star^+a_\star\text{）},
+\qquad
+A_{\rm N3}=a_\star(v_{\rm N3})>0.
+\]
+几何对角读数为
+\[
+B_{\rm N3}=B_{\rm geom}(v_{\rm N3},v_{\rm N3})>0,
+\qquad
+C_{\rm N3}=D\mathcal I_{\rm PH}^{\rm geom}(z_\star)[v_{\rm N3}].
+\]
+定理17.8及§26.6.1的同根回代给出 \(C_{\rm N3}=-B_{\rm N3}<0\)。三个量必须来自同一源根、同一方向和同一完整接收；不得将局部源记录切向或不同规范商上的方向替代 \(v_{\rm N3}\)。
+
+**DRA-01——离散递归作用量的定向恒等式。** DRA-01 是源端离散递归作用量关系的原始标识。在本文中，它只按已构造的准入父子 R3 箭头使用：若子源域是父源域的实际限制，且使用同一未归一化源权重，则分割函数比率 \(R_{2|1}\) 给出父态条件概率，并有
+\[
+\Delta_{d_2}\mathcal A_{\rm GC}=-\log R_{2|1}.
+\]
+在 M7 的注册插入纤维上，正质量开邻域使 \(R_{2|1}<1\)，分割函数比率的正下界使 \(R_{2|1}>0\)。再将该源作用量增量与同一父子 \(C^2\) 解族、M11 四通道生成元及完整 M6 接收放入同一作用量值矩形，得到独立的几何负响应。该标识不表示任意两个递归状态之间都存在可逆作用量差公式；本文的具体结论以定理17.8和§26.6.1所列的同根载体为准。
+
+**A0–A8——原始巨正则源与全源测度结构。** 这是原始源模型的九项公理编号，按原始定义分别为：
+
+- A0：硬核巨正则原始源律及其配置空间测度；
+- A1：带标记的规范源提升；
+- A2：完整历史的源覆盖；
+- A3：本原所有者仅计一次的源积分；
+- A4：历史记录的博雷尔传输；
+- A5：包含物理与类型化残差目的地的完整 Stage 概率行；
+- A6：Stage 与历史之间的投影／前缀一致性；
+- A7：原始纤维归一化及其实际分母；
+- A8：可数可加性与所声明全源域上的有限质量控制。
+
+这些编号是该源结构的公理组织方式；本文使用它们时，仍须保留各自的测度、分母和定义域，不把不同局部归一化量合并成一个未定义的全局分母。
+
+### A.4　SW1–SW7 的结构含义与证明概要
+
+SW1–SW7 是把 A0–A8、完整状态和有限到可数构造用于整个准入源族时形成的七个结构性结果标识。它们是相互衔接的证明模块，不是七条独立公理。
+
+| 标识 | 数学内容 | 证明思路概要及正文落点 |
+|---|---|---|
+| SW1 | 原始母源族的整体准入 | 将准入源上下文表示为同一原始自状态源的博雷尔视图、同源表示或有向递归后继；区分真实物理后继与仍保留原始质量的类型化残差。与§2、定理2.1–2.2及 A0–A8 的源构造相连。 |
+| SW2 | 完整类型化源图册与 RN 下降 | 在共同标准博雷尔记录空间中分别处理 R1 同源可逆重表达、R2 同一母测度上的不交限制、R3 父到子的有向条件核；只在真实 R1 重叠上使用 RN 余循环。对应定理3.2及 M8 的图册自然性。 |
+| SW3 | 完整核与最小预测商 | 对每个完整源点给出唯一的物理或类型化目的地；以完整未来有限柱集律及当前物理可观测量相同定义预测等价，并证明相应强可聚合性。对应定理2.2、定理4.1–4.2。 |
+| SW4 | 父态—后缀的全域延续 | 先固定同一个父态—后缀联合源测度，再用统一的最早根／C-O 构造器生成完整后继；两种积分次序是同一联合测度的分解，不把两个条件更新误作可交换的物理操作。对应命题3.3及完整递归延续定理。 |
+| SW5 | 全源分母与质量守恒 | 在不交的规范源目的地商上求和，得到全源质量；局部父态分母仍分别保留。证明使用可数可加性、Tonelli 定理和原始源测度的有限控制。对应定理2.2、命题3.3及 A8。 |
+| SW6 | 源生成几何与 PatchGen | 从完整源记录提取父态几何芽，使用固定的有理盒选择器生成几何片；把正则几何输出与未满足物理实现条件的类型化残差作博雷尔分割，并以注册的 W2 非 B3 源胞证明该几何输出类非空，再调用 D37 作有限深度到可数深度的提升。对应 M1–M5 的源本地几何构造及其完整递归兼容性。 |
+| SW7 | 有限到可数的逐目标提升 | 先证明有限深度对象和真实源实例，再验证所有深度使用同一博雷尔构造器、前缀一致性、统一或可控的估计及完整物理—残差定义域覆盖，最后应用 D32–D37 的投影／可数扩张。该提升本身不制造缺失的物理事件或新的正质量源胞。 |
+
+SW1–SW5 的原始证明材料分别见公开证明库中的 [SW1](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-SWEEP-001_SW1_Global_MCF_Admission_Finite_Weave_Closure_2026-11-28.md)、[SW2](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-SWEEP-001_SW2_Global_Typed_Atlas_G1_G5_RN_Descent_2026-11-28.md)、[SW3](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-SWEEP-001_SW3_Global_WholeB_Complete_Kernel_Predictive_Quotient_2026-11-28.md)、[SW4](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-SWEEP-001_SW4_Global_NonemptySuffix_ParentSuffix_Continuation_2026-11-28.md)及 [SW5](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-SWEEP-001_SW5_Global_Dall_A2_A5_A8_Source_Mass_Closure_2026-11-28.md)。SW6 的几何构造在本文第六、七章的 M1–M5 技术证明中展开；其可数提升与 [D37 原始闭合定理](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-001D37_Global_Endogenous_Self_Recursive_Closure_Theorem_2026-11-28.md)衔接。SW7 的逐目标提升见 [有限到可数提升原始证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-SW7_Finite_to_Infinite_Targetwise_Promotion_2026-11-28.md)及 [SW7 目标族证明材料](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/receipts/UGS-SW7_A-E_Global_Closure_Handoff_for_All_Groups_2026-11-28.md)。
+
+### A.5　正文未逐项展开的内部原始定理：简要证明过程
+
+以下内容只补充正文中作为基础依赖使用、但没有逐条展开其原始构造过程的内部结果。M1–M12 的逐项技术证明已经分别位于第六至第十二章，本节不重复这些完整证明，也不改变其定义域或条件。
+
+**A.5.1　D37 完整状态自递归闭合**
+
+取标准博雷尔完整状态空间及其内部观察映射、源入口概率核和源本地博雷尔生成构造器。将三者代入式(2.2)，得到完整概率转移核。对每个有限深度 \(n\)，以初始源律和逐步转移核的乘积积分定义有限路径律。由于每一步的核在完整物理—残差目的空间上总质量为一，删除末端坐标的投影恰好恢复较短前缀律。有限路径律因而满足投影一致性；应用可数乘积空间上的 Ionescu–Tulcea 扩张定理，得到唯一的可数路径测度。整个构造始终在完整状态上进行，因此源身份、所有者登记、活动历史、原始分母、RN 来源链和类型化残差均随路径保留。本文定理2.1、定理2.2及定理4.1–4.3给出其可直接阅读的数学形式；更完整的原始论证见 [D37 原始证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-001D37_Global_Endogenous_Self_Recursive_Closure_Theorem_2026-11-28.md)。
+
+**A.5.2　A0–A8 与 FINAL-014 的全源质量结构**
+
+从 A0 的硬核巨正则未归一化源测度出发，A1 将原始标记纳入源记录；A2 将活动历史与尚未实现的历史目的地都纳入完整源域；A3 以本原所有者登记表区分新所有者与重复出现项；A4 用可测映射传输历史；A5 将每个 Stage 的物理后继和类型化残差组织为完整概率行；A6 证明有限 Stage 与历史前缀的投影一致；A7 保留每个父态纤维自己的实际分母并作相应条件化；A8 对不交目的地应用可数可加性，并使用原始巨正则源律的有限控制得到所声明全源域上的有限质量结论。将这些步骤合并，得到 FINAL-014 的全源提升、所有者仅计一次积分和阶段质量守恒。这里的关键不是把不同局部 \(D_D,D_E,D_3\) 等分母合并，而是在各自来源链不变的前提下对同一完整源记录作不交分解。原始证明见 [A0–A8 定理材料](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/A0-A8_Global_Axiom_Statements_and_Proof_Closure_2026-11-28.md)及 [FINAL-014](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/FINAL-014_Universal_Grand_Canonical_Source_Lift_Owner_Once_and_Mass_Conservation_2026-11-10.md)。
+
+**A.5.3　SW1–SW7 的组合证明**
+
+SW1 先把声明的源上下文纳入共同的原始源生成结构；SW2 再在标准博雷尔完整记录空间中区分可逆图册变换、不交测度限制和有向父子更新；SW3 对完整物理—残差核建立唯一目的地记录及预测充分商；SW4 在同一父态—后缀联合测度上建立统一延续构造；SW5 对规范不交源目的地求和并保留各局部原始分母；SW6 从真实源记录生成几何芽和有理盒几何片，同时保留未实现部分的类型化残差；SW7 最后检查有限深度结论是否来自同一构造器、是否满足前缀一致性、估计是否能控制到可数极限，以及完整定义域是否被覆盖。由此得到的是逐目标的有限到可数提升，而不是把一个有限见证直接推广成任意无限物理结构。各模块的详细推导见 A.4 所列公开证明材料和第六至第十二章。
+
+**A.5.4　EXT1–W2–618D 同源纤维与 M7 的父子回代**
+
+固定本文§26.6.1所列源根
+\[
+R_\star=(M_D,\pi_\star,N=101,p=0,\mathrm{W2.w2}).
+\]
+在该根上，EXT1、W2 与 618D 是同一注册源记录的不同坐标／纤维描述；同源 R1 转换只改变表示，不替换本原源。实际插入 \(d_2\) 则由父态条件核生成，是有向 R3 子态更新。该更新保留真实子态、所有者谱系、历史、原始母核、分母、RN／余面积来源链及所有类型化目的地。源分割函数比率可写成父态条件下的空穴概率；注册插入开胞的正源质量给出其严格小于一，而原始比率下界给出其严格大于零。随后对完整 child-output 映射作二阶微分，保留
+\[
+D^2(F\circ\Phi)[u,v]
+=D^2F[D\Phi u,D\Phi v]+DF[D^2\Phi[u,v]]
+\]
+中的子态加速度项，并将 PH、ADM 和完整 M6 接收放在同一父子图上。具体证明见 [618D 父子源比率与源作用量余循环](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-EXT1-W2-618D-R3-PARENT-CHILD-FIBRE-INSTANTIATION-AND-SOURCE-ACTION-COCYCLE-01_2026-12-07.md)及 [完整子态到 PH／ADM／M6 的二阶场输出提升](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-UGS-COMPLETE-CHILD-TO-PH-ADM-M6-JET-PROLONGATION-AND-COMMON-PATH-CONSTRUCTION-2026-12-11.md)。
+
+**A.5.5　DRA-01 与定理17.8的同根作用量矩形**
+
+对注册父子箭头，源自由能增量由同一未归一化权重下的分割函数比率给出。M11 在固定切面共同核心上提供物理时间的四通道生成元恒等式；M7 的终局同矩形定理则在同一实际父子壳上 \(C^2\) 解族、同一 PH/M6 完整接收和同一原始 M11 生成元上，给出作用量值混合恒等式及基准切面匹配。两式相减得到矩形缺陷恒为零，故完整作用量差与时间生成元差在该共同区间上一致。沿父子方向使用壳上 PH／独立联络方程消去体区残差，M6 的边缘、移动切割、角点、联合、界面和配对 \(dY\) 接收仍全部保留。严格的 \(0<R_{2|1}<1\) 给出独立负响应；同一商空间上的 Fisher–Riesz 与对角极化给出 \(A_{\rm N3}>0\)、\(B_{\rm N3}>0\)，于是 \(C_{\rm N3}=-B_{\rm N3}=-2\kappa_\star A_{\rm N3}\)，得到定理17.8。此推导不把 \(C^2\) 链式法则单独当作作用量混合恒等式，也不把离散父子更新改写为人为连续出生路径。可直接复核的终局证明见 [M7 N3 原始对角极化闭合与有限正牛顿耦合](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-N3-ORIGINAL-DIAGONAL-POLAR-CLOSURE-AND-FINITE-POSITIVE-NEWTON-COUPLING-2026-12-11.md)。
+
+### A.6　外部已知定理的版本、出处与适用条件
+
+外部定理在本文中只承担其标准数学结论；UGS 内部的源空间、核、算子、定义域、边界接收和正则性条件，仍由本文自己的定义及内部定理提供。引用外部定理时，不能省略这些前提。
+
+| 外部结果 | 版本与出处 | 本文中的适用条件及使用位置 |
+|---|---|---|
+| 概率核的可数乘积扩张（Ionescu–Tulcea 定理） | C. T. Ionescu-Tulcea, “Mesures dans les espaces produits,” *Rendiconti del Seminario Matematico della Università e del Politecnico di Torino*, 8 (1949), 208–211。 | 需要初始概率律、可测状态空间及逐步概率核；给出具有指定有限维边缘的可数路径律。本文先证明完整核的可测性与前缀一致性，再用于定理4.2，不负责补造缺失的物理后继。 |
+| Radon–Nikodym 定理及链式法则 | V. I. Bogachev, *Measure Theory*, Vol. I–II, Springer, 2007，关于绝对连续测度、RN 导数及测度变换的章节。 | 需在共同可测空间上有相应的 \(\sigma\)-有限测度，并在定义域上满足绝对连续；链式余循环还需真实三重重叠与映射方向一致。本文定理3.2只在真实同源 R1 重叠上使用，不用于未经证明可逆性的 R3 父子更新。 |
+| Tonelli／Fubini 定理 | 同上，*Measure Theory*, Vol. I, Springer, 2007，乘积测度与积分交换部分。 | Tonelli 用于非负可测被积函数；Fubini 用于满足相应绝对可积条件的函数。本文命题3.3及全源不交质量分解在这些条件满足时交换积分次序。 |
+| 斯通单参数酉群定理 | M. H. Stone, “On One-Parameter Unitary Groups in Hilbert Space,” *Annals of Mathematics* 33 (1932), 643–648。 | 强连续的一参数酉群 \(T(t)\) 在复希尔伯特空间上唯一确定自伴生成元。本文 M11 先在稠密不变核心上证明矩阵系数连续，再借助酉性和稠密性延拓为强连续；离散递归指标本身不充当该连续参数。 |
+| GNS 表示定理 | J. Dixmier, *Les C*-algèbres et leurs représentations*, 2e éd., Gauthier-Villars, 1969；亦可参见本文所列 Reed–Simon 泛函分析教材。 | 需要定义在相应 \(*\)-代数上的正线性泛函／正半双线性配对，并按零范数子空间取商、完备化。本文 M9 使用原始洛伦兹配对及其正性；不能以归一化路径概率期望替代原始迹。 |
+| 自伴算子的谱定理与有界 Borel 函数演算 | M. Reed and B. Simon, *Methods of Modern Mathematical Physics, Vol. I: Functional Analysis*, revised and enlarged edition, Academic Press, 1980。 | 需要同一希尔伯特空间上的自伴算子；谱投影由谱定理给出。有限谱窗有限秩还需本文 M12 另行证明的有限谱重数条件，不能仅由自伴性推出。 |
+| Raychaudhuri 方程与零测地线光学 | A. K. Raychaudhuri, “Relativistic Cosmology. I,” *Physical Review* 98 (1955), 1123–1126；R. K. Sachs, “Gravitational Waves in General Relativity. VI. The Outgoing Radiation Condition,” *Proceedings of the Royal Society A* 264 (1961), 309–338。 | 需使用相应零测地线丛、仿射参数及其剪切、膨胀和曲率约定；零剪切分支与带非零 Weyl 输入的条件化辐射分支须分别满足各自假设。本文 M4 不把局部条件化剪切结论扩大为完整母源支持上的统一结论。 |
+| 弗雷德霍姆／Lyapunov–Schmidt 约化与度论 | 本文参考文献所列的相关泛函分析资料提供一般方法；M7 的具体 \(\lambda=1\) 约化映射、Fredholm 分解、正 Schur 下界、值域选择器及度为一见证属于本文所引用的内部 M7 定理。 | 一般方法只有在线性化算子具有所需闭定义域和 Fredholm 分解、非线性映射具备相应 \(C^1/C^2\) 正则性、约化映射边界不取零且度定义良好时才能使用。本文不声称外部抽象定理自动提供 M7 的具体 Banach 实现或其算子性质；适用范围限于定理17.1及其原始登记的准入载体。 |
+
+**外部引力论文的版本说明。** 本文参考文献[1]所列的对照版本为 V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, arXiv:2611.34924v1 [hep-th], 2026-11-25。该论文的 arXiv 记录随后继续修订；截至本文本次整理日期，公开记录已列至 v4（2026-12-09）。本文的 Stanford 接口比较以明确标注的版本为准，且该论文仅提供下游接口与背景，不作为 UGS 内部定理的证明前提。版本记录见 [arXiv:2611.34924](https://arxiv.org/abs/2611.34924)。
+
+### A.7　原始证明材料的阅读路径
+
+正文第六至第十二章已经给出 M1–M12 的完整技术证明。若需进一步检查内部原始对象和证明的逐步构造，可按以下顺序阅读公开材料：
+
+1. 从 [A0–A8 原始公理与全源结构](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/A0-A8_Global_Axiom_Statements_and_Proof_Closure_2026-11-28.md)、[FINAL-014 全源提升与所有者仅计一次定理](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/FINAL-014_Universal_Grand_Canonical_Source_Lift_Owner_Once_and_Mass_Conservation_2026-11-10.md)及 [D37 完整状态递归闭合定理](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/UGS-001D37_Global_Endogenous_Self_Recursive_Closure_Theorem_2026-11-28.md)开始；
+2. 再读 A.4 所列 SW1–SW5、SW7 的源族准入、图册下降、完整核、父态—后缀延续、质量分解和可数提升证明；
+3. 对 M1–M12，分别进入 [第六章](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-06-M1-M3-Source-Native-Spacetime-Coframe-Causal-Diamond.md)、[第七章](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-07-M4-M5-Null-Optics-Characteristic-Data.md)、[第八章](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-08-M6-Phase-Space-Edge-Modes-Boundary-Charges.md)、[第九章](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-09-M7-Newton-Coupling-Absolute-Calibration.md)、[第十章](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-10-M8-Amplitude-Naturality.md)、[第十一章](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-11-M9-M10-Positivity-GNS-Factorization.md)和[第十二章](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)；
+4. 对 M7 的 N3 与 EXT1–W2–618D 同源纤维，阅读 A.5.4–A.5.5 所列的源比率、完整子态二阶场输出及 N3 终局定理。
+
+上述公开材料提供可追溯的定义、推导与证明文本；它们不是 Lean 等形式化证明的替代物。引用内部结果时，应同时给出本论文中的正式定理编号和本附录中的原始来源标识；引用外部结果时，则应给出具体版本及其在本文中实际满足的适用条件。
+
+
 参考文献 
 [1] V. 钱德拉塞卡兰：《从零锥出发的引力代数化量子化》，预印本平台:2611.34924v1，2026。 [2] M. 彭茨：《巴拿赫空间中含非自治扰动的演化方程正则性》，预印本平台:1801.03361v3，2018。 [3] Y.-H. 林：《柳维尔–施密特约化》，讲义。 [4] J. 贝尔：《巴拿赫空间中的弱辛形式与微分演算》，2015。 [5] M. 曼托尤、R. 普里切：《关于弗雷歇–希尔伯特代数》，预印本平台:1406.7208v1，2014。 [6] M. 里德、B. 西蒙：《现代数理物理方法 I：泛函分析》，修订增订版，学术出版社，1980。 [7] J. 迪克斯米耶：《希尔伯特空间中的算子代数》，第2版，戈蒂耶–维拉尔出版社，1969。 [8] V. I. 博加乔夫：《测度论》，第 I–II 卷，施普林格出版社，2007。 [9] A. S. 凯克里斯：《经典描述集合论》，数学研究生教材第156卷，施普林格出版社，1995。 [10] O. 卡伦贝格：《现代概率论基础》，第3版，施普林格出版社，2021。 [11] K. R. 帕塔萨拉蒂：《度量空间上的概率测度》，学术出版社，1967。 [12] C. T. 伊奥内斯库–图尔恰：《乘积空间中的测度》，《林琴国家科学院报告：物理、数学与自然科学》，第8辑，第7卷（1949），208–211页。 [13] A. K. 拉查杜里：《相对论宇宙学（第一篇）》，《物理评论》98（1955），1123–1126页。 [14] R. K. 萨克斯：《广义相对论中的引力波（第六篇）：出射辐射条件》，《英国皇家学会会刊 A 辑》264（1961），309–338页。 [15] J. 李、R. M. 沃尔德：《局部对称性与约束》，《数学物理杂志》31（1990），725–743页。 [16] V. 艾耶、R. M. 沃尔德：《诺特荷的若干性质及动力学黑洞熵的一种提议》，《物理评论 D 辑》50（1994），846–864页。 [17] W. 唐纳利、L. 弗雷德尔：《规范理论与引力中的局部子系统》，《高能物理学杂志》09（2016），102。 [18] M. H. 斯通：《关于希尔伯特空间中的单参数幺正群》，《数学年刊》33（1932），643–648页。 [19] J. 迪克斯米耶：《C*代数及其表示》，戈蒂耶–维拉尔出版社，1964。 [20] N. M. J. 伍德豪斯：《几何量子化》，第2版，牛津大学出版社，1992。
 
