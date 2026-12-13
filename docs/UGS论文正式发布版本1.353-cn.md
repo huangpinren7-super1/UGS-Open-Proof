@@ -5496,9 +5496,9 @@ G_K(u,v)=\Omega_{\rm red}(u,Jv),
 \[
 \mathcal E_{\mathfrak m_2\circ\mathfrak m_1}
 \simeq
-\mathcal E_{\mathfrak m_2}
-\otimes_{\mathcal H_y}
-\mathcal E_{\mathfrak m_1}.
+\mathcal E_{\mathfrak m_1}
+\otimes_{\mathcal A_y}
+\mathcal E_{\mathfrak m_2}.
 \tag{18.60}
 \]
  三段复合的两种括号化由同一个完整联合核给出的典范的结合子识别，因而满足五边形恒等式。 此处保留中间的历史、类型化残差、所有者谱系和源分母；端点边缘分布律不是一个幺正的，也不能与完整对应混同。
