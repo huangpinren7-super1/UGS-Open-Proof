@@ -3674,10 +3674,12 @@ C_{\rm N3}
 17.1.2完整\((\lambda=1)\)物理态 设规范固定场空间与残差空间为巴拿赫空间\((X_{\mathrm{gf}},Y)\)， 完整单位耦合残差 
 \[
 \mathscr R_1:X_{\rm gf}\to Y,\qquad
-Y=Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}
+Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
 \oplus Y_{\rm M6,complete}.
 \tag{17.6}
 \]
+
+其中 \(Y_{\rm PH,bulk}:=Y_{\rm coframe,bulk}\oplus Y_{\rm conn}\)，故 PH bulk 块同时记录标架余基方程与独立联络方程。
  在基点\((e_0)\)的线性化\((L_0)\)为弗雷德霍姆算子，并有有界分解 
 \[
 X_{\rm gf}=K\oplus X_1,\quad K=\ker L_0,
@@ -4432,7 +4434,7 @@ R_\star:=(M_D,\pi_\star,N=101,p=0,W2.w2),
 \]
 其中 
 \[
-Y=Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}
+Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
 \oplus Y_{\rm M6,complete}.
 \tag{17.73}
 \]
@@ -4801,15 +4803,14 @@ Q\mathfrak F_7(R_\star;z_\star)=0
 \[
 \mathscr R_1(e)
 =\left(
-\mathfrak E_{\rm PH,bulk}(e),
-\mathfrak E_{\rm conn}(e),
+\left(\mathfrak E_{\rm PH,bulk}(e),\mathfrak E_{\rm conn}(e)\right),
 \mathfrak C_{\rm ADM}(e),
 \mathfrak B_{\rm M6,complete}(e)
 \right).
 \]
- 其第四分量始终包含边缘、移动边界、角点、联合、界面与配对的 \(dY\) 接收。 故正确的目标空间是乘积空间 
+ 其 M6 末项始终包含边缘、移动边界、角点、联合、界面与配对的 \(dY\) 接收。 故正确的目标空间是乘积空间 
 \[
-Y=Y_{\mathrm{PH,bulk}}\oplus Y_{\mathrm{conn}}\oplus Y_{\mathrm{ADM}}\oplus
+Y=Y_{\mathrm{PH,bulk}}\oplus Y_{\mathrm{ADM}}\oplus
 Y_{\mathrm{M6,complete}},
 \tag{24.1}
 \]
@@ -4964,7 +4965,7 @@ I&0\\B_\star^{-1}C_\star&I
 
 §17.3.9 M7分析实现的定义域与估计 M7的柳维尔–施密特与度论证在一对具体巴拿赫空间及闭弗雷德霍姆算子上进行。 完整残差空间取为
 \[
-Y=Y_{\mathrm{PH,bulk}}\oplus Y_{\mathrm{conn}}\oplus Y_{\mathrm{ADM}}\oplus Y_{\mathrm{M6,complete}}.
+Y=Y_{\mathrm{PH,bulk}}\oplus Y_{\mathrm{ADM}}\oplus Y_{\mathrm{M6,complete}}.
 \] 各分量分别对应 PH 体内方程、独立联络方程、阿尔诺维特–德西特–米斯纳约束与 M6 完整边界接收项，不能投影删除其中任何分量。 令\((L_0:D(L_0)\subsetX_0\toY_0)\)为规范固定线性化，令(P,Q)为核与值域补空间上的有界投影。 其弗雷德霍姆指标、定义域图范数、投影范数、非线性二阶导数界及度论证所需的边界裕度，均须相对于所选巴拿赫完成明确给出； 本文以\((\beta,c,M_C,M_2,\delta_R)\)等符号表示相应界。
 
 在相应假设成立时，正值域块与正舒尔补给出逆算子估计；连续柳维尔–施密特约化及非零边界条件则使度为一的论证适用。
@@ -4975,7 +4976,7 @@ R
  与其准入规范场载体，直接使用 M7 另行提供证明的完整的 LS/degree 定理。 该定理的定义域和值域按如下类型固定：
 \[
 \mathscr R_1:X_{\rm gf}\longrightarrow
-Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete}.
+Y_{\rm PH,bulk}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete}.
 \] 其中 \(Y_{\rm M6,complete}\) 不得缩减为单一体边界项，而须包含 边缘、移动边界、角点、联合、interface 与 paired-$dY$ receiving。线性化算子 
 L
 0
@@ -8282,7 +8283,7 @@ M4 的两条光学路线具有不同的载体和量词，不能合并成一个�
 M7 的完整物理零点与 N3 归一化是两个不同证明步骤。前者使用固定源根上的完整残差
 \[
 \mathscr R_1:X_{\rm gf}\supset D(L_0)\longrightarrow
-Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete},
+Y_{\rm PH,bulk}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete},
 \]
 其中最后一项保留完整边缘、移动切割、角点、联合、界面及配对 \(dY\) 接收。在线性化 \(L_0\) 的规范固定 Fredholm 分解、值域方程正则选择器与度为一约化映射条件下，分别解出 \(P\mathscr R_1=0\) 和 \(Q\mathscr R_1=0\)，再由 \(P+Q=I\) 回代得到完整乘积陪域零点。N3 的同根 \(C^2\) 矩形与独立负响应则是后续独立步骤，不能拿 LS 存在性替代。
 
