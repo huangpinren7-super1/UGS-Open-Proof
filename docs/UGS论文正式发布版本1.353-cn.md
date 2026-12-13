@@ -6776,51 +6776,27 @@ P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),
 \]
 有界能量窗的有限性与准入紧能量涂抹函数的谱配对由阶段II/三的原始迹理想证明给出。
 
-20.2.2原始源能量测度与 斯通 谱测度的识别 上文涉及三种不同测度对象，必须保持类型区分：
+20.2.2 原始源能量测度与 Stone 谱测度的识别
 
+本节涉及三种不同测度对象，必须保持类型区分：
 \[
-\nu_{3Y}:\text{UGS完整路径／源历史的原始测度},\qquad
-P_{\widehat H_\Sigma}:\text{物理Hilbert空间上的Stone投影值谱测度},
+\nu_{3Y}:\text{UGS 完整路径／源历史的原始测度},\qquad
+P_{\widehat H_\Sigma}:\text{物理 Hilbert 空间上的 Stone 投影值谱测度};
 \]
 \[
-\nu_\Sigma(B)=\overline\tau_{L,\Sigma}\!\left(P_{\widehat H_\Sigma}(B)\right):
-\text{由原始Lorentz迹对Stone谱投影作出的扩展值标量谱读出}。\]
-源能量与 斯通 谱测度的识别，不是把 
-ν
-3
-Y
- 直接等同于 
-P
-H
-^
-Σ
-，也不是把归一化路径概率期望等同于 
-τ
-L
-。 其严格含义是：在同一个原始 切割、同一个物理 希尔伯特、同一个 斯通 生成元和同一个原始未归一化迹上，源侧能量 observable 的推前/条件期望测度与 
-τ
-―
-L
-,
-Σ
- 对谱投影的读出，在原始 admitted 紧能量涂抹函数域上具有相同积分。由该共同测试函数域上的表示唯一性，得到相应 博雷尔 谱读出测度的识别。 对任意 博雷尔 集 
-B
-，只有在投影 
-P
-H
-^
-Σ
-(
-B
-)
- 属于所构造的左 冯·诺伊曼 代数、且扩张迹在该投影上有定义时，才写 
-\[
-\nu_\Sigma(B) = \overline\tau_{L,\Sigma} \bigl(P_{\widehat H_\Sigma}(B)\bigr).
+\nu_\Sigma(B)
+=\overline\tau_{L,\Sigma}\!\left(P_{\widehat H_\Sigma}(B)\right):
+\text{原始 Lorentzian 迹对 Stone 谱投影的扩展值标量读出}.
 \]
- 该测度一般允许取 
-+
-∞
-，是扩展值测度； 其支撑下界来自同一物理 希尔伯特 上的 型下界。
+源能量与 Stone 谱测度的识别，不是把 \(\nu_{3Y}\) 直接等同于 \(P_{\widehat H_\Sigma}\)，也不是把归一化路径概率期望等同于原始迹 \(\tau_L\)。其严格含义是：在同一个原始切割、同一个物理 Hilbert 空间、同一个 Stone 生成元和同一个原始未归一化迹上，源侧能量可观测量的推前／条件期望测度，与扩张迹 \(\overline\tau_{L,\Sigma}\) 对谱投影的读出，在原始准入紧能量涂抹函数域上具有相同积分。由该共同测试函数域上的表示唯一性，得到相应博雷尔谱读出测度的识别。
+
+对任意博雷尔集 \(B\)，只有在投影 \(P_{\widehat H_\Sigma}(B)\) 属于所构造的左冯·诺伊曼代数、且扩张迹在该投影上有定义时，才写
+\[
+\nu_\Sigma(B)
+=\overline\tau_{L,\Sigma}\!\left(P_{\widehat H_\Sigma}(B)\right).
+\]
+该测度一般允许取 \(+\infty\)，是扩展值测度；其支撑下界来自同一物理 Hilbert 空间上的谱下界。
+
 构造-层级源能量支配：A0命题已经成立的巨正则源律为 
 \[
 \mathfrak G_\epsilon(d\omega)
@@ -6907,7 +6883,7 @@ c_\Sigma+\overline{\mathcal E}_\Sigma(\omega)\in B\}\bigr),
 \]
 故得到同一物理斯通谱测度的全局指数尾支配，而非仅在某个局部事件-字上的估计。
 
-**热迹范围限定。** 原始 M12/LQ-5 的 Stage I–III 已给出下谱界、原始 admitted compatible pairings 有限、同一原始 \(\tau_L\) 对同一 Stone-PVM 的读出，以及有界谱窗有限迹。它不要求无截断 Euclidean heat trace 有限。若将下式作为更强的无截断热迹估计使用，则它属于条件性 source-energy thermal route：
+**热迹范围限定。** 原始 M12/LQ-5 的 阶段 I–III 已给出下谱界、原始 admitted compatible pairings 有限、同一原始 \(\tau_L\) 对同一 Stone-PVM 的读出，以及有界谱窗有限迹。它不要求无截断 Euclidean heat trace 有限。若将下式作为更强的无截断热迹估计使用，则它属于条件性 source-energy thermal route：
 
 \[
 \begin{aligned}
@@ -6936,7 +6912,7 @@ e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.
 \[
 T_\Sigma(0)=I,\quadT_\Sigma(t+s)=T_\Sigma(t)T_\Sigma(s),\quadT_\Sigma(t)^*=T_\Sigma(-t).
 \]
- 因而它在该制备闭合上给出幺正的群。若进一步对每一对原始准入的制备态\((\phi,\psi)\)，原始配对下的系数 [t\longmapsto\langle\phi,T_\Sigma(t)\psi\rangle] 连续（或在同一个可分的原始的目标希尔伯特的稠密的不变的核心域上博雷尔，且对象确为实际M11平移族），则弱的连续性、幺正性估计与密度给出强连续性，斯通定理给出唯一自伴生成元\((H_\Sigma)\)，满足
+ 因而它在该制备闭合上给出幺正的群。若进一步对每一对原始准入的制备态\((\phi,\psi)\)，原始配对下的系数 \(t\longmapsto\langle\phi,T_\Sigma(t)\psi\rangle\) 连续（或在同一个可分的原始的目标希尔伯特的稠密的不变的核心域上博雷尔，且对象确为实际M11平移族），则弱的连续性、幺正性估计与密度给出强连续性，斯通定理给出唯一自伴生成元\((H_\Sigma)\)，满足
 \[
 T_\Sigma(t)=e^{-itH_\Sigma/\hbar}.
 \]
@@ -8142,7 +8118,7 @@ M12 的原始 LQ-5 证明按同一物理 Hilbert carrier、同一 M11 Stone 生�
 
 因此，原始 M12/LQ-5 的闭合结论是：全物理 Hilbert 下谱界、原始 admitted compatible pairings 有限、同一原始 \(\tau_L\) 对同一 Stone-PVM 的读出，以及有界谱窗有限迹。它不要求 \(\tau_L(I_{\mathcal H})<\infty\)，也不要求任意无界谱扇区的无截断 Euclidean heat trace 有限。
 
-原稿式 (20.22)、(26.21) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为**条件性强化路线**：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。故不得把该条件性估计写成原始 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。原始 M12 的 Stage I–III 不受这一更强热迹边界影响，仍满足其原始定义。
+原稿式 (20.22)、(26.21) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为**条件性强化路线**：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。故不得把该条件性估计写成原始 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。原始 M12 的 阶段 I–III 不受这一更强热迹边界影响，仍满足其原始定义。
 
 原始材料：[M12 UGS-native Stage III 与同一 Stone-PVM 读出](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-UGS-NATIVE-STAGE-III-HILBERT-ALGEBRA-AND-STONE-PVM-READOUT-2026-12-13.md)；[M12 Stage II 全部原始配对有限性](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M12-LQ5-SECOND-STAGE-ALL-ADMITTED-PAIRINGS-FINITE-TRACE-IDEAL-COMPOSITION-2026-12-10.md)；[第十二章 M11/M12 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)。
 
