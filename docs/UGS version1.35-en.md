@@ -82,8 +82,55 @@ The admissible carrier of UGS satisfies the following six construction condition
 These conditions define the mathematical carrier considered in this paper.
 
 Declaration. C1–C6 above are abbreviated forms, in this paper, of the six original primitive self-state closure conditions of UGS. Their definitions correspond, respectively, to PSC-1–PSC-6 in the complete UGS theory:
+
+### 2.4. Observation–Entry–Generation Constructor
+
+Let \(X,V,Z\) be standard Borel spaces, let
+\[
+\mathcal O:X\to V,\qquad \mathbb G:X\times Z\to X
+\]
+be Borel maps, and let \(\Lambda\) be a probability kernel from \(V\) to \(Z\). Define the induced transition kernel by
+\[
+K(x,B)=\int_Z\mathbf 1_B\bigl(\mathbb G(x,z)\bigr)\,\Lambda(\mathcal O(x),dz).
+\tag{2.2}
+\]
+For fixed \((\mathcal O,\Lambda,\mathbb G)\), this formula uniquely determines the induced kernel; it does not assert uniqueness of the factorization itself.
+
+### 2.5. Complete Mother Kernel and Typed Destinations
+
+Write the one-step destination space as the measurable disjoint union
+\[
+Y=Y_{\rm phys}\dot\cup Y_{\rm no\text{-}birth}\dot\cup Y_{\rm terminal}
+\dot\cup Y_{\rm stopped}\dot\cup Y_{\rm defect}
+\dot\cup Y_{\rm unresolved}\dot\cup Y_{\rm residual}.
+\tag{2.3}
+\]
+The complete probability row satisfies \(K(x,Y)=1\), although the physical branch may have mass strictly less than one. If \(p(x)=K(x,Y_{\rm phys})\), division by \(p(x)\) gives a different probability law, conditional on physical continuation, rather than the original complete mother kernel.
+
+**Theorem 2.2 (Complete Destinations and Conservation of Residual Mass).** If the decomposition (2.3) is measurable and disjoint and \(K(x,\cdot)\) is a complete probability row, then
+\[
+1=K(x,Y_{\rm phys})+\sum_{\alpha\ne{\rm phys}}K(x,Y_\alpha).
+\tag{2.4}
+\]
+For every initial source law, the pushforward submeasures of all destinations sum to the original total measure. Deleting or renormalizing any residual term changes the successor path law.
+
 C1 corresponds to internal source entry; C2 to recursive invariance; C3 to generation of the admissible family; C4 to destination completeness; C5 to measure completeness; and C6 to Borel and projection regularity.
 
+
+### 3.1. Owner and Occurrence
+
+A primitive owner may appear in multiple events, charts, T/P action slots, or records. An occurrence is one appearance; the owner is the primitive identity generating those appearances. Let
+\[
+\iota:\mathsf O\to\Gamma
+\]
+be the Borel association from occurrences to the owner registry; it may be many-to-one. Only genuinely new owners enter the newly registered owner set. Later appearances of an existing owner are views of an existing record, not new primitive-source factors.
+
+**Theorem 3.1 (Owner-Once Integration).** If the newly registered owner sets \(F_n\) at distinct stages are pairwise disjoint, and every repeated occurrence is measurably generated from an already registered owner record, then
+\[
+\Gamma_{\le n}=\Gamma_0\sqcup F_1\sqcup\cdots\sqcup F_n.
+\tag{3.1}
+\]
+Each primitive owner's source weight is therefore counted once, at its first registration. Repeated T/P slots, events, or chart appearances do not create additional primitive-source factors.
 
 3.2 History and Residuals
 In the structure introduced above, the informational and physical structures are two separate paths. Complete history is not identical to the sequence of physical events that have been realized. A typed residual may have no current physical successor and yet continue to preserve the primitive source, owner, parent, temporal order, pointers/roots/segments, original denominator, and applicable continuation information. A residual may continue to evolve under the same mother kernel, or may terminate according to its genuine type. The fact that a residual can be retained does not mean that every residual must continue indefinitely.
@@ -1412,7 +1459,7 @@ This is countable additivity of the same mother-source measure. The residual doe
 
 The geometric constructions of M4 and M5 are carried by the UGS-endogenously generated regular Lorentzian event-germ carrier established in the preceding chapter. M4A gives the optical geometry of the two M3 null sheets on the affine-flat source branch; M5A gives the complete characteristic/cap/corner data package and its reconstruction in the same geometric class. The flow/event-position Palm fiber of the finite source–chart carrier supplies the nonflat source-conditioned geometry, nonzero Weyl shear, and shear-history clock contribution. Fixed birth position and flow/event position are described by their respective original conditional distributions, and every output retains its own source provenance. Pullbacks from the internal-observation lemma, the e23 association, and the finite-to-countable evolution theorem are used according to the definitions of their actual geometric objects.
 
-Basis of proof for this chapter: the finite causal-diamond construction theorem/finite-to-countable causal-diamond lifting theorem; M4A and the M4 audit; M5A and the M5 audit; the internal-observation lemma/recursive-projection naturality lemma; the generation-transition theorem; the M6 variational sublemma/3E/3F/3G/3H; and the pullback of the M8 H2 assumption/e23 association correction. Original §§15.1–15.7 contain the complete expressions.
+
 
 The preceding chapter began from the original UGS self-observation recursion and proved how one and the same complete state generates a source-local Lorentzian cone, the M2 coframe, the internal-observation lemma/D16 event chart, and the M3 finite causal diamond.
 
@@ -2702,6 +2749,27 @@ This restores the frame adapted to M5. A generally nonconstant \(v(x)\) records 
 The \(\Lambda_{\alpha,s}\) and their transition functions are generated endogenously by UGS M2/M5 geometry; \(v\) is a relative-frame coordinate added in the boundary variational phase space. This is how the original UGS geometry and the variational freedom of boundary edge modes are both retained.
 
 
+The M6B left-action convention is
+\[
+e\mapsto ge,\qquad
+\omega\mapsto g\omega g^{-1}+g\,dg^{-1},\qquad
+v\mapsto gv.
+\tag{16.43}
+\]
+Define the dressed fields
+\[
+e^v=v^{-1}e,\qquad
+\omega^v=v^{-1}\omega v+v^{-1}dv.
+\tag{16.44}
+\]
+They are invariant under the simultaneous transformation. On the affine-flat UGS background,
+\[
+\boxed{\omega_s^v=v^{-1}dv,\qquad
+F[\omega_s^v]=v^{-1}F[\omega_s]v=0.}
+\tag{16.45}
+\]
+Thus the relative boundary frame may carry a nontrivial Maurer–Cartan connection even when the canonical bulk frame has \(\omega_s=0\); this does not add a new curvature source to the bulk.
+
 ### 16.3.3. Extended Palatini–Holst Potential
 
 For a three-dimensional hypersurface \(\Sigma\) and two-dimensional corner \(S=\partial\Sigma\), M6B chooses
@@ -3452,7 +3520,7 @@ S^{\rm joint}_{u,\rm int}
 +
 \int_{\partial\mathcal D_m(u)}
 \varphi p_m W_u\cdot n\,d\mathcal H^{d-1}.
-\tag{x-9.13}
+\tag{17.26a}
 \]
 Thus exact normalizer cancellation does not mean that the microscopic score vanishes, nor that the signed Reynolds flux disappears. The complete UGS source action must be compared using the complete row, not only the marginal factor.
 
