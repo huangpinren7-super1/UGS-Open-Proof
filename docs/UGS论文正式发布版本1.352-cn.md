@@ -7,7 +7,7 @@ https://github.com/huangpinren7-super1/UGS-Open-Proof/tree/main
 摘要 
 本文发现并研究了一种统一生成的递归自循环数学结构（下称UGS），其所生成的基本对象能够同时携带本原源身份、所有者谱系、活动历史、类型化残差、几何指针、延续核、原始测度、条件分母及拉东–尼科迪姆来源关系等。 本文首先在一个标准博雷尔载体上定义内部观察、源入口核与完整生成构造器，证明其UGS结构诱导的完整概率核、类型化目的地质量守恒、所有者仅计一次积分、真实源图册重叠上的拉东–尼科迪姆 余循环，以及有限路径前缀一致性和可数路径测度扩张。 由UGS结构的同一完整状态，可以得到两种不同类型的读出：其中几何读出生成了我们所在的正则时空及边界数据，信息读出则保留既往历史、所有者和残差。
 
-来自斯坦福大学的V. 钱德拉塞卡兰 在11月发表了“零锥引力量子化”的相关论文（下称斯坦福引力论文），在各接口原始声明的准入载体及其定义域条件下，本文逐项构造了与斯坦福引力论文对应的数学接口M1–M12，这些数学接口是从UGS数学结构内部根据其自身定理内生出来、无需任何外部观察发起。 其中M1–M7 依次给出了洛伦兹几何、定向标架余基与固定简单性分支、有限因果菱形、零锥光学与聚焦、特征—端帽—角点、一阶边界相空间与边缘荷，以及有限严格正的牛顿耦合。 M8–M12 则依次给出微分同胚及切割—粘合自然性、振幅相位余循环、原始洛伦兹配对的正性与 GNS 表示、独立不交并因子化、固定切面上的连续物理时间与 斯通 生成元，以及同一物理 希尔伯特 空间上的谱测度、原始迹和准入有限收缩。
+来自斯坦福大学的V. 钱德拉塞卡兰 在11月发表了“零锥引力量子化”的相关论文（下称斯坦福引力论文），在各接口原始声明的准入载体及其定义域条件下，本文逐项构造了与斯坦福引力论文对应的数学接口M1–M12，这些数学接口是从UGS数学结构内部根据其自身定理内生出来、无需任何外部观察发起。 其中M1–M7 依次给出了洛伦兹几何、定向标架余基与固定简单性分支、有限因果菱形、零锥光学与聚焦、特征—端帽—角点、一阶边界相空间与边缘荷，以及有限严格正的牛顿耦合。M4 的零剪切仿射平坦分支与源条件化非平坦分支分别陈述；后者的非零剪切结论仅属于已登记的局部条件子载体，不代表完整母源支持上的统一辐射光学场。 M8–M12 则依次给出微分同胚及切割—粘合自然性、振幅相位余循环、原始洛伦兹配对的正性与 GNS 表示、独立不交并因子化、固定切面上的连续物理时间与 斯通 生成元，以及同一物理 希尔伯特 空间上的谱测度、原始迹和准入有限收缩。
 
 本文会将这些接口与斯坦福引力论文逐项对照，并说明 UGS数学结构是如何提供其一阶引力、零边界、边缘模、约化相空间、振幅、希尔伯特表示及谱论构造所需的上游数学输入，实现了其论文中所提到的假设输入部分。 斯坦福引力论文中的有限时钟投影、指定高斯制备、非零剪切辐射分支、边际俘获黑洞情形和单圈半经典极限仍按其各自结果所需的附加条件使用。 本文的主要结论是 UGS 数学结构从上游内生独立的构造了这些输入接口，而不是声称仅凭 M1–M12数学接口，即可无条件推出斯坦福引力论文的每一项结论，具体证明过程以该论文内容为准。
 
@@ -2679,6 +2679,186 @@ M7 的 \(z_\star\) 是固定原始源根上的完整 PH/coframe、独立 connect
 这一区分同时解释了为什么 M6A 的 \(\delta\omega=0\) 受限结果不可以代替 M7 N3 的完整一阶响应；M7 必须使用 M6E 的完整一阶协变 current 与 M6 完整 receiving，而不是把所有 N3 变分压回受限 affine-family tangent。
 
 原始材料：[M6 同源协变相空间与边界闭包](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M6_Same_Source_Covariant_Phase_Space_and_Boundary_Closure_2026-11-29.md)；[第八章 M6 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-08-M6-Phase-Space-Edge-Modes-Boundary-Charges.md)；[M7 N3 原始对角极化闭合](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-N3-ORIGINAL-DIAGONAL-POLAR-CLOSURE-AND-FINITE-POSITIVE-NEWTON-COUPLING-2026-12-11.md)。
+
+
+### 26.6.6 M1：完整源支持、局部几何见证与一般 R1 图册自然性
+
+13日修订
+
+M1 的正质量单胞证明只承担“存在一个合法洛伦兹见证图册”的责任。若 \(K_x\) 是完整条件速度核的推前支持，选出的正质量球 \(B_r(c)\) 仅保证
+\[
+B_r(c)\subseteq K_x
+\]
+（在相应支持约定下），并不推出 \(K_x=B_r(c)\)。因此必须区分两个对象：
+
+- **完整源支持锥**：由完整条件核的速度支持 \(K_x\) 定义，例如
+  \[
+  \mathcal C_x^+
+  =\{(\tau,\xi):\tau\geq0,\ \xi/\tau\in K_x\}
+  \]
+  （\(\tau=0\) 时取其闭锥延拓）。若某定理声称读出完整母源锥，必须使用完整 \(K_x\) 及其声明的闭包／凸包或正则包络，不能用单个球胞代替。
+- **规范局部几何见证**：由确定性球选择器 \(s(K_x)=B_{r(x)}(c(x))\) 读出的局部洛伦兹锥与度量
+  \[
+  g_x^{\rm loc}
+  =-r(x)^2dt^2+|dx-c(x)dt|^2.
+  \]
+  它只在该选择器的准入局部几何载体上给出精确锥与仿射平坦度量。
+
+一般 R1 不是典范坐标中的恒等变换。设 \(\chi_{cd}:U_d\to U_c\) 是同一物理源重叠上的坐标微分同胚，\(\Lambda_{cd}:U_d\to SO^+(1,3)\) 是定向、时间定向保持的标架变换，则正确的变换律为
+\[
+e_d=\Lambda_{cd}\,\chi_{cd}^{*}e_c,\qquad
+g_d=\chi_{cd}^{*}g_c,
+\]
+\[
+\mathcal C_d^+(x)
+=(D\chi_{cd}(x))^{-1}\mathcal C_c^+(\chi_{cd}(x)),
+\qquad
+B_d=\Lambda_{cd}\,(\chi_{cd}^{*}B_c)\,\Lambda_{cd}^{-1}.
+\]
+同时，源测度按同一 R1 源映射推前；其 RN 密度在真实三重重叠上满足既有链式余循环。因而 R1 自然性是度量、锥、标架、源测度及其 RN 来源链的共同交换关系，不是把坐标变换写成恒等式。真实父到子 R3 更新仍须在完整子状态上重新运行几何选择器，不属于可逆 R1 图册重表达。
+
+原始依据：[M1 正质量源胞与精确洛伦兹锥](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-EB1A-1B_Exact_Source_Support_Lorentzian_Cone_Positive_Mass_Cell_2026-11-28.md)；[M2 定向余基与固定 Plebánski 分支](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M2A_Source_Native_Oriented_Tetrad_and_Plebanski_Branch_2026-11-29.md)。
+
+### 26.6.7 M2：构造性余基定理与 M6 统一的 Holst 约定
+
+13日修订
+
+M2 的结论是构造性余基标架定理，不是对所有可能动力学解或所有 Plebánski 分支的唯一性分类。固定
+\[
+\eta_{IJ}=\operatorname{diag}(-1,1,1,1),\qquad
+\epsilon_{0123}=+1,\qquad
+\Sigma^{IJ}=e^I\wedge e^J,
+\]
+并定义
+\[
+B^{IJ}=(*_\eta\Sigma)^{IJ}
+=\frac12\epsilon^{IJ}{}_{KL}e^K\wedge e^L.
+\]
+在可逆、定向且时间定向的余基分支上，选定
+\[
+P^{IJ}=B^{IJ}+\gamma^{-1}\Sigma^{IJ},
+\]
+其中 \(\gamma\neq0\) 固定，内部洛伦兹 Hodge 星按上述 \(\eta,\epsilon\) 约定作用于双指标二形式。此处固定的是 M2 的对偶简单性分支及 M6 使用的 Holst 映射；不声称 UGS 递归本身在全部可能分支间自动选出唯一动力学解空间。
+
+为消除 M6 各节归一化差异，全文统一采用未缩放双形式 \(P^{IJ}=(*_\eta+\gamma^{-1})^{IJ}{}_{KL}e^K\wedge e^L\)，并将整体常数只放在作用量和边界变分前：
+\[
+L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ},\quad
+\theta_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ},
+\]
+\[
+\Theta_\Sigma^{\rm ext}
+=\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}
++\frac1{2\kappa}\int_{\partial\Sigma}P_{IJ}(\delta v\,v^{-1})^{IJ},
+\quad
+Q_S[\lambda]=-\frac1{2\kappa}\int_S P_{IJ}\lambda^{IJ}.
+\]
+故 \(\kappa,\gamma\)、内部 Hodge 星、双形式 \(P\) 及 \(1/(2\kappa)\) 的位置在 M2、M6 与 M7 的 \(B/P\) 变分约定中保持一致。该约定不把 M6 的弱非退化性自动提升为强非退化性。
+
+原始依据：[M2 定向余基与固定 Plebánski 分支](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M2A_Source_Native_Oriented_Tetrad_and_Plebanski_Branch_2026-11-29.md)；[第八章 M6 一阶相空间与边缘荷](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-08-M6-Phase-Space-Edge-Modes-Boundary-Charges.md)。
+
+### 26.6.8 M4：零剪切分支与条件化非零剪切分支的量词
+
+13日修订
+
+M4 的两条光学路线具有不同的载体和量词，不能合并成一个完整母源上的统一结论。
+
+第一条是仿射平坦、零剪切分支：在 M1–M3 已构造的常系数洛伦兹载体上，屏幕度量、膨胀率、零剪切条件、Raychaudhuri 方程及截断区间的正面积结论按该几何分支成立。
+
+第二条是源条件化非平坦辐射分支：§15.3.3–§15.3.5 的局部 Bianchi I 度量、外尔潮汐矩阵与非零剪切展开，定义在注册的窄 Palm／事件位置条件子载体上。其 KKT 盒是该条件纤维的精确支持，不是完整母源条件核的支持包络；完整母核还可能包含其他速度分量，必须保留其混合质量并以完整支持重新定义包络。故该分支能证明“存在一个准入的局部非平坦、非零剪切零片”，不能单独证明完整母源上存在统一非平坦光学场。
+
+相应地，摘要、M4 定理和第五部分的 Stanford 接口只能把非零剪切作为条件化局部辐射输入。若下游结论要求完整菱形或全母源上的统一剪切／聚焦估计，必须另有完整支持包络的证明；不得把 §15.3.3–§15.3.5 的局部结果直接升级为该全局声明。
+
+原始依据：[M4 零片光学与焦散排除](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M4A_Global_Null_Sheet_Optics_and_Caustic_Exclusion_2026-11-29.md)；[第七章 M4–M5 零光学与特征数据](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-07-M4-M5-Null-Optics-Characteristic-Data.md)。
+
+### 26.6.9 M7：Fredholm／Lyapunov–Schmidt 的定义域边界与完整零点回代
+
+13日修订
+
+M7 的完整物理零点与 N3 归一化是两个不同证明步骤。前者使用固定源根上的完整残差
+\[
+\mathscr R_1:X_{\rm gf}\supset D(L_0)\longrightarrow
+Y_{\rm PH,bulk}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete},
+\]
+其中最后一项保留完整边缘、移动切割、角点、联合、界面及配对 \(dY\) 接收。在线性化 \(L_0\) 的规范固定 Fredholm 分解、值域方程正则选择器与度为一约化映射条件下，分别解出 \(P\mathscr R_1=0\) 和 \(Q\mathscr R_1=0\)，再由 \(P+Q=I\) 回代得到完整乘积陪域零点。N3 的同根 \(C^2\) 矩形与独立负响应则是后续独立步骤，不能拿 LS 存在性替代。
+
+本文对 Fredholm／LS 的量词作如下限定：它只在原始 M7 定理所登记的规范固定 Banach 实现及其闭定义域上使用；不声称任意 Sobolev 阶数、任意背景或任意 M6 边界条件下的线性化算子都是 Fredholm。所用的非线性正则性、Schur 下界、度与值域选择器均按原始 \(\lambda=1\) 度为一见证的假设与结论引用，不从形式方程自动推出。若要把本文变成完全自包含的泛函分析证明，仍需在同一处列出该 Banach 对的具体完成范数及其线性化闭算子图范数；本修订不伪造原始文件未给出的 Sobolev 指数。
+
+原始依据：[M7 \(\lambda=1\) 度为一与精确 LS 回代](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-LAMBDA1-DEGREE-WITNESS-EXACT-LS-BACKSUBSTITUTION-AND-ORIGINAL-CLOSURE-2026-12-08.md)；[第九章 M7 详细证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-09-M7-Newton-Coupling-Absolute-Calibration.md)；[M7 N3 同根矩形与独立负响应](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-N3-ORIGINAL-DIAGONAL-POLAR-CLOSURE-AND-FINITE-POSITIVE-NEWTON-COUPLING-2026-12-11.md)。
+
+### 26.6.10 M9：先有源本地切割表示，再读出 Gram 正性
+
+13日修订
+
+M9 的证明顺序不是“先假设目标 Hilbert 表示，再用它证明原始正性，最后声称正性构造了该表示”。原始证明使用已建立的 source-native cut-generator
+\[
+J_{s,\Sigma}:\mathfrak P_{M9}^{\rm adm}
+\longrightarrow\mathfrak n_\Sigma\subset\mathcal A_\Sigma^0,
+\]
+其定义覆盖全部原始准入制备，并保持 dagger、gluing、完整源／所有者／历史／母核／分母及 RN 来源链。它与既有 M8 line section 交织，并在原始未归一化迹 \(\tau_L\) 上满足
+\[
+\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)
+=\tau_L\!\left(J_{s,\Sigma}(\mathcal M_1)^\dagger
+J_{s,\Sigma}(\mathcal M_2)\right).
+\]
+这里的 \(\tau_L\) 是原始 Lorentzian cut/closure evaluation，不是归一化 D37 路径概率期望。
+
+既有 cut-core representation theorem 已独立给出
+\[
+\tau_L(a^\dagger b)
+=\langle\Psi_\Sigma(a),\Psi_\Sigma(b)\rangle_{\mathcal K_\Sigma}.
+\]
+因此对任意有限准入制备族，
+\[
+\sum_{i,j}\overline c_i c_j
+\zeta_L(\mathcal M_i^\dagger\cup_\Sigma\mathcal M_j)
+=
+\left\|\sum_jc_j\Psi_\Sigma(J_{s,\Sigma}(\mathcal M_j))\right\|^2
+\geq0.
+\]
+Hilbert 向量与左正则表示来自先前已建立的 cut-core representation；本步只是将 source-native cut-generator 的全准入覆盖回代进既有表示，不重新构造 Gram/GNS，也不把概率期望替代原始迹。因此没有“以待证正性构造表示，再以该表示证明待证正性”的循环。
+
+原始依据：[M9 原始 source-native cut-generator、M8 line section 与 \(\tau_L\) 定理](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M9-ORIGINAL-GLOBAL-CLOSURE-01_SourceNative_CutGenerator_M8LineSection_and_OriginalTauL_Theorem_2026-12-05.md)；[第十一章 M9–M10 正性、GNS 与因子化](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-11-M9-M10-Positivity-GNS-Factorization.md)。
+
+### 26.6.11 M11：强连续性、稠密核心与 Stone 生成元
+
+13日修订
+
+固定同一切面 \(\Sigma\)，令 \(\mathcal D_{\rm cyl}\) 为由原始准入光滑柱集态、有限源／边界可观测量及其有限线性组合生成的稠密不变核心域。M11 的群律与酉性分别来自同一固定切面的精确柱集复合、定向反转和 M9 反射配对：
+\[
+T_\Sigma(0)=I,\quad
+T_\Sigma(t+s)=T_\Sigma(t)T_\Sigma(s),\quad
+T_\Sigma(t)^*=T_\Sigma(-t).
+\]
+在 \(\mathcal D_{\rm cyl}\) 上，原始固定切面 cap-sweep 定理给出实际物理时间参数下的矩阵系数连续性：
+\[
+t\longmapsto
+\langle\phi,T_\Sigma(t)\psi\rangle_{\mathcal H_\Sigma}
+\quad\text{连续},\qquad
+\phi,\psi\in\mathcal D_{\rm cyl}.
+\]
+其连续性是对实际 M11 柱集平移族的陈述；不是由 D37 离散递归的可测性、R1 图册变换或 Markov 核的 Borel 性自动推出。由酉性，
+\[
+\|(T_\Sigma(t)-I)\psi\|^2
+=2\|\psi\|^2
+-2\operatorname{Re}\langle\psi,T_\Sigma(t)\psi\rangle
+\longrightarrow0
+\]
+先对 \(\psi\in\mathcal D_{\rm cyl}\) 成立；再由 \(\mathcal D_{\rm cyl}\) 在 \(\mathcal H_\Sigma\) 中稠密及 \(\|T_\Sigma(t)\|=1\)，延拓到全 Hilbert 空间，得到强连续性。Stone 定理遂给出唯一自伴生成元 \(\widehat H_\Sigma\)。
+
+M6 哈密顿量的识别首先是共同核心域上的算子等式
+\[
+\widehat H_\Sigma\psi
+=H_{\rm M6}^{\rm red}[\xi]\psi,\qquad
+\psi\in\mathcal D_{\rm cyl}.
+\]
+只有在原始 M11 核心定理证明 \(\mathcal D_{\rm cyl}\) 是 \(\widehat H_\Sigma\) 的核心域时，才进一步得到
+\[
+\overline{H_{\rm M6}^{\rm red}[\xi]|_{\mathcal D_{\rm cyl}}}
+=\widehat H_\Sigma.
+\]
+因此正文不把共同定义域上的逐点等式与闭包相等混为一谈；移动嵌入边界项和 \(\partial_t\chi_t\) 项均保留。
+
+原始依据：[第十二章 M11–M12 Stone 生成元与谱测度](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/paper-chapters/Chapter-12-M11-M12-Stone-Spectral-Measure-Finite-Contraction.md)；[M11 强连续酉动力学与自伴生成元](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11_Strongly_Continuous_Unitary_Dynamics_and_Self_Adjoint_Generator_2026-11-29.md)；[M3/M5 固定端帽柱集几何实现](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M11-M12-M3M5-FIXED-CAP-CYLINDER-GEOMETRIC-REALIZATION-THEOREM-2026-12-08.md)。
 
 
 参考文献 
