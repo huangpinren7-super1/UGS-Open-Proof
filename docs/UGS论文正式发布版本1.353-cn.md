@@ -6784,7 +6784,8 @@ P_{\widehat H_\Sigma}:\text{物理Hilbert空间上的Stone投影值谱测度},
 \]
 \[
 \nu_\Sigma(B)=\overline\tau_{L,\Sigma}\!\left(P_{\widehat H_\Sigma}(B)\right):
-\text{由原始Lorentz迹对Stone谱投影作出的扩展值标量谱读出}。 源能量与 斯通 谱测度的识别，不是把 
+\text{由原始Lorentz迹对Stone谱投影作出的扩展值标量谱读出}。\]
+源能量与 斯通 谱测度的识别，不是把 
 ν
 3
 Y
