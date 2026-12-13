@@ -2721,7 +2721,7 @@ A_n\text{is博雷尔and唯一的},\qquad\operatorname{diam}A_n(\alpha)=\epsilon\
 
 这里必须区分两种“最小的选择器”： M3的最小有理数\((T_s)\)选择的是因果菱形的时间/截断尺度；D16的\((\mathsf{Sel}_{\rmrat})\)选择的是父态源单元中的局部紧盒。 前者决定M3零超曲面片/端帽/角点的参数，后者决定几何芽的规范承载局部片；它们都可数且博雷尔，但目标空间、输入约束与输出类型不同，不能互相替代。
 
-UGS递归结构把D16从单个正则单元推广到可数已登记的源图册。 将单元族\(({C_j})\)依固定枚举作不交化，得到两两不交博雷尔胞\((\widehatC_j)\)。 每个单元细分为正则分层\((R_j)\)与非正则/缺少正则芽的\((N_j)\)；在\((R_j)\)中再依选择器是否成功分为局部片-成功\((S_j)\)与几何的残差\((G_j)\)。于是 
+UGS递归结构把D16从单个正则单元推广到可数已登记的源图册。 将单元族\(({C_j})\)依固定枚举作不交化，得到两两不交博雷尔胞\((\widehat{C}_j)\)。 每个单元细分为正则分层\((R_j)\)与非正则/缺少正则芽的\((N_j)\)；在\((R_j)\)中再依选择器是否成功分为局部片-成功\((S_j)\)与几何的残差\((G_j)\)。于是 
 \[
 \Omega_{\rm atlas}
 =
@@ -4782,17 +4782,17 @@ X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),
 固定原始共同源—历史—图册载体同源根\((R_\star)\)、共同商空间及原始N3方向。 已证明的同根源/PH一阶变分恒等式为
 \[
 C_{N3}=-2\kappa_\star A_{N3}.
-\tag{9.8.1}
+\tag{17.109}
 \]
 独立费歇尔–里斯正响应与M8/M6对角极化响应满足
 \[
 A_{N3}>0,\qquad B_{N3}>0.
-\tag{9.8.2}
+\tag{17.110}
 \]
-的终局同一父子壳上\((C^2)\)矩形、完整M6接收与独立负号 回代给出
+由终局同一父子壳上的\((C^2)\)矩形、完整M6接收及独立负号回代，得到
 \[
 C_{N3}=-B_{N3}<0.
-\tag{9.8.3}
+\tag{17.111}
 \]
  因此可以解出 
 \[
@@ -4801,7 +4801,7 @@ C_{N3}=-B_{N3}<0.
 G_N=\frac{\kappa_\star}{8\pi}
 =\frac{B_{N3}}{16\pi A_{N3}}\in(0,\infty).
 }
-\tag{9.8.4}
+\tag{17.112}
 \]
 
 
@@ -4811,7 +4811,7 @@ P\mathfrak F_7(R_\star;z_\star)=0,\qquad
 Q\mathfrak F_7(R_\star;z_\star)=0
 \Longrightarrow
 \mathfrak F_7(R_\star;z_\star)=0.
-\tag{9.8.5}
+\tag{17.113}
 \]
  完整残差包含PH、独立联络、阿尔诺维特–德西特–米斯纳与完整M6接收。 该物理态存在性不依赖额外的R3全场作用量-自然的双射。
 
@@ -4953,7 +4953,7 @@ I&0\\B_\star^{-1}C_\star&I
 \widetilde N(0)=D\widetilde N(0)=0.
 \tag{24.10}
 \]
- 若在闭球\((\overlineB_R)\)上进一步给出 
+ 若在闭球\((\overline{B}_R)\)上进一步给出 
 \[
 \sup_{\|h\|_{X_{\mathrm{gf}}}\le R}
 \|D^2\widetilde N(h)\|
@@ -5153,7 +5153,7 @@ K_{k:n}=K_{k:j}K_{j:n},\qquadk<j<n.
 
 第三步（正RN余循环与量子相位的类型分离）。 同一母源测度在匹配图册重叠上的拉东–尼科迪姆链规则给出
 \[
-J_{ki}=J_{kj}\circ\Xi_{ij},J_{ji}.
+J_{ki}=J_{kj}\circ\Xi_{ij}\,J_{ji}.
 \]
  该余循环取值于正实数；它不等于(U(1))相位。 只有H5给出的预量子联络、实际准入的箭头的保连接提升与兼容整体绕行才把相位提升为归一化的群胚余循环。
 
@@ -5566,7 +5566,7 @@ J_F=\frac{d(F_\nu)}{d\nu'}.
 
 这条转动-子群构造是M8相位-纤维的具体来源之一；扩张到全部准入的切割/粘合/微分同胚箭头时，仍由H5的全部-准入的-箭头联络-保持提升条件统摄。
 
-§18.7.4归一化的群胚2-余循环 令\((a:x\to y)\)、\((b:y\to z)\)为准入的可逆的箭头。 选定保连接提升\((\widehata,\widehatb,\widehat{b\circa})\)，定义 
+§18.7.4归一化的群胚2-余循环 令\((a:x\to y)\)、\((b:y\to z)\)为准入的可逆的箭头。 选定保连接提升\((\widehat{a},\widehat{b},\widehat{b\circa})\)，定义 
 \[
 \boxed{
 \widehat b\,\widehat a
@@ -5596,7 +5596,7 @@ c(1_y,a)=c(a,1_x)=1.
 \]
 –(18.68) 就是归一化(U(1))群胚2-余循环。 若同曲率连接相差平坦的联络，则仍可能相差平坦的整体绕行特征；该特征必须由H5的规定整体绕行/规范选择固定，不能只从曲率(18.54)推出唯一性。
 
-§18.7.5振幅拟函子 令\((\mathcal L)\)是预量子相位线上的希尔伯特完备化，并将每一个准入的协边/对应映射为相应的幺正的或希尔伯特对应算子\((\widehatU(\mathfrak m))\)。 对可复合的量子箭头， 
+§18.7.5振幅拟函子 令\((\mathcal L)\)是预量子相位线上的希尔伯特完备化，并将每一个准入的协边/对应映射为相应的幺正的或希尔伯特对应算子\((\widehat{U}(\mathfrak m))\)。 对可复合的量子箭头， 
 \[
 \widehat U(\mathfrak m_2)\widehat U(\mathfrak m_1)
 =c(\mathfrak m_2,\mathfrak m_1)
@@ -6556,7 +6556,7 @@ B=\widehat a_{\mathcal N}\in\mathcal L^1(\mathcal H_B),
 \]
  (19.53)–(19.56)给出标准迹-类/有限的-维数的实现。
 
-在原始M10定义域上，标量语义保持为 [\(\zeta_L(\mathcal M)\)\(\tau_L(\widehata_{\mathcal M})\)] 及其M9切割-配对表示。 结合(19.52)与原始有限的闭合配对迹恒等式，得到 
+在原始M10定义域上，标量语义保持为 [\(\zeta_L(\mathcal M)\)\(\tau_L(\widehat{a}_{\mathcal M})\)] 及其M9切割-配对表示。 结合(19.52)与原始有限的闭合配对迹恒等式，得到 
 \[
 \begin{aligned}
 \zeta_L(\mathcal M\sqcup\mathcal N)
@@ -6702,7 +6702,7 @@ U(t)^*=U(-t).
 -2\operatorname{Re}\langle\psi,U(t_0)^*U(t)\psi\rangle
 \tag{20.2}
 \]
- 得强连续性。 斯通定理给出唯一自伴生成元\((\widehatH_\Sigma)\)，其定义域为 
+ 得强连续性。 斯通定理给出唯一自伴生成元\((\widehat{H}_\Sigma)\)，其定义域为 
 \[
 \mathcal D(\widehat H_\Sigma)
 =
@@ -6814,7 +6814,7 @@ H
 \[
 P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),
 \qquad
-\nu_\Sigma(B)=\overline\tau_L(P_\Sigma(B)).
+\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(P_\Sigma(B)).
 \tag{20.9}
 \]
 则\((\nu_\Sigma)\)是同一原始迹对同一斯通投影值测度（投影值测度）的谱读出；由(20.7)，
@@ -6826,35 +6826,13 @@ P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),
 
 20.2.2原始源能量测度与 斯通 谱测度的识别 上文涉及三种不同测度对象，必须保持类型区分：
 
-ν
-3
-Y
-：UGS 完整路径/源历史的原始测度；
-P
-H
-^
-Σ
-：斯通 自伴生成元在物理 希尔伯特 空间上的投影值谱测度；
-ν
-Σ
-(
-B
-)
-=
-τ
-―
-L
-,
-Σ
-(
-P
-H
-^
-Σ
-(
-B)
-)
-：由原始 洛伦兹迹 对 斯通 谱投影作出的扩展值标量谱读出。 源能量与 斯通 谱测度的识别，不是把 
+\[
+\nu_{3Y}:\text{UGS完整路径／源历史的原始测度},\qquad
+P_{\widehat H_\Sigma}:\text{物理Hilbert空间上的Stone投影值谱测度},
+\]
+\[
+\nu_\Sigma(B)=\overline\tau_{L,\Sigma}\!\left(P_{\widehat H_\Sigma}(B)\right):
+\text{由原始Lorentz迹对Stone谱投影作出的扩展值标量谱读出}。 源能量与 斯通 谱测度的识别，不是把 
 ν
 3
 Y
@@ -6943,7 +6921,7 @@ M9原始同源对角迹读出与阶段I的同载体能量恒等式共同识别
 \boxed{
 \nu_\Sigma(B)
 =
-\tau_L(\mathbf1_B(\widehat H_\Sigma))
+\overline\tau_{L,\Sigma}(\mathbf1_B(\widehat H_\Sigma))
 =
 \Lambda_\Sigma^\tau
 \bigl(\{\omega:
@@ -7692,7 +7670,7 @@ L
 
 该扩张只作用于由原始 准入代数 生成的左表示 冯·诺依曼代数，不表示任意全算子代数、任意无限维 扇区 或任意 恒等算子 都具有有限迹。
 
-§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元\((\widehatH_\Sigma)\)自伴，并隶属于\((\mathcal M_\Sigma^L)\)。对每个博雷尔集(B)， 
+§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元\((\widehat{H}_\Sigma)\)自伴，并隶属于\((\mathcal M_\Sigma^L)\)。对每个博雷尔集(B)， 
 \[
 P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
 \in\mathcal M_\Sigma^L.
@@ -7723,7 +7701,7 @@ P_\Sigma(B)=0
 \iff\nu_\Sigma(B)=0.
 \tag{26.18}
 \]
- 阶段I的全物理希尔伯特下界\((\widehatH_\Sigma\geE_{0,\Sigma}I)\)给出
+ 阶段I的全物理希尔伯特下界\((\widehat{H}_\Sigma\geE_{0,\Sigma}I)\)给出
 \[
 \operatorname{supp}\nu_\Sigma
 \subseteq[E_{0,\Sigma},\infty).
