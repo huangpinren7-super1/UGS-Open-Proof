@@ -3674,7 +3674,7 @@ C_{\rm N3}
 17.1.2完整\((\lambda=1)\)物理态 设规范固定场空间与残差空间为巴拿赫空间\((X_{\mathrm{gf}},Y)\)， 完整单位耦合残差 
 \[
 \mathscr R_1:X_{\rm gf}\to Y,\qquad
-Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
+Y=Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}
 \oplus Y_{\rm M6,complete}.
 \tag{17.6}
 \]
@@ -4432,7 +4432,7 @@ R_\star:=(M_D,\pi_\star,N=101,p=0,W2.w2),
 \]
 其中 
 \[
-Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
+Y=Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}
 \oplus Y_{\rm M6,complete}.
 \tag{17.73}
 \]
@@ -4809,8 +4809,7 @@ Q\mathfrak F_7(R_\star;z_\star)=0
 \]
  其第三分量始终包含边缘、移动的-边界、角点、联合、界面与配对-(dY)接收。 故正确的目标空间是乘积空间 
 \[
-Y=Y_{\mathrm{PH,bulk}}\oplus
-Y_{\mathrm{ADM}}\oplus
+Y=Y_{\mathrm{PH,bulk}}\oplus Y_{\mathrm{conn}}\oplus Y_{\mathrm{ADM}}\oplus
 Y_{\mathrm{M6,complete}},
 \tag{24.1}
 \]
@@ -4838,7 +4837,7 @@ Y=\operatorname{Ran}L_0\oplus C,
 :=\|h\|_{X_0}+\|L_0h\|_{Y_0}.
 \tag{24.3}
 \]
- 当且仅当\((L_0)\)闭时，\(((D(L_0),|\cdot|{D(L_0)}))\)是巴拿赫空间； 此时[L_0:\(D(L_0)\){\mathrm{graph}}\toY_0]是有界线性算子。
+ 当且仅当\((L_0)\)闭时，\(((D(L_0),\|\cdot\|_{D(L_0)}))\)是巴拿赫空间； 此时[L_0:\left(D(L_0),\|\cdot\|_{D(L_0)}\right)\longrightarrow Y_0]是有界线性算子。
 
 若原始证明采用已经完成的巴拿赫场空间\((X{\mathrm{gf}})\)，则须证明其范数与(24.3)所定义的图范数相容，并明确\((D(L_0))\)是否就是该空间。 这一表述采用闭算子图范数的标准结论。彭茨的演化方程论文明确说明：闭算子(A)的定义域在(|x|+|Ax|)图范数下为巴拿赫空间。
 
@@ -4893,7 +4892,7 @@ S_\star=A_\star-C_\star^*B_\star^{-1}C_\star.
 \]
  若
 \[
-M_C:=|C_\star|<\infty.
+M_C:=\|C_\star\|_{\mathcal L(K,X_1)}<\infty.
 \]
 则块分解 
 \[
@@ -4970,7 +4969,7 @@ I&0\\B_\star^{-1}C_\star&I
 §17.3.10 完整物理态的 M7 Fredholm/度定理调用 本论文中不重复 M7的原始函数分析证明。也不引入外部原始论文论证。 固定原始 源根 
 R
 ⋆
- 与其准入规范场载体，直接使用 M7 另行提供证明的完整的 LS/degree 定理。 该定理的定义域和值域按如下类型固定： [ \mathscr R_1:X_{\rm gf}\longrightarrow Y_{\rm PH,bulk}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,完整的}. ] 其中 
+ 与其准入规范场载体，直接使用 M7 另行提供证明的完整的 LS/degree 定理。 该定理的定义域和值域按如下类型固定： [ \mathscr R_1:X_{\rm gf}\longrightarrow Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,完整的}. ] 其中 
 Y
 M
 6
@@ -8284,7 +8283,7 @@ M4 的两条光学路线具有不同的载体和量词，不能合并成一个�
 M7 的完整物理零点与 N3 归一化是两个不同证明步骤。前者使用固定源根上的完整残差
 \[
 \mathscr R_1:X_{\rm gf}\supset D(L_0)\longrightarrow
-Y_{\rm PH,bulk}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete},
+Y_{\rm PH,bulk}\oplus Y_{\rm conn}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete},
 \]
 其中最后一项保留完整边缘、移动切割、角点、联合、界面及配对 \(dY\) 接收。在线性化 \(L_0\) 的规范固定 Fredholm 分解、值域方程正则选择器与度为一约化映射条件下，分别解出 \(P\mathscr R_1=0\) 和 \(Q\mathscr R_1=0\)，再由 \(P+Q=I\) 回代得到完整乘积陪域零点。N3 的同根 \(C^2\) 矩形与独立负响应则是后续独立步骤，不能拿 LS 存在性替代。
 
