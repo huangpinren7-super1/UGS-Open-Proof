@@ -3441,7 +3441,13 @@ M6F定义配对后的边缘/角点代表元：
 
 §16.8.1完整状态上的同一构造器 把M6的所有对象打包为 
 \[
-\begin{aligned}\mathfrak C_6(s,v)=(&e_s,g_s,\omega_s,F_s,T_s,P_s;\mathcal H_s^\pm,\Sigma_s^\pm,S_s,\text{定向},&\mathcal P_{\partial\mathcal R_s},v,\omega_s^v;\theta_{\mathrm{PH}},\varpi_{\mathrm{PH}},\Theta^{\mathrm{ext}},\Omega^{\mathrm{ext}},Q_S,\mathcal J_S,[dY]{\mathrm{paired}}).\end{aligned}
+\begin{aligned}
+\mathfrak C_6(s,v)=
+(&e_s,g_s,\omega_s,F_s,T_s,P_s;\\
+&\mathcal H_s^\pm,\Sigma_s^\pm,S_s,\text{定向};\\
+&\mathcal P_{\partial\mathcal R_s},v,\omega_s^v;\\
+&\theta_{\mathrm{PH}},\varpi_{\mathrm{PH}},\Theta^{\mathrm{ext}},\Omega^{\mathrm{ext}},Q_S,\mathcal J_S,[dY]_{\mathrm{paired}}).
+\end{aligned}
 \tag{16.73}
 \]
  其中\((\mathcal P{\partial\mathcal R_s})\)的参考截面来自M2/M5，(v)是其上的相对的-标架坐标。 每个条目都是已有博雷尔状态场、图册映射、拉回、洛伦兹群运算或紧的-角点积分的函数。因此该元组在已声明正则载体上是博雷尔可观测量。
