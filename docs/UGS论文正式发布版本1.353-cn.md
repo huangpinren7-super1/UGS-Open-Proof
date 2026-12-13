@@ -6219,13 +6219,23 @@ v_j=\Psi_\Sigma(J_{s,\Sigma}(\mathcal M_j)).
 \tau_L(a^\dagger)=\overline{\tau_L(a)}
 \tag{19.28}
 \]
-在原始迹定义域上成立； 源本地映射与伴随/已有切割反酉的相容。 将(19.28)回代到原始标量求值，得到 [\(\zeta_L(\mathcal M^\dagger)\)\overline{\(\zeta_L(\mathcal M)\)}.] 因此M9的R条件、M9的G条件、M9的P条件全都成立。 证毕。
+在原始迹定义域上成立； 源本地映射与伴随/已有切割反酉的相容。 将(19.28)回代到原始标量求值，得到 \(\zeta_L(\mathcal M^\dagger)=\overline{\zeta_L(\mathcal M)}\)。 因此M9的R条件、M9的G条件、M9的P条件全都成立。 证毕。
 
-M9 的正性证明使用原始 准入制备类 上的 源本地切割生成元 [ J_{s,\Sigma}:\mathfrak P_{M9}^{\rm adm}\to\mathfrak n_\Sigma \subset\mathcal A_\Sigma^0 ] 及其与 M8 线截面 的 intertwining。对原始 准入匹配对，必须保留原始未归一化 洛伦兹迹 的交换恒等式 [ \(\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)\)
-\tau_L\!\left( J_\({s,\Sigma}(\mathcal M_1)\)^\dagger J_\({s,\Sigma}(\mathcal M_2)\) \right). ] 在原始 切割核心域表示 上，$\(\tau_L(a^\dagger b)\)$ 再等于对应 希尔伯特 内积。由此有限 Gram 二次型写成向量范数平方。 整个推导不把 
-τ
-L
- 替换成归一化 D37 路径概率期望，也不要求超出原始 M9 域的 完整迹密度扩张。
+M9 的正性证明使用原始准入制备类上的源本地切割生成元
+\[
+J_{s,\Sigma}:\mathfrak P_{M9}^{\rm adm}
+\longrightarrow\mathfrak n_\Sigma\subset\mathcal A_\Sigma^0
+\]
+及其与 M8 线截面的交织关系。对原始准入匹配对，原始未归一化洛伦兹迹满足
+\[
+\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)
+=
+\tau_L\!\left(
+J_{s,\Sigma}(\mathcal M_1)^\dagger
+J_{s,\Sigma}(\mathcal M_2)
+\right).
+\]
+在原始切割核心域表示上，\(\tau_L(a^\dagger b)\)等于相应希尔伯特内积，由此有限 Gram 二次型成为向量范数平方。整个推导保留原始迹与原始准入定义域。
 
 §19.4.1原始切割配对诱导的预希尔伯特空间 在原始切割*-代数的既有有限的-配对核心域上定义 
 \[
