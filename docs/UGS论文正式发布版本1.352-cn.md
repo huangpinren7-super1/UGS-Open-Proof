@@ -5518,7 +5518,7 @@ F_\nabla=-\frac{i}{\hbar}\Omega_{\rm red}.
 
 证明。由H4，\((G_F)\)在约化的切向上正定，\((\Omega_{\rmred})\)非退化且反对称。 定义线性算子
 \[
-A=G_F^{-1}\Omega_{\rm red},
+A=G_F^{-1}\Omega_{\rm red}.
 \tag{18.56}
 \]
 其中\((\Omega_{\rmred}(u,v)=G_F(Au,v))\)（固定该符号约定）。 由反对称性，(A)对\((G_F)\)斜伴随-伴随；因此\((-A^2)\)是正自伴算子。
@@ -5758,7 +5758,9 @@ P_1U_1\psi\right\|,
 
 §18.9.3重新加括号的粘合 对三段协边，源核复合由(18.33)结合；希尔伯特对应复合由(18.60)的结合子和五边形识别； 量子提升的相位由(18.67)2-余循环恒等式保证。故 
 \[
-(\mathfrak m_3\circ\mathfrak m_2)\circ\mathfrak m_1\quad\text{与}\quad\mathfrak m_3\circ(\mathfrak m_2\circ\mathfrak m_1)
+(\mathfrak m_3\circ\mathfrak m_2)\circ\mathfrak m_1
+=
+\mathfrak m_3\circ(\mathfrak m_2\circ\mathfrak m_1).
 \tag{18.79}
 \]
 得到同一总振幅。 该结论是切割和粘合的括号化不变性。它并不意味着同物理插入算子可以任意交换，也不允许打乱物理的因果的插入次序。
