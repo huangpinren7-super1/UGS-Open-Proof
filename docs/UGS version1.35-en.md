@@ -33,31 +33,31 @@ This paper does not claim that M1–M12 alone unconditionally imply every physic
 
 
 
-Part I. Mathematical Foundations of the UGS Unified Generative Recursive Structure
+## Part I. Mathematical Foundations of the UGS Unified Generative Recursive Structure
 
-Introduction: From State Transition to Endogenous Generation
-1.1 The Research Problem
+## Chapter 1. Introduction: From State Transition to Endogenous Generation
+### 1.1. The Research Problem
 A common recursive model can be written as
 \[ x_{n+1}=F_n(x_n,\xi_{n+1}). \]
 However, this expression by itself does not guarantee recursive closure. If the next source entry still depends on an unrecorded primitive-source identity, history order, owner attribution, parent context, local conditional denominator, geometric pointer, or unrealized branch, then \(x_n\) is not a complete state that determines the future. The system must still retrieve information from external records or introduce undeclared rules temporarily at each step.
 The UGS structure investigates a stronger question: UGS is a mathematical structure that we have designed to be capable of self-observation and complete recursion. Does there exist a complete state \(X_n\) such that all source and historical information required for the next step is contained in \(X_n\) together with its fixed primitive-source context; the next source entry is determined by a measurable internal observation of \(X_n\); and the same source-local generation constructor turns the current state and a source mark into a complete successor? If the answer is yes, recursion is no longer a state update driven by an external observer, but an internally self-observing, repeatedly applied, indefinitely endogenous generation law. “Endogenous” has a strict measurable meaning in this paper: the primitive source and its measure are fixed data of the mathematical model; endogeneity means that the conditional entry at the next step is determined by a Borel observation of the current complete state.
 
-1.2 Three Levels That Must Not Be Confused
+### 1.2. Three Levels That Must Not Be Confused
 The UGS structure contains three distinct groups of structures:
 1) Physical–informational two-layer evolution. Physical successors, no-birth outcomes, terminal outcomes, stopped outcomes, defects, unresolved outcomes, and other typed residuals are distinct destinations in the complete mother kernel. Informational history may continue to exist even when a physical branch stops.
 2) Geometric–informational dual paths. The geometric readout extracts from the complete state the Lorentzian metric, frame coframe, event charts, null boundaries, and boundary phase space. The informational readout retains history, owner genealogy, residuals, conditional kernels, and Radon–Nikodym data. The two share the same source state but have different output types.
 3) Discrete recursion–continuous physical time. \(n\) denotes the recursive generation depth of the primitive structure; physical time \(t\), by contrast, arises from the subsequently fixed cut cylinder, Hamiltonian, and strongly continuous unitary group.
 These three distinctions constitute the type discipline for all proofs in this paper.
 
-Basic Measurable Structure and Complete State
-2.1 Primitive-Source Context
+## Chapter 2. Basic Measurable Structure and Complete State
+### 2.1. Primitive-Source Context
 Let \((\mathsf S,\mathcal B_{\mathsf S})\) be a standard Borel source space, and let \(\mu\) be the specified primitive source measure. A source record carries provenance and normalization data \(\mathfrak d\), including primitive identity, the original denominator, conditional fibers, applicable Radon–Nikodym derivatives, and their provenance relations. We call
 \[ \mathfrak S=(\mathsf S,\mathcal B_{\mathsf S},\mu,\mathfrak d) \]
 the primitive-source context.
 Conditional denominators in different contexts must not be regarded as identical merely because their symbolic forms look similar. The corresponding Radon–Nikodym derivatives may be compared only after a common dominating measure, an actual measure decomposition, and a genuine overlap relation have been established.
 
-2.2 Complete State
-According to the definitions above, at level (n), the complete state of UGS is
+### 2.2. Complete State
+According to the definitions above, at level \(n\), the complete state of UGS is
 \[ X_n= \bigl( S_n,O_n,H_n^{\rm act},R_n^{\rm typed}, \Gamma_n,P_n,I_n,K_n,D_n \bigr). \tag{2.1} \]
 Its components are as follows:
 \(S_n\): primitive/mother-source identity, source context, and source parameters;
@@ -71,7 +71,7 @@ Its components are as follows:
 \(D_n\): original denominator, conditional-fiber normalization, and Radon–Nikodym provenance chain.
 Let \(\pi_{\rm act}\) denote the projection retaining only the active physical configuration. In general, \(\pi_{\rm act}\) is not injective and need not be a sufficient statistic for future transitions. Even if two states have the same active physical configuration, they may have different owner genealogies, historical prefixes, residual records, or conditional denominators, and therefore different future distributions. Any state reduction must be justified by a measurable factorization, predictive sufficiency, or an appropriate lumpability theorem.
 
-2.3 Six Primitive Self-State Closure Conditions
+### 2.3. Six Primitive Self-State Closure Conditions
 The admissible carrier of UGS satisfies the following six construction conditions:
 (Condition C1) Internal source entry. There exist a standard Borel observation space \(V\), a Borel map \(\mathcal O:X\to V\), and a probability kernel \(\Lambda\) from \(V\) to a standard Borel mark space \(Z\). The next-source-entry law at state \(x\) is \(\Lambda(\mathcal O(x),dz)\).
 (Condition C2) Recursive invariance. Every admissible successor belongs to the same type-complete state space or is explicitly assigned to an extended typed destination. No successor outside the state space may be discarded.
@@ -117,6 +117,8 @@ For every initial source law, the pushforward submeasures of all destinations su
 C1 corresponds to internal source entry; C2 to recursive invariance; C3 to generation of the admissible family; C4 to destination completeness; C5 to measure completeness; and C6 to Borel and projection regularity.
 
 
+## Chapter 3. Owner Genealogy, History, and Radon–Nikodym Descent
+
 ### 3.1. Owner and Occurrence
 
 A primitive owner may appear in multiple events, charts, T/P action slots, or records. An occurrence is one appearance; the owner is the primitive identity generating those appearances. Let
@@ -132,16 +134,16 @@ be the Borel association from occurrences to the owner registry; it may be many-
 \]
 Each primitive owner's source weight is therefore counted once, at its first registration. Repeated T/P slots, events, or chart appearances do not create additional primitive-source factors.
 
-3.2 History and Residuals
+### 3.2. History and Residuals
 In the structure introduced above, the informational and physical structures are two separate paths. Complete history is not identical to the sequence of physical events that have been realized. A typed residual may have no current physical successor and yet continue to preserve the primitive source, owner, parent, temporal order, pointers/roots/segments, original denominator, and applicable continuation information. A residual may continue to evolve under the same mother kernel, or may terminate according to its genuine type. The fact that a residual can be retained does not mean that every residual must continue indefinitely.
 
-3.3 Primitive Denominators and Radon–Nikodym Cocycles
+### 3.3. Primitive Denominators and Radon–Nikodym Cocycles
 Let \((\mu_c,\mu_d)\) be measures on two source charts that are mutually absolutely continuous on their genuine common-source overlap. Define
 \[ \rho_{cd}=\frac{d\mu_c}{d(\mu_d\circ\chi_{cd})}. \]
 On a genuine triple overlap, the Radon–Nikodym chain rule gives
 \[ \rho_{ce} =\rho_{cd}\,(\rho_{de}\circ\chi_{cd}) \quad\text{almost everywhere}. \tag{3.2} \]
 The Radon–Nikodym derivative here includes source weights, coordinate Jacobian determinants, and conditional-kernel factors.
-If a parent-dependent child context is generated by a kernel (Q_{d|c}), so that
+If a parent-dependent child context is generated by a kernel \(Q_{d|c}\), so that
 \[ \nu_d=\nu_c Q_{d|c}. \tag{3.3} \]
 then (3.3) is a directed extension, not an invertible chart transition, and cannot be substituted into (3.2) as a cocycle.
 For each pair of charts $c,d$, first fix the genuine common-source overlap $U_{cd}$, a source-preserving Borel bijection $\chi_{cd}$, and a common dominating measure for the corresponding measures. Only when $\mu_c|_{U_{cd}}$ and $(\mu_d\circ\chi_{cd})|_{U_{cd}}$ are mutually absolutely continuous do we define
@@ -166,7 +168,7 @@ Under the standard Borel chart, genuine common-source overlap, source-preserving
 
 Proof. Under a common dominating measure, the Radon–Nikodym chain rule holds on triple overlaps. The source-preserving bijection ensures that the same primitive source point is merely re-expressed in two charts, rather than replaced by a new source. Since $Q_{d|c}$ is a conditional probability kernel, it pushes the parent law forward to the child law; unless reversibility and measure equivalence are separately proved, it is not a chart map. Thus the chart cocycle and directed generation must be kept distinct. Q.E.D.
 
-3.4 Parent-State/Suffix Measure Decomposition and Its Order Independence
+### 3.4. Parent-State/Suffix Measure Decomposition and Its Order Independence
 This decomposition completes the interface between source-chart descent and the parent-state conditional kernel. Let \(M\) be an admissible parent variable, \(\beta_0(dM)\) its base measure, \(D(M)>0\) the actual parent-state denominator, and \(\bar\mu^M(d\eta)\) a suffix-source measure kernel measurable with respect to \(M\). Define the parent-state marginal measure and conditional suffix law by
 \[ \kappa^M(d\eta)=\frac{\bar\mu^M(d\eta)}{D(M)}, \qquad \beta(dM)=D(M)\,\beta_0(dM). \tag{3.4} \]
 Then the same joint source measure can be written as
@@ -179,7 +181,9 @@ If the kernels and maps above are all Borel measurable and the corresponding int
 
 Proof. Both orders of operation act on the same joint measure \(\Pi\), not on two parent-state conditional laws that may be freely substituted for one another. For nonnegative measurable or integrable functions, the Fubini–Tonelli theorem permits the relevant order of integration to be exchanged. Uniqueness of measure disintegration on standard Borel spaces then identifies the joint target measures produced by the two constructions as the same measure. The pointwise denominator $D(M)$ in (3.4) remains part of the parent-state conditional law. In the joint expression (3.5), it is paired with the parent-state marginal weight; this does not mean that another denominator may be substituted inside the conditional law. Nor does order independence of measure disintegration imply that physical update operators, nonlinear generators, or conditional evolutions on different parent states commute. Q.E.D.
 
-Finite Paths, Prefix Consistency, and Countable Recursion
+## Chapter 4. Finite Paths, Prefix Consistency, and Countable Recursion
+### 4.1. Finite Paths, Prefix Consistency, and Countable Recursion
+
 Given an initial probability law \(\nu_0\) and complete probability kernels \(K_0,\ldots,K_{n-1}\), the finite-path law is
 \[ \mathbb P_n(dx_0,\ldots,dx_n) =\nu_0(dx_0)\prod_{j=0}^{n-1}K_j(x_j,dx_{j+1}). \tag{4.1} \]
 Since each row is normalized on the complete destination space, integrating out the final coordinate recovers the preceding-level path law.
@@ -194,7 +198,7 @@ Suppose \(X_n\) are standard Borel spaces, \(\nu_0\) is a probability law, and e
 
 Proof. Define the probability of each finite-coordinate cylinder set by (4.1). Theorem 4.1 ensures that this value does not depend on a representation that extends the cylinder set to a higher finite depth. The standard Borel condition permits the successive use of conditional probability kernels; the Ionescu–Tulcea extension theorem then constructs a unique probability measure on the product path space. Its finite-dimensional marginals follow directly from the construction. If any row is only a physical subprobability kernel, the complete-probability premise of the extension theorem does not hold. One must first restore the complete row of typed destinations, rather than silently renormalizing the physical subkernel. Q.E.D.
 
-4.1 The UGS Double Projection: Geometric Boundary and Information Spine
+### 4.2. The UGS Double Projection: Geometric Boundary and Information Spine
 The two boundaries here cannot be merged: the certified boundary of geometric closure is the geometric boundary; the future predictive information carried by the complete history and residual state is the information spine. Residuals are legitimate components of the state of the UGS recursive structure. They may continue to evolve under the same mother kernel and cannot be deleted or set to zero merely because they have not yet entered the geometric-closure boundary.
 
 Define the geometric readout
@@ -211,6 +215,9 @@ Proof. The domain of \(\Pi_{\rm geo}\) requires regular Lorentzian data, embedda
 
 
 ## Part II. The M1–M12 Interface Architecture
+
+## Chapter 5. The M1–M12 Interface Architecture
+
 
 Each M-interface is established by proceeding from the complete UGS state and the original mother kernel; defining a source-local construction on its declared admissible carrier; proving that the construction is Borel, source-consistent, and compatible with genuine recursive successors; establishing the geometric, variational, amplitude, or operator identities required by the interface; and matching the output to the corresponding hypothesis inputs of the Stanford gravity paper, thereby completing a concise proof of the relevant downstream theorem or conclusion. These M-series interfaces hold globally in the sense that each holds for every admissible object in its original domain of definition—not for every arbitrary UGS state, every nonregular residual, or every geometric background.
 
@@ -654,6 +661,8 @@ The specific continuity statement for LQ-4 is as follows: for each pair of origi
 ## Part IV. Complete Technical Proofs of All M1–M12 Mathematical Interfaces
 
 This part collects the detailed proofs of all twelve interfaces.
+
+## Chapter 13. Complete Source Probability Space, Regularity, and Analytic Domains
 
 ### 13.1. Complete Source Probability Space and Path Carrier
 
@@ -7554,6 +7563,9 @@ The finite-rank conclusion of the M12 finite-causal-diamond theorem holds only o
 
 ## Part V. Contributions of M1–M12 as Endogenously Generated Interfaces to the Gravity-Quantization Paper
 
+## Chapter 26. Downstream Applications and Synthesis
+
+
 ### 26.1. The Stanford Gravity Paper and Its Input Structure
 
 This paper takes Venkatesa Chandrasekaran, *An algebraic quantization of gravity from the null cone*, arXiv:2611.34924v1 [hep-th] (submitted 25 November 2026; DOI: 10.48550/arXiv.2611.34924), as its target downstream paper. The Stanford gravity paper connects several distinct mathematical levels, including null-cone reduced phase space, boundary symplectic structure and Hamiltonian with edge modes, observable algebras and Hilbert representations, Lorentzian path-integral gluing and absolute convergence, finite-causal-diamond Hilbert spaces and area spectra, entropy, and semiclassical Einstein equations.
@@ -7651,20 +7663,7 @@ To make explicit the division of labor between the upstream UGS mathematical int
 
 The above sequence is sufficient to establish the one-way logical structure of this paper: UGS first constructs, from its own recursive mathematical structure, the mathematical inputs required by the Stanford paper; the Stanford gravity paper then completes downstream derivations under its finite-clock, Gaussian, focusing, black-hole, or semiclassical conditions. Downstream results need not be used in reverse as proof premises for original UGS theorems.
 
-### I.3. One-Way Proof Chain from UGS to the Stanford Paper
-
-\[
-\boxed{
-\text{UGS original source–history–geometry structure}
-\longrightarrow
-\text{original M1--M12 interfaces}
-\longrightarrow
-\text{upstream inputs required by the Stanford gravity paper}
-\longrightarrow
-\text{target physical results}.
-}
-\]
-External mathematical theorems are responsible only for standard analytic steps within each interface. Version 1 of the Stanford gravity paper is used only for downstream comparison and bears no responsibility for any upstream UGS proof. Therefore there is no circular reasoning, no enlargement of quantifiers, and no deletion of residuals.
+## Appendix H. Synthesis Theorem and Public Scope
 
 ### H.1. Synthesis Theorem
 
@@ -7694,7 +7693,23 @@ The domains, regularity, and representation conditions of the interfaces are as 
 - **M11:** density of \(\mathcal D_0\), continuity of matrix coefficients, common invariant core, and Hamiltonian-reception identity.
 - **M12:** closed form domain, physical-Hilbert compression, construction conditions for a faithful normal semifinite trace, membership of the projection-valued measure, finite bounded spectral windows, and the original scope of compatible contractions. Any stronger finite-heat-trace result is optional and conditional, not part of original M12/LQ-5.
 
-### References
+
+## Appendix I. One-Way Proof Chain from UGS to the Stanford Paper
+
+\[
+\boxed{
+\text{UGS original source–history–geometry structure}
+\longrightarrow
+\text{original M1--M12 interfaces}
+\longrightarrow
+\text{upstream inputs required by the Stanford gravity paper}
+\longrightarrow
+\text{target physical results}.
+}
+\]
+External mathematical theorems are responsible only for standard analytic steps within each interface. Version 1 of the Stanford gravity paper is used only for downstream comparison and bears no responsibility for any upstream UGS proof. Therefore there is no circular reasoning, no enlargement of quantifiers, and no deletion of residuals.
+
+## References
 
 [1] Venkatesa Chandrasekaran, “An algebraic quantization of gravity from the null cone,” arXiv:2611.34924v1 [hep-th], submitted 25 November 2026. DOI: 10.48550/arXiv.2611.34924.
 
