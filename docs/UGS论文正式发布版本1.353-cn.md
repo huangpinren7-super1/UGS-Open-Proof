@@ -4529,7 +4529,7 @@ G_N=-\frac{\mathcal G_u}{16\pi D_u\mathcal A_{\rm GC}}.}
  是源-到-牛顿系数映射： 同一个(u)先经(J)产生度量测试方向\((\Phi_u)\)，源端取原始吉布斯泛函的导数，几何端取同一度量上的爱因斯坦响应，再由共同场方程识别比例。 不能把一个源-记录切向、原始的所有者-速度-标记导数与任意规范-约化的PH/阿尔诺维特–德西特–米斯纳/M6场切向仅凭相同根标签就当作同一个(u)；所需的实际切向映射必须已经在两侧的准入的定义域上定义。 §17.6.2固有时钟表示 在固有时钟方向\((u_{\\mathrm{clk}})\)上，已有源/希尔伯特恒等式可写为 
 \[
 \mathcal W_{\rm clk}
-D\mathcal A_{\rm GC}[u_{\rm clk}]
+=D\mathcal A_{\rm GC}[u_{\rm clk}]
 =\rho_{g^\star}
 T_{H,\mu\nu}^\star n^\mu n^\nu,
 \tag{17.88}
@@ -4545,8 +4545,8 @@ G_{\mu\nu}[g^\star]n^\mu n^\nu}
 \]
  若另有同一根上的所有者质量沃德恒等式恒等式 
 \[
-\mathcal W_{\rm clk}\rho_{g^\star}
-=\mathsf M_{\rm prim},
+\mathcal W_{\rm clk}
+=\rho_{g^\star}\mathsf M_{\rm prim},
 \tag{17.90}
 \]
  则才可进一步写成 
