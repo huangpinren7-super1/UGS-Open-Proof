@@ -477,7 +477,7 @@ c(f,g)c(fg,h)=c(g,h)c(f,gh),
 \]
 and identity arrows give the normalization condition. Thus amplitudes transform naturally under cutting and gluing with the corresponding phase factor. Q.E.D.
 
-## M9–M10: Positivity, Hilbert/GNS Representation, and Disjoint-Union Factorization
+## 19. M9–M10: Positivity, Hilbert/GNS Representation, and Disjoint-Union Factorization
 
 ### 11.1. M9 Interface: Reality, Reflection Gluing, and Gram Positivity
 
@@ -546,7 +546,7 @@ The two component operators act on independent tensor factors. On the original f
 \]
 gives the first identity in (11.6). The empty cobordism is the tensor unit of the monoidal structure and its Hilbert space is \(\mathbb C\), so its unit amplitude is 1. Q.E.D.
 
-## M11–M12: Continuous Physical Time, Stone Generator, and Spectral Contraction
+## 20. M11–M12: Continuous Physical Time, Stone Generator, and Spectral Contraction
 
 ### 12.1. Fixed-Cut Cylinders and Continuous Physical Time
 
@@ -619,7 +619,7 @@ F_{\Sigma,h})\right)
 
 By the Hilbert-algebra construction theory in the M12 proof chapter of the UGS collected works, positivity, Cauchy–Schwarz, and local energy truncation construct the original unnormalized trace \(\tau_L\) on the admissible algebra; it defines (12.6) on Stone spectral projections. The spectral theorem gives (12.8), and Stage II ensures that the right-hand side is finite for original admissible pairings. For bounded spectral windows, the original trace projection bound gives finite spectral weight. Positive contraction functional calculus then gives the originally permitted finite contraction operators. This proof does not require \(\tau_L(I_{\mathcal H})<\infty\), and does not replace \(\tau_L\) with normalized UGS path probabilities. Q.E.D.
 
-### 12.2.1. The M11 Continuous-Time Representation and M12 Spectral-Contraction Theorem
+### 12.4. The M11 Continuous-Time Representation and M12 Spectral-Contraction Theorem
 
 This section organizes the fixed-cut cylinder group, Stone representation, projection-valued spectral measure, and positive contraction semigroup into a continuous operator-theoretic chain. Continuity, the spectral lower bound, and finiteness on energy windows are each stated on their corresponding Hilbert-space carrier and typed domain.
 
@@ -854,7 +854,9 @@ The source-native construction has the dependency order
 \tag{14.13}
 \]
 
-#### 14.1.1. Complete UGS State, Owner Segment, and Actual Velocity Readout
+### 14.4. Detailed Proof of M1–M3 on the Complete UGS Carrier
+
+#### 14.4.1. Complete UGS State, Owner Segment, and Actual Velocity Readout
 
 Use the authoritative complete-state dictionary
 \[
@@ -950,7 +952,7 @@ v\in\operatorname{supp}\lambda_{X_n,A_0}\right\}.
 \]
 Only genuinely admitted successor marks enter this construction. The cone is a geometric readout of the complete UGS recursion.
 
-#### 14.1.2. The Local Geometric Germ and the Actual Source Patch
+#### 14.4.2. The Local Geometric Germ and the Actual Source Patch
 
 The geometric germ converts recursive history, first-root ordering, exclusion constraints, and owner genealogy into a local geometric carrier in physical position-direction space. The internal-observation lemma defines
 \[
@@ -982,7 +984,7 @@ The D16 geometric-projection naturality theorem completes the passage from a ger
 \]
 An abstract germ alone does not determine an actual patch of fixed scale. The actual carrier is supplied by the same parent-state source cell/chart, and the first eligible box is selected from a previously fixed rational compact-box basis. On a registered regular source cell with nonempty interior, this selection is unique and Borel and satisfies the required diameter bound. This distinction is essential for M3: the entire diamond must lie in one actual event chart, not merely in an abstract tangent fibre.
 
-#### 14.2.1. A0 Positive-Mass Source Cell and Original Source Denominator
+#### 14.4.3. A0 Positive-Mass Source Cell and Original Source Denominator
 
 The primitive A0 mother-source is the hard-sphere grand-canonical measure
 \[
@@ -1069,7 +1071,7 @@ The full source measure decomposes as
 \]
 The second term retains every other \(N=1\) mark, every \(N\ne1\) sector, and all their source identities and masses. Selecting a positive-mass subcell neither removes its complement nor relabels it as a zero-mass error.
 
-#### 14.2.2. Actual Velocity Support and Exact Future Cone
+#### 14.4.4. Actual Velocity Support and Exact Future Cone
 
 For fixed \(x\in Q_x\), strict positivity of the velocity density on \(B_r(v_c)\) gives the exact support
 \[
@@ -1101,7 +1103,7 @@ Each primitive velocity mark therefore gives an actual future tangent vector \((
 For \(\tau>0\), the second equality follows by setting \(v=\xi/\tau\); for \(\tau=0\), the closed-cone condition forces \(\xi=0\). Conversely, every \(v\in B_r(v_c)\) generates the ray \(\tau(1,v)\), and taking the closure gives the stated cone.
 
 
-### 14.2.3. Lorentzian Inertia and Vacuum Property
+#### 14.4.5. Lorentzian Inertia and Vacuum Property
 
 Define the quadratic form
 \[
@@ -1160,7 +1162,7 @@ This endogenous branch consequently realizes a four-dimensional Ricci-flat vacuu
 
 **Proof.** Equations (14.37)–(14.38) give strictly positive mass under the original source. Equation (14.40) gives the closed ball as the actual velocity support. Equation (14.41) sends each supported velocity to an actual tangent vector. Equations (14.42)–(14.44) identify its closed positive cone with the quadratic form. Finally, (14.46)–(14.49) give nondegenerate Lorentzian inertia, while (14.50)–(14.52) give Ricci flatness. The primitive source, owner, history, and denominator are unchanged throughout. Q.E.D.
 
-### 14.2.4. Lifting the Local Construction to a Borel Geometric Field on the M1 Declared Carrier
+#### 14.4.6. Lifting the Local Construction to a Borel Geometric Field on the M1 Declared Carrier
 
 Proposition 14.5 supplies a concrete seed of nonemptiness and exact support. The carrier-global conclusion of M1 is not that “one example automatically represents every state”; rather, it uses the pointwise Borel constructor of the global geometric-lifting lemma.
 
@@ -1212,7 +1214,7 @@ This is a deterministic Borel readout from the complete state and actual continu
 
 An important qualification is required. If \(F(s)\) is larger than the selected ball, (14.60) is initially the Lorentzian cone of the selected cell; the existence of one positive-mass ball does not by itself imply \(C_s^+=C_s^{\mathrm{all}}\). On the specified cell of Proposition A, the actual velocity support is precisely that closed ball, so the two coincide there. M1 requires a legitimate Lorentzian geometric branch on the UGS-endogenously generated regular carrier.
 
-### 14.2.5. R1/R3 Naturality and Countable-Recursive Lifting
+#### 14.4.7. R1/R3 Naturality and Countable-Recursive Lifting
 
 Two different kinds of arrows must be distinguished.
 
@@ -1284,7 +1286,7 @@ Equation (14.72) lifts along the complete countable path; its Lorentzian metric/
 
 M2 does not generate a second metric. It takes the very same \(q_s\) already generated by M1, gives it an explicit canonical coframe factorization, and constructs from it the oriented tetrad and dual Plebanski simplicity field required by the target of the Stanford gravity paper.
 
-### 14.3.1. Explicit Construction of the Coframe
+#### 14.4.8. Explicit Construction of the Coframe
 
 Fix \(s\in\mathsf S_{\mathrm{LC}}\), and retain the Borel selectors \(c_s\in\mathbb R^3\), \(r_s>0\) from the global geometric-lifting lemma. Define
 \[
@@ -1321,7 +1323,7 @@ Since \(r_s>0\) and the future cone is selected by \(\tau=dt\ge0\), \(e_s^0\) ag
 
 Because \((c_s,r_s)\) are Borel selectors and (14.74) uses algebraic operations, \(s\mapsto(e_s^I,g_s)\) is a Borel field on the regular carrier.
 
-### 14.3.2. The Dual Plebanski Simplicity Branch
+#### 14.4.9. The Dual Plebanski Simplicity Branch
 
 Fix the internal Levi-Civita convention
 \[
@@ -1344,7 +1346,7 @@ Its simplicity and nondegeneracy can be checked directly:
 
 The boundary of the proof must be stated precisely: UGS source recursion generates \(e_s\), \(g_s\), positive orientation, and time orientation; the internal epsilon convention in (14.79) selects the dual Plebanski branch with which the interface is to match. Thus (14.80) proves construction of the source-local candidate interface field.
 
-### 14.3.3. R1 Branch Naturality and R3 Recalculation on the Child State
+#### 14.4.10. R1 Branch Naturality and R3 Recalculation on the Child State
 
 On a genuine same-physical-source R1 overlap, (14.64) gives invariance of \((c_s,r_s)\). Hence
 \[
@@ -1378,7 +1380,7 @@ On the A0 single-owner free-flight witness of Proposition 14.5, \((c_s,r_s)\) ar
 
 M3 introduces no new spacetime. It combines the already generated \((g_s,e_s)\) of M1/M2 with the parent-state affine owner segment of the internal-observation lemma, the source-cell local patch of D16, and the event-chart endpoint estimates to generate a finite causal diamond from one complete UGS state.
 
-### 14.4.1. Event-Chart Data Carried by the Same Complete State
+#### 14.4.11. Event-Chart Data Carried by the Same Complete State
 
 Fix a complete state \(s\) and require that it belong to the declared regular carrier \(\mathsf G_{\mathrm{reg}}\) of M3. The same state must carry all of the following:
 
@@ -1402,7 +1404,7 @@ The event chart is
 \]
 Here \(c_s\) is the center of the velocity-support ball, whereas \(v_o\) is the velocity of the owner segment in the internal-observation lemma. They are distinct construction quantities in general and must not be set equal without proof. Their difference is controlled precisely by the chart-margin selector below.
 
-### 14.4.2. Endogenous Choice of Positive Time Width from the Source-Cell Margin
+#### 14.4.12. Endogenous Choice of Positive Time Width from the Source-Cell Margin
 
 Fix in advance an enumeration of positive rationals \((q_k)_{k\ge1}\). For each \(s\in\mathsf G_{\mathrm{reg}}\), set
 \[
@@ -1429,7 +1431,7 @@ and define the center line using the center velocity \(c_s\) of the M1 future co
 x_c(t)=x_0+c_s(t-t_0). \tag{14.91}
 \]
 
-### 14.4.3. The Entire Causal Diamond Lies in the Same UGS Event Chart
+#### 14.4.13. The Entire Causal Diamond Lies in the Same UGS Event Chart
 
 For any point on the center line with \(t\in[t_-,t_+]\), its chart coordinate is
 \[
@@ -1457,7 +1459,7 @@ Thus, for any point \(x\) in the closed diamond, its chart coordinate \(u\) sati
 The last inequality is exactly the second condition in (14.88). Therefore not only the center line, but the entire closed causal diamond, is strictly contained in the same event chart of the internal-observation lemma/D16.
 
 
-### 14.4.4. Exact Formula for the Causal Diamond
+#### 14.4.14. Exact Formula for the Causal Diamond
 
 Define the endpoints
 \[
@@ -1508,7 +1510,7 @@ The finite truncated boundary carrier of M3 is the time truncation of this compl
 \]
 The complete diamond is the parent-state region; (14.103) is the finite truncated carrier used for the M3 boundary structure.
 
-### 14.4.5. Two Null-Hypersurface Sheets, Two Spacelike Caps, and the Common Corner
+#### 14.4.15. Two Null-Hypersurface Sheets, Two Spacelike Caps, and the Common Corner
 
 For \(n\in S^2\), write
 \[
@@ -1575,7 +1577,7 @@ A(S_s)=4\pi L_s^2
 \]
 All remaining incidence relations among the two null sheets and two caps are uniquely determined by (14.105)–(14.112): the two null sheets share the null–null corner (14.113), and each sheet intersects only its corresponding cap along a two-sphere.
 
-### 14.4.6. Borel Measurability, Child-State Recalculation, and Countable-Depth Lifting
+#### 14.4.16. Borel Measurability, Child-State Recalculation, and Countable-Depth Lifting
 
 By the global geometric-lifting lemma, \((c_s,r_s)\) are Borel; by the internal-observation lemma, \((o,x_o,v_o,I_o,t_0)\) are Borel; and by D16, \((Q_s,u_s,m_s,E_o)\) are Borel. Together with the fixed rational enumeration, all endpoints, embeddings, caps, corners, and areas in (14.88)–(14.113) are Borel functions of the complete state.
 
@@ -1632,15 +1634,15 @@ Thus the geometric interfaces M1, M2, and M3 are not embeddings of an externally
 
 **Proof.** Item 1 follows from (14.21)–(14.25) and (14.53)–(14.62); item 2 from (14.74)–(14.83); item 3 from (14.85)–(14.115); and item 4 from (14.63)–(14.72), (14.116)–(14.119), and the complete-row projection/countable-path theorem of the complete recursive-closure theorem. Every map has the same complete state as its input or derived coordinate; no new primitive source or independent geometry is introduced. Q.E.D.
 
-### 14.6.1. The M1 Source-Local Cone Selector
+#### 14.4.17. The M1 Source-Local Cone Selector
 
 For every complete state satisfying the geometric-availability conditions of the global geometric-lifting lemma, the support multifunction and fixed rational-ball basis give a canonical Borel source-cell selector. The resulting \((C_s^+,q_s)\) is the Lorentzian geometric readout on the selected admissible source cell. When the complete successor support is larger, the complete support and the selected geometric cell remain distinct measurable objects. This preserves the actual source support while giving every geometric readout a unique Borel definition.
 
-### 14.6.2. M2 Coframe and Connection Data
+#### 14.4.18. M2 Coframe and Connection Data
 
 On the regular Lorentzian carrier of the global geometric-lifting lemma, \(e_s\) is constructed from the canonical selector \((c_s,r_s)\), with \(\det E_s=r_s>0\). Once the internal orientation convention is fixed, the dual Plebanski field \(B_s\) is determined pointwise by its algebraic relation to the coframe. For the affine-flat source cell, the induced torsion-free connection may be taken to be the corresponding flat connection. For general state-dependent geometry, the connection and its regularity are supplied by the M6 construction on the corresponding smooth first-order chart.
 
-### 14.6.3. R1 Chart Naturality and R3 State Recalculation
+#### 14.4.19. R1 Chart Naturality and R3 State Recalculation
 
 R1 represents chart/frame re-expression of the same physical source point. On a genuine overlap, the source, owner, segment genealogy, and resolved typed record are preserved, and geometric fields transform naturally by pullback. R3 represents a genuine parent-to-child update:
 \[
@@ -1649,11 +1651,11 @@ s'=\mathbb G(s,z),\qquad
 \]
 The child's \((c_{s'},r_{s'})\), metric, and coframe are therefore recomputed by the same state-functional constructor. The two arrow types correspond respectively to same-source re-expression and genuine state evolution and cannot be interchanged.
 
-### 14.6.4. M3 Finite Causal Diamond
+#### 14.4.20. M3 Finite Causal Diamond
 
 The M3 geometric object is the finite causal diamond determined by the regular event germ, the internal affine owner-segment anchor of the internal-observation lemma, and the positive local-patch margin of D16. Its time width \(T(s)\) is selected from a fixed rational enumeration. The complete closed diamond lies in the same source-local event chart; its boundary consists of two null-hypersurface sheets, two spacelike caps, and a common \(S^2\) corner.
 
-### 14.6.5. Complete Source Law and Typed Destinations
+#### 14.4.21. Complete Source Law and Typed Destinations
 
 Geometric selection is a Borel restriction/readout on a row of the complete UGS source. The original source measure, owner genealogy, history, mother kernel, denominator, and Radon–Nikodym/coarea provenance chain remain unchanged. Physical, terminal, no-birth, unresolved, defective, pending-restart, and geometrically unavailable destinations are all retained in the original typed transition row.
 
@@ -1864,7 +1866,7 @@ The optical and characteristic geometry in this chapter consists of two compleme
 
 Fixed birth position and flow/event position each retain their original conditional variables and coarea expressions. M5A uses the same M2/M3 geometry to generate the null characteristic data package, caps, corner, and matching, and gives parameter reconstruction in the affine-flat characteristic class.
 
-### 15.1.1. Provenance of the Null Generators from the Complete State
+#### 15.3.1. Provenance of the Null Generators from the Complete State
 
 Retain the complete state of the complete recursive-closure theorem:
 \[
@@ -1920,7 +1922,7 @@ g_s=-r_s^2dt^2+|dy|^2, \tag{15.19}
 \]
 so each generator is specified by the same complete UGS state, and \(t\) is its affine parameter.
 
-### 15.1.2. Three Typed Levels That Must Not Be Confused
+#### 15.3.2. Three Typed Levels That Must Not Be Confused
 
 Fix three distinct mapping levels:
 
@@ -1936,7 +1938,7 @@ not an assumption that there is an autonomous optical kernel whose only input is
 
 Thus recursive compatibility of optical and characteristic data comes from the complete-state recursion of UGS itself.
 
-### 15.2.1. Explicit Embeddings of the Two Null-Hypersurface Sheets
+#### 15.3.3. Explicit Embeddings of the Two Null-Hypersurface Sheets
 
 Fix any \(s\in\mathsf G_{\rm reg}\), the UGS-endogenously generated regular Lorentzian event-germ carrier declared by M3/M4. Let
 \[
@@ -1977,7 +1979,7 @@ In area-density notation,
 dA_\pm=\rho_\pm\,d\Omega. \tag{15.27}
 \]
 
-### 15.2.2. Deformation Tensor, Expansion, and Shear
+#### 15.3.4. Deformation Tensor, Expansion, and Shear
 
 For the null generator \(\ell=k_\pm\), define
 \[
@@ -2008,7 +2010,7 @@ Since (15.30)–(15.31) are pure-trace tensors,
 \]
 The zero shear here is an exact geometric conclusion in this M2 affine-flat solution class. M5 records the shear value explicitly; on this branch the value is exactly zero.
 
-### 15.2.3. Raychaudhuri Identity and the M4 Optical Constraint
+#### 15.3.5. Raychaudhuri Identity and the M4 Optical Constraint
 
 Since \(t\) is an affine parameter,
 \[
@@ -2051,7 +2053,7 @@ shows that the second term vanishes, while \(\varrho_\pm\) is linear in \(t\), s
 
 M4A therefore gives more than a formal match of area or expansion: it satisfies the complete affine null-optical constraint.
 
-### 15.2.4. Positive Area Density and Caustic Exclusion
+#### 15.3.6. Positive Area Density and Caustic Exclusion
 
 M3 truncates the two endpoint vertices by \(\delta_s=T_s/4>0\). On the retained generator-parameter intervals,
 \[
@@ -2086,7 +2088,7 @@ This optical tuple is a Borel observable of the complete UGS state and extends a
 
 **Proof.** Equations (15.22)–(15.23) are the same-state embeddings from M3, and (15.24) is the direct pullback of the M2 metric. One Lie derivative gives (15.30)–(15.31); taking trace and trace-free parts gives (15.32)–(15.33). The constant-coefficient translated metric gives the affine identity and vanishing Ricci contraction, yielding (15.36)–(15.38). The positive truncation width from M3 gives (15.41)–(15.44). All expressions are algebraic or smooth combinations of \((r_s,T_s,t_0)\) and the fixed spherical chart, and these fields are Borel on the declared carrier. The optical tuple is therefore a Borel observable. For a child state \(s'=\mathbb G(s,z)\), recompute the same formulas on the complete child state. Deterministic Borel pushforward preserves finite-depth path-law prefix marginals; the finite-to-countable recursion/complete recursive-closure/UGS finite-to-countable evolution theorem then provides the countable target-by-target lift. Q.E.D.
 
-### 15.3.1. Why “Optical Shear” Must Be Distinguished from “Velocity-Fiber Boundary Shear”
+#### 15.3.7. Why “Optical Shear” Must Be Distinguished from “Velocity-Fiber Boundary Shear”
 
 The optical shear of M4 is the trace-free part \(\sigma_{AB}\) of the null-screen deformation tensor, a symmetric trace-free tensor on the two-dimensional screen. The new \(d_2\) velocity-fiber boundary shear in the M7 source–field response theorem is the moving-boundary derivative of the actual source-velocity fiber under fixed physical birth-position conditioning; for example,
 \[
@@ -2097,7 +2099,7 @@ It proves a nontrivial source-velocity response from a newly inserted primitive 
 
 The value of the M7 source–field response theorem is to identify the genuine \(d_2\) owner, incoming-root chart, and source measure conditioned on the same parent state. The M6 variational sublemma/3F then studies how the corresponding source-conditioned velocity geometry is lifted to a four-dimensional event metric and its curvature/optics.
 
-### 15.3.2. Shear-Sensitive Form of the Stanford Null Constraint
+#### 15.3.8. Shear-Sensitive Form of the Stanford Null Constraint
 
 Section 3.2 of version 1 of the Stanford gravity paper starts from the conformal cut metric
 \[
@@ -2173,7 +2175,7 @@ It increases with the accumulated shear history. If the conformal metric varies 
 
 On the affine-flat, circularly symmetric branch of M4A, \(\partial_u\bar q=0\), and hence \(\Xi=0\). The nonzero-shear delay is instead generated by the nonflat source-conditioned geometry of this chapter. The two geometric readouts correspond respectively to the shear-free baseline and the shear-history accumulation mechanism.
 
-### 15.3.3. Local Bianchi-I Metric from the Event-Position Fiber of the UGS Finite Source–Chart Carrier
+#### 15.3.9. Local Bianchi-I Metric from the Event-Position Fiber of the UGS Finite Source–Chart Carrier
 
 The M6 variational sublemma first determines that the genuine owner on the finite source–chart carrier \(d_2\) is \(a_{99}\), and that its subsequent \(p_{99}\) affine segment enters the internal-observation chart.
 
@@ -2252,7 +2254,7 @@ a_y(\tau)=a_z(\tau)\propto\tau^4. \tag{15.69}
 \]
 These are not imposed by hand: every coefficient follows from the source-conditioned center, shape, and support-volume scale in (15.63)–(15.66).
 
-### 15.3.4. Weyl Tidal Tensor Generates Nonzero Optical Shear
+#### 15.3.10. Weyl Tidal Tensor Generates Nonzero Optical Shear
 
 The M6 variational sublemma explicitly computes the four-dimensional curvature of (15.67):
 \[
@@ -2303,7 +2305,7 @@ Since \(D(\eta)=\eta(I+O(\eta^2))\), its screen determinant is strictly positive
 
 The M6 variational sublemma supplies an independent complementary calculation: it constructs a nonflat four-dimensional metric from the dominant support-volume/Loewner field of the fixed-birth-position finite source–chart carrier KKT fiber, obtains a nonzero trace-free Weyl screen matrix, and derives the corrected-normalization Sachs shear expansion. Its high-precision replay of the actual-root kernel preserves the nonzero Weyl eigenvalue. This is an independent fixed-birth-position geometric calculation and cannot replace the independent event-position measure disintegration.
 
-### 15.3.5. Actual Effect of Nonzero Shear on the Stanford Clock
+#### 15.3.11. Actual Effect of Nonzero Shear on the Stanford Clock
 
 By (15.50), if (15.77) is nonzero on a null interval of positive length, then \(\partial_u\bar q\) cannot vanish identically on that interval. Thus (15.56) receives a strictly positive integral contribution:
 \[
@@ -2350,7 +2352,7 @@ The complete regular envelope is the Borel support supremum over the countable f
 
 The precise conclusion for the Stanford paper's nonzero shear is therefore this: a local nonzero-shear geometry has been constructed, but a uniform nonflat metric/optical field on the complete mother source cannot be replaced by the KKT derivatives of a narrow conditioned component. The method of calculation must respect this distinction.
 
-### 15.3.6. Scope and Boundary Compatibility of the Nonzero-Shear Subcarrier and the Complete Mother Source
+#### 15.3.12. Scope and Boundary Compatibility of the Nonzero-Shear Subcarrier and the Complete Mother Source
 
 The nonzero-shear construction in this section is to be understood as a registered, source-conditioned regular subcarrier of the complete UGS mother kernel, not as an identification of that subcarrier's conditional support with the entire support of the complete mother kernel.
 
@@ -2359,7 +2361,7 @@ Let the complete conditional kernel on a complete state \(X\) be \(K(X,\cdot)\),
 \mathcal C_{\rm sh}(X)
 =\operatorname{supp}K(X,\cdot\mid E_{\rm sh}).
 \]
-Then the Bianchi-I metric, Weyl tidal matrix, and nonzero optical-shear conclusions of §§15.3.3–15.3.4 first hold only on \(\mathcal C_{\rm sh}(X)\) and its declared local regular event patches. Unless a complete-support-envelope theorem is established in future work, the KKT contact points, support ellipsoid, or derivatives of \(\mathcal C_{\rm sh}(X)\) cannot be substituted directly for the complete support, closure, or convex hull of \(\operatorname{supp}K(X,\cdot)\).
+Then the Bianchi-I metric, Weyl tidal matrix, and nonzero optical-shear conclusions of §§15.3.9–15.3.10 first hold only on \(\mathcal C_{\rm sh}(X)\) and its declared local regular event patches. Unless a complete-support-envelope theorem is established in future work, the KKT contact points, support ellipsoid, or derivatives of \(\mathcal C_{\rm sh}(X)\) cannot be substituted directly for the complete support, closure, or convex hull of \(\operatorname{supp}K(X,\cdot)\).
 
 This conditioned subcarrier nevertheless belongs to the same complete UGS mother source. Its source identity, owner genealogy, parent-state denominator, original measure, Radon–Nikodym/coarea provenance chain, and all typed-residual destinations are retained by the original complete kernel. Conditioning is used only to define this geometric branch; it does not delete, renormalize, or replace the mother kernel.
 
@@ -2368,7 +2370,7 @@ The connection to the M3/M5 boundary data uses restriction maps of the actual em
 j_{\rm sh}^{*}(g_{\rm parent},e_{\rm parent},\mathfrak C_5)=
 
 
-**Continuation of §15.3.6.** The restriction identity is
+**Continuation of §15.3.12.** The restriction identity is
 \[
 j_{\rm sh}^{*}(g_{\rm parent},e_{\rm parent},\mathfrak C_5)
 =(g_{\rm sh},e_{\rm sh},\mathfrak C_{5,\rm sh})
@@ -2377,7 +2379,7 @@ on the actual common domain. This is a pullback identity for the same parent sta
 
 The unique-reconstruction conclusion for M5 on the affine-flat branch remains interpreted only within its originally declared affine-flat solution class. The nonzero-shear nonflat branch may reuse the M3/M5 boundary constructor and actual incidence relations. However, to claim that the same characteristic data uniquely reconstruct the nonflat branch, a reconstruction theorem for that nonflat solution class must be proved separately in future work; this section does not extend affine-flat uniqueness.
 
-### 15.4.1. Complete Characteristic Data Package
+#### 15.3.13. Complete Characteristic Data Package
 
 M5 introduces no new null cone. It combines the M2 coframe/metric, M3 boundary complex, and M4 optical fields into a complete data package. For any \(s\in\mathsf G_{\rm reg}\), define
 \[
@@ -2394,7 +2396,7 @@ q_S,\ell_-,\ell_+,\text{frame},\text{orientation},
 \]
 Here \(\kappa_\pm\) are the non-affinities of the generators, \(\zeta^\pm\) are the null normal-bundle connections, and \(\underline\chi^\pm\) are the transverse null second fundamental forms. All these fields are computed from the same M2/M3 affine-flat geometry.
 
-### 15.4.2. Null Normals and Transverse Data on the Two Null Sheets
+#### 15.3.14. Null Normals and Transverse Data on the Two Null Sheets
 
 In translated coordinates, define the normalized future null pair
 \[
@@ -2420,7 +2422,7 @@ Taking angular derivatives in the opposite null direction gives the transverse n
 \]
 consistent with (15.24).
 
-### 15.4.3. Spacelike Caps and Null–Cap Matching
+#### 15.3.15. Spacelike Caps and Null–Cap Matching
 
 The two spacelike caps of M3 are
 \[
@@ -2478,7 +2480,7 @@ r_sH=\Theta_-|_{\partial\Sigma^-}=\frac2{\delta_s},
 \]
 Thus null–cap matching includes the first fundamental form, extrinsic/normal data, and the correct orientation signs.
 
-### 15.4.4. Common Null–Null Corner and Lorentz-Boost Normalization
+#### 15.3.16. Common Null–Null Corner and Lorentz-Boost Normalization
 
 The common corner is
 \[
@@ -2506,7 +2508,7 @@ Together with the corner embedding, angular frame, orientation, and incidence re
 \]
 This is a geometric identity produced by the M3 selector.
 
-### 15.4.5. Completeness of M5 Characteristic Data: Unique Reconstruction in the Declared Solution Space
+#### 15.3.17. Completeness of M5 Characteristic Data: Unique Reconstruction in the Declared Solution Space
 
 In the M2 affine-flat class, the generator velocities marked by the two sheets are
 \[
@@ -2526,7 +2528,7 @@ g_s=-r_s^2dt^2+|dx-c_sdt|^2. \tag{15.104}
 \]
 The cap and corner records then determine the truncation positions, boundary incidence, orientation, normal frame, and Lorentz-boost normalization. Thus, if two M2 affine-flat states have the same complete M5 characteristic data package, they have the same \((c_s,r_s)\) by (15.103), hence the same metric by (15.104), and the same cap/corner embeddings and normal data. The reconstruction map is injective on the declared solution space. In this affine-flat class, the exact value of both radiative polarization states is zero, and this value is explicitly recorded as characteristic data.
 
-### 15.4.6. Exact Input from the M5 Corner to the M6 Momentum Map
+#### 15.3.18. Exact Input from the M5 Corner to the M6 Momentum Map
 
 The M8 theorem/10 performs a source-root back-substitution of the same M5 corner and M6B rotational charge. On the registered \(N=101\), \(R_\star\), T/P branch, the corner radius and area supplied by the M3 selector are
 \[
@@ -2584,7 +2586,7 @@ The M4/M5 derived geometry does not change the primitive source record. In parti
 
 At each finite depth, appending \(\mathfrak O_4(X_j)\) or \(\mathfrak C_5(X_j)\) to the complete path law is only a deterministic Borel pushforward. Its prefix restriction automatically commutes with the path measure of the original complete recursive-closure theorem. The finite-to-countable recursion/complete recursive-closure/UGS finite-to-countable evolution theorem then lifts these marked optical/characteristic fields along the countable genealogy. This does not claim that the optical or characteristic data package alone forms an autonomous Markov chain, and does not delete or zero residuals as failed branches.
 
-### 15.5.1. Parent-State Geometric Germ, Canonical Local Patch, and Source-Chart Residual
+#### 15.3.19. Parent-State Geometric Germ, Canonical Local Patch, and Source-Chart Residual
 
 The geometric carrier for M4/M5 is not obtained by arbitrarily assigning a neighborhood to an abstract “event point.” The UGS recursive-structure/recursive-projection naturality lemma already gives the complete route from common parent-state source geometry to a local geometric germ, and then from that germ and the actual source-cell chart to a unique local patch.
 
@@ -2676,7 +2678,7 @@ This is residual mass retained under the same mother source and the same \(D_3(Y
 
 For M4/M5, this internal-observation/recursive-projection naturality theorem imposes a strict rule: optical/characteristic geometry is constructed only on existing regular source cells, parent-state charts, and certificate-admissible gates. Uncertified, nonregular, chart-unavailable, or chart-uncovered source mass remains in the original typed history/residual channel. M4/M5 fields are deterministic Borel geometric augmentations of the complete source record of the complete recursive-closure theorem; they do not replace \(K_n\), change \(\nu_3^Y\), introduce a new denominator, or rename residuals as a fictitious zero set.
 
-### 15.5.2. R1 Frame Transformations and R3 State Updates
+#### 15.3.20. R1 Frame Transformations and R3 State Updates
 
 For genuine R1 chart re-expression of the same physical point, the coframe construction theorem already gives the coframe pullback identity. Its frame transformation belongs to \(SO^+(1,3)\), preserving the metric, orientation, time orientation, and selected bivector branch. M4/M5 screen tensors, expansions, shears, and characteristic tuples transform naturally by the corresponding pullbacks.
 
@@ -2692,28 +2694,28 @@ g_{s'}=g_s,\quad
 \mathfrak C_5(s')=\mathfrak C_5(s). \tag{15.119}
 \]
 
-### 15.5.3. Non-Identity of the Internal-Observation Pullback to M5 and the Finite-to-Countable Evolution Frontier
+#### 15.3.21. Non-Identity of the Internal-Observation Pullback to M5 and the Finite-to-Countable Evolution Frontier
 
 
 The internal-observation/M5 pullback theorem proves the exact representation of the existing M5 boundary in the internal-observation chart. It does not prove that every subsequent event pairing is received by that M5 boundary. If a reception/endpoint argument requires \(e_{23}\) as an actual boundary input, a same-event, source-preserving M6 boundary realization is separately required; the current M5 diamond cannot be artificially extended to cover that pairing.
 
 The internal-observation relative-position point and the finite-to-countable evolution theorem's \(d_2\)-center point are related by D16's relative mark \(\epsilon u\). The three-dimensional frontier of the Q2 hard-core world tube, the M5 null sheets, constant-time caps, and two-dimensional corner have different dimensions and incidence types. They retain their respective geometric types on the open local patch, while the M5 boundary complex is generated by the endogenous M3 diamond.
 
-### 15.6.1. Correspondence with §3.2: Null Initial Data
+#### 15.3.22. Correspondence with §3.2: Null Initial Data
 
 Section 3.2, equations (3.20)–(3.25), of version 1 of the Stanford gravity paper first defines \(K_{AB}\), \(\Theta\), and \(\sigma_{AB}\), and then uses the Raychaudhuri constraint to determine the evolution of \(\varrho\) along the generators. Equations (15.28)–(15.38) of this chapter obtain the same data directly on the M3 sheets generated by UGS. The second-order equation (3.25f) is explicitly matched by (15.40).
 
 The shear-sensitive integrals (3.26)–(3.27) of the Stanford paper are given here by (15.54)–(15.59). The affine-flat branch of M4A corresponds to the baseline \(\bar q=\gamma\), \(\Xi=0\). The event-position nonflat selected-component geometry of the M6 variational sublemma supplies local nonzero Weyl shear and, through (15.78), a positive shear-history contribution. Together, these show that the UGS geometric generator has distinguishable shear-free and shear-sensitive geometric branches.
 
-### 15.6.2. Correspondence with §3.2: Caustics and the Adjacent-Diamond Mechanism
+#### 15.3.23. Correspondence with §3.2: Caustics and the Adjacent-Diamond Mechanism
 
 Section 3.2 of version 1 of the Stanford gravity paper explains that when a null congruence focuses or develops a caustic before reaching the target cut, adjacent causal diamonds and new truncated boundaries can continue the local geometric description. Equations (15.41)–(15.44) of M4A give positive area and no caustics on each retained M3 segment. If an actual null geodesic develops a caustic in a longer shear-sensitive extension, UGS does not place a segment whose regular embedding has failed into the same regular chart. Instead, it uses another available event germ according to the complete-state type and source/history provenance, or retains a geometrically unavailable/residual marker.
 
-### 15.6.3. Correspondence with §3.6: Matching Fields Across Subregions
+#### 15.3.24. Correspondence with §3.6: Matching Fields Across Subregions
 
 The M5 null sheets, caps, and corner provide the boundary geometric carrier required by §3.6. The objects compared on the two sides are the pullbacks of the metric/coframe, connection, and compatible characteristic data on the same actual cut/overlap. The M5 common-corner normalization \(g(\ell_-,\ell_+)=-2\) and cap/null matching (15.91)–(15.100) are geometric inputs. However, existence of M5 geometry alone is not equivalent to all subregion connection variables, edge-mode symplectic forms, Hamiltonian boundary charges, or quantum gluing laws.
 
-### 15.6.4. Interface-Input Chain Established in This Chapter
+#### 15.3.25. Interface-Input Chain Established in This Chapter
 
 This chapter establishes the following data-input chain for the Stanford paper:
 \[
@@ -2871,7 +2873,7 @@ The geometric, variational, and boundary objects of M6 form a source-local recep
 
 The specific data received by the next chapter are \((e,\omega,P,F)\) on the same source root, the source-compatible Hilbert pairing, the M6 bulk/edge/corner/gluing/paired-\(dY\)-representative data, and the common admissible metric/first-order tangent. M7 then differentiates the original Gibbs source action with respect to the same metric, constructs \(T_H\), and compares source and geometric responses on that same M6 reception domain.
 
-Basis of proof for this chapter: the coframe construction theorem, M5A, and M6A–M6F. Original §§16.1–§16.11 expand all definitions and formulas.
+Basis of proof for this chapter: the coframe construction theorem, M5A, and M6A–M6F. The detailed subsections of this chapter expand all definitions and formulas.
 
 Chapter 6 generated the Lorentzian metric, coframe, and finite causal diamond from the complete UGS state recursion. Chapter 7 generated optical data, characteristic data, caps, and corners on the same M3 boundary complex.
 
@@ -2909,7 +2911,7 @@ First, what UGS endogenously supplies here is the geometric background, boundary
 
 Second, “global” for M6 is relative to the UGS-endogenously generated regular Lorentzian affine carrier \(\mathsf S_{\rm reg}^{\rm aff}\) and its complete path law under the complete recursive-closure theorem. It does not mean that every PSC state, every typed residual, or every finite nonflat spacetime is assigned the same Lorentzian boundary bundle. All residual, terminal, unresolved, pending-restart, and geometrically unavailable records remain in their original types and measures.
 
-### 16.1.1. Complete State and Unique Recursive Mother Kernel
+#### 16.2.1. Complete State and Unique Recursive Mother Kernel
 
 Begin again with the complete state of the complete recursive-closure theorem:
 \[
@@ -2928,7 +2930,7 @@ K_n(X_n,B)=\int
 \]
 M6 introduces no new random source, independent connection kernel, or independent boundary-event generator. It only maps the already existing complete state to a collection of typed geometric-variational observables.
 
-### 16.1.2. M2 Coframe and M5 Boundary Complex
+#### 16.2.2. M2 Coframe and M5 Boundary Complex
 
 For any \(s\) on the declared regular affine carrier, M2 gives
 \[
@@ -2958,7 +2960,7 @@ For a common interface shared by two sides, the M5 pullback identifies the same 
 
 These are the core inputs to M6. The connection, momentum bivector, edge frame, and corner charges are all constructed on the same state, source root, and boundary incidence data in (16.12)–(16.15).
 
-### 16.2.1. The Connection Is Not Assigned from Outside
+#### 16.2.3. The Connection Is Not Assigned from Outside
 
 The components of the M2 coframe are constant-coefficient one-forms on the declared affine chart:
 \[
@@ -2997,7 +2999,7 @@ The unique solution for a nondegenerate coframe is
 \]
 This conclusion holds on the entire chart for the restricted affine tangent family.
 
-### 16.2.2. Palatini–Holst Momentum, Potential, and Restricted Presymplectic Pullback
+#### 16.2.4. Palatini–Holst Momentum, Potential, and Restricted Presymplectic Pullback
 
 Define
 \[
@@ -3033,7 +3035,7 @@ On the fixed-frame affine family declared in (16.20),
 \]
 The Palatini and Holst parts separately satisfy this restricted identity.
 
-### 16.2.3. Restricted Vanishing of the Current Does Not Conflict with the Complete First-Order Current
+#### 16.2.5. Restricted Vanishing of the Current Does Not Conflict with the Complete First-Order Current
 
 Equation (16.28) of M6A says only that the pullback of the covariant presymplectic form vanishes on a particular, smaller affine-family tangent subspace. It does not say that the symplectic current of the complete gravitational phase space vanishes.
 
@@ -3074,7 +3076,7 @@ T_{\rm PH}^{(1)}(e_s,\omega_s),\qquad
 \]
 while the complete linearized first-order tangent space retains its nontrivial pairing. Thus M6E is a first-order tangent theorem based on the endogenous UGS structure.
 
-### 16.2.4. Lifting Admissible UGS Source Tangents to Complete PH First-Order Tangents
+#### 16.2.6. Lifting Admissible UGS Source Tangents to Complete PH First-Order Tangents
 
 Let \(\mathcal T_{\rm UGS}^{\rm adm}(X_\star)\) denote the originally admissible differentiable source-arrow tangents at a fixed UGS source root, and let \(\mathcal T_{\rm PH}^{(1)}(z_\star)\) denote the space of linearized solutions of the complete first-order PH field equations at the same physical root \(z_\star=(e_\star,\omega_\star,\ldots)\). Define, by differentiating the source-to-field constructor,
 \[
@@ -3096,7 +3098,7 @@ D\mathscr B_{\rm M6}(z_\star)\delta z_u&=0.
 \]
 The last item includes complete reception of the bulk, edge, moving-cut, corner, gluing, interface, and paired-\(dY\)-representative data. Thus the source tangent used in this paper is not an arbitrary PH-form variation; after lifting by \(\mathfrak L_\star\), it lies in the same on-shell M6 reception domain.
 
-### 16.3.1. Reference Boundary Frame Determined by M2/M5
+#### 16.2.7. Reference Boundary Frame Determined by M2/M5
 
 On the null sheets, define from the M5-normalized pair
 \[
@@ -3129,7 +3131,7 @@ TM|_B=\mathcal N_B\oplus\mathcal S_B. \tag{16.40}
 \]
 It adds no metric, normal, cut, endpoint, or boundary-incidence data.
 
-### 16.3.2. Relative Lorentz Frame as an Extended Phase-Space Coordinate, Not a New Random Source
+#### 16.2.8. Relative Lorentz Frame as an Extended Phase-Space Coordinate, Not a New Random Source
 
 On the reference frame bundle introduce a relative Lorentz frame
 \[
@@ -3166,7 +3168,7 @@ F[\omega_s^v]=v^{-1}F[\omega_s]v=0.}
 \]
 Thus the relative boundary frame may carry a nontrivial Maurer–Cartan connection even when the canonical bulk frame has \(\omega_s=0\); this does not add a new curvature source to the bulk.
 
-### 16.3.3. Extended Palatini–Holst Potential
+#### 16.2.9. Extended Palatini–Holst Potential
 
 For a three-dimensional hypersurface \(\Sigma\) and two-dimensional corner \(S=\partial\Sigma\), M6B chooses
 \[
@@ -3284,7 +3286,7 @@ Thus the constraint is first class. After imposing it and taking the diagonal qu
 
 At the M5 null–cap joints and null–null corner, the same induced two-metric, normalized null pairing, and common internal frame are already present. Therefore (16.60)–(16.65) are calculations on the actual M3/M5 incidence structure, not abstract assumptions. For finitely many adjacent regions, each internal interface appears in an oppositely oriented pair, and internal charge terms cancel pairwise.
 
-### 16.3.4. Complete First-Order Current and Boundary Flux
+#### 16.2.10. Complete First-Order Current and Boundary Flux
 
 M6E retains the first-order variables \((e,\omega)\) as independent and uses the complete variation identity (16.29). Its field-space exterior derivative gives (16.32).
 
@@ -3306,7 +3308,7 @@ Two classes of variations must still be distinguished. M6A affine-family tangent
 
 The edge-mode contribution (16.49) is not a device for “repairing” an incorrectly vanishing current. It adds the degrees of freedom of the independent boundary-frame variable to the same first-order variational framework. M6A, M6B, and M6E have different variable ranges and are mutually compatible.
 
-### 16.3.5. Fixed M6 Potential Representative and Paired \(dY\) Compensation
+#### 16.2.11. Fixed M6 Potential Representative and Paired \(dY\) Compensation
 
 Fix the M6 variational representative
 \[
@@ -3341,7 +3343,7 @@ Taking the field-space differential gives strict equality of the total extended 
 
 Thus cancellation holds face by face on every finite M3 internal incidence relation, while the outer boundary retains only the already fixed external boundary representative. This is paired-representative invariance under the fixed action convention.
 
-### 16.8.1. The Same Constructor on the Complete State
+#### 16.2.12. The Same Constructor on the Complete State
 
 Package all M6 objects as
 \[
@@ -3355,7 +3357,7 @@ Package all M6 objects as
 \]
 The reference section of \(\mathcal P_{\partial\mathcal R_s}\) comes from M2/M5, and \(v\) is the relative-frame coordinate on it. Every entry is a function of existing Borel state fields, chart maps, pullbacks, Lorentz-group operations, or compact corner integrals. The tuple is therefore a Borel observable on the declared regular carrier.
 
-### 16.8.2. Complete Recursive-Closure Child-State Recalculation; No Freezing of Parent Geometry
+#### 16.2.13. Complete Recursive-Closure Child-State Recalculation; No Freezing of Parent Geometry
 
 For an actual child-state update
 \[
@@ -3383,7 +3385,7 @@ which gives the exact recomputation identity
 \]
 This is evaluation of the same source-local constructor anew on each complete child state.
 
-### 16.8.3. Measure, Radon–Nikodym, and Typed-Residual Invariants
+#### 16.2.14. Measure, Radon–Nikodym, and Typed-Residual Invariants
 
 Since (16.73) is a deterministic Borel augmentation of the complete state, adding M6 labels does not change the original A0/UGS recursive-structure source measure, state-dependent denominators, actual continuation kernel, owner-once genealogy, first-root/history, internal-observation segments/pointers, Radon–Nikodym cocycle, or chart provenance chain. The finite-depth augmented probability law is the Borel pushforward of the original complete-state path law; prefix compatibility is preserved because deterministic augmentation commutes with the original path restriction. The existing finite-to-countable lift of the finite-to-countable recursion/complete recursive-closure/UGS finite-to-countable evolution theorem gives an extension along the countable genealogy on the declared regular carrier.
 
@@ -3391,31 +3393,31 @@ Terminal, no-birth, stopped, unresolved, defective, pending-restart, nonregular,
 
 M6 does not turn the projected edge tuple into an independent autonomous Markov state; actual child-state updates always return to the complete state of the complete recursive-closure theorem.
 
-### 16.9.1. Correspondence with §3.3: Edge Modes, Boundary Frames, and Dressed Observables
+#### 16.2.15. Correspondence with §3.3: Edge Modes, Boundary Frames, and Dressed Observables
 
 Section 3.3 of version 1 of the Stanford gravity paper uses boundary frames/edge variables to fix local Lorentz frames and uses tetrads/connections parallel transported along geodesics to define observables that can be compared across geometries. Its geometric purpose is to fix both the measurement event and the polarization frame. UGS M5 has already constructed a source-local reference frame from the null pairing, cap, screen metric, and common corner; the variable \(v\) of M6B explicitly retains the relative boundary frame outside the bulk gauge quotient.
 
 The dressed field (16.44) ensures that observables are independent of a pure-gauge frame choice under simultaneous Lorentz action, while its relative part retains boundary physical symmetry and the corresponding momentum map (16.51). This supplies the Stanford frame-dressed observables with a boundary bundle and edge coordinate endogenous to the UGS results.
 
-### 16.9.2. Correspondence with §3.4: Boundary-Charge Input to the Reduced Hamiltonian
+#### 16.2.16. Correspondence with §3.4: Boundary-Charge Input to the Reduced Hamiltonian
 
 Section 3.4 of version 1 of the Stanford gravity paper foliates the first-order action and decomposes \(\omega=\omega_tdt+\omega_\Sigma\) and \(B=B_tdt+B_\Sigma\), obtaining the bulk symplectic potential and Hamiltonian. Varying the time multiplier then reduces the Hamiltonian, on the constraint surface, to a surface charge. Its key formulas include (3.46)–(3.50), and for moving caps distinguish the surface term from boundary displacement from canonical time evolution.
 
 On the M3/M5 boundary already generated by UGS, M6 supplies the geometric prerequisites matching this structure: \(P\) determined by the same tetrad, the same connection, the same boundary-frame bundle, the same corner momentum map, and orientation-sensitive charge balance. The M6 interface also explicitly distinguishes fixed-embedding charge variation from moving-embedding tangents; the latter cannot be replaced solely by the fixed-corner momentum map of M6C. Continuous Hamiltonian flow and physical-time normalization are handled in M11.
 
-### 16.9.3. Correspondence with §3.5: Metric Reconstruction and Frame-Dressed Measurement
+#### 16.2.17. Correspondence with §3.5: Metric Reconstruction and Frame-Dressed Measurement
 
 Section 3.5 of version 1 of the Stanford gravity paper transports frames along geodesics using tetrads and spin connections and uses edge data to specify where and with which polarization radiation observables are read. The key structure of its equation (3.58) relates geodesic deviation/variation to connection/tetrad variation.
 
 The UGS M6 triple \((e,\omega,v)\) supplies these three levels: the M2 coframe defines the metric; the torsion-free condition determines \(\omega\); and M6B's \(v\) fixes the relative boundary frame. For a given owner/segment of the internal-observation lemma and M5 corner, the source identity of geodesics/events and frames remains in the complete state. Thus subsequent frame-dressed tensor observables cannot be treated as the same physical measurement merely because they share a coordinate label.
 
-### 16.9.4. Correspondence with §3.6: Matching Across Subregions, Opposite Orientations, and Gluing
+#### 16.2.18. Correspondence with §3.6: Matching Across Subregions, Opposite Orientations, and Gluing
 
 Section 3.6 of version 1 of the Stanford gravity paper requires adjacent subregions to match parallel-transported Lorentz frames, tetrads, connections, and null-boundary data on overlaps. Equations (3.60)–(3.62) give Lorentz transitions, covariant constancy, a triple-overlap cocycle, and matching of normal-frame/Lorentz-boost connections. Adjacent regions induce opposite orientations on a shared cut, so boundary Lorentz-boost charges cancel pairwise under gluing. The action and internal-boundary terms are then combined through relations of the type (3.66).
 
 UGS M6D derives (16.62)–(16.65) from \(P|_S\) at the same M5 corner and the opposite induced orientations. M6F then ensures that mismatches between different local potential representatives under \(dY\) are canceled by paired edge/corner terms. M6B reference-frame gluing and M6D common-frame identification provide the frame-transition data on overlaps. Together, these establish a source-local UGS version of field matching and internal-boundary cancellation in the Stanford paper.
 
-### 16.9.5. Same-Source Recursion Requirement
+#### 16.2.19. Same-Source Recursion Requirement
 
 Geometric matching under Stanford gluing cannot consist merely of matching a set of momentum-map numbers. Every genuine UGS R3 parent-to-child update must recompute \((e,\omega,P,v,\Theta^{\rm ext})\) on the child state. If one side enters a typed residual, it cannot be disguised as a matched regular Lorentzian side boundary.
 
@@ -3454,9 +3456,7 @@ Starting from the M2/M3/M5 geometry already generated by UGS, this chapter compl
 
 Closure of the original M6 definition does not require a nonflat/radiative extension, and does not claim that every formal first-order tangent direction is generated by UGS sources. The Palatini–Holst functional and its \((\kappa,\gamma)\) remain data declared by the external paper; this theorem does not claim to derive that functional or those parameters from UGS alone.
 
-## 17. M7: Complete Physical State, Absolute Response, and Finite Positive Newton Coupling
-
-### 16.9.6. M6 Presymplectic Kernel and Gauge Reduction
+#### 16.2.20. M6 Presymplectic Kernel and Gauge Reduction
 
 Let \(\mathcal T_{\rm PH}^{\rm adm}\) be the complete admissible first-order tangent space on the same UGS root, including bulk, edge, moving cut, corner, gluing, interface, and paired boundary representatives. Let \(\Omega_{\rm PH}^{\rm ext}\) be the M6 extended presymplectic form. Its presymplectic radical is
 \[
@@ -3485,9 +3485,11 @@ therefore carries the well-defined two-form
 \]
 If \(\Omega_{\rm red}([u],[v])=0\) for all \([v]\), then \(u\) lies in the original presymplectic radical and hence in \(\mathcal G_{\rm adm}\), so \([u]=0\). This gives weak nondegeneracy of the reduced form. Only if one further proves that the Riesz map \(\Omega_{\rm red}^{\flat}:\mathcal T_{\rm red}\to\mathcal T_{\rm red}^*\) is a bounded isomorphism may the form be called strongly nondegenerate.
 
-## 17.1. M7: Complete Physical Zero and Same-Root Finite Positive Newton Coupling
+## 17. M7: Complete Physical State, Absolute Response, and Finite Positive Newton Coupling
 
-### 17.1.1. Complete Source Action and Fisher Form
+### 17.1. M7: Complete Physical Zero and Same-Root Finite Positive Newton Coupling
+
+#### 17.1.1. Complete Source Action and Fisher Form
 
 Let the original source partition functional be \(Z(\theta)\), and define the source action
 \[
@@ -3521,7 +3523,7 @@ C_{\rm N3}
 \]
 retaining all complete bulk, edge, moving-boundary, corner, gluing, interface, and paired-boundary reception terms.
 
-### 17.1.2. Complete \((\lambda=1)\) Physical State
+#### 17.1.2. Complete \((\lambda=1)\) Physical State
 
 Let the gauge-fixed field space and residual space be Banach spaces \((X_{\rm gf},Y)\). The complete unit-coupling residual is
 \[
@@ -3572,7 +3574,7 @@ Here \(Y_{\rm M6,complete}\) includes complete edge, moving-boundary, corner, gl
 
 To make this argument a fully reproducible Banach-space theorem, a subsequent analytic exposition should specify the concrete completion norms on \(X_{\rm gf}\) and \(Y\), the closed domain of \(L_0\), its Fredholm index, boundedness of the projections, the continuous differentiability order of \(\widetilde N\), regularity of the range selector, and the uniform constant in (17.10). The existing proof construction supplies the abstract Fredholm splitting, Schur lower bound, range selector, and degree-one witness, while leaving the uniform Sobolev exponent to be listed together in a later completion.
 
-### 17.1.3. Same-Parent/Child Rectangle, Independent Negative Response, and Newton Normalization
+#### 17.1.3. Same-Parent/Child Rectangle, Independent Negative Response, and Newton Normalization
 
 The final back-substitution does not simply rename a finite child–parent difference as a derivative. It uses the same source root, same parent/child endpoints, same complete child output, same original physical-time parameter, and same N3 tangent direction to form a two-ended rectangle. The vertical edge is the actual source arrow with complete PH/connection/ADM/M6 reception. The horizontal edge is the original M11 cap-flow parameter \((\tau=\tau_L)\). No continuous path is artificially inserted between discrete birth coordinates.
 
@@ -3649,7 +3651,7 @@ The root, direction, and response used for N3 in this paper are unified accordin
 
 **Theorem 17.1 (M7).** On the original M7 admissible common source/PH/M6 carrier, (17.12) and (17.13a)–(17.13j) respectively give a nonempty complete on-shell physical state and a finite strictly positive Newton coupling. This conclusion holds under the original same-root, common-tangent, and complete-reception definitions.
 
-## 17.2. Complete M7 Proof Volume: Endogenous Source Action, Physical Zero, and Newton-Coupling Normalization
+### 17.2. Complete M7 Proof Volume: Endogenous Source Action, Physical Zero, and Newton-Coupling Normalization
 
 The mathematical structures used in this proof include complete recursion, finite-to-countable evolution, and the common source–field–phase correspondence and its naturality theorem. This section starts from the same UGS mother source and constructs, in sequence, the source-action differential, Hilbert tensor, constrained \(B\)-action, M6 \(P(e)\)-action, same-root physical solution, and absolute-response formula for Newton coupling.
 
@@ -3754,7 +3756,7 @@ Q.E.D.
 The source-to-metric differential used in this paper is
 
 
-### Source-to-Metric Differential and Its Declared Domain
+#### 17.2.1. Source-to-Metric Differential and Its Declared Domain
 
 The source-to-metric differential is
 \[
@@ -3775,7 +3777,7 @@ The complete proof chain for the M7 mathematical interface consists of five conn
 
 M8 inherits the original source action, source-to-field/Hilbert map, same-root physical solution, and M6 reception from M7, and establishes amplitude naturality on its phase-space structure.
 
-Basis of proof for this chapter: the discrete recursive action principle; the complete recursive-closure theorem/finite-to-countable evolution theorem; the ten-dimensional source tangent-direction family; the M7 source–field response theorem/E/F; the M7 constrained \(B\)-action; the M7 \((\lambda=1)\) LS/degree zero; the M7 source/Hilbert response; and the constrained \(B\)-action and N3 Fisher–Riesz generation theorem. Original §§17.1–§17.10 retain the formula details.
+Basis of proof for this chapter: the discrete recursive action principle; the complete recursive-closure theorem/finite-to-countable evolution theorem; the ten-dimensional source tangent-direction family; the M7 source–field response theorem/E/F; the M7 constrained \(B\)-action; the M7 \((\lambda=1)\) LS/degree zero; the M7 source/Hilbert response; and the constrained \(B\)-action and N3 Fisher–Riesz generation theorem. The detailed subsections of this chapter retain the full formula derivations.
 
 The complete-state recursion of UGS has now been advanced layer by layer to gravitational geometry and boundary variation.
 
@@ -3816,7 +3818,7 @@ G_N=\kappa_{\rm UGS}/(8\pi)
 \]
 All physical/no-birth/terminal/typed-residual destinations, original sources, owner genealogy, mother kernel, measures, denominators, and Radon–Nikodym/coarea provenance chains are retained according to the UGS definitions throughout this chapter.
 
-### 17.1.1. Recursion and Complete Source State
+#### 17.2.2. Recursion and Complete Source State
 
 Retain the complete state of the complete recursive-closure theorem:
 \[
@@ -3847,7 +3849,7 @@ K_n(X_n,\mathsf X_{n+1}^{\rm phys})
 \]
 Residual destinations are not deleted, set to zero, or separately renormalized. They continue to carry their original owners, parent state, history, kernel, denominator, and Radon–Nikodym provenance into subsequent conditional recursion.
 
-### 17.1.2. Original Gibbs Source Action
+#### 17.2.3. Original Gibbs Source Action
 
 On the source context of the original common source–history–chart carrier in the discrete recursive action principle of §16, fix the activity parameter \(\mu=\epsilon^{-2}\). Let the complete microscopic source weight be determined by the original \(f_0\), hard-core domain, forbidden set, and original fugacity/activity factor. Its source free energy is
 \[
@@ -3876,7 +3878,7 @@ a(u):=D\mathcal A_{\rm GC}(s)[u]
 \]
 When the hard-core domain/source domain moves, (17.22) must be computed by the complete variation: retain the internal score, centered score, selector/domain motion, Radon–Nikodym/coarea terms, and signed Reynolds boundary flux.
 
-### 17.1.3. Correct Place of the Partition-Function Ratio Cocycle in the Complete Mother Kernel
+#### 17.2.4. Correct Place of the Partition-Function Ratio Cocycle in the Complete Mother Kernel
 
 On the registered \(d_2\) insertion fiber, let \(h'=h\cdot d_2\). Then
 \[
@@ -3920,7 +3922,7 @@ S^{\rm joint}_{u,\rm int}
 \]
 Thus exact normalizer cancellation does not mean that the microscopic score vanishes, nor that the signed Reynolds flux disappears. The complete UGS source action must be compared using the complete row, not only the marginal factor.
 
-### 17.2.1. Ten-Dimensional Source-Realizable Lorentzian Metric Chart
+#### 17.2.5. Ten-Dimensional Source-Realizable Lorentzian Metric Chart
 
 On the regular Lorentzian source carrier of M7, the ten source-geometric coordinates are
 \[
@@ -3948,7 +3950,7 @@ J:=D_sg^\star \tag{17.31}
 \]
 has full rank/is an isomorphism on the declared ten-dimensional admissible tangent family of source directions. This ten-dimensionality comes from the rank theorem for the original source differential.
 
-### 17.2.2. Hilbert–Riesz Representation of the Original Source Covector
+#### 17.2.6. Hilbert–Riesz Representation of the Original Source Covector
 
 Write (17.22) on this source chart as
 \[
@@ -4032,7 +4034,7 @@ D\mathcal A_{\rm GC}[u]
 
 **Proof.** Compare the ten independent metric variations in (17.34) with the coefficients in (17.33), term by term against (17.32). This gives (17.35)–(17.37). For \(Q>0\) and \(r>0\), these relations are invertible, and their solution is (17.38)–(17.40), so \(T_H\) is unique. Substitution back into (17.33) gives (17.41). All source score/Radon–Nikodym/Reynolds terms are already contained in \((a_r,a_c,A_Q)\); the proof therefore changes neither the source measure nor its denominator. Q.E.D.
 
-### 17.3.1. Constrained Image from the M2 Simplicity Branch
+#### 17.2.7. Constrained Image from the M2 Simplicity Branch
 
 The coframe construction theorem fixes the dual Plebanski branch
 \[
@@ -4060,7 +4062,7 @@ The equivalence between the constrained \(B\)-action and the M6 \(P\)-action hol
 
 On this regular branch, the Plebanski-to-Palatini–Holst linear map is invertible. Tangential equations pull back to the M6 \(P(e)\)-side equations, and conormal equations are absorbed by multipliers. Boundary potentials, presymplectic currents, and M6 edge/corner/gluing/paired-\(dY\) terms must be pulled back synchronously under the same convention.
 
-### 17.3.2. Invertible Linear Map from Plebanski to Palatini–Holst Variables
+#### 17.2.8. Invertible Linear Map from Plebanski to Palatini–Holst Variables
 
 The M6 momentum bivector is
 \[
@@ -4080,7 +4082,7 @@ J_\gamma^{-1}
 \]
 Thus \(B\mapsto P\) is invertible on the ambient bivector fiber, not merely on the tangent to the simplicity image.
 
-### 17.3.3. Complete Ambient-Space Independent \(B\)-Action
+#### 17.2.9. Complete Ambient-Space Independent \(B\)-Action
 
 Let \(\omega\) be an independent Lorentz connection and \(\lambda\in\Gamma(\mathcal E_-^*)\) an independent constraint multiplier. Define
 \[
@@ -4137,7 +4139,7 @@ Therefore its field-space exterior derivative, edge potential, corner charges, g
 
 **Proof.** Variation in \(\lambda\) gives (17.50), and variation in the connection gives (17.51). Decompose the \(B\)-variation into \(T\widehat{\mathscr S}_-\oplus N^*\widehat{\mathscr S}_-\). The tangential equation is the M6 coframe equation; since \(D\mathcal C_-\) has full rank, the normal equation has a unique multiplier solution. The converse follows from the tangential solution and conormal isomorphism. On the constraint surface, the action and potential agree term by term under \(P=J_\gamma B\), so their field-space derivatives and all M6 boundary objects using the same \(P\) agree as well. Q.E.D. This theorem holds only on the UGS-endogenously generated regular simplicity branch.
 
-### 17.4.1. Total Functional and Independent Variables
+#### 17.2.10. Total Functional and Independent Variables
 
 The preceding chapter established the fixed M6 bulk/edge/corner/interface representative. M7 uses, on the same source root,
 \[
@@ -4161,7 +4163,7 @@ S_{\rm tot}[e,\omega,v;s]
 \]
 Source identity, owner genealogy, complete recursive-closure kernel, original measure, and state-dependent denominators retain (17.15)–(17.22). The pair \((e,\omega)\) consists of first-order variables; \(v\) is the relative M6 edge frame. The boundary term retains the fixed representative of Chapter 8.
 
-### 17.4.2. Palatini–Holst Variation and Connection Equation
+#### 17.2.11. Palatini–Holst Variation and Connection Equation
 
 The bulk variation has the standard form
 \[
@@ -4184,7 +4186,7 @@ with signs fixed by the selected wedge ordering and orientation; all following e
 \]
 On a nondegenerate tetrad and the declared Immirzi-parameter branch, it is equivalent to the torsion-free Cartan equation and gives the same-source Levi-Civita spin connection required here. The boundary term is not discarded; it is received by the M6 edge/corner/gluing and paired-\(dY\) prescription.
 
-### 17.4.3. Metric Variation of the Original Gibbs Free Energy
+#### 17.2.12. Metric Variation of the Original Gibbs Free Energy
 
 By (17.33),
 \[
@@ -4216,7 +4218,7 @@ G_{\mu\nu}[g^\star]
 \]
 This is the Euler–Lagrange equation associated with the total functional (17.57). Its domain of validity is the common admissible domain of source/metric differentiability, the regular Lorentzian carrier, the nondegenerate torsion-free connection, and M6 boundary reception.
 
-### 17.4.4. Harmonic Gauge and the Newtonian Weak-Field Limit
+#### 17.2.13. Harmonic Gauge and the Newtonian Weak-Field Limit
 
 Let \(g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu}\), and define the trace-reversed perturbation
 \[
@@ -4254,7 +4256,7 @@ Comparing with \(\nabla^2\Phi=4\pi G_N\rho_H\) gives
 \]
 This is the exact coefficient dictionary between the PH and Newtonian weak-field conventions.
 
-### 17.5.1. Fredholm/Lyapunov–Schmidt Splitting
+#### 17.2.14. Fredholm/Lyapunov–Schmidt Splitting
 
 Fix the original source root
 \[
@@ -4324,7 +4326,7 @@ The independent connection equation is retained and verified through admissible 
 
 **Proof.** The degree theorem gives \(a_\star\) in (17.77); the range equation is satisfied by \(x(a_\star)\). Hence the two complementary projection components vanish separately by (17.79) and (17.80). Since \(P+Q=I_Y\), the complete residual vanishes. Equation (17.82) is the componentwise expression of the target-space direct sum. The connection equation is not removed: it is retained and verified by the established Cartan reconstruction on the nondegenerate torsion-free branch. Q.E.D. This physical-zero result proves that the complete equations have a same-source physical state under unit-coupling parametrization.
 
-### 17.6.1. Source/Geometry Pairing on the Same Metric Test Direction
+#### 17.2.15. Source/Geometry Pairing on the Same Metric Test Direction
 
 At the same source root, same physical state \(z_\star\), and same admissible metric tangent, take
 \[
@@ -4357,7 +4359,7 @@ G_N=-\frac{\mathcal G_u}{16\pi D_u\mathcal A_{\rm GC}}.} \tag{17.87}
 \]
 This is the source-to-Newton coefficient map: the same \(u\) first gives the metric test direction \(\Phi_u\) through \(J\); the source side takes the derivative of the original Gibbs functional; the geometric side takes the Einstein response on that same metric; and the common field equation identifies their ratio. One cannot treat a source-record tangent, an original owner-velocity-mark derivative, and an arbitrary gauge-reduced PH/ADM/M6 field tangent as the same \(u\) merely because they carry the same root label. The actual tangent map required must already be defined on the admissible domains of both sides.
 
-### 17.6.2. Proper-Time-Clock Representation
+#### 17.2.16. Proper-Time-Clock Representation
 
 Along the proper-time-clock direction \(u_{\rm clk}\), the existing source/Hilbert identity can be written
 \[
@@ -4393,7 +4395,7 @@ This conclusion does not follow automatically from owner-once counting, positivi
 
 Equation (17.87) allows any legitimate same-root source/metric test tangent. To avoid an arbitrary choice of direction, the complete UGS recursive structure also provides a natural candidate: the Riesz representative of the original Gibbs source-action covector in the Fisher geometry of the complete recursion.
 
-### 17.7.1. Mean-Square-Differentiable Score Cocycle of the Complete Recursion
+#### 17.2.17. Mean-Square-Differentiable Score Cocycle of the Complete Recursion
 
 Let \((\mathcal F_n)\) be the filtration generated by the complete records of the complete recursive-closure theorem, and let \(K_{n,\theta}\) be the complete conditional kernel under the ten-dimensional admissible source chart \(\theta\). Under mean-square differentiability, define the conditional score increment for each source coordinate \(\theta^A\). On a dominated chart,
 \[
@@ -4425,7 +4427,7 @@ I_{AB}=\lim_{m\to\infty}I^{(m)}_{AB}<\infty, \tag{17.96}
 \]
 then \(I\) is the Fisher form generated endogenously by the complete countable recursive path law.
 
-### 17.7.2. Fisher–Riesz Source Generator
+#### 17.2.18. Fisher–Riesz Source Generator
 
 Let
 \[
@@ -4478,9 +4480,9 @@ C_{\rm N3}
 \]
 Equation (17.102) must be computed independently from the actual source-generated metric 2-jet, connection/curvature, and complete M6 boundary terms.
 
-### 17.7.3. Independent Final Source of the Strictly Negative N3 Response
+#### 17.2.19. Independent Final Source of the Strictly Negative N3 Response
 
-The Fisher–Riesz construction in §17.7 first gives the original N3 direction
+The Fisher–Riesz construction in the M7 proof volume first gives the original N3 direction
 \[
 v_{\rm N3}=I^+a,\qquad
 A_{\rm N3}=a^TI^+a>0.
@@ -4531,7 +4533,7 @@ G_N=-\frac{C_{\rm N3}}{16\pi A_{\rm N3}}\in(0,\infty).} \tag{17.106}
 
 This theorem shows that N3 is a sufficient proof route for an endogenous UGS candidate generation direction and absolute calibration. The positive source Fisher response and negative independent geometric response must both be established along the same source/metric tangent.
 
-### 17.7.4. Admissible Reachability of the N3 Riesz Direction and Complete M6 Reception
+#### 17.2.20. Admissible Reachability of the N3 Riesz Direction and Complete M6 Reception
 
 The vector \(v_{\rm N3}=I^+a\) is first defined on the Fisher quotient space of the complete UGS recursion. Before using it in a geometric response, this paper uses the M7 source-to-metric differentiable-arrow theorem: the direction lies in the closure of the originally admissible differentiable arrows of the complete recursion, and its image
 \[
@@ -4571,15 +4573,15 @@ At countable depth, the path probability law augmented at finite depth is a dete
 
 Residuals without geometric certificates are not assigned a fictitious spacetime Hilbert tensor and are not deleted from the Fisher measure. The domain of geometric tensors is the certificate-authenticated regular carrier; the domain of complete informational/history measure is the complete UGS carrier. They share source and history.
 
-### 17.9.1. Correspondence with §§3.3–3.4: Boundary Frames and Reduced Hamiltonian
+#### 17.2.21. Correspondence with §§3.3–3.4: Boundary Frames and Reduced Hamiltonian
 
 The boundary-frame/edge-mode construction and reduced Hamiltonian in §§3.3–3.4 of version 1 of the Stanford gravity paper depend on first-order tetrad/connection, boundary normals, corner charges, and matching conditions. Our preceding M6 has derived the relative Lorentz frame, dressed field, momentum map, and opposite-orientation gluing constraint from the UGS M2/M5 boundary bundle. The source-coupled variation of M7 continues to use the same \(P(e)\), \(\omega\), and boundary representative, and does not choose a different corner normalization.
 
-### 17.9.2. Correspondence with §3.5: Metric Reconstruction and Source Response
+#### 17.2.22. Correspondence with §3.5: Metric Reconstruction and Source Response
 
 Section 3.5 of the Stanford paper uses the tetrad/connection as geometric variables for the metric and frame-dressed observables. The ten-dimensional \(J=D_sg\) and \(T_H\) of M7 are the cotangent response of the endogenous UGS source action to that same metric image. UGS therefore supplies not only a Lorentzian metric but also the unique Hilbert representative of the original source functional on the metric tangent.
 
-### 17.9.3. Correspondence with §6: Semiclassical Gravitational Equations and the Newtonian Sector
+#### 17.2.23. Correspondence with §6: Semiclassical Gravitational Equations and the Newtonian Sector
 
 The semiclassical Einstein dynamics of the Stanford paper take a normalized gravitational action and source stress tensor as inputs. Equations (17.64)–(17.70) of M7 give their same-source UGS variational counterparts: \(T_H\) is not externally supplied but is the metric derivative of the original \(-\log Z_\epsilon(F_s)\); \(\kappa_{\rm UGS}\) enters the field equation through the fixed coefficient of the PH action; and the Newtonian weak-field coefficient is then identified by (17.70).
 
@@ -4625,6 +4627,8 @@ The next mathematical interface, M8, starts from the same-source source/metric/P
 ## 18. M8: Diffeomorphism Covariance, Cut/Gluing Naturality, and Amplitude Closure
 
 ### 18.1. Original H1–H5 Hypotheses, Common Reduced Space, and Phase-Line Transfer
+### 18.2. Complete M8 Proof Volume
+
 
 The original M8 theorem is a conditional global-amplitude theorem with five hypotheses:
 
@@ -6335,7 +6339,7 @@ Its dependency diagram is
 &\Longrightarrow\text{operator tensor and trace factorization}.
 \end{aligned}} \tag{19.62}
 \]
-**Proof.** Items 1–2 follow from Theorem 19.3 and §19.4; item 3 from (19.35)–(19.37); item 4 from (19.39)–(19.51); and items 5–6 from (19.52)–(19.61). The quantifiers of the two theorems remain respectively the original M9 admitted preparation class and the original M10 admitted independent finite-closed pairing class; neither is enlarged by the other. Q.E.D.
+**Proof.** Items 1–2 follow from Theorem 19.3 and §19.3.12; item 3 from (19.35)–(19.37); item 4 from (19.39)–(19.51); and items 5–6 from (19.52)–(19.61). The quantifiers of the two theorems remain respectively the original M9 admitted preparation class and the original M10 admitted independent finite-closed pairing class; neither is enlarged by the other. Q.E.D.
 
 ### 19.11.1. Lorentzian Closure Scalar and Source-Expectation Readout
 
@@ -6479,7 +6483,7 @@ The complete classical Hamiltonian must retain the moving-embedding-surface term
 
 **Theorem 20.1 (M11).** On the original fixed-cut physical-time domain, the group law, inverse, continuity of matrix coefficients on the dense domain, and unitarity in (20.1) imply a strongly continuous one-parameter unitary group. Equations (20.3)–(20.4) give its unique Stone generator; the Hamiltonian reception on the common core retains the complete M6 boundary terms.
 
-### 20.3. Matrix-Coefficient Continuity and Strong Continuity of the Fixed-Cut Group
+### 20.2. Matrix-Coefficient Continuity and Strong Continuity of the Fixed-Cut Group
 
 Let \(\mathcal D_{\rm cyl}\subset\mathcal H_\Sigma\) be the dense invariant core domain generated by admitted smooth cylinder states, finite source/boundary observables, and their finite linear combinations. Fix the same cut \(\Sigma\). For \(\phi,\psi\in\mathcal D_{\rm cyl}\), the M3/M5 end-cap embeddings, M6 boundary representative, source observables, and M8 phase transport are continuous in the physical-time parameter. Hence
 \[
@@ -6494,7 +6498,7 @@ is continuous. Since \(U_\Sigma(t)\) is unitary, continuity of these matrix coef
 \]
 gives strong continuity as \(t\to0\). The group law then gives strong continuity at every \(t_0\).
 
-### 20.2. M12: Same Physical Hilbert Space, Spectral Lower Bound, Original Trace, and Euclidean Heat Bound
+### 20.3. M12: Same Physical Hilbert Space, Spectral Lower Bound, Original Trace, and Euclidean Heat Bound
 
 The M12 proof must be completed on the same cut, the same physical Hilbert space, the same M11 Stone generator, and the same original unnormalized \(\tau_L\). The original closure results of M9 and M11 are inherited as inputs; normalized UGS path probabilities do not replace \(\tau_L\).
 
@@ -6515,7 +6519,7 @@ so the representation theorem for closed semibounded quadratic forms gives
 \]
 This is a lower spectral bound on the entire physical Hilbert space, not merely an estimate on one cyclic subspace.
 
-### 20.2.1. Identity of the Source-Energy Form and the Stone-Generator Quadratic Form
+#### 20.3.1. Identity of the Source-Energy Form and the Stone-Generator Quadratic Form
 
 Let
 \[
@@ -6556,7 +6560,7 @@ Then \(\nu_\Sigma\) is the spectral readout of the same original trace on the pr
 \]
 Finiteness on bounded energy windows and spectral pairings of admitted compact energy-smearing functions are supplied by the original trace-ideal proof in Stages II–III.
 
-### 20.2.2. Optional Conditional Source-Energy Domination (Not Part of Original M12/LQ-5)
+#### 20.3.2. Optional Conditional Source-Energy Domination (Not Part of Original M12/LQ-5)
 
 **Scope and hypotheses.** The source-energy/thermal domination route in this subsection is a stronger optional result, not a premise or acceptance condition of original M12/LQ-5. Its global diagonal readout requires the additional same-source, same-cut M9-E0B realization, and its exponential estimate requires the initial exponential moment (20.15). M9 original reality/reflection-gluing/Gram positivity (R/G/P) does not by itself imply M9-E0B. Accordingly, the identifications and bounds (20.18)–(20.22) below are asserted only when both additional hypotheses hold. They are not used in Theorem 20.2 or in the original M12/LQ-5 closure. Without them, the spectral readout remains the extended-valued trace measure defined in Stage III, and no untruncated heat-trace finiteness is claimed.
 
@@ -6674,7 +6678,7 @@ This bound is uniform in \(m\) on the additional M9-E0B/initial-moment domain. I
 
 **Theorem 20.2 (Original M12/LQ-5 Spectral–Trace Closure).** On the same original cut, physical Hilbert space, M11 Stone generator, and original unnormalized \(\tau_L\), Stage I's global spectral lower bound, Stage II's finiteness of every original admitted compatible pairing, and Stage III's UGS-native admitted Hilbert-algebra/faithful-normal-semifinite-trace construction with the same Stone-PVM readout establish the original M12/LQ-5 requirements: the spectral pairing (20.9)–(20.10), finite bounded spectral windows, and the originally admitted compatible contractions. This proof uses the M8/M9/M11 and Stage-II inputs stated above; it does not require M9-E0B, the optional initial exponential moment (20.15), or the source-energy domination route (20.11)–(20.22). It does not assert an untruncated Euclidean heat-trace bound, does not replace \(\tau_L\) by normalized path probability, and does not require \(\tau_L(I)<\infty\).
 
-### 20.3. Complete M11–M12 Proof Volume: Continuous Physical Time, Stone Generators, and Spectral Contraction (Detailed Proof)
+### 20.4. Complete M11–M12 Proof Volume: Continuous Physical Time, Stone Generators, and Spectral Contraction (Detailed Proof)
 
 The mathematical structures on which the proof depends include complete recursion, finite-to-countable evolution, and the common source–field–phase correspondence and its naturality theorem.
 
@@ -6802,7 +6806,7 @@ The overall proof chain of this chapter is
 \end{gathered}} \tag{20.25}
 \]
 
-### 20.1.1. Complete State and Source Genealogy
+#### 20.4.1. Complete State and Source Genealogy
 
 Continue to use the complete state of the complete recursive-closure theorem,
 \[
@@ -6819,7 +6823,7 @@ M11/M12 do not create a separate independent time-random process. Endpoints of p
 
 All no-birth, terminal, stopped, unresolved, defective, pending-restart, and geometrically unavailable destinations remain in the original complete source law. The M11 unitary physical-time action acts only on the declared Hilbert/physical carrier. Typed records that cannot support this geometric time evolution remain in the complete history and measure; they are neither deleted nor forced to become fictitious Lorentzian cylinders.
 
-### 20.1.2. Fixed-Cut Cylinders from the M3/M5 Boundary Complex
+#### 20.4.2. Fixed-Cut Cylinders from the M3/M5 Boundary Complex
 
 M3 has constructed the two null-hypersurface patches, spacelike end caps, and common corners of finite causal diamonds. M5 has supplied the null normals, characteristic data, end-cap matching, and corner incidence on the same state. Let \(\Sigma\) be a fixed spatial cut/corner section. Translating it along the actually admitted physical clock parameter \(\tau\) gives source-local cylinder embeddings
 \[
@@ -6839,7 +6843,7 @@ Admitted data for a fixed-cut cylinder include:
 
 If these data do not match, the objects are not the same cylinder morphism as defined in this chapter; they cannot be forcibly glued by subtracting formal time labels.
 
-### 20.1.3. Cylinder Composition and Orientation Reversal
+#### 20.4.3. Cylinder Composition and Orientation Reversal
 
 For adjacent time intervals, if the intermediate end-cap M3/M5 data, M6 edge frame, and source identity match exactly, geometric gluing gives
 \[
@@ -6857,7 +6861,7 @@ C(\tau_2)C(\tau_1)
 \]
 The reverse end-cap sweep corresponds to the orientation-reversed cylinder \(C(-\tau)\), and is compatible with the actual M6 boundary representative of the forward cylinder. Equations (20.29)–(20.30) are geometric composition with a genuine common end cap; they are not abstract identities inferred merely from two numerical time labels.
 
-### 20.2.1. M6 Reduced Hamiltonian
+#### 20.4.4. M6 Reduced Hamiltonian
 
 Chapter 8 established, from the M2 coframe and M5 boundary geometry, the same-source first-order phase space, Lorentzian edge modes, corner momentum map, opposite-orientation joint matching, and paired-\(dY\) representative. Let \(\xi\) denote the physical-time flow vector corresponding to this fixed-cylinder foliation. The M6 reduced Hamiltonian is
 \[
@@ -6870,7 +6874,7 @@ where \(H_{\rm bulk}^{\rm constr}\) denotes the bulk-constraint contribution and
 
 On the reduced constraint surface, the bulk-constraint contribution is handled by the existing M6 constraints; the physical generator is determined by the complete reduced Hamiltonian together with the retained boundary charges. One cannot keep only the bulk ADM term and discard M6 edge/corner contributions.
 
-### 20.2.2. Exact Fixed-Cut Cylinder Identification
+#### 20.4.5. Exact Fixed-Cut Cylinder Identification
 
 The key M11 issue is not merely that “some Hamiltonian exists,” but the exact identification of the quantum realization of geometric cylinders with the M6 Hamiltonian on the same Stone core domain. Let \(\mathcal D_{\rm cyl}\) be the dense domain generated by admitted smooth cylinder states, finite source/boundary observables, and their finite linear combinations, and let \(\mathcal H_\Sigma\) be the compatible Hilbert fiber supplied by M9/M10 in Chapter 11.
 
@@ -6893,7 +6897,7 @@ H_{\rm M6}^{\rm red}[\xi]\psi,
 \]
 The derivative exists in the norm topology of \(\mathcal H_\Sigma\) on the Stone core domain. Equation (20.33) also retains oriented end-cap sweep and covariance of the M6 representative: when the boundary potential is rewritten by an admitted paired-\(dY\) transformation, the bulk and edge/corner terms compensate synchronously, leaving the total Hamiltonian-operator reception unchanged.
 
-### 20.2.3. Unitarity: M9 Positivity, M8 Phase, and M6 Flux Balance
+#### 20.4.6. Unitarity: M9 Positivity, M8 Phase, and M6 Flux Balance
 
 For forward and reverse cylinders, the M9 Hilbert inner product, the normalized phase lift of M8, and the M6 opposite-orientation joint reception give
 \[
@@ -6905,7 +6909,7 @@ U_{\rm cyl}(-\tau)U_{\rm cyl}(\tau)=I. \tag{20.35}
 \]
 Therefore \(U_{\rm cyl}(\tau)\) is unitary on the admitted Hilbert carrier. The unitary here is not the original Markov kernel \(K_n\) itself; it is the quantum realization, in the M9/M10 Hilbert representation, of cylinder correspondences with matched boundaries and phases.
 
-### 20.2.4. Strong Continuity: From Continuous End-Cap Sweep to Hilbert-Norm Continuity
+#### 20.4.7. Strong Continuity: From Continuous End-Cap Sweep to Hilbert-Norm Continuity
 
 Take a finite smooth cylinder vector \(\psi\) in \(\mathcal D_{\rm cyl}\). The fixed-cut end-cap embedding \(\iota_\tau\), M5-induced fields, M6 boundary representative, and corresponding source observables vary continuously with \(\tau\). By the connection-preserving phase transport of M8/H5, the phase factor is also continuous. Hence
 \[
@@ -6936,7 +6940,7 @@ Let \(\tau\to0\), then \(\varepsilon\to0\), to obtain
 \]
 Thus \(U_{\rm cyl}\) is strongly continuous.
 
-### 20.2.5. From Local Cylinder Composition to a Global One-Parameter Group
+#### 20.4.8. From Local Cylinder Composition to a Global One-Parameter Group
 
 The finite M3/M5 cylinders are initially defined only on admitted end-cap sweep intervals. For all finitely composable admitted intervals, the exact M11 cylinder identity (20.29), endpoint identification on the same cut, orientation reversal, and continuation of the complete recursive-closure recursion guarantee compatibility of the local group law. For arbitrary \(t\in\mathbb R\), choose \(n\) such that \(t/n\) lies in a locally admitted interval and define
 \[
@@ -6978,7 +6982,7 @@ satisfying (20.41).
 
 **Proof.** Equations (20.29)–(20.30) give the local group law; (20.34)–(20.35) give unitarity and the inverse relation; and (20.36)–(20.38) give strong continuity. Consistency under finite end-cap subdivision makes (20.39) independent of the subdivision and yields the group law (20.41) on the full real axis. Q.E.D.
 
-### 20.3.1. Stone Generator
+#### 20.4.9. Stone Generator
 
 By Theorem 20.4, \(U(t)\) is a strongly continuous one-parameter unitary group. Stone's theorem gives a unique self-adjoint operator \(H\) such that
 \[
@@ -7001,7 +7005,7 @@ H\Psi
 =i\hbar\lim_{t\to0}\frac{U(t)\Psi-\Psi}{t}. \tag{20.44}
 \]
 
-### 20.3.2. The M6 Hamiltonian as the Source-Local Core Representative of the Stone Generator
+#### 20.4.10. The M6 Hamiltonian as the Source-Local Core Representative of the Stone Generator
 
 By (20.33), for \(\psi\in\mathcal D_{\rm cyl}\),
 \[
@@ -7026,7 +7030,7 @@ Any equivalent atlas/frame representation preserving the admitted source root, c
 
 **Proof.** Stone's theorem gives the unique self-adjoint \(H\). By (20.33) and (20.44), the two operators agree pointwise on \(\mathcal D_{\rm cyl}\). The core-domain hypothesis makes the closure of this restriction equal to \(H\), proving (20.46). Admitted representation changes are implemented on Hilbert space by the unitary phase lifts of M8/M9, so the generator changes by unitary conjugation and its spectrum and self-adjointness are preserved. Q.E.D.
 
-### 20.3.3. Core Domain and Closure Identification of the M6 Hamiltonian and Stone Generator
+#### 20.4.11. Core Domain and Closure Identification of the M6 Hamiltonian and Stone Generator
 
 Stone's theorem gives the unique self-adjoint generator \(\widehat H_\Sigma\). Let \(\mathcal D_{\rm cyl}\) be the dense invariant domain generated by the actual M11 cylinder construction. The back-substitution identity for the complete M6 reduced Hamiltonian on this domain is
 \[
@@ -7044,7 +7048,7 @@ H_{\rm M6}^{\rm red}[\xi]\big|_{\mathcal D_{\rm cyl}}
 \widehat H_\Sigma.
 \]
 
-### 20.4.1. Projection-Valued Spectral Measure
+#### 20.4.12. Projection-Valued Spectral Measure
 
 For a self-adjoint operator \(H\), the spectral theorem gives the unique projection-valued measure
 \[
@@ -7078,7 +7082,7 @@ For any \(\Psi\),
 \]
 again verifying that Lorentzian evolution is unitary.
 
-### 20.4.2. M12 Lower Spectral Bound
+#### 20.4.13. M12 Lower Spectral Bound
 
 The M12 finite-causal-diamond/complete-reception theorem gives a same-source Hamiltonian quadratic-form estimate on the declared physical Hilbert carrier: there exists a finite constant \(E_0\in\mathbb R\) such that on the dense form-core domain \(\mathcal D_{\rm form}\),
 \[
@@ -7100,7 +7104,7 @@ P_H((-\infty,E_0))=0.
 } \tag{20.53}
 \]
 
-### 20.4.3. Finite Energy Windows and Finite-Rank Spectral Projections
+#### 20.4.14. Finite Energy Windows and Finite-Rank Spectral Projections
 
 For \(\Lambda>E_0\), define
 \[
@@ -7128,7 +7132,7 @@ is a finite-dimensional self-adjoint operator with finitely many spectral values
 
 If one considers a more general infinite-dimensional Hilbert space outside this finite-diamond admitted carrier, (20.55) cannot be extrapolated unconditionally. The projection-valued spectral measure (20.47) and lower bound (20.53) still hold, but a compact energy-window projection need not have finite rank.
 
-### 20.5.1. Shifted Positive Semigroup
+#### 20.4.15. Shifted Positive Semigroup
 
 By (20.53),
 \[
@@ -7156,7 +7160,7 @@ C_{\beta_1}C_{\beta_2}
 \]
 Thus \((C_\beta)\) is a positive self-adjoint contraction semigroup. It is not the Lorentzian time group \(U(t)\), nor does it replace its unitarity; it is the positive contraction obtained by spectral functional calculus from the lower bound of the same self-adjoint \(H\).
 
-### 20.5.2. Finite-Rank Contractions
+#### 20.4.16. Finite-Rank Contractions
 
 On the M12 finite spectral window, define
 \[
@@ -7185,7 +7189,7 @@ It is a finite-rank positive contraction operator. In a finite-dimensional trunc
 \]
 This gives a direct estimate for the finite contraction and finite partial trace.
 
-### 20.5.3. Strong-Limit Recovery from Finite Projections
+#### 20.4.17. Strong-Limit Recovery from Finite Projections
 
 Let \(\Lambda_k\uparrow\infty\). By monotonicity of the spectral measure,
 \[
@@ -7248,15 +7252,15 @@ The geometric inputs of M11/M12 can be traced back to M4/M5; a finite Hilbert sp
 
 Thus the finite-causal-diamond Hilbert carrier, discrete area spectrum, and entropy calculation in §5 of version 1 of the Stanford gravity paper have, within the UGS mathematical structures identified in this paper, a continuous dependency chain from null geometry to spectral projections. Any specific area eigenvalue, degeneracy, or entropy formula must use the corresponding M5 corner period, M6 Kirillov–Kostant–Souriau integrality, and the Stanford paper's specific state-counting formula.
 
-### 20.8.1. §3.4: Reduced Hamiltonian and Physical-Time Generator
+#### 20.4.18. §3.4: Reduced Hamiltonian and Physical-Time Generator
 
 Section 3.4 of version 1 of the Stanford gravity paper obtains a reduced Hamiltonian from first-order phase space and boundary charges. UGS M6 supplies the same boundary phase space and edge/corner reception; the M11 fixed-cut cylinder theorem identifies this Hamiltonian exactly as the Stone generator of continuous physical-time evolution. This makes explicit the distinction between generation depth and physical time.
 
-### 20.8.2. §§4.1–4.4: Hilbert Evolution, Spectral Representation, and Gluing
+#### 20.4.19. §§4.1–4.4: Hilbert Evolution, Spectral Representation, and Gluing
 
 M8 has established cut-amplitude gluing, the normalized phase cocycle, and absolute convergence; M9/M10 have established the positive GNS Hilbert space and monoidal/relative tensor structure. M11 further organizes these Hilbert correspondences into a continuous unitary group, and M12 uses the spectral theorem and positive contraction semigroup to give its energy decomposition and finite spectral windows.
 
-### 20.8.3. §5: Finite-Causal-Diamond Hilbert Space and Discrete Area Spectrum
+#### 20.4.20. §5: Finite-Causal-Diamond Hilbert Space and Discrete Area Spectrum
 
 Finite diamonds, shear focusing, end caps, and corners of M3/M4/M5 are the source of geometric finiteness; the M6 Kirillov–Kostant–Souriau momentum map/period gives integrality of boundary orbits; M9/M10 provide the corresponding Hilbert sectors; and M12 encodes them as finite-rank spectral projections. Therefore the finite Hilbert dimension, area spectrum, and subsequent entropy counting in Stanford §5 should be based on the same source-local causal-diamond carrier and supplied directly by the UGS mother source.
 
@@ -7324,9 +7328,9 @@ M12_{\rm original\ LQ5}=\text{GLOBAL PASS}.
 }
 \]
 
-### 20.4. M12: Original Hilbert Algebra, Finite Trace Ideal, and Semifinite Trace Extension
+### 20.5. M12: Original Hilbert Algebra, Finite Trace Ideal, and Semifinite Trace Extension
 
-### 20.4.1. Original Algebra on a Fixed Cut and \(L^2\) Completion
+#### 20.5.1. Original Algebra on a Fixed Cut and \(L^2\) Completion
 
 Fix the original admitted cut \(\Sigma\). Let
 \(\mathcal A_{0,\Sigma}^{\rm adm}\) be the original admitted cut \(*\)-algebra generated by original admitted compact energy-smearing functions, originally permitted bounded insertion operators, finite compatible products, adjoints, and original cut gluing. Its linear functional is not a newly invented trace, but the original unnormalized Lorentzian cut evaluation:
@@ -7367,7 +7371,7 @@ and take the Hilbert completion
 \]
 This zero-norm quotient is a quotient by zero vectors at the quantum Hilbert-representation level; it is not deletion of UGS source states, owners, histories, or typed residuals.
 
-### 20.4.2. Actual Estimates for Left and Right Multiplication
+#### 20.5.2. Actual Estimates for Left and Right Multiplication
 
 For \(a\in\mathcal A_{0,\Sigma}^{\rm adm}\), the original M8 bounded-multiplier action gives
 \[
@@ -7404,7 +7408,7 @@ and
 \]
 Thus the admitted algebra in \(\mathcal H_{2,\Sigma}\) satisfies the involution, multiplication-adjoint, and left/right regular representation conditions of a Hilbert algebra.
 
-### 20.4.3. Local Units and Density
+#### 20.5.3. Local Units and Density
 
 Take the original M11 energy cutoffs
 \[
@@ -7422,7 +7426,7 @@ e_ma=ae_m=a. \tag{26.11}
 Thus \((e_m)\) is a local-unit net for the original admitted algebra, and Stage II gives a finite original pairing for every cutoff. Local units make the admitted algebra dense in its own \(L^2\) completion.
 
 
-### 20.4.4. Left von Neumann Algebra and Faithful Normal Semifinite Trace
+#### 20.5.4. Left von Neumann Algebra and Faithful Normal Semifinite Trace
 
 Define the left-regular von Neumann algebra
 \[
@@ -7461,7 +7465,7 @@ The Hilbert-algebra construction gives a faithful, normal, semifinite extended t
 
 This extension acts only on the left-representation von Neumann algebra generated by the original admitted algebra. It does not mean that an arbitrary full operator algebra, arbitrary infinite-dimensional sector, or arbitrary identity operator has finite trace.
 
-### 20.4.5. The Same Stone Generator, Projection-Valued Measure, and Spectral-Trace Readout
+#### 20.5.5. The Same Stone Generator, Projection-Valued Measure, and Spectral-Trace Readout
 
 The original cylinder/gluing multiplicative compatibility of M8/M9 makes the M11 fixed-cut group a unitary group on the same left representation over the admitted core domain. M11 has proved strong continuity, so its Stone generator \(\widehat H_\Sigma\) is self-adjoint and belongs to \(\mathcal M_\Sigma^L\). For every Borel set \(B\),
 \[
@@ -7498,7 +7502,7 @@ The Stage-I lower bound on the entire physical Hilbert space,
 \subseteq[E_{0,\Sigma},\infty). \tag{26.19}
 \]
 
-### 20.4.6. The Proper Scope of the Heat Trace
+#### 20.5.6. The Proper Scope of the Heat Trace
 
 For \(\beta\ge0\), the spectral theorem gives the extended-valued identity
 \[
@@ -7508,7 +7512,7 @@ For \(\beta\ge0\), the spectral theorem gives the extended-valued identity
 \int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)
 \in[0,\infty]. \tag{26.20}
 \]
-Finiteness on compact energy windows does not by itself imply that (26.20) is finite. Such finiteness is a stronger optional conclusion, not part of original M12/LQ-5; it requires a separate UGS-native uniform Laplace/thermal majorant on the same original \(\tau_L\) carrier (for example, through the additional M9-E0B and initial-moment hypotheses stated in §20.2.2).
+Finiteness on compact energy windows does not by itself imply that (26.20) is finite. Such finiteness is a stronger optional conclusion, not part of original M12/LQ-5; it requires a separate UGS-native uniform Laplace/thermal majorant on the same original \(\tau_L\) carrier (for example, through the additional M9-E0B and initial-moment hypotheses stated in §20.3.2).
 
 Under the additional M9-E0B same-source/same-cut diagonal-readout and initial exponential-moment hypotheses, the UGS source-energy theorem gives
 \[
@@ -7541,13 +7545,13 @@ The finite-rank conclusion of the M12 finite-causal-diamond theorem holds only o
 
 ## Part V. Contributions of M1–M12 as Endogenously Generated Interfaces to the Gravity-Quantization Paper
 
-### The Stanford Gravity Paper and Its Input Structure
+### 26.1. The Stanford Gravity Paper and Its Input Structure
 
 This paper takes V. Chandrasekaran, *Algebraic Quantization of Gravity from the Null Cone*, preprint platform: 2611.34924v1, as its target downstream paper. The Stanford gravity paper connects several distinct mathematical levels, including null-cone reduced phase space, boundary symplectic structure and Hamiltonian with edge modes, observable algebras and Hilbert representations, Lorentzian path-integral gluing and absolute convergence, finite-causal-diamond Hilbert spaces and area spectra, entropy, and semiclassical Einstein equations.
 
 The logical relation between this paper and the Stanford gravity paper is as follows: the independent recursive mathematical construction of UGS supplies the input structures required by the Stanford gravity paper. The downstream theorems in the Stanford paper can be applied to these inputs when their respective additional conditions hold, so that their proofs are no longer merely conditional on an unspecified input architecture.
 
-### From M1–M12 to Reduced Phase Space and Boundary Geometry
+### 26.2. From M1–M12 to Reduced Phase Space and Boundary Geometry
 
 The first-order action and simplicity reduction in §3.1 of the Stanford gravity paper use a Lorentzian metric, coframe, connection, and constraint branch. M1 supplies the source-local Lorentzian cone/metric; M2 supplies the oriented coframe and fixed simplicity branch; M6 supplies the first-order Palatini–Holst phase space and its boundary variation.
 
@@ -7555,7 +7559,7 @@ The null-cone initial data in §3.2 of the Stanford gravity paper require two nu
 
 The edge-mode symplectic structure, corner charges, and Hamiltonian of §§3.3–3.4 of the Stanford gravity paper are connected through M6 edge extension, momentum map, joint matching, and reduced Hamiltonian. M7 then supplies finite positive absolute normalization of \(G_N\).
 
-### Observable Algebras, Hilbert Representations, and Lorentzian Gluing
+### 26.3. Observable Algebras, Hilbert Representations, and Lorentzian Gluing
 
 The dressed observables and subregion matching in §§3.5–3.6 of the Stanford gravity paper use the same boundary geometry, gauge dressing, and gluing data. M6 supplies boundary variables, edge modes, and corner charges; M8 supplies naturality and phase transport on the diffeomorphism/cut/gluing groupoid.
 
@@ -7563,7 +7567,7 @@ The Hilbert-space/operator constructions in §§4.1–4.3 and Appendix C of the 
 
 Absolute convergence of intermediate-state sums in §4.4 of the Stanford gravity paper uses Hilbert norms, unitary composition, and Cauchy–Schwarz-type estimates. M8 gluing/naturality, M9 positive Hilbert structure, M10 original-domain factorization, and M11 unitary evolution supply the required mathematical inputs. The graviton-pair amplitude at finite \(G_N\) additionally requires the absolute coupling normalization of M7 and the Stanford paper's specialized conditions on Gaussian/radiative preparations.
 
-### Finite Causal Diamonds, Area Spectra, and Entropy
+### 26.4. Finite Causal Diamonds, Area Spectra, and Entropy
 
 Sections 5.1–5.2 of the Stanford gravity paper connect finite clock-readout intervals and shear focusing to the discreteness of the area spectrum. The UGS paper supplies inputs at several distinct levels:
 
@@ -7577,11 +7581,11 @@ Sections 5.1–5.2 of the Stanford gravity paper connect finite clock-readout in
 
 The Bekenstein–Hawking entropy and logarithmic correction in §5.3 of the Stanford gravity paper additionally require marginally trapped surfaces and conditions specific to the large-Schwarzschild/fixed-mass regime. The M6 corner area/boost charges, M7 \(G_N\), M9 positivity, and M12 finite spectral weights provide interfaces; the statistical and asymptotic steps of the entropy formula remain those of the Stanford paper's own proof.
 
-### Semiclassical Einstein Equations
+### 26.5. Semiclassical Einstein Equations
 
 The one-loop semiclassical Einstein equations in §6 of the Stanford gravity paper require classical geometry, boundary variation, finite coupling, quantum states, and their physical-time evolution. M1/M2 supply classical Lorentzian geometry/coframe; M5/M6 supply boundary and first-order variation; M7 supplies finite positive Newton coupling; M9 supplies positive Hilbert/GNS representation; M11 supplies the continuous physical-time group and Hamiltonian; and M12 supplies the spectral lower bound and original admitted finite contractions. The coherent/Gaussian semiclassical family and one-loop low-energy regime of the Stanford paper are invoked separately as result-specific Condition 4.
 
-### Main Synthesis Theorem
+### 26.6. Main Synthesis Theorem
 
 **Theorem 26.1 (Endogenous UGS Realization of the Input Structure for the Target Null-Cone Gravity Quantization).** Suppose the primitive UGS source context satisfies the complete-state, source-measure, owner-once, typed-destination, Radon–Nikodym descent, and countable-path assumptions of Part I; and suppose each interface satisfies the construction conditions listed in Part II on its original admitted carrier. Then:
 
@@ -7597,13 +7601,13 @@ If the result-specific conditions of the Stanford gravity paper are also satisfi
 
 **Proof.** Item 1 follows from Theorems 6.1–6.3; item 2 from Theorems 7.1–7.2; item 3 from Theorems 8.1–8.4 and Theorem 9.1; item 4 from Theorem 10.1 and Theorems 11.1–11.2; and item 5 from Theorems 12.1–12.2. The sources, states, and carriers used by each item remain same-source through prefix consistency, source atlases, and the double-projection structure of Part I. Result-specific conditions of the Stanford gravity paper are invoked only in their corresponding results, so there is no circular argument from downstream results back to upstream premises. Q.E.D.
 
-### 26.1. Logical Boundary
+### 26.7. Logical Boundary
 
 Theorem 26.1 is a theorem about upstream input realization and downstream application. It is not a uniqueness theorem asserting that the conclusions of the Stanford gravity paper can recover the UGS structure.
 
 This paper also does not claim that every typed residual of UGS has a smooth Lorentzian embedding; that the affine-flat carrier of M1–M6 automatically contains all non-flat radiative backgrounds; that M10 holds for correlated components or arbitrary cobordism pairs; or that M12 makes untruncated heat traces finite on all infinite-dimensional Hilbert sectors. Every conclusion retains its original carrier and quantifiers.
 
-### 26.2. Additional Conditions for Downstream Results
+### 26.8. Additional Conditions for Downstream Results
 
 The following are assumptions of specific results in the Stanford gravity paper, not axioms uniformly implied by M1–M12:
 
@@ -7616,7 +7620,7 @@ The following are assumptions of specific results in the Stanford gravity paper,
 
 Therefore, the main synthesis theorem of this paper claims only that UGS generates the input structures required by the Stanford gravity paper. The Stanford paper's finite-dimensional causal-diamond Hilbert space, area spectrum, entropy correction, and semiclassical Einstein equations are used as downstream consequences only when their respective additional conditions hold.
 
-### The Downstream Derivation Chain of the Stanford Gravity Paper Itself
+### 26.9. The Downstream Derivation Chain of the Stanford Gravity Paper Itself
 
 To make explicit the division of labor between the upstream UGS mathematical interfaces and downstream physical derivations, the argument in version 1 of the Stanford gravity paper can be summarized as follows.
 
@@ -7655,7 +7659,7 @@ External mathematical theorems are responsible only for standard analytic steps 
 
 ### H.1. Synthesis Theorem
 
-**Theorem 28.1 (Independent Endogenous Realization by UGS of the Input Structure for Null-Cone Gravity Quantization).** Suppose the complete UGS source system satisfies the standard Borel, complete probability-row, owner-once, history/residual coverage, genuine Radon–Nikodym descent, and countable-extension conditions in (14.1)–(14.4). Suppose also that M1–M12 each satisfy their original admitted-carrier and explicitly stated regularity, operator-domain, and conditional assumptions. Then:
+**Theorem H.1 (Independent Endogenous Realization by UGS of the Input Structure for Null-Cone Gravity Quantization).** Suppose the complete UGS source system satisfies the standard Borel, complete probability-row, owner-once, history/residual coverage, genuine Radon–Nikodym descent, and countable-extension conditions in (14.1)–(14.4). Suppose also that M1–M12 each satisfy their original admitted-carrier and explicitly stated regularity, operator-domain, and conditional assumptions. Then:
 
 - M1–M3 provide the source-local Lorentzian metric, oriented coframe, fixed simplicity branch, and finite-causal-diamond boundary complex;
 - M4–M5 provide optical/characteristic/end-cap/corner data on that boundary complex; nonzero shear holds only on a separately declared non-flat radiative subcarrier;
@@ -7666,7 +7670,7 @@ External mathematical theorems are responsible only for standard analytic steps 
 
 Thus, on its original declared carriers, UGS independently generates the upstream geometric, boundary-variational, amplitude, Hilbert, and spectral inputs required for null-cone gravity quantization.
 
-Specific conclusions of the Stanford gravity paper concerning finite-causal-diamond Hilbert spaces, area spectra, graviton-pair amplitudes, black-hole entropy/logarithmic corrections, and semiclassical Einstein equations still require their respective result-specific conditions in §26.2 and Appendix C, and must be applied item by item according to the corresponding derivations in the Stanford paper.
+Specific conclusions of the Stanford gravity paper concerning finite-causal-diamond Hilbert spaces, area spectra, graviton-pair amplitudes, black-hole entropy/logarithmic corrections, and semiclassical Einstein equations still require their respective result-specific conditions in §26.8 and Appendix C, and must be applied item by item according to the corresponding derivations in the Stanford paper.
 
 ### H.2. Public Scope of Analytic Assumptions, Function Spaces, and Operator Domains
 
