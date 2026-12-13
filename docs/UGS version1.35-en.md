@@ -912,13 +912,18 @@ L_o(t)=a_o+t v_o,\qquad t\in I_o,
 \]
 where \((a_o,v_o,I_o)\) are derived from the source/owner/segment genealogy in \(X_n\). In particular, \(v_o\) is read from the same primitive mark through the actual segment converter; it is not an externally prescribed coordinate velocity.
 
-For each successor mark \(z\), let \(v_n(X_n,z)\in\mathbb R^3\) be the source-local velocity readout. The genuine parent-dependent continuation kernel defines its pushforward measure by
+For each successor mark \(z\), let \(v_n(X_n,z)\in\mathbb R^3\) be the source-local velocity readout:
+\[
+v_n(X_n,z)\in\mathbb R^3.
+\tag{14.21}
+\]
+The genuine parent-dependent continuation kernel defines its pushforward measure by
 \[
 \lambda_{X_n}(A)
 =
 K_n\!\left(X_n,\{z:v_n(X_n,z)\in A\}\right),
 \qquad A\in\mathcal B(\mathbb R^3).
-\tag{14.21}
+\tag{14.22}
 \]
 On a registered Borel source cell \(A_0(X_n)\), use the unnormalized restriction
 \[
@@ -926,13 +931,13 @@ On a registered Borel source cell \(A_0(X_n)\), use the unnormalized restriction
 =
 (v_n(X_n,\cdot))_*
 \bigl(K_n(X_n,\cdot)|_{A_0(X_n)}\bigr).
-\tag{14.22}
+\tag{14.23}
 \]
 The future tangent direction read from the actual velocity mark is
 \[
 \delta_{X_n}(z)=(1,v_n(X_n,z))
 \in\mathbb R\oplus\mathbb R^3.
-\tag{14.23}
+\tag{14.24}
 \]
 Thus the source-local future cone is
 \[
@@ -941,7 +946,7 @@ C_{X_n,A_0}^{+}
 \overline{\operatorname{cone\,conv}}
 \left\{(1,v):
 v\in\operatorname{supp}\lambda_{X_n,A_0}\right\}.
-\tag{14.24}
+\tag{14.25}
 \]
 Only genuinely admitted successor marks enter this construction. The cone is a geometric readout of the complete UGS recursion.
 
@@ -953,7 +958,7 @@ The geometric germ converts recursive history, first-root ordering, exclusion co
 =
 \operatorname{Germ}_{x_o(\tau)}
 \bigl(\mathcal S_n(\alpha_{\mathrm{src},n},\tau,\Gamma)\bigr).
-\tag{14.25}
+\tag{14.26}
 \]
 Here \(\alpha_{\mathrm{src},n}\) records only common parent-state source data: the primitive parent mark, owner genealogy, branch-invariant pointer/segment genealogy, and generation depth. The section \(\mathcal S_n\) is taken in the specified primitive physical-position coordinates. Its constraints are jointly determined by the parent affine segment, first-root inequalities, hard-core/exclusion provenance, and owner/segment genealogy.
 
@@ -963,7 +968,7 @@ On the registered regular finite semialgebraic source-cell stratification, the g
 =
 \mathsf U_n^{\mathrm{geom}}
 \circ(\mathsf J_n,\mathrm{id}_{z_{n+1}}).
-\tag{14.26}
+\tag{14.27}
 \]
 Thus the change in a genuine parent-to-child geometric germ is a derived update of the original UGS constructor. If the source/owner/segment provenance needed by the extractor is incomplete, or the source cell lies on a tied, tangential, or near-alias nonregular stratum, no smooth germ is fabricated; that part remains in its existing typed geometric-unavailable residual.
 
@@ -973,7 +978,7 @@ The D16 geometric-projection naturality theorem completes the passage from a ger
 =
 \mathsf{Sel}_{\mathrm{rat}}\circ
 \mathsf{Cell}_n\circ\mathsf J_n.
-\tag{14.27}
+\tag{14.28}
 \]
 An abstract germ alone does not determine an actual patch of fixed scale. The actual carrier is supplied by the same parent-state source cell/chart, and the first eligible box is selected from a previously fixed rational compact-box basis. On a registered regular source cell with nonempty interior, this selection is unique and Borel and satisfies the required diameter bound. This distinction is essential for M3: the entire diamond must lie in one actual event chart, not merely in an abstract tangent fibre.
 
