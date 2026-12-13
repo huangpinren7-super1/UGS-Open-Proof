@@ -1,8 +1,8 @@
 # UGS 论文正式版本 1.35（中文版）— 论文与证明依赖交叉索引
 
 **控制论文：** [UGS论文正式版本1.35发布版本-cn.md](../../docs/UGS论文正式版本1.35发布版本-cn.md)  
-**论文 SHA-256：** `097dcecec602a56e90ff4feaca1fb1282f59af2f9780de1687f97e65fc86f581`  
-**论文 Git blob：** `4eac32896355d6c780733a4572db6617947a169a`  
+**论文 SHA-256：** `f2bcddd0bc4efded475e1b1fd5313075c75fe72ab40db78d371ccbc528eb431a`  
+**论文 Git blob：** `fa136ae41560cb2e0708ff68af8ca19c2b261395`  
 **私有源仓库：** `huangpinren7-super1/SCG-HCWS-Research`  
 **源分支：** `research/cce-088-first-connector-bridge`  
 **本轮读取的源分支 HEAD：** `3f531819504e766f85a0a3f80b9a71f3da0ae461`  
@@ -62,7 +62,7 @@
 | **M9** 原始洛伦兹配对正性与 GNS | 定理 11.1；19.1、19.3、19.5、19.6A | Chapter 11 | `M9ORIG`、`M9GNS`、`M8D`、`D37` |
 | **M10** 独立字面不交并因子化 | 定理 11.2；19.2、19.4、19.5、19.6B | Chapter 11 | `M10DEF`、`M10BACK`、`M9ORIG`、`D37/M8` |
 | **M11** 连续物理时间与 Stone 生成元 | 定理 12.1；20.1、20.3A–B、20.4–20.5、20.8A | Chapter 12 | `M11`、`M11CAPGEO`、`M11FIXEDCUT`、`M11LQ4`；复用 M6/M8/M9/M10 原始接口 |
-| **M12** 谱测度、原始迹与有限兼容收缩 | 定理 12.2；20.2、20.3B、20.6–20.8B、§20.4 | Chapter 12 | `M12I`、`M12II`、`M12IIINATIVE`、`M12PROVENANCECORR`；复用同载体 M11 Stone 生成元及 M8/M9 原始输入 |
+| **M12** 谱测度、原始迹与有限兼容收缩 | 定理 12.2；20.2、20.3B、20.6–20.8B、§20.4、§20.9 | Chapter 12 | `M12I`、`M12II`、`M12IIINATIVE`、`M12PROVENANCECORR`；复用同载体 M11 Stone 生成元及 M8/M9 原始输入 |
 
 ## 4. M12 原始 LQ-5 的控制性证明链
 
@@ -111,3 +111,10 @@ M12 的 Stage III 控制性证明是公开记录：
 - M1–M12 原始接口的控制性证明映射未发现需重新打开 GLOBAL_PASS 的前提冲突。M7 以终局 N3 对角极化文件为控制依据；M12 原始 Stage III 以 UGS-native Hilbert-algebra/PVM 证明及 2026-12-13 provenance corrigendum 为控制依据，Appendix E.2 不作为原始 LQ-5 前提。
 - 中文 1.35 与同版英文稿逐式比较，发现 130 个同号公式块在中文稿缺少英文对应式中明确存在的等号；另有 80 个中文公式标签未能与英文稿同号匹配，以及 `\端帽`/`\星`/公式标签转录问题。勘误清单只提供参照，不自动改写正式论文。
 - 本轮不更改 M1–M12 原始状态，不修改私有源仓库，不运行 GitHub Actions、CI 或 `verify_manifest.py`。
+
+## 6. 中文 1.35 正文校订状态
+
+- 公开正文已按同一分支英文 Revision 1.35 修复 133 个同号公式块；复核后缺失等号数为 0。
+- `\\cap`、`\\star` 与六个 `\\tag` 命令已修复；M7 与 M12 补充章节的编号冲突已消除。
+- 82 个无英文同号对应式的中文标签均保持唯一且无重复；不作猜测性重编号。
+- 公开正文是经编辑校订的副本；私有源稿不变。
