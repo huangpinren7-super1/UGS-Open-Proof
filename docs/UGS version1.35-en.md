@@ -4839,11 +4839,11 @@ At the same time, source/owner/history and measure denominators remain matched:
 This means that under a legitimate same-source atlas re-expression, the original denominator and its Radon–Nikodym provenance chain transform by the appropriate pullback.
 
 The transformed relational observable is defined by the same-source naturality identity
-\\[
-\\mathcal O^f(F_{0:m}x)=\\mathcal O(x)
-\\quad\\text{on the admitted finite-depth path carrier}.
-\\tag{18.25}
-\\]
+\[
+\mathcal O^f(F_{0:m}x)=\mathcal O(x)
+\quad\text{on the admitted finite-depth path carrier}.
+\tag{18.25}
+\]
 
 **Theorem 18.2 (R1 Covariance of Finite-Depth UGS Path Laws).** On the admitted source/atlas domains where (18.21)–(18.25) hold, for every finite depth \(m\), the pushforward of the complete path measure under \(F_{0:m}\) equals the transformed path law:
 \[
