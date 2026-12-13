@@ -181,7 +181,7 @@ If the kernels and maps above are all Borel measurable and the corresponding int
 
 Proof. Both orders of operation act on the same joint measure \(\Pi\), not on two parent-state conditional laws that may be freely substituted for one another. For nonnegative measurable or integrable functions, the Fubini–Tonelli theorem permits the relevant order of integration to be exchanged. Uniqueness of measure disintegration on standard Borel spaces then identifies the joint target measures produced by the two constructions as the same measure. The pointwise denominator $D(M)$ in (3.4) remains part of the parent-state conditional law. In the joint expression (3.5), it is paired with the parent-state marginal weight; this does not mean that another denominator may be substituted inside the conditional law. Nor does order independence of measure disintegration imply that physical update operators, nonlinear generators, or conditional evolutions on different parent states commute. Q.E.D.
 
-## Chapter 4. Finite Paths, Prefix Consistency, and Countable Recursion
+## Chapter 4. Recursive Path Laws, Prefix Consistency, and the UGS Double Projection
 ### 4.1. Finite Paths, Prefix Consistency, and Countable Recursion
 
 Given an initial probability law \(\nu_0\) and complete probability kernels \(K_0,\ldots,K_{n-1}\), the finite-path law is
@@ -216,7 +216,7 @@ Proof. The domain of \(\Pi_{\rm geo}\) requires regular Lorentzian data, embedda
 
 ## Part II. The M1–M12 Interface Architecture
 
-## Chapter 5. The M1–M12 Interface Architecture
+## Chapter 5. Theorem Map and Dependency Structure of the M1–M12 Interfaces
 
 
 Each M-interface is established by proceeding from the complete UGS state and the original mother kernel; defining a source-local construction on its declared admissible carrier; proving that the construction is Borel, source-consistent, and compatible with genuine recursive successors; establishing the geometric, variational, amplitude, or operator identities required by the interface; and matching the output to the corresponding hypothesis inputs of the Stanford gravity paper, thereby completing a concise proof of the relevant downstream theorem or conclusion. These M-series interfaces hold globally in the sense that each holds for every admissible object in its original domain of definition—not for every arbitrary UGS state, every nonregular residual, or every geometric background.
