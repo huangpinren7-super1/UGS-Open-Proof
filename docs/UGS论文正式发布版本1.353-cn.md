@@ -5741,8 +5741,8 @@ P_1U_1\psi\right\|,
 在共同定义域上，前缀自然性的交换式为
 \[
 \boxed{
-\Pi_{i,m}\circ p^{\rm UGS}_{m,n}
-=p^{(i)}_{m,n}\circ\Pi_{i,n},
+\Pi_{i,n}\circ p^{\rm UGS}_{m,n}
+=p^{(i)}_{m,n}\circ\Pi_{i,m},
 \qquad m\ge n.
 }
 \tag{18.82}
