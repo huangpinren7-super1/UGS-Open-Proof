@@ -4793,6 +4793,82 @@ Q\mathfrak F_7(R_\star;z_\star)=0
 \]
  完整残差包含PH、独立联络、阿尔诺维特–德西特–米斯纳与完整M6接收。 该物理态存在性不依赖额外的R3全场作用量-自然的双射。
 
+13日修订
+
+**同一父子矩形的混合恒等式。** 固定实际父子记录 \(h'=h\cdot d_2\)，并记
+\[
+\mathscr A_{d_2}(\tau)
+=\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}(\tau)}{2\kappa_\star}
+-\Delta_{d_2}C_{\rm M6}^{fixed}(\tau),\qquad
+\mathscr R_{d_2}(\tau)
+=\mathscr A_{d_2}(\tau)-i\hbar\Delta_{d_2}\mathsf T(\tau).
+\]
+父、子两端使用同一原始 \(\tau_L\) 切面与共同核心，M11 四通道恒等式相减为
+\[
+i\hbar\,\partial_\tau\Delta_{d_2}\mathsf T
+=\Delta_{d_2}\mathsf H_{\rm M11}.
+\]
+终局同矩形定理在实际 complete-child \(C^2\) 场输出与同一完整 M6 接收上，给出同一作用量值原函数的父子回代
+\[
+\mathscr A_{d_2}(\tau)=i\hbar\Delta_{d_2}\mathsf T(\tau),
+\qquad \mathscr R_{d_2}(0)=0.
+\]
+因此
+\[
+\begin{aligned}
+\mathfrak E_{\rm mix}(\tau)
+&:=\partial_\tau\mathscr A_{d_2}(\tau)
+-\Delta_{d_2}\mathsf H_{\rm M11}(\tau)\\
+&=\partial_\tau\!
+\left[\mathscr A_{d_2}(\tau)
+-i\hbar\Delta_{d_2}\mathsf T(\tau)\right]
+=\partial_\tau\mathscr R_{d_2}(\tau)=0,
+\end{aligned}
+\]
+从而 \(\mathscr R_{d_2}(\tau)\equiv0\)。这里的 \(C^2\) 链式回代保留子态加速度项
+\[
+D^2(F\circ\Phi_{d_2})[u,v]
+=D^2F[D\Phi_{d_2}u,D\Phi_{d_2}v]
++DF[D^2\Phi_{d_2}[u,v]],
+\]
+而 M6 接收始终是同一原始接收映射，边缘、移动切割、角点、联合、界面及配对 \(dY\) 项均随同一子态输出求导；不作连续出生坐标插值，也不删去任何残差或类型化目的地。
+
+**源比率的严格性。** 对实际 618D 第二次插入，
+\[
+R_{2|1}(h;d_2)
+=\frac{Z_\epsilon(F_{Y_E}\cup Q_{d_2})}
+{Z_\epsilon(F_{Y_E})}
+=\mathbb P_{F_{Y_E}}
+\{N(Q_{d_2}\setminus F_{Y_E})=0\}.
+\]
+准入的 \(d_2\) 源胞是开集，\(f_0\) 在该源胞严格为正；且 \(d_2\) 严格位于既有排斥球之外，故新禁入区域 \(Q_{d_2}\setminus F_{Y_E}\) 含有一个非空开邻域 \(W\)。原始残余巨正则源律赋予 \(W\) 中至少出现一个残余点的事件严格正质量，于是上述空穴概率严格小于一。另一方面，原始分区函数比率下界给出 \(R_{2|1}\ge e^{-\mu}>0\)。故
+\[
+0<R_{2|1}<1,\qquad
+0<-\log R_{2|1}\le\mu<\infty.
+\]
+
+**DRA-01 到原始 N3 负响应。** 在同一父子两端的 on-shell \(C^2\) 族上，DRA-01 路径恒等式右侧的PH体区与独立联络Euler残差按各自场方程为零；完整M6接收仍保留在左侧。因此
+\[
+0=\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}}{2\kappa_\star}
+-\log R_{2|1}
+-\Delta_{d_2}C_{\rm M6}^{fixed},
+\]
+即
+\[
+\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}}{2\kappa_\star}
+-\Delta_{d_2}C_{\rm M6}^{fixed}
+=\log R_{2|1}<0.
+\]
+终局同方向回代将该完整接收微分识别为原始 \(v_{N3}\) 上的 \(C_{N3}\)，并给出
+\[
+C_{N3}
+=D\mathcal I_{\rm PH}^{geom}(z_\star)[v_{N3}]
+=-B_{N3}<0.
+\]
+结合 \(A_{N3}>0\) 及 \(C_{N3}=-2\kappa_\star A_{N3}\)，即得式(17.112)的有限正耦合。此处负号来自独立的同矩形PH/M6接收，不由预设 \(\kappa_\star>0\) 推出。
+
+原始推导：[618D父子源比率与严格性证明](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-EXT1-W2-618D-R3-PARENT-CHILD-FIBRE-INSTANTIATION-AND-SOURCE-ACTION-COCYCLE-01_2026-12-07.md)；[完整子态到PH/ADM/M6的二阶场输出提升](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-UGS-COMPLETE-CHILD-TO-PH-ADM-M6-JET-PROLONGATION-AND-COMMON-PATH-CONSTRUCTION-2026-12-11.md)；[M7 N3终局对角极化定理](https://github.com/huangpinren7-super1/UGS-Open-Proof/blob/main/proofs/derivations/GBC-U2-M7-N3-ORIGINAL-DIAGONAL-POLAR-CLOSURE-AND-FINITE-POSITIVE-NEWTON-COUPLING-2026-12-11.md)。
+
 下一章M8数学接口将从本章已经固定的同源源/度量/PH/M6变分对象出发，证明微分同胚协变性、切割与粘合箭头上的自然性、源/历史对应与边界相位兼容性。 M8的箭头与余循环作用于完整UGS历史载体；几何粘合只在实际凭证认证的重叠与边界-关联定义域上发生。
 
 §17.3.4 M7：巴拿赫实现、弗雷德霍姆定义域与李雅普诺夫–施密特估计
@@ -5451,15 +5527,19 @@ G_F(u,u)>0
 \]
  约化后\((\Omega_{\mathrm{red}})\)非退化，并与M6/R1图册变换自然相容。 只证明一个有限维正格拉姆或某一个轨道平面上的曲率等式，不能代替整个共同约化的切向上的核/非退化性陈述。
 
-H5—相对积分性、预量子线与准入箭头提升 在共同约化的相位基底\((\mathcal B_{\mathrm{M}8})\)上，要求相对积分条件 
+H5—相对积分性、预量子线与准入箭头提升
+
+13日修订
+
+在固定根的共同约化相位基底 \(\mathcal Q_\star\) 及其相对边界 \(\partial_{\rm rel}\mathcal Q_\star\) 上，要求相对积分条件
 \[
 \boxed{
 \left[\frac{\Omega_{\rm red}}{2\pi\hbar}\right]
-\in H^2(\mathcal B_{\rm M8};\mathbb Z).
+\in H^2(\mathcal Q_\star,\partial_{\rm rel}\mathcal Q_\star;\mathbb Z).
 }
 \tag{18.53}
 \]
- 于是存在厄米的预量子线丛\((L\to\mathcal B_{\mathrm{M}8})\)，带连接\((\nabla)\)，其曲率约定为
+于是存在厄米的预量子线丛 \((L\to\mathcal Q_\star)\)，带连接 \((\nabla)\)，其曲率约定为
 \[
 F_\nabla=-\frac{i}{\hbar}\Omega_{\rm red}.
 \tag{18.54}
