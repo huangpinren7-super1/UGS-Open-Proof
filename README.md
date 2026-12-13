@@ -8,7 +8,7 @@ Canonical public archive: <https://github.com/huangpinren7-super1/UGS-Open-Proof
 
 UGS-Open-Proof is a curated, versioned public archive for proof materials selected for publication alongside specific UGS papers. It is intended to make the published supporting materials inspectable, citable, independently reviewable, reproducible where applicable, and suitable for later formalization (including Lean).
 
-This repository is **not** a mirror of the private research repository. Only materials explicitly selected for a publication release are imported. The first paper-specific batch is the curated UGS-Mv0.1 proof/dependency set; see the crosswalk below.
+This repository is **not** a mirror of the private research repository. Only materials explicitly selected for a publication release are imported. The first paper-specific batch is the curated UGS-Mv0.1 proof/dependency set; see the crosswalk below. Subsequent, explicitly versioned corrections are added as provenance-preserving supplements rather than silent rewrites.
 
 ## Current scope
 
@@ -61,7 +61,7 @@ See [the verification walkthrough](docs/verification-walkthrough.md) and [proven
 
 ## Release state
 
-The first UGS-Mv0.1 paper-specific proof batch is imported: 113 original proof/receipt files and one crosswalk are indexed by 114 manifest records with SHA-256 checksums. The source DOCX remains the user-uploaded attachment and is identified by its SHA-256 in the crosswalk; it is not mirrored in this public repository. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
+The first UGS-Mv0.1 paper-specific proof batch remains archived with its original source identities. A 2026-12-13 M12 addendum adds the controlling UGS-native Stage III proof and proof-provenance corrigendum as two separately indexed records; the historical Appendix-E.2 alternative and earlier intermediate receipts remain preserved and are explicitly classified in the crosswalk. The manifest and SHA-256 index include the addendum. The source DOCX remains the user-uploaded attachment and is identified by its SHA-256 in the crosswalk; it is not mirrored in this public repository. Separate file-by-file rights/privacy review and external archival DOI assignment remain pending. No GitHub Actions or CI workflow is configured.
 
 ## Citation
 
