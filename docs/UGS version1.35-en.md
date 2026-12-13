@@ -3485,7 +3485,7 @@ therefore carries the well-defined two-form
 \]
 If \(\Omega_{\rm red}([u],[v])=0\) for all \([v]\), then \(u\) lies in the original presymplectic radical and hence in \(\mathcal G_{\rm adm}\), so \([u]=0\). This gives weak nondegeneracy of the reduced form. Only if one further proves that the Riesz map \(\Omega_{\rm red}^{\flat}:\mathcal T_{\rm red}\to\mathcal T_{\rm red}^*\) is a bounded isomorphism may the form be called strongly nondegenerate.
 
-## 17. M7: Complete Physical State, Absolute Response, and Finite Positive Newton Coupling
+## Chapter 17. M7: Complete Physical State, Absolute Response, and Finite Positive Newton Coupling
 
 ### 17.1. M7: Complete Physical Zero and Same-Root Finite Positive Newton Coupling
 
@@ -4624,7 +4624,7 @@ The complete residual includes PH, independent connection, ADM, and complete M6 
 
 The next mathematical interface, M8, starts from the same-source source/metric/PH/M6 variational objects fixed in this chapter. It proves diffeomorphism covariance, naturality on cut and gluing arrows, source/history correspondence, and boundary-phase compatibility. M8 arrows and cocycles act on the complete UGS history carrier; geometric gluing occurs only on actual certificate-authenticated overlaps and boundary-incidence domains.
 
-## 18. M8: Diffeomorphism Covariance, Cut/Gluing Naturality, and Amplitude Closure
+## Chapter 18. M8: Diffeomorphism Covariance, Cut/Gluing Naturality, and Amplitude Closure
 
 ### 18.1. Original H1–H5 Hypotheses, Common Reduced Space, and Phase-Line Transfer
 ### 18.2. Complete M8 Proof Volume
@@ -5585,7 +5585,6 @@ Weak nondegeneracy alone implies neither a globally bounded polarization operato
 
 Accordingly, the M8 theorem and conclusions in this paper are stated only on the common reduced carrier declared by original M8 and its corresponding polarization domain. Strictly positive readings in the finite-dimensional N3 direction are used only for that directional response and are not expanded into a spectral gap on the entire infinite-dimensional common quotient.
 
-## M9–M10: Lorentzian Pairing Positivity, GNS, and Independent Disjoint-Union Factorization
 
 ## Chapter 19. M9–M10: Lorentzian Pairing Positivity, GNS, and Independent Disjoint-Union Factorization
 
@@ -6444,7 +6443,6 @@ This does not identify the normalized probability expectation of the complete re
 \]
 Therefore M10 holds globally.
 
-## M11–M12: Continuous Physical Time, Stone Generators, and Spectral–Trace Contractions
 
 ## Chapter 20. M11–M12: Continuous Physical Time, Stone Generators, and Spectral–Trace Contractions
 
