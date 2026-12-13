@@ -6299,19 +6299,18 @@ K_{A\sqcup B}((x_A,x_B),\cdot)
 \]
  这一步的证明来源是原始独立性条件与逐分量的递归的构造器；不能从带标记的余积单独推出(19.35)。
 
-M10 的原始独立性不由几何上的字面不交单独推出。对 admitted 独立配对 
-(
-M
-,
-N
-)
-，原始定义还要求两个 源系统 与 边界系统 相互独立、无共享动力学变量、无 分量间交互作用，并处于原始 有限闭合配对定义域。在这些原始条件下，才有 
+M10 的原始独立性不由几何上的字面不交单独推出。对准入独立配对 \((\mathcal M,\mathcal N)\in\mathfrak D_{\mathrm{ind}}^{\mathrm{adm,fc}}\)，原始定义还要求两个源系统与边界系统相互独立、无共享动力学变量、无分量间交互作用，并处于原始有限闭合配对定义域。在这些原始条件下，才有
 \[
-\nu_{A\sqcup B}=\nu_A\otimes\nu_B,\qquad K_{A\sqcup B}((x_A,x_B),\cdot)
-K_A(x_A,\cdot)\otimes K_B(x_B,\cdot).
+\nu_{A\sqcup B}=\nu_A\otimes\nu_B,\qquad
+K_{A\sqcup B}((x_A,x_B),\cdot)
+=K_A(x_A,\cdot)\otimes K_B(x_B,\cdot).
 \]
- 由初始 乘积律 和逐步 乘积核 作有限 cylinder induction，再由完整路径律的唯一可数扩张得到 [ \mathbb P_\infty^{A\sqcup B}
-\mathbb P_\infty^A\otimes\mathbb P_\infty^B. ] 每个组件均保留 物理 与 类型化残差目的地 及其原始分母/RN 来源；不能先条件于“两边都产生 regular 物理后继”再归一化。
+由初始乘积律和逐步乘积核作有限柱集归纳，再由完整路径律的唯一可数扩张得到
+\[
+\mathbb P_\infty^{A\sqcup B}
+=\mathbb P_\infty^A\otimes\mathbb P_\infty^B.
+\]
+每个组件均保留物理与类型化残差目的地及其原始分母／RN 来源；不能先条件于“两边都产生正则物理后继”再归一化。
 
 §19.7.2有限柱集归纳 记\((P_n^A,P_n^B)\)为各自完整完整递归闭合定理递归在深度(n)的路径律。由(19.35)的初始乘积律和每一步乘积转移核，任意有限柱集\((C_A\timesC_B)\)满足 
 \[
