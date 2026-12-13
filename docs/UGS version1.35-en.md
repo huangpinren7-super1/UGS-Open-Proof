@@ -7696,6 +7696,9 @@ The domains, regularity, and representation conditions of the interfaces are as 
 
 ## Appendix I. One-Way Proof Chain from UGS to the Stanford Paper
 
+### I.1. One-Way Proof Chain from UGS to the Stanford Paper
+
+
 \[
 \boxed{
 \text{UGS original source–history–geometry structure}
