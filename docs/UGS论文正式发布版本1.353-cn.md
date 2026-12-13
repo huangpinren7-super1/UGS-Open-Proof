@@ -2422,44 +2422,31 @@ h
 (
 X
 )
- 及其声明的局部正则事件片上成立。 除非今后研究中有完整支撑包络定理得到证明，否则不能将 
-C
-s
-h
-(X
-)
- 的 KKT 接触点、支撑椭球或导数直接替代 
-The following macros are not allowed: operatorname
-$\operatorname{supp}\(K(X,\cdot)\)$ 的完整支撑、闭包或凸包。
+ 及其声明的局部正则事件片上成立。 除非另有完整支撑包络定理，否则不能将条件化子载体 \(\mathcal C_{\rm sh}(X)\) 的 KKT 接触点、支撑椭球或导数，直接替代完整条件核的支撑 \(\operatorname{supp}K(X,\cdot)\) 的闭包或凸包。
 
 该条件化子载体仍属于同一个 UGS 完整母源：其源身份、所有者谱系、父态分母、原始测度、拉东–尼科迪姆／余面积 来源链及全部 类型化残差目的地 均由原始完整核保留；条件化只用于定义该几何分支，不构成对母核的删除、重归一化或替换。
 
-与 M3/M5 边界数据的衔接则采用实际嵌入的限制映射。 设 
-i
-s
-h
-:
-C
-s
-h
-(
-X
-)
-→
-C
-父
-态
-(
-X
-)
- 为已登记的源本地子载体嵌入，$j_{\rm sh}$ 为其零片、端帽及角点嵌入，则边界数据必须满足 [ j_{\rm sh}^{*}(g_{\rm 父态},e_{\rm 父态},\mathfrak C_5)
-\((g_{\rm sh},e_{\rm sh},\mathfrak C_{5,\rm sh})\) ] 于实际共同定义域上成立；这里的等式是同一父态、同一 源／所有者／首根、同一事件位置条件化和同一边界代表下的拉回恒等式，而不是不同条件核之间的形式同构。
+与 M3/M5 边界数据的衔接采用实际嵌入的限制映射。设
+\(\iota_{\rm sh}:\mathcal C_{\rm sh}(X)\hookrightarrow\mathcal C_{\rm par}(X)\)
+为已登记的源本地子载体嵌入，\(j_{\rm sh}\) 为其零片、端帽及角点嵌入，则在实际共同定义域上
+\[
+j_{\rm sh}^{*}\bigl(g_{\rm par},e_{\rm par},\mathfrak C_5\bigr)
+=\bigl(g_{\rm sh},e_{\rm sh},\mathfrak C_{5,\rm sh}\bigr).
+\]
+这里的等式是同一父态、同一源／所有者／首根、同一事件位置条件化及同一边界代表下的拉回恒等式，而不是不同条件核之间的形式同构。
 
 M5 在仿射平坦分支上的唯一结论，仍只按其原始声明的仿射平坦解类解释。 非零剪切的非平坦分支可以复用 M3/M5 的边界构造器和实际 关联，但若要声称该非平坦分支也具有相同的特征数据唯一重建，必须今后另行证明了在该非平坦解类上的重建定理；本节不把仿射平坦唯一性推广。
 
 §15.4.1完整特征的数据组 M5不引入新零锥。 它把M2余基标架/度量、M3边界复形和M4光学的场组合成一个完整数据组。 对任意\((s\in\mathsf G_{\rmreg})\)，定义 
 \[
-\begin{aligned}\mathfrak C_5(s)=\bigl(&\mathcal H^-s,\mathcal H^+s,\Sigma^-s,\Sigma^+s,S_s;q^\pm,\varrho\pm,\Theta\pm,\sigma^\pm,\kappa\pm,\zeta^\pm,\underline\chi^\pm,&h^\pm,K^\pm,u^\pm,\nu^\pm;q_S,\ell-,\ell_+,\text{标架},\text{定向},\text{关联关系}\bigr).\end{aligned}
+\begin{aligned}
+\mathfrak C_5(s)=\bigl(&\mathcal H_s^-,\mathcal H_s^+,
+\Sigma_s^-,\Sigma_s^+,S_s;\
+&q^\pm,\varrho_\pm,\Theta_\pm,\sigma^\pm,
+\kappa_\pm,\zeta^\pm,\underline\chi^\pm;\\
+&h^\pm,K^\pm,u^\pm,\nu^\pm;
+q_S,\ell_-,\ell_+,\text{标架},\text{定向},\text{关联}\bigr).
+\end{aligned}
 \tag{15.80}
 \]
  其中\((\kappa_\pm)\)是生成元非仿射性，\((\zeta^\pm)\)是零法丛联络，\((\underline\chi^\pm)\)是横向零第二基本形式； 这些字段都由同一M2/M3仿射平坦几何算出。
