@@ -7510,7 +7510,7 @@ For \(\beta\ge0\), the spectral theorem gives the extended-valued identity
 \]
 Finiteness on compact energy windows does not by itself imply that (26.20) is finite. Such finiteness is a stronger optional conclusion, not part of original M12/LQ-5; it requires a separate UGS-native uniform Laplace/thermal majorant on the same original \(\tau_L\) carrier (for example, through the additional M9-E0B and initial-moment hypotheses stated in §20.2.2).
 
-The UGS source-energy theorem already found gives
+Under the additional M9-E0B same-source/same-cut diagonal-readout and initial exponential-moment hypotheses, the UGS source-energy theorem gives
 \[
 \sup_m
 \tau_L\!\left(
@@ -7529,7 +7529,7 @@ Equation (26.21), when its additional hypotheses hold, is a conditional uniform 
 \[
 \tau_L(I_{\mathcal H_\Sigma})<\infty
 \]
-or automatic finiteness of the untruncated heat trace on arbitrary infinite-dimensional sectors or arbitrary cuts. A finite Euclidean heat trace is accepted only on an explicitly declared finite-heat-trace sector.
+or automatic finiteness of the untruncated heat trace on arbitrary infinite-dimensional sectors or arbitrary cuts. A finite Euclidean heat trace is accepted only on a downstream sector where its own finite-heat-trace condition is explicitly declared and independently established; this is not an original M12/LQ-5 requirement.
 
 This paper strictly distinguishes three notions of finiteness:
 
@@ -7679,7 +7679,7 @@ The domains, regularity, and representation conditions of the interfaces are as 
 - **M9:** original admitted \(*\)-algebra, adjoint, domain of \(\tau_L\), and faithfulness/zero ideal of the cut-core representation.
 - **M10:** precise definition of independence on source measures and transition kernels, and the operator-tensor domain and applicable class for trace multiplicativity.
 - **M11:** density of \(\mathcal D_0\), continuity of matrix coefficients, common invariant core, and Hamiltonian-reception identity.
-- **M12:** closed form domain, physical-Hilbert compression, construction conditions for a faithful normal semifinite trace, membership of the projection-valued measure, and original scope of the finite-heat-trace sector.
+- **M12:** closed form domain, physical-Hilbert compression, construction conditions for a faithful normal semifinite trace, membership of the projection-valued measure, finite bounded spectral windows, and the original scope of compatible contractions. Any stronger finite-heat-trace result is optional and conditional, not part of original M12/LQ-5.
 
 ### References
 
