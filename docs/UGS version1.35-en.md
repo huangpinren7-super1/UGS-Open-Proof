@@ -1739,6 +1739,25 @@ In the M2 affine-flat solution class, the paired null-generator directions recov
 
 **Theorem 15.2 (M5).** On the original affine-flat characteristic/cap/corner domain, the M5 data package satisfies null–cap and null–null matching and uniquely determines the M2 affine-flat metric parameters.
 
+The chapter-level dependency chain is
+\[
+\boxed{
+\begin{gathered}
+\text{complete UGS state recursion}\\
+\Downarrow\\
+\text{M2 source-native metric/coframe and M3 null sheets, caps, and common corner}\\
+\Downarrow\\
+\text{M4 screen metric, area, expansion, shear, Jacobi fields, and focusing}\\
+\Downarrow\\
+\text{M5 null-characteristic package, cap/corner matching, and reconstruction}\\
+\Downarrow\\
+\text{null-data and shear-sensitive clock inputs for the Stanford gravity paper}.
+\end{gathered}}
+\tag{15.8}
+\]
+M4 and M5 are supported by two complementary source-native constructions. M4A gives the screen geometry, area density, expansion, zero shear, and caustic exclusion for the two truncated M3 null sheets on the canonical affine-flat branch. The M6 variational sublemma/3F construction supplies a source-conditioned event-position fibre on the finite source–chart carrier; its nonzero Weyl tidal anisotropy yields nonzero optical shear through the Sachs/Jacobi equation. M5A constructs the characteristic data, caps, corners, and matching from the same M2/M3 geometry. The newborn-position and flow-event-position variables retain their respective original conditional laws and coarea provenance.
+
+
 ### 15.3. Complete M4–M5 Proof Volume: Endogenous Optical Geometry, Shear Focusing, and Characteristic Initial Data
 
 **Theorem 15.3 (Optical–Characteristic Geometry Derived on the Complete UGS Recursion).** On the regular Lorentzian event-germ carrier declared in Chapter 14 for M1–M3, let the complete state and complete conditional kernel be
@@ -4680,6 +4699,32 @@ c(g,f)c(gf,h)=c(f,h)c(g,fh).
 Identity arrows give the normalized cocycle.
 
 **Theorem 18.1 (M8).** On the common admitted carrier of the original H1–H5 hypotheses, equations (18.1)–(18.10) give the Fisher-positive quotient, the M6 polarization/Kähler structure, the prequantum line bundle, its complete curvature, and a normalized phase cocycle for the original admitted groupoid. These structures are naturally compatible with the original M9 \(\tau_L\) cut-pairing. This is the conditional global closure of the original M8 theorem; it does not require an additional canonical-root numerical instance, owner-by-owner computation, enumeration of arbitrary arrows, or a new mean-square differentiability route as an extra axiom.
+
+
+The overall M8 construction is organized by the following source-to-amplitude chain:
+\[
+\boxed{
+\begin{gathered}
+X_n\xrightarrow{\mathbb G_n}X_{n+1}
+\quad\text{(one complete UGS mother recursion)}\\
+\Downarrow\\
+\text{complete recursive-closure path law and typed correspondences}\\
+\Downarrow\\
+\text{admitted diffeomorphism, cut, and gluing arrows}\\
+\Downarrow\\
+\text{kernel disintegration, associative composition, and RN cocycle}\\
+\Downarrow\\
+\text{M5 geometric overlaps and M6 edge/joint reception}\\
+\Downarrow\\
+\text{common reduced Kähler and prequantum structure (H1--H5)}\\
+\Downarrow\\
+\text{normalized }U(1)\text{ groupoid cocycle and amplitude pseudofunctor}\\
+\Downarrow\\
+\text{diffeomorphism- and cut/gluing-order-invariant amplitude}.
+\end{gathered}}
+\tag{18.11}
+\]
+The invariance asserted here applies only to transformations admitted by the original M8 definition: bulk region, embedding, boundary frame, and relational observables must transform simultaneously; cuts must lie in matching overlaps; and gluing may change parenthesization while preserving the physical causal order of insertions. No automatic invariance is claimed for arbitrary large diffeomorphisms, arbitrary topology-changing operations, arbitrary infinite-sum rearrangements, or arbitrary exchanges of causally ordered insertions.
 
 ### 18.1.1. Complete State and One-Step Generation
 
