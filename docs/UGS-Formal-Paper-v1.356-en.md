@@ -1034,6 +1034,13 @@ and hence
 =\{(t,y):t_-\le t\le t_+,
 \ \|y\|\le r_s\min(t-t_-,t_+-t)\}.\tag{14.11}
 \]
+The capped boundary carrier is
+\[
+\overline{\mathcal D}_s^\delta
+:=\overline{\mathcal D}_s\cap
+\{t_-+\delta_s\le t\le t_+-\delta_s\},
+\qquad \delta_s:=T_s/4.
+\]
 The explicit generators \(k_\pm=(1,c_s\pm r_sn)\) satisfy \(g_s(k_\pm,k_\pm)=0\). On the caps, where \(dt=0\), the induced metric is positive definite. Their intermediate intersection is a sphere \(S^2\) of radius \(L_s=r_sT_s/2\), with area \(4\pi L_s^2>0\).
 
 ### Step 4: Naturality and Countable Lifting
