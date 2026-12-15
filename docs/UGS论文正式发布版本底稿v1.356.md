@@ -136,7 +136,7 @@ M1–M3：洛伦兹几何、标架余基与有限因果菱形 6.1 几何芽的�
 
 证明。 正质量源胞与父-仿射线段给出非空实际速度支撑。对该支撑的二次边界作源原生读出，得到 (6.1)；(6.2) 的惯性由 $c_{s} > 0$ 直接确定。 支撑、线段与参数均是完整状态的博雷尔字段，故二次型系数随状态博雷尔。真实图册重叠只改变坐标表示，故按拉回变换；真实子更新则改变状态，应将子代入同一构造器重新计算，而不是冻结父的度量。有限深度逐层构造与前缀投影兼容，再由定理 4.2 提升到可数递归载体。证毕。
 
-### 6.3 M2接口：定向标架余基与简单性分支 在同一洛伦兹载体上，选择与源生成时间定向相容的正交标架，并构造可逆 标架余基 $\mathbf{e}^{\mathbf{I}}\mathbf{=}\mathbf{e}^{\mathbf{I}}\mathbf{\mu d}\mathbf{x}^{\mathbf{\mu}}$， 使 $\mathbf{g}_{\mathbf{\mu\nu}}\mathbf{=}\mathbf{\eta}_{\mathbf{IJ}}\mathbf{e}^{\mathbf{I}}\mathbf{\mu}\mathbf{e}^{\mathbf{J}}\mathbf{\nu}\mathbf{,}\mathbf{\quad\quad}\mathbf{\det}\left( \mathbf{e}^{\mathbf{I}}\mathbf{}_{\mathbf{\mu}} \right)\mathbf{\neq}\mathbf{0}\mathbf{.}$ 由 标架余基 定义双形式 $\mathbf{\Sigma}^{\mathbf{IJ}}\mathbf{=}\mathbf{e}^{\mathbf{I}}\mathbf{\land}\mathbf{e}^{\mathbf{J}}$ 及相应的 普莱班斯基简单性关系。
+### 6.3 M2接口：定向标架余基与简单性分支 在同一洛伦兹载体上，选择与源生成时间定向相容的正交标架，并构造可逆 标架余基 $e^I=e^I{}_mu\,dx^mu$， 使 $g_{\mu\nu}=\eta_{IJ}e^I{}_{\mu}e^J{}_{\nu},\qquad\det(e^I{}_{\mu})\ne0.$ 由 标架余基 定义双形式 $\Sigma^{IJ}=e^I\wedge e^J$ 及相应的 普莱班斯基简单性关系。
 
 定理 6.2（M2的定向标架余基与固定简单性分支）。 在 M2 原始 洛伦兹-允许的 正则 载体 上，M1 度量具有可逆、定向且时间定向一致的标架余基表示；相应简单性分支在已验证的同源重叠上保持不变，并在真实子上重新由同一构造器确定。
 
@@ -168,7 +168,7 @@ M4–M5：零锥光学、聚焦与特征边界 7.1 零片与光学张量 设两�
 
 ### 7.5 结果的边界说明 M4–M5 的结果不意味着任意非平坦辐射数据自动满足同一正则性。非零剪切的特定源分支可用于斯坦福引力论文的时钟/聚焦结果，但其条件必须明确列出，目前还不是普遍公理。
 
-M6接口：一阶相空间、边缘模、角荷与哈密顿量 8.1 联络与帕拉蒂尼–霍尔斯特数据 M6接口是从 UGS 几何内生生成其相空间和边界接收。 在M2 标架余基上，无挠 联络 $\omega\lbrack e\rbrack$ 由 嘉当 方程 $de^{I} + \omega^{I} J \land e^{J} = 0.$ 确定。给定斯坦福论文的 帕拉蒂尼–霍尔斯特 参数 $(\kappa,\gamma)$，定义 $PIJ(e) = \frac{1}{2}\epsilon_{KLIJ}e^{K} \land e^{L} + \gamma^{- 1}e_{I} \land e_{J},\quad\quad\Sigma^{IJ} = e^{I} \land e^{J}.$ 相应一阶 拉格朗日 4-形式 可写为 $L_{\rm PH}=\frac1{2\kappa}P_{IJ}(e)\wedge F^{IJ}\[\omega\]. \tag{8.3}$ $(\kappa,\gamma)$ 与帕拉蒂尼–霍尔斯特泛函是接口所声明的理论输入。
+M6接口：一阶相空间、边缘模、角荷与哈密顿量 8.1 联络与帕拉蒂尼–霍尔斯特数据 M6接口是从 UGS 几何内生生成其相空间和边界接收。 在M2 标架余基上，无挠 联络 $\omega\lbrack e\rbrack$ 由 嘉当 方程 $de^I+\omega^I{}_J\wedge e^J=0.$ 确定。给定斯坦福论文的 帕拉蒂尼–霍尔斯特 参数 $(\kappa,\gamma)$，定义 $P_{IJ}(e)=\frac12\epsilon_{KLIJ}e^K\wedge e^L+\gamma^{-1}e_I\wedge e_J,\qquad\Sigma^{IJ}=e^I\wedge e^J.$ 相应一阶 拉格朗日 4-形式 可写为 $L_{\rm PH}=\frac1{2\kappa}P_{IJ}(e)\wedge F^{IJ}(\omega). \tag{8.3}$ $(\kappa,\gamma)$ 与帕拉蒂尼–霍尔斯特泛函是接口所声明的理论输入。
 
 ### 8.2 协变相位-场空间变分 对 (8.3) 变分： $\delta L_{\rm PH} =E_e\cdot\delta e+E_\omega\cdot\delta\omega +d\theta_{\rm PH}(\delta). \tag{8.4}$ 由此定义协变 预辛流 $\omega_{\rm PH}(\delta_1,\delta_2) =\delta_1\theta_{\rm PH}(\delta_2) -\delta_2\theta_{\rm PH}(\delta_1). \tag{8.5}$ 其边界积分与零/端帽/角点分解必须在同一M3/M5边界复形上进行。
 
@@ -272,7 +272,7 @@ M1–M3：洛伦兹时空、定向余基与有限因果菱形 14.1 M1接口：�
 
 定理 14.1（M1）。 在原始M1准入正则洛伦兹载体上，源本地速度支撑产生博雷尔洛伦兹锥与度量；其惯性符号、时间定向及源-测度正性 由式 (14.2)–(14.6) 直接验证，且在同源图册重表达下按拉回变换。 在真实子状态 上重新计算 (c,r,g)，不冻结父几何。
 
-### 14.2 M2接口：标架余基、简单性与定向 由(14.6) 得到可逆 标架余基。令内部 度量 $\mathbf{\eta}\mathbf{= diag}\left( \mathbf{-}\mathbf{1}\mathbf{,}\mathbf{1}\mathbf{,}\mathbf{1}\mathbf{,}\mathbf{1} \right)$，固定 $\mathbf{\epsilon}_{\mathbf{0123}}\mathbf{= +}\mathbf{1}$。定义 $\mathbf{\Sigma}^{\mathbf{IJ}}\mathbf{=}\mathbf{e}^{\mathbf{I}}\mathbf{\land}\mathbf{e}^{\mathbf{J}}\mathbf{,}\mathbf{\quad\quad}\mathbf{B}^{\mathbf{IJ}}\mathbf{=}\frac{\mathbf{1}}{\mathbf{2}}\mathbf{\epsilon}^{\mathbf{IJ}}\mathbf{}_{\mathbf{KL}}\mathbf{,}\mathbf{e}^{\mathbf{K}}\mathbf{\land}\mathbf{e}^{\mathbf{L}}\mathbf{.}$ 则(B)位于固定对偶-普莱班斯基分支，并满足相应二次型简单性恒等式。 可逆性排除退化四标架分支；正行列式与 ((e^0)) 的未来定向排除定向/时间-定向的任意翻转。
+### 14.2 M2接口：标架余基、简单性与定向 由(14.6) 得到可逆 标架余基。令内部 度量 $\eta_{IJ}=\operatorname{diag}(-1,1,1,1)$，固定 $\epsilon^{0123}=+1,\qquad\epsilon_{0123}=-1$。定义 $\Sigma^{IJ}=e^I\wedge e^J,\qquad B^{IJ}=\frac12\epsilon^{IJ}{}_{KL}e^K\wedge e^L=(*_\eta\Sigma)^{IJ}.$ 则(B)位于固定对偶-普莱班斯基分支，并满足相应二次型简单性恒等式。 可逆性排除退化四标架分支；正行列式与 ((e^0)) 的未来定向排除定向/时间-定向的任意翻转。
 
 在两个真实重叠图册上，若 $e' = \Lambda e$，其中 $\Lambda \in SO^{+}(1,3)$，则 $g' = g,\quad\quad B' = \Lambda B\Lambda^{- 1},$ 且 $\epsilon$ 与霍奇对偶分支不变。 这里必须是同一物理源点的真实重叠，父到子的更新不是 (14.8)，而是对完整子状态重跑标架余基选择器。
 
@@ -404,7 +404,7 @@ M2 不重新生成第二个度规。 它对 M1 已经生成的同一个 ((q_s)) 
 
 定义 $\boxed{e_{s}^{0} = r_{s},dt,\quad\quad e_{s}^{i} = dx^{i} - c_{s}^{i},dt,\quad i = 1,2,3.}$ 其内部闵可夫斯基度量取 $\eta_{IJ} = diag( - 1,1,1,1).$ 于是 $\eta_{IJ}e_{s}^{I} \otimes e_{s}^{J} = - r_{s}^{2}dt^{2} + \sum_{i = 1}^{3}\left( dx^{i} - c_{s}^{i}dt \right)^{2} = g_{s}.$ 在坐标基下，余基标架矩阵 为 $E_{s} = \begin{pmatrix}
 r_{s} & 0 & 0 & 0\  - c_{s}^{1} & 1 & 0 & 0\  - c_{s}^{2} & 0 & 1 & 0\  - c_{s}^{3} & 0 & 0 & 1
-\end{pmatrix},\quad\quad\det E_{s} = r_{s} > 0.$ 所以 ((E_s)) 可逆。它的定向体积为 $e_{s}^{0} \land e_{s}^{1} \land e_{s}^{2} \land e_{s}^{3} = r_{s},dt \land dx^{1} \land dx^{2} \land dx^{3} > 0.$
+\end{pmatrix},\quad\quad\det E_{s} = r_{s} > 0.$ 所以 ((E_s)) 可逆。它的定向体积为 $e_s^0\wedge e_s^1\wedge e_s^2\wedge e_s^3=r_s\,dt\wedge dx^1\wedge dx^2\wedge dx^3>0.$
 
 并且 $r_{s} > 0$、未来锥 取 $\tau = dt \geq 0$， 故 ((e_s^0)) 与源生未来定向一致。 式 (14.75)–(14.77) 同时证明了度量兼容性、非退化性、定向和时间 定向。
 
@@ -412,9 +412,9 @@ r_{s} & 0 & 0 & 0\  - c_{s}^{1} & 1 & 0 & 0\  - c_{s}^{2} & 0 & 1 & 0\  - c_{s}^
 
 §14.3.2 对偶普莱班斯基简单性分支。固定内部 Levi-Civita 张量约定 $\epsilon^{0123}=+1$，并与 (14.77) 的物理定向一致。令 $\Sigma_s^{IJ}:=e_s^I\wedge e_s^J$，并以 $(*_\eta X)^{IJ}:=\frac12\epsilon^{IJ}{}_{KL}X^{KL}$ 定义内部 Hodge 对偶。于是 $(*_\eta)^2=-I$，且定义 $\boxed{B_s^{IJ}:=(*_\eta\Sigma_s)^{IJ}=\frac12\epsilon^{IJ}{}_{KL}e_s^K\wedge e_s^L.}$ 这是对 M2 所声明对偶 Plebánski 接口分支的显式构造。 它不是从一个任意双向量 ((B^{IJ})) 反推四标架，也不是在两种 分支 之间逐状态切换。
 
-其简单性与 退化性可直接核验： 简单性： ((B_s^{IJ})) 按 (14.79) 定义为简单四标架双向量 $e_{s}^{K} \land e_{s}^{L}$ 的内部霍奇对偶，故对偶-简单性恒等式由该源本地构造逐点满足。
+其简单性与 退化性可直接核验： 简单性： ((B_s^{IJ})) 按 (14.79) 定义为简单四标架双向量 $e_s^K\wedge e_s^L$ 的内部霍奇对偶，故对偶-简单性恒等式由该源本地构造逐点满足。
 
-非退化性： (14.77) 的四体积处处非零，因此四标架位于非退化引力的扇区。 分支固定： (14.78) 与正定向共同固定 (14.79) 的符号和对偶性 约定；不转入未取对偶的 $e^{I} \land e^{J}$ 分支，也不在递归代之间任意翻转符号。 度规一致性： 从 四标架重构出的度量，正是 M1 的 (14.75)，没有引入第二个几何对象。 这里必须精确说明证明边界： UGS 源 递归 生成了 ((e_s))、((g_s))、正定向和时间定向；(14.78) 的内部 ε 约定用于声明所匹配的对偶普莱班斯基分支。因此 (14.79) 是 源本地 候选的接口场的构造证明。
+非退化性： (14.77) 的四体积处处非零，因此四标架位于非退化引力的扇区。 分支固定： (14.78) 与正定向共同固定 (14.79) 的符号和对偶性 约定；不转入未取对偶的 $e^I\wedge e^J$ 分支，也不在递归代之间任意翻转符号。 度规一致性： 从 四标架重构出的度量，正是 M1 的 (14.75)，没有引入第二个几何对象。 这里必须精确说明证明边界： UGS 源 递归 生成了 ((e_s))、((g_s))、正定向和时间定向；(14.78) 的内部 ε 约定用于声明所匹配的对偶普莱班斯基分支。因此 (14.79) 是 源本地 候选的接口场的构造证明。
 
 §14.3.3 R1 分支自然性与 R3 子态重新计算 在真实的相同的-物理的-源 R1 重叠上， (14.63) 给出 ((c_s,r_s)) 不变。 故 $\varphi_{ij}^{}e_{j}^{I} = e_{i}^{I},\quad\quad\varphi_{ij}^{}g_{j} = g_{i},\quad\quad\varphi_{ij}^{}B_{j}^{IJ} = B_{i}^{IJ}.$ 若使用已指定的定向的/时间-定向的光滑的物理的标架 变换， 则 $e_{j}^{I} = \Lambda_{ij}^{I} J,\varphi{ij}^{}e_{i}^{J},\quad\quad\Lambda_{ij} \in SO^{+}(1,3).$ 因为 $\Lambda_{ij}$ 保持 $\eta$、定向、时间 定向和内部 $\epsilon$，(14.79) 的分支在这些已验证重叠上不跳变。 R1 的 RN余循环是源测度的转换数据，不是四标架的物理尺度因子。
 
@@ -780,7 +780,7 @@ $$Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0,$$
 
 证明。
 
-第一步（余基标架到一阶动量）。 由M2已证明的(e)及固定内部定向约定定义(P(e))。 这不是任意取一个B-场；在M2对偶普莱班斯基分支上，$B_{-} = *_{\eta}(e \land e)$，再以固定霍尔斯特映射得到(P)。 M6所用体区作用量是在该源原生余基标架/联络上评估的帕拉蒂尼–霍尔斯特泛函。
+第一步（余基标架到一阶动量）。 由M2已证明的(e)及固定内部定向约定定义(P(e))。 这不是任意取一个B-场；在M2对偶普莱班斯基分支上，$B_-=*_\eta(e\wedge e)$，再以固定霍尔斯特映射得到(P)。 M6所用体区作用量是在该源原生余基标架/联络上评估的帕拉蒂尼–霍尔斯特泛函。
 
 第二步（体区变分与连接方程）。对 $S_{\rm PH}\[e,\omega\] =\frac1{2\kappa}\int_M P_{IJ}(e)\wedge F^{IJ}(\omega).$ 作独立一阶变分： $\delta S_{\rm PH} =\frac1{2\kappa}\int_M \left( \delta P_{IJ}\wedge F^{IJ} +P_{IJ}\wedge D_\omega\delta\omega^{IJ} \right).$ 分部积分给出体区欧拉术语((E_I))与$D_\omegaP_{IJ}$，边界预辛势 $\theta_{\rm M6} =\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ}.$ 由固定$\gamma$与非退化余基标架分支上的霍尔斯特映射可逆性，联络方程与本章约定的挠率/嘉当方程相容。
 
@@ -794,7 +794,7 @@ $$Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0,$$
 
 M6的几何、变分与边界对象在共同的正则仿射一阶载体上组成一个源本地接收数据组。 M6A–M6E给出联络、边缘-标架、角点与非平坦协变流； M6F将固定边界代表与配对(dY)补偿纳入同一扩展的相位空间。 帕拉蒂尼–霍尔斯特参数(κ,γ)按本章固定的作用量约定使用，并由下一章的源-耦合的变分的分析继续处理。
 
-M6 仿射平坦背景与 M7 物理根的兼容性 M6 的原始 UGS 背景是 M2 生成的仿射平坦正则 Lorentzian carrier： $e_{s}^{0} = r_{s},dt,\quad\quad e_{s}^{i} = dx^{i} - c_{s}^{i},dt,\quad\quad\omega_{s} = 0,\quad F_{s} = 0.$ 但这不表示 M6 的完整一阶协变切空间也只有仿射平坦变分。M6A 的受限 affine-family tangent 满足 (_{})；M6E 在同一背景上保留独立一阶变量 $e,\omega$，其线性化解满足 $d\left( \delta e^{I} \right) + \delta\omega^{I}_{J} \land e_{s}^{J} = 0,\quad\quad\delta F^{IJ} = d\left( \delta\omega^{IJ} \right),$ 故一般允许 () 与 (F)。两者是同一背景上不同大小的切向空间，不相矛盾。
+M6 仿射平坦背景与 M7 物理根的兼容性 M6 的原始 UGS 背景是 M2 生成的仿射平坦正则 Lorentzian carrier： $e_s^0=r_s\,dt,\qquad e_s^i=dx^i-c_s^i dt,\qquad\omega_s=0,\qquad F_s=0.$ 但这不表示 M6 的完整一阶协变切空间也只有仿射平坦变分。M6A 的受限 affine-family tangent 满足 (_{})；M6E 在同一背景上保留独立一阶变量 $e,\omega$，其线性化解满足 $d(\delta e^I)+\delta\omega^I{}_J\wedge e_s^J=0,\qquad\delta F^{IJ}=d(\delta\omega^{IJ}),$ 故一般允许 () 与 (F)。两者是同一背景上不同大小的切向空间，不相矛盾。
 
 M7 的 (z_) 是固定原始源根上的完整 PH/coframe、独立 connection、ADM 与 M6 receiving 残差的共同物理零点；(v_{}) 是该同根 source-to-field 映射上的注册切向，且 M7 的 N3 读数保留 (e_{})、(*{})、(F*{}) 及完整 M6 bulk/edge/moving-cut/corner/joint/interface/paired-(dY) receiving。故 M6→M7 的正确表述是：同一源根上的完整一阶 receiving 与 on-shell field-space 兼容性。它不应被误写成“M6 已构造任意有限非平坦 UGS 背景及其递归路径律”，也不需要为原始 M6/M7 接口额外添加这一更强要求。
 
@@ -822,7 +822,7 @@ M6不引入新的随机源、独立连接核或独立边界-事件生成元。 �
 
 以上为M6的核心输入。连接、动量双向量、边缘标架和角点荷全部在(16.11)–(16.14)的同一状态、同一源根和同一边界关联上构造。
 
-§16.2.1联络不是来自外部的赋值 M2余基标架的各分量在声明仿射图册上是常系数一形式： $de_{s}^{0} = 0,\quad\quad de_{s}^{i} = 0.$ 无挠的嘉当方程为 $T_{s}^{I} = de_{s}^{I} + \omega_{s}^{I}_{J} \land e_{s}^{J} = 0.$ 由于((e_s))非退化，度量-相容的无挠的联络唯一。 由(16.15)–(16.16)得 $\boxed{\omega_{s}^{IJ} = 0.}$ 故 $F_{s}^{IJ} = d\omega_{s}^{IJ} + \omega_{s}^{I}_{K} \land \omega_{s}^{KJ} = 0,\quad\quad T_{s}^{I} = 0.$ 这是由UGS已生成的M2四标架经嘉当方程 唯一决定的列维–奇维塔自旋联络。
+§16.2.1联络不是来自外部的赋值 M2余基标架的各分量在声明仿射图册上是常系数一形式： $de_{s}^{0} = 0,\quad\quad de_{s}^{i} = 0.$ 无挠的嘉当方程为 $T_s^I=de_s^I+\omega_s^I{}_J\wedge e_s^J=0.$ 由于((e_s))非退化，度量-相容的无挠的联络唯一。 由(16.15)–(16.16)得 $\boxed{\omega_{s}^{IJ} = 0.}$ 故 $F_s^{IJ}=d\omega_s^{IJ}+\omega_s^I{}_K\wedge\omega_s^{KJ}=0,\quad\quad T_{s}^{I} = 0.$ 这是由UGS已生成的M2四标架经嘉当方程 唯一决定的列维–奇维塔自旋联络。
 
 对同一仿射-族切向， $\delta_{\rm aff}e^0=(\delta r)\,dt,\qquad\delta_{\rm aff}e^i=-(\delta c^i)\,dt, \tag{16.19}$ 其中$\delta r,\delta c^{i}$在图册上不依赖时空坐标。 因此$d\left( \delta_{aff}e^{I} \right) = 0$。对(16.16)作变分， 并使用$\omega_{s} = 0$，有 $d(\delta_{\rm aff}e^I) +\delta_{\rm aff}\omega^I{}J\wedge e_s^J=0. \tag{16.20}$ 非退化余基标架的唯一解是 $\boxed{\delta{\rm aff}\omega_s^{IJ}=0.} \tag{16.21}$ 此结论在该限制仿射切向族的整个图册上成立。
 
@@ -876,7 +876,7 @@ M6E保留一阶变量$(e,\omega)$独立，使用(16.28)的完整变分恒等式�
 
 因此边缘-模态贡献(16.48)不是用来“修复”一个错误的零流，而是把独立边界-标架自由度的自由度加入同一一阶变分的框架；M6A、M6B、M6E的变量范围不同而相互兼容。
 
-固定M6变分的代表元： $\theta_{0} = \frac{1}{2\kappa}P_{IJ} \land \delta\omega^{IJ},$ 并保留M6B边缘项(16.45)， 不另加GHY、零反项或独立角点作用量。 考虑允许的局部场-空间1-形式(Y)，其值为时空2-形式： $\theta_{Y} = \theta_{0} + dY.$ 对$\Sigma$且$S = \partial\Sigma$， 斯托克斯定理给出 $\Theta_{\Sigma,Y}^{\rm bulk} =\Theta_{\Sigma,0}^{\rm bulk}+\int_SY. \tag{16.69}$ 若不配对，体区势和角点预辛形式都会发生变化。
+固定M6变分的代表元： $\theta_0=\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ},$ 并保留M6B边缘项(16.45)， 不另加GHY、零反项或独立角点作用量。 考虑允许的局部场-空间1-形式(Y)，其值为时空2-形式： $\theta_{Y} = \theta_{0} + dY.$ 对$\Sigma$且$S = \partial\Sigma$， 斯托克斯定理给出 $\Theta_{\Sigma,Y}^{\rm bulk} =\Theta_{\Sigma,0}^{\rm bulk}+\int_SY. \tag{16.69}$ 若不配对，体区势和角点预辛形式都会发生变化。
 
 M6F定义配对后的边缘/角点代表元： $\Theta_{S,Y}^{\rm edge} :=\Theta_{S,0}^{\rm edge}-\int_SY. \tag{16.70}$ 于是 $\boxed{ \Theta_{\Sigma,Y}^{\rm bulk} +\Theta_{S,Y}^{\rm edge} \Theta_{\Sigma,0}^{\rm bulk} +\Theta_{S,0}^{\rm edge}.} \tag{16.71}$ 再取场-空间微分，总的扩展的预辛形式也严格相等。 故(16.50)、(16.55)与(16.63)的荷/联合系统在该成对代表变换下保持不变。 若两个区域的局部代表不同，内部接口上的((Y_L-Y_R))不匹配正好由两侧按相反定向的配对角点术语抵消。
 
