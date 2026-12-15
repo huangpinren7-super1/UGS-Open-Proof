@@ -5521,7 +5521,7 @@ The empty boundary is the monoidal unit object \(\mathbb C\); this does not mean
 
 **Theorem 19.2 (M10).** For every originally admissible independent literally disjoint finite-pairing pair of boundary pieces, (19.5)–(19.9) give complete source/path product, Hilbert tensor product, and factorization of the original Lorentzian amplitude.
 
-# Chapter 19. Detailed Proofs of M9–M10: Endogenous Positivity, GNS Representation, and Tensor Factorization
+## Detailed Proofs of M9–M10: Endogenous Positivity, GNS Representation, and Tensor Factorization
 
 ## Detailed Proofs of M9–M10: Endogenous Positivity, GNS Representation, and Tensor Factorization
 
