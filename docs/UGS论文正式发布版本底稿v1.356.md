@@ -1578,34 +1578,34 @@ M11–M12：连续物理时间、斯通生成元与谱—迹收缩 20.1M11：固
 
 定理20.1（M11）。 在原始固定-切割物理-时间定义域上，(20.1)的群律、逆元、稠密域矩阵系数连续性与酉性推出强连续一参数酉群，(20.3)–(20.4)给出唯一斯通生成元；其共同核心域上的哈密顿量接收保留完整M6边界项。
 
-§20.3固定切面群的矩阵系数连续性与强连续性： 令 D c y l ⊂ H Σ 为由 准入光滑圆柱态、有限源/边界 observable 及其有限线性组合生成的稠密不变核心域。固定同一 切割 Σ 。对 ϕ , ψ ∈ D c y l ，M3/M5 端帽嵌入、M6 边界代表元、源可观测量 与 M8 相位传输 随物理时间参数连续，故 $t \mapsto \langle\phi,U_{\Sigma}(t)\psi\rangle$ 连续。 由于 U Σ ( t ) 为酉算子， 该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，由酉性有 $\left| \left( U_{\Sigma}(t) - I \right)\Psi \right|^{2} = 2|\Psi|^{2} - 2Re\langle\Psi,U_{\Sigma}(t)\Psi\rangle \rightarrow 0\quad\quad(t \rightarrow 0),$ 故在零时刻强连续；群律继而给出任意 (t_0) 处的强连续性。 M11的强连续性说明 M6 哈密顿量的识别首先是共同核心域上的算子等式 $\widehat H\_\Sigma\psi =H\_{\rm M6}^{\rm red}\[\xi\]\psi,\qquad \psi\in\mathcal D\_{\rm cyl}.$ 只有在原始 M11 核心定理证明 (D\_{}) 是 (H\_) 的核心域时，才进一步得到 $\overline{H\_{\rm M6}^{\rm red}\[\xi\]\|{\mathcal D{\rm cyl}}} =\widehat H\_\Sigma.$ 因此本文不把共同定义域上的逐点等式与闭包相等混为一谈；移动嵌入边界项和 (\_t_t) 项均保留。
+§20.3固定切面群的矩阵系数连续性与强连续性： 令 D c y l ⊂ H Σ 为由 准入光滑圆柱态、有限源/边界 observable 及其有限线性组合生成的稠密不变核心域。固定同一 切割 Σ 。对 ϕ , ψ ∈ D c y l ，M3/M5 端帽嵌入、M6 边界代表元、源可观测量 与 M8 相位传输 随物理时间参数连续，故 $t \mapsto \langle\phi,U_{\Sigma}(t)\psi\rangle$ 连续。 由于 U Σ ( t ) 为酉算子， 该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，由酉性有 $\left| \left( U_{\Sigma}(t) - I \right)\Psi \right|^{2} = 2|\Psi|^{2} - 2Re\langle\Psi,U_{\Sigma}(t)\Psi\rangle \rightarrow 0\quad\quad(t \rightarrow 0),$ 故在零时刻强连续；群律继而给出任意 (t_0) 处的强连续性。 M11的强连续性说明 M6 哈密顿量的识别首先是共同核心域上的算子等式 $\widehat H_\Sigma\psi=H_{\rm M6}^{\rm red}[\xi]\psi,\qquad\psi\in\mathcal D_{\rm cyl}.$ 只有在原始 M11 核心定理证明 (D\_{}) 是 (H\_) 的核心域时，才进一步得到 $\overline{H_{\rm M6}^{\rm red}[\xi]\big|_{\mathcal D_{\rm cyl}}}=\widehat H_\Sigma.$ 因此本文不把共同定义域上的逐点等式与闭包相等混为一谈；移动嵌入边界项和 (\_t_t) 项均保留。
 
 ### 20.2 M12同一物理希尔伯特、下谱界、原始迹与欧几里得热界 M12的证明必须在同一个切割、同一个物理希尔伯特空间、同一个M11斯通生成元与同一个原始未归一化$\mathbf{\tau}_{\mathbf{L}}$上完成。 M9与M11的原始闭合结果作为输入继承，不以归一化UGS路径概率替代$\mathbf{\tau}_{\mathbf{L}}$。
 
-阶段I：同载体下谱界。 已有源-到-线等距的嵌入 $J\_\Sigma:\mathcal H\_\Sigma^{\rm phys} \longrightarrow\mathcal H\_{\rm path}^{\rm line}. \tag{20.5}$ 完整源能量是路径空间上的非负乘法可观测量。压缩到原始物理希尔伯特得到闭非负形式$\mathfrak{e}\Sigma$。 同一载体上的形式恒等式为 $\mathfrak e\_\Sigma =\mathfrak q\_{{\rm Stone},\Sigma} -c\_\Sigma\langle\cdot,\cdot\rangle, \tag{20.6}$ 故由闭半有界二次型表示定理， ${\widehat{H}}_{\Sigma} \geq c_{\Sigma}I.$ 这是全物理希尔伯特的下谱界，不只是某个循环子空间的估计。
+阶段I：同载体下谱界。 已有源-到-线等距的嵌入 $J\_\Sigma:\mathcal H\_\Sigma^{\rm phys} \longrightarrow\mathcal H\_{\rm path}^{\rm line}. \tag{20.5}$ 完整源能量是路径空间上的非负乘法可观测量。压缩到原始物理希尔伯特得到闭非负形式$\mathfrak{e}\Sigma$。 同一载体上的形式恒等式为 $\mathfrak e_\Sigma=\mathfrak q_{\rm Stone,\Sigma}-c_\Sigma\langle\cdot,\cdot\rangle, \tag{20.6}$ 故由闭半有界二次型表示定理， ${\widehat{H}}_{\Sigma} \geq c_{\Sigma}I.$ 这是全物理希尔伯特的下谱界，不只是某个循环子空间的估计。
 
-20.2.1：源能量形式与 斯通 生成元二次型的同一性 令 $J\_\Sigma:\mathcal H\_\Sigma^{\rm phys} \longrightarrow \mathcal H\_{\rm path}^{\rm line}$ 为 UGS 已证明的源到物理线空间等距嵌入。源能量 observable 先在路径/线空间的原始定义域上定义，再通过 J Σ 的压缩与闭形式延拓得到物理 希尔伯特 上的闭二次型 e Σ 。令 q 斯 通 , Σ 为同一 斯通 生成元 H ^ Σ 的闭二次型。 本文证明中的关键恒等式是 $\mathfrak e\_(\Sigma(\Psi,\Phi)) \mathfrak q\_({\rm 斯通,\Sigma}(\Psi,\Phi)) -c\_\Sigma\langle\Psi,\Phi\rangle$ 对共同的稠密 型核心域 成立，并由两侧闭形式的唯一闭延拓在共同 型定义域 上成立。只有在这一同域形式恒等式成立后，才能推出 ${\widehat{H}}_{\Sigma} \geq c_{\Sigma}I.$ 等距嵌入只保持内积，不证明源能量算子等于 斯通 生成元。 该理论来自 M12 同载体 源能量接收定理。
+20.2.1：源能量形式与 斯通 生成元二次型的同一性 令 $J\_\Sigma:\mathcal H\_\Sigma^{\rm phys} \longrightarrow \mathcal H\_{\rm path}^{\rm line}$ 为 UGS 已证明的源到物理线空间等距嵌入。源能量 observable 先在路径/线空间的原始定义域上定义，再通过 J Σ 的压缩与闭形式延拓得到物理 希尔伯特 上的闭二次型 e Σ 。令 q 斯 通 , Σ 为同一 斯通 生成元 H ^ Σ 的闭二次型。 本文证明中的关键恒等式是 $\mathfrak e_\Sigma(\Psi,\Phi)=\mathfrak q_{\rm Stone,\Sigma}(\Psi,\Phi)-c_\Sigma\langle\Psi,\Phi\rangle$ 对共同的稠密 型核心域 成立，并由两侧闭形式的唯一闭延拓在共同 型定义域 上成立。只有在这一同域形式恒等式成立后，才能推出 ${\widehat{H}}_{\Sigma} \geq c_{\Sigma}I.$ 等距嵌入只保持内积，不证明源能量算子等于 斯通 生成元。 该理论来自 M12 同载体 源能量接收定理。
 
-阶段II：原始准入兼容配对有限。 在原始准入紧能量涂抹函数、有限线性组合、兼容乘积、伴随与有界插入算子的定义域上 $\|\_L(F^G)\|<$F,G)\in\mathfrak D\_{\rm adm$. $ 这一步使用原始M9切割配对与M11涂抹函数闭包； 不声称每个裸的圆柱幺正都属于$L^{1}\left( \tau_{L} \right)$，也不把有限配对误写成$\tau_{L}(I) < \infty$。
+阶段II：原始准入兼容配对有限。 在原始准入紧能量涂抹函数、有限线性组合、兼容乘积、伴随与有界插入算子的定义域上 $|\zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))|<\infty,\qquad(F,G)\in\mathfrak D_{\rm adm}.$ 这一步使用原始M9切割配对与M11涂抹函数闭包； 不声称每个裸的圆柱幺正都属于$L^{1}\left( \tau_{L} \right)$，也不把有限配对误写成$\tau_{L}(I) < \infty$。
 
-阶段三：希尔伯特代数、忠实正规半有限迹与同一投影值测度（投影值测度）。 在原始准入切割\*-代数上，使用正性、(20.8)与原始局部-单位/截断族构造希尔伯特代数完备化。 左冯·诺伊曼闭包承载原始$\tau_{L}$的忠实法向半有限的扩张${\overline{\tau}}_{L,\Sigma}$。 同一个M11生成元隶属于该表示代数。令 $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right),\quad\quad\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( P_{\Sigma}(B) \right).$ 则$\nu_{\Sigma}$是同一原始迹对同一斯通投影值测度（投影值测度）的谱读出；由(20.7)， \[ \_$c_{\Sigma},\infty).$ 有界能量窗的有限性与准入紧能量涂抹函数的谱配对由阶段II/三的原始迹理想证明给出。
+阶段三：希尔伯特代数、忠实正规半有限迹与同一投影值测度（投影值测度）。 在原始准入切割\*-代数上，使用正性、(20.8)与原始局部-单位/截断族构造希尔伯特代数完备化。 左冯·诺伊曼闭包承载原始$\tau_{L}$的忠实法向半有限的扩张${\overline{\tau}}_{L,\Sigma}$。 同一个M11生成元隶属于该表示代数。令 $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right),\quad\quad\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( P_{\Sigma}(B) \right).$ 则$\nu_{\Sigma}$是同一原始迹对同一斯通投影值测度（投影值测度）的谱读出；由(20.7)， \[\operatorname{supp}\nu_\Sigma\subset[c_\Sigma,\infty).\]$ 有界能量窗的有限性与准入紧能量涂抹函数的谱配对由阶段II/三的原始迹理想证明给出。
 
 ### 20.2.2 原始源能量测度与 斯通谱测度的识别
 
-本节涉及三种不同测度对象，必须保持类型区分： $\nu_{3Y}:\text{UGS }\text{完整路径／源历史的原始测度},\quad\quad P_{{\widehat{H}}_{\Sigma}}:\text{物理}\text{ }\text{希尔伯特空间上的}\text{ }\text{斯通投影值谱测度};$ $\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}!\left( P_{{\widehat{H}}_{\Sigma}}(B) \right):\text{原始}\text{ }\text{洛伦兹迹对}\text{ Stone }\text{谱投影的扩展值标量读出}.$ 源能量与 斯通谱测度的识别，不是把 (*{3Y}) 直接等同于 (P*{H\_})，也不是把归一化路径概率期望等同于原始迹 (*L)。其严格含义是：在同一个原始切割、同一个物理 希尔伯特空间、同一个 斯通生成元和同一个原始未归一化迹上，源侧能量可观测量的推前／条件期望测度，与扩张迹 (*{L,}) 对谱投影的读出，在原始准入紧能量涂抹函数域上具有相同积分。由该共同测试函数域上的表示唯一性，得到相应博雷尔谱读出测度的识别。
+本节涉及三种不同测度对象，必须保持类型区分： $\nu_{3Y}:\text{UGS }\text{完整路径／源历史的原始测度},\quad\quad P_{{\widehat{H}}_{\Sigma}}:\text{物理}\text{ }\text{希尔伯特空间上的}\text{ }\text{斯通投影值谱测度};$ $\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(P_{\widehat H_\Sigma}(B)):\text{原始}\text{ }\text{洛伦兹迹对}\text{ Stone }\text{谱投影的扩展值标量读出}.$ 源能量与 斯通谱测度的识别，不是把 (*{3Y}) 直接等同于 (P*{H\_})，也不是把归一化路径概率期望等同于原始迹 (*L)。其严格含义是：在同一个原始切割、同一个物理 希尔伯特空间、同一个 斯通生成元和同一个原始未归一化迹上，源侧能量可观测量的推前／条件期望测度，与扩张迹 (*{L,}) 对谱投影的读出，在原始准入紧能量涂抹函数域上具有相同积分。由该共同测试函数域上的表示唯一性，得到相应博雷尔谱读出测度的识别。
 
-对任意博雷尔集 (B)，只有在投影 (P\_{H\_}(B)) 属于所构造的左冯·诺伊曼代数、且扩张迹在该投影上有定义时，才写 $\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}!\left( P_{{\widehat{H}}_{\Sigma}}(B) \right).$ 该测度一般允许取 (+)，是扩展值测度；其支撑下界来自同一物理 希尔伯特空间上的谱下界。
+对任意博雷尔集 (B)，只有在投影 (P\_{H\_}(B)) 属于所构造的左冯·诺伊曼代数、且扩张迹在该投影上有定义时，才写 $\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(P_{\widehat H_\Sigma}(B)).$ 该测度一般允许取 (+)，是扩展值测度；其支撑下界来自同一物理 希尔伯特空间上的谱下界。
 
-构造-层级源能量支配：A0命题已经成立的巨正则源律为 $\mathfrak{G}_{\epsilon}(d\omega)\sum_{n \geq 0}^{}\frac{\mu^{n}}{n!}\mathbf{1}_{\mathcal{D}_{n}^{\epsilon}}\prod_{j = 1}^{n}f_{0}\left( z_{j} \right),dz_{j},\quad\quad\mu = \epsilon^{- 2},\quad M_{0} = \int f_{0} < \infty.$ 因此原始源总质量 $Z_{\epsilon} \leq e^{\mu M_{0}}.$ 对每个本原所有者定义初始动能和 $\mathcal{E}_{A0}(\omega) = \frac{1}{2}\sum_{o \in O_{A0}(\omega)}^{}\left| v_{o} \right|^{2}.$ 等质量弹性碰撞更新保持动能， 恒等式/无新生更新不改变速度，真实物理新生只加入其原始本原源标记的动能。因此对所有有限深度、所有准入物理时间与两种表示， $\mathcal{E}_{active}(n,t;\omega) \leq \mathcal{E}_{A0}(\omega) < \infty\quad\text{几乎处处}$ 完整类型化残差保留同一本原源抽样与能量来源链， 不删除或重置其质量。 若原始初速度包络存在$\eta > 0$ 使 $M_{\eta}^{(0)} = \int e^{\eta|v|^{2}/2}f_{0}(x,v),dx,dv < \infty,$ 则巨正则展开给出 $\int e^{\eta\mathcal{E}_{A0}},d\mathfrak{G}_{\epsilon} \leq e^{\mu M_{\eta}^{(0)}} < \infty.$ 将其沿完整母核与原始源-侧对角测度传输，得到同一未归一化M9读出$\Lambda_{\Sigma}^{\tau}$下的有限指数矩 $M\_\eta =\int e^{\eta\mathcal E\_{\rm src}},d\Lambda\_\Sigma^\tau<\infty. \tag{20.17}$
+构造-层级源能量支配：A0命题已经成立的巨正则源律为 $\mathfrak G_\epsilon(d\omega)=\sum_{n\ge0}\frac{\mu^n}{n!}\mathbf1_{\mathcal D_n^\epsilon}(\omega)\prod_{j=1}^n f_0(z_j)\,dz_j,\qquad\mu=\epsilon^{-2},\quad M_0=\int f_0(x,v)\,dx\,dv<\infty.$ 因此原始源总质量 $Z_{\epsilon} \leq e^{\mu M_{0}}.$ 对每个本原所有者定义初始动能和 $\mathcal E_{A0}(\omega)=\frac12\sum_{o\in O_{A0}(\omega)}|v_o|^2.$ 等质量弹性碰撞更新保持动能， 恒等式/无新生更新不改变速度，真实物理新生只加入其原始本原源标记的动能。因此对所有有限深度、所有准入物理时间与两种表示， $\mathcal E_{\rm active}(n,t;\omega)\le\mathcal E_{A0}(\omega)<\infty\quad\text{几乎处处}$ 完整类型化残差保留同一本原源抽样与能量来源链， 不删除或重置其质量。 若原始初速度包络存在$\eta > 0$ 使 $M_{\eta}^{(0)} = \int e^{\eta|v|^{2}/2}f_{0}(x,v),dx,dv < \infty,$ 则巨正则展开给出 $\int e^{\eta\mathcal{E}_{A0}},d\mathfrak{G}_{\epsilon} \leq e^{\mu M_{\eta}^{(0)}} < \infty.$ 将其沿完整母核与原始源-侧对角测度传输，得到同一未归一化M9读出$\Lambda_{\Sigma}^{\tau}$下的有限指数矩 $M_\eta=\int e^{\eta\mathcal E_{\rm src}}\,d\Lambda_\Sigma^\tau<\infty. \tag{20.17}$
 
-M9原始同源对角迹读出与阶段I的同载体能量恒等式共同识别 $\boxed{\nu_{\Sigma}(B){\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right)\Lambda_{\Sigma}^{\tau}\left( \omega:c_{\Sigma} + \overline{\mathcal{E}}\Sigma(\omega) \in B \right),}$ 其中 $\overline{\mathcal E}\Sigma \mathbb E\_{\Lambda\_\Sigma^\tau} \[\mathcal E\_{\rm src}\mid\sigma(X\_\Sigma)\]. \tag{20.19}$ 注意 $\Lambda_{\Sigma}^{\tau}$是原始未归一化$\tau_{L}$所诱导的源侧对角测度，不是归一化完整UGS路径概率期望。
+M9原始同源对角迹读出与阶段I的同载体能量恒等式共同识别 $\boxed{\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(\mathbf1_B(\widehat H_\Sigma))=\Lambda_\Sigma^\tau\bigl(\{\omega:c_\Sigma+\overline{\mathcal E}_\Sigma(\omega)\in B\}\bigr),}$ 其中 $\overline{\mathcal E}_\Sigma=\mathbb E_{\Lambda_\Sigma^\tau}[\mathcal E_{\rm src}\mid\sigma(X_\Sigma)]. \tag{20.19}$ 注意 $\Lambda_{\Sigma}^{\tau}$是原始未归一化$\tau_{L}$所诱导的源侧对角测度，不是归一化完整UGS路径概率期望。
 
-由条件延森， $\int e^{\eta\overline{\mathcal{E}}\Sigma},d\Lambda\Sigma^{\tau} \leq M_{\eta}.$ 再由马尔可夫不等式， \[ \_($c_{\Sigma} + R,\infty)) \leq e^{- \eta R}M_{\eta},\quad\quad R \geq 0.$ 故得到同一物理斯通谱测度的全局指数尾支配，而非仅在某个局部事件-字上的估计。
+由条件延森， $\int e^{\eta\overline{\mathcal E}_\Sigma}\,d\Lambda_\Sigma^\tau\le M_\eta.$ 再由马尔可夫不等式， \[\nu_\Sigma((c_\Sigma+R,\infty))\le e^{-\eta R}M_\eta,\qquad R\ge0.\]$ 故得到同一物理斯通谱测度的全局指数尾支配，而非仅在某个局部事件-字上的估计。
 
 热迹范围限定。 原始 M12/LQ-5 的 阶段 I–III 已给出下谱界、原始 准入兼容配对 有限、同一原始 (\_L) 对同一 斯通投影值谱测度 的读出，以及有界谱窗有限迹。它不要求无截断 欧几里得热迹 有限。若将下式作为更强的无截断热迹估计使用，则它属于条件性 源能量热迹路线：
 
 $$\begin{matrix}
- & \tau_{L}!\left( \chi_{m}\left( {\widehat{H}}_{\Sigma} \right)^{2}e^{- \beta{\widehat{H}}_{\Sigma}/\hslash} \right)\  & \quad\quad \leq e^{- \beta c_{\Sigma}/\hslash}\Lambda_{\Sigma}^{\tau}\left( \Omega_{\infty} \right) \leq e^{- \beta c_{\Sigma}/\hslash + \epsilon^{- 2}M_{0}}.
+ &\overline\tau_{L,\Sigma}\left(\chi_m(\widehat H_\Sigma)^2e^{-\beta\widehat H_\Sigma/\hbar}\right)\le e^{-\beta c_\Sigma/\hbar}\Lambda_\Sigma^\tau(\Omega_\infty)\le e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.
 \end{matrix}$$
 
 该路线依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。因此 (20.22) 不作为原始 M12/LQ-5 的证明前提。更强的正则字阶乘尾只在其认证 Radon–Nikodym 子域内作为精化使用，不替代完整类型化母律估计。
@@ -1622,13 +1622,13 @@ $$\begin{matrix}
 
 固定切面物理时间条件的连续性命题具体要求： 对每一对原始准入的制备态，使用原始M9配对考察$t \mapsto \langle\phi,T_{\Sigma}(t)\psi\rangle$。在该系数连续，或在同一可分的目标希尔伯特的稠密的不变的核心域上博雷尔时，固定切面幺正的群即满足斯通表示所需的强连续性条件。 该系数性质是柱集复合与连续物理时间生成元之间的分析接口。
 
-定理20.4（斯通谱测度与正收缩半群）。一旦M11已在相应希尔伯特载体上产生自伴的(H)，谱定理无条件给出唯一投影值测度 $P_{H}\mathcal{:B}\left( \mathbb{R} \right) \rightarrow Proj\left( \mathcal{H} \right),\quad\quad H = \int_{\mathbb{R}}^{}E,dP_{H}(E).$ 但是仅当M12在该同一个载体上另证二次的-形式下界界$H\geE_0I$时，才可定义正收缩 $C\_\beta=e^{-\beta(H-E_0I)/\hbar},\qquad0\leC\_\beta\leI.$ 只有另有同载体的有限的-能量谱的重数凭证，才能声称$P_{H}($E_0,$)$有限秩。 斯通定理本身不推出下界界、有限的秩或有限的迹。
+定理20.4（斯通谱测度与正收缩半群）。一旦M11已在相应希尔伯特载体上产生自伴的(H)，谱定理无条件给出唯一投影值测度 $P_{H}\mathcal{:B}\left( \mathbb{R} \right) \rightarrow Proj\left( \mathcal{H} \right),\quad\quad H = \int_{\mathbb{R}}^{}E,dP_{H}(E).$ 但是仅当M12在该同一个载体上另证二次的-形式下界界$H\geE_0I$时，才可定义正收缩 $C_\beta=e^{-\beta(H-E_0I)/\hbar},\qquad0\le C_\beta\le I.$ 只有另有同载体的有限的-能量谱的重数凭证，才能声称$P_{H}($E_0,$)$有限秩。 斯通定理本身不推出下界界、有限的秩或有限的迹。
 
-证明。对自伴(H)，由谱定理有博雷尔泛函演算。若$H\geE_0I$，其谱支撑位于$\lbrack E_{0},\infty$)，故对$\beta \geq 0$，函数$e^{- \beta\left( E - E_{0} \right)/\hslash}$位于(\[0,1\])，由泛函演算得正性与算子范数不超过一。 若相应窗口投影有限秩，限制其谱函数即得有限秩收缩及 $TrC_{\beta,\Lambda} = \sum_{E_{j} \in \left\lbrack E_{0},\Lambda \right\rbrack}^{}e^{- \beta\left( E_{j} - E_{0} \right)/\hslash} \leq rankP_{H}\left( \left\lbrack E_{0},\Lambda \right\rbrack \right).$ 有限秩前提来自M12的独立的有限的-菱形/谱的定理，而不是谱定理的一般结论。证毕。
+证明。对自伴(H)，由谱定理有博雷尔泛函演算。若$H\geE_0I$，其谱支撑位于$\lbrack E_{0},\infty$)，故对$\beta \geq 0$，函数$e^{- \beta\left( E - E_{0} \right)/\hslash}$位于(\[0,1\])，由泛函演算得正性与算子范数不超过一。 若相应窗口投影有限秩，限制其谱函数即得有限秩收缩及 $\operatorname{Tr}C_{\beta,\Lambda}=\sum_{E_j\in[E_0,\Lambda]}e^{-\beta(E_j-E_0)/\hbar}\le\operatorname{rank}P_H([E_0,\Lambda]).$ 有限秩前提来自M12的独立的有限的-菱形/谱的定理，而不是谱定理的一般结论。证毕。
 
 同一对B3制备态的接收结构。原始谱—迹条件的核心对象是在同一个准入的切割希尔伯特配对、同一个正标量测度$\nu_{\Sigma}$与原始迹$\zeta_{L}$上定义的极化的配对。其源本地构造依次包含三个映射：P1将实际B3配对拉回到源图册/有限源—图册载体完整的完整递归闭合定理行；P2在共同的正则-端帽/B3/斯通交集上识别柱集向量场与相位-敏感的配对微分；P3将所有者/类型化标量配对形式经相位-线映射送入M6预量子共同的-截面像。完整配对接收所要求的是这些映像在同一个配对/核心域上的复合恒等式。
 
-因此原始极化的恒等式 $\boxed{ \mathsf S\_{\rm cen}(a,b)+\mathsf B\_{\rm mov}(a,b) \mathsf V\_{H_c}(a,b) -\frac{i}{\hbar}\mathfrak q\_{\rm owner}^{E}(a,b), \qquad H_c=H_b+H_m+H_p } \tag{20.23}$ 同一配对/核心域上的接收必须保留所有者贡献。若直接采用所有者-自由的M6交织算子，则该表示会要求$\mathfrak{q}_{owner}^{E} = 0$；一般的所有者-包含所有者的情形则由独立的M6接收形式/算子承接。中心化的得分、带符号的雷诺通量与类型化补集均按原始源分解保留。
+因此原始极化的恒等式 $\boxed{\mathsf S_{\rm cen}(a,b)+\mathsf B_{\rm mov}(a,b)=\mathsf V_{H_c}(a,b)-\frac{i}{\hbar}\mathfrak q_{\rm owner}^{E}(a,b), \qquad H_c=H_b+H_m+H_p } \tag{20.23}$ 同一配对/核心域上的接收必须保留所有者贡献。若直接采用所有者-自由的M6交织算子，则该表示会要求$\mathfrak{q}_{owner}^{E} = 0$；一般的所有者-包含所有者的情形则由独立的M6接收形式/算子承接。中心化的得分、带符号的雷诺通量与类型化补集均按原始源分解保留。
 
 该极化的恒等式与M12的算子构造依次衔接：先在同一配对/核心域上建立接收，再将其延拓至斯通核心域；随后将原始(C\_)形式估计接入同一形式定义域；最后在该载体上应用谱投影、有限能量窗与欧几里得收缩。UGS源测度$\nu_{3}^{Y}$、希尔伯特投影值测度((P_H))与切割标量测度$\nu_{\Sigma}$分别承担路径、谱与边界配对三种角色。
 
@@ -1644,19 +1644,19 @@ M12再从该自伴生成元的投影值谱测度出发，证明有限谱下界�
 
 必须说明： $U(\tau)$是洛伦兹物理时间中的幺正的演化； $e^{- \beta\left( H - E_{0} \right)/\hslash}$是下移哈密顿量后的正收缩半群； $P_{H}(\Delta)$是希尔伯特空间上的投影值谱测度； $\nu_{3}^{Y}$则是UGS原始源/历史空间上的标量测度。 这些对象不能彼此替代。
 
-§20.1.1完整状态与源谱系 继续使用完整递归闭合定理完整状态 $X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed}, \Gamma_n,P_n,I_n,K_n,D_n), \tag{20.25}$ 以及完整转移核 $K_{n}\left( X_{n},B \right) = \int\mathbf{1}_{\mathbb{G}_{n}\left( X_{n},\xi \right) \in B},\Lambda\left( \mathcal{O}_{n}\left( X_{n} \right),d\xi \right).$ M11/M12不另造一个独立的时间随机过程。物理柱集的端点、所有者、线段、边界图册和M6接收都必须从同一个完整源记录读取；真正的R3父到子更新仍然回到完整完整递归闭合定理子态重新计算。
+§20.1.1完整状态与源谱系 继续使用完整递归闭合定理完整状态 $X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed}, \Gamma_n,P_n,I_n,K_n,D_n), \tag{20.25}$ 以及完整转移核 $K_n(X_n,B)=\int\mathbf1_B(\mathbb G_n(X_n,\xi))\,\Lambda(\mathcal O_n(X_n),d\xi).$ M11/M12不另造一个独立的时间随机过程。物理柱集的端点、所有者、线段、边界图册和M6接收都必须从同一个完整源记录读取；真正的R3父到子更新仍然回到完整完整递归闭合定理子态重新计算。
 
 所有无新生、终止的、停止的、未决的、有缺陷的、待重启与几何-不可用的目的地保留在原完整源律中。 M11的幺正的物理的-时间作用量只作用于声明的希尔伯特/物理的载体；任何不能承载该几何时间演化的类型化记录仍保留在完整历史和测度中，不被删除或强迫成为一个虚构的洛伦兹柱集。
 
-§20.1.2从M3/M5边界复形生成固定切面圆柱 M3已构造有限因果菱形的两张零超曲面片、类空端帽与共同角点；M5已给出同一状态上的零法向、特征的数据、端帽匹配和角点关联。令固定空间的切割/角点截面为$\Sigma$，将其沿实际准入的物理的时钟参数$\tau$平移，得到源本地柱集嵌入 $\iota_{\tau}:\Sigma \rightarrow M,\quad\quad\mathcal{C}_{\left\lbrack \tau_{1},\tau_{2} \right\rbrack} = \bigcup_{\tau \in \left\lbrack \tau_{1},\tau_{2} \right\rbrack}\iota_{\tau}(\Sigma).$ 是由柱集的连续端帽扫掠/嵌入参数给出的物理时间坐标。
+§20.1.2从M3/M5边界复形生成固定切面圆柱 M3已构造有限因果菱形的两张零超曲面片、类空端帽与共同角点；M5已给出同一状态上的零法向、特征的数据、端帽匹配和角点关联。令固定空间的切割/角点截面为$\Sigma$，将其沿实际准入的物理的时钟参数$\tau$平移，得到源本地柱集嵌入 $\iota_\tau:\Sigma\to M,\qquad\mathcal C_{[\tau_1,\tau_2]}=\bigcup_{\tau\in[\tau_1,\tau_2]}\iota_\tau(\Sigma).$ 是由柱集的连续端帽扫掠/嵌入参数给出的物理时间坐标。
 
 固定切面圆柱的准入的数据包括： 相同的源根、本原所有者/线段来源链与共同端点识别； 同一M3/M5诱导的度量、余基标架、零法向与端帽/角点关联； 同一M6边缘-标架截面、联络代表元、角点荷与配对的-(dY)规定； 方向一致的端帽扫掠与实际重叠凭证。
 
 若这些数据不匹配，则不是本章所定义的同一个柱集态射，不能以形式上的时间相减强行粘合。
 
-§20.1.3柱集复合与定向反转 对相邻时间区间，若中间端帽的M3/M5数据、M6边缘标架和源身份精确匹配，则几何粘合给出 $\mathcal{C}_{\left\lbrack \tau_{1},\tau_{3} \right\rbrack}\mathcal{C}_{\left\lbrack \tau_{2},\tau_{3} \right\rbrack} \circ \mathcal{C}_{\left\lbrack \tau_{1},\tau_{2} \right\rbrack}.$ 固定切面且采用平移不变的柱集参数时，写成$C(\tau)$： $C\left( \tau_{2} \right)C\left( \tau_{1} \right) = C\left( \tau_{1} + \tau_{2} \right),\quad\quad C(0) = id.$ 反向端帽扫掠对应定向-反向的柱集$C( - \tau)$，并与正向柱集的实际M6边界代表元兼容。 式(20.28)–(20.29)是具有真实共同端帽的几何复合；它不是仅由两个数值时间标签推出来的抽象等式。
+§20.1.3柱集复合与定向反转 对相邻时间区间，若中间端帽的M3/M5数据、M6边缘标架和源身份精确匹配，则几何粘合给出 $\mathcal C_{[\tau_1,\tau_3]}=\mathcal C_{[\tau_2,\tau_3]}\circ\mathcal C_{[\tau_1,\tau_2]}.$ 固定切面且采用平移不变的柱集参数时，写成$C(\tau)$： $C(\tau_2)C(\tau_1)=C(\tau_1+\tau_2),\qquad C(0)=I.$ 反向端帽扫掠对应定向-反向的柱集$C( - \tau)$，并与正向柱集的实际M6边界代表元兼容。 式(20.28)–(20.29)是具有真实共同端帽的几何复合；它不是仅由两个数值时间标签推出来的抽象等式。
 
-§20.2.1M6约化哈密顿量 之前已从M2余基标架与M5边界几何建立同源一阶相空间、洛伦兹边缘模、角点动量映射、相反定向联合匹配与配对的-(dY)代表元。令$\xi$表示该固定柱集叶状分解对应的物理时间流向量。 M6约化哈密顿量记为 $H\_{\rm M6}^{\rm red}\[\xi\] H\_{\rm bulk}^{\rm constr}\[\xi\] +Q\_{\partial\Sigma}^{\rm M6}\[\xi\], \tag{20.30}$ 其中$H_{bulk}^{constr}$表示体区约束贡献， $Q_{\partial\Sigma}^{M6}$是由M6边缘/角点接收固定的边界项。
+§20.2.1M6约化哈密顿量 之前已从M2余基标架与M5边界几何建立同源一阶相空间、洛伦兹边缘模、角点动量映射、相反定向联合匹配与配对的-(dY)代表元。令$\xi$表示该固定柱集叶状分解对应的物理时间流向量。 M6约化哈密顿量记为 $H_{\rm M6}^{\rm red}[\xi]=H_{\rm bulk}^{\rm constr}[\xi]+Q_{\partial\Sigma}^{\rm M6}[\xi], \tag{20.30}$ 其中$H_{bulk}^{constr}$表示体区约束贡献， $Q_{\partial\Sigma}^{M6}$是由M6边缘/角点接收固定的边界项。
 
 在约化约束面上，体区约束贡献按M6已有约束处理；物理的生成元由完整约化哈密顿量连同保留的边界荷确定。 不能只保留体区阿尔诺维特–德西特–米斯纳项 而丢弃M6边缘/角点贡献。
 
@@ -1666,7 +1666,7 @@ M12再从该自伴生成元的投影值谱测度出发，证明有限谱下界�
 
 $U\_{\rm cyl}(\tau): \mathcal D\_{\rm cyl}\longrightarrow\mathcal H\_\Sigma \tag{20.31}$ 为柱集振幅/对应在共同切割希尔伯特空间上的实现。 M11固定切面定理的精确发展的内容是
 
-$\boxed{ i\hbar\left. \frac{d}{d\tau}U\_{\rm cyl}(\tau)\psi \right\|\_{\tau=0} H\_{\rm M6}^{\rm red}\[\xi\]\psi, \qquad \psi\in\mathcal D\_{\rm cyl}. } \tag{20.32}$ 导数在$\mathcal{H}_{\Sigma}$范数拓扑上对斯通核心域存在。 式(20.32)同时保留定向的端帽扫掠与M6代表元协变性：当边界势采用准入的配对的-(dY)重表达时，体区与边缘/角点同步补偿，哈密顿量算子的总的接收不改变。
+$\boxed{i\hbar\left.\frac{d}{d\tau}U_{\rm cyl}(\tau)\psi\right|_{\tau=0}=H_{\rm M6}^{\rm red}[\xi]\psi,\qquad\psi\in\mathcal D_{\rm cyl}.} \tag{20.32}$ 导数在$\mathcal{H}_{\Sigma}$范数拓扑上对斯通核心域存在。 式(20.32)同时保留定向的端帽扫掠与M6代表元协变性：当边界势采用准入的配对的-(dY)重表达时，体区与边缘/角点同步补偿，哈密顿量算子的总的接收不改变。
 
 §20.2.3幺正性：M9正性、M8相位与M6通量平衡 对正向与反向柱集，M9希尔伯特内部的乘积、M8归一化的相位提升和M6相反定向联合接收给出 $U\_{\rm cyl}(\tau)^\*=U\_{\rm cyl}(-\tau), \tag{20.33}$ 且 $U\_{\rm cyl}(-\tau)U\_{\rm cyl}(\tau)=I. \tag{20.34}$ 因此在准入的希尔伯特载体上$U_{cyl}(\tau)$是幺正的。 这里的幺正的不是原始马尔可夫核((K_n))本身；它是M9/M10希尔伯特表示对具有匹配边界与相位的柱集对应的量子实现。
 
@@ -1692,21 +1692,21 @@ $\boxed{ i\hbar\left. \frac{d}{d\tau}U\_{\rm cyl}(\tau)\psi \right\|\_{\tau=0} H
 
 证明。斯通定理给出唯一自伴的(H)。 由(20.32)和(20.43)，两者在$\mathcal{D}_{cyl}$上逐点相等。 核心域假设使该限制的闭包等于(H)，即(20.45)。 准入的表示变换由M8/M9的幺正的相位提升在希尔伯特空间上实现，故生成元按幺正的共轭变换，谱与自身-伴随性保持。 证毕。
 
-§20.3.3 M6 哈密顿量 与 斯通 生成元的核心域及闭包识别 斯通 定理给出唯一自伴生成元 H ^ Σ 。 令 D c y l 为实际 M11 圆柱构造 所生成的稠密不变域。完整 M6 约化哈密顿量 在该域上的 回代 恒等式为 $\widehat H\_\Sigma\psi H\_{\rm M6}^{\rm red}\[\xi\]\psi, \qquad \psi\in\mathcal D\_{\rm cyl}.$ 这里的等式首先是共同核心域上的算子等式。只有在 UGS-M11 精确的 固定切面圆柱定理 进一步证明 D c y l 是 H ^ Σ 的 核心域 后，才能推出闭包识别 $\overline{ H\_{\rm M6}^{\rm red}\[\xi\]\big\|{\mathcal D{\rm cyl}} } \widehat H\_\Sigma.$
+§20.3.3 M6 哈密顿量 与 斯通 生成元的核心域及闭包识别 斯通 定理给出唯一自伴生成元 H ^ Σ 。 令 D c y l 为实际 M11 圆柱构造 所生成的稠密不变域。完整 M6 约化哈密顿量 在该域上的 回代 恒等式为 $\widehat H_\Sigma\psi=H_{\rm M6}^{\rm red}[\xi]\psi,\qquad\psi\in\mathcal D_{\rm cyl}.$ 这里的等式首先是共同核心域上的算子等式。只有在 UGS-M11 精确的 固定切面圆柱定理 进一步证明 D c y l 是 H ^ Σ 的 核心域 后，才能推出闭包识别 $\overline{H_{\rm M6}^{\rm red}[\xi]\big|_{\mathcal D_{\rm cyl}}}=\widehat H_\Sigma.$
 
-§20.4.1投影值的谱测度 对自伴算子(H)，谱定理给出唯一投影值测度 $P_{H}\mathcal{:B}\left( \mathbb{R} \right) \rightarrow Proj\left( \mathcal{H}_{\Sigma} \right),$ 使得 $\boxed{H = \int_{\mathbb{R}}^{}E,dP_{H}(E).}$ 对任意$\Psi \in \mathcal{H}_{\Sigma}$，其标量谱测度为 $\mu_{\Psi}(\Delta) = \langle\Psi,P_{H}(\Delta)\Psi\rangle.$ 这里$P_{H}(\Delta)$是算子投影，$\mu_{\Psi}$是由希尔伯特向量导出的正标量测度；两者都不是UGS原始源测度$\nu_{3}^{Y}$。 原始源/历史测度仍负责决定希尔伯特状态和可观测量，斯通谱测度则由自伴物理时间生成元决定。
+§20.4.1投影值的谱测度 对自伴算子(H)，谱定理给出唯一投影值测度 $P_H:\mathcal B(\mathbb R)\to\operatorname{Proj}(\mathcal H_\Sigma),$ 使得 $\boxed{H = \int_{\mathbb{R}}^{}E,dP_{H}(E).}$ 对任意$\Psi \in \mathcal{H}_{\Sigma}$，其标量谱测度为 $\mu_{\Psi}(\Delta) = \langle\Psi,P_{H}(\Delta)\Psi\rangle.$ 这里$P_{H}(\Delta)$是算子投影，$\mu_{\Psi}$是由希尔伯特向量导出的正标量测度；两者都不是UGS原始源测度$\nu_{3}^{Y}$。 原始源/历史测度仍负责决定希尔伯特状态和可观测量，斯通谱测度则由自伴物理时间生成元决定。
 
-时间演化具有谱表示 $\boxed{U(t) = \int_{\mathbb{R}}^{}e^{- iEt/\hslash},dP_{H}(E).}$ 对任意$\Psi$， $\left| U(t)\Psi \right|^{2} = \int_{\mathbb{R}}^{}\left| e^{- iEt/\hslash} \right|^{2},d\mu_{\Psi}(E) = |\Psi|^{2},$ 再次验证洛伦兹演化是幺正的。
+时间演化具有谱表示 $\boxed{U(t)=\int_{\mathbb R}e^{-iEt/\hbar}\,dP_H(E).}$ 对任意$\Psi$， $\|U(t)\Psi\|^2=\int_{\mathbb R}|e^{-iEt/\hbar}|^2\,d\mu_\Psi(E)=\|\Psi\|^2,$ 再次验证洛伦兹演化是幺正的。
 
-§20.4.2 M12 下界谱的界。M12 有限因果菱形／完整接收定理在声明的物理希尔伯特载体上给出同一载体的闭二次型恒等式。记 (q\_{}) 为 M11 斯通生成元 (H) 的既有闭二次型，(e\_) 为由 M9/M8 嵌入与 D37 条件能量读出得到的闭非负源能量二次型；二者在同一公共形式定义域 (Q\_) 上满足 $\boxed{ \mathfrak e\_\Sigma(\Phi,\Psi) \mathfrak q\_{\rm Stone,\Sigma}(\Phi,\Psi) -E_0\langle\Phi,\Psi\rangle, \qquad \mathfrak e\_\Sigma\[\Psi\]\ge0, \quad \Phi,\Psi\in\mathcal Q\_\Sigma, } \tag{20.51}$ 其中 (E_0=c_R) 是原始固定的有限能量归一化常数。该恒等式在同一个物理希尔伯特空间、同一个斯通生成元与同一个闭形式定义域上成立；M11 提供自伴生成元，M12 复用同载体闭形式恒等式及源能量非负性。
+§20.4.2 M12 下界谱的界。M12 有限因果菱形／完整接收定理在声明的物理希尔伯特载体上给出同一载体的闭二次型恒等式。记 (q\_{}) 为 M11 斯通生成元 (H) 的既有闭二次型，(e\_) 为由 M9/M8 嵌入与 D37 条件能量读出得到的闭非负源能量二次型；二者在同一公共形式定义域 (Q\_) 上满足 $\boxed{\mathfrak e_\Sigma(\Phi,\Psi)=\mathfrak q_{\rm Stone,\Sigma}(\Phi,\Psi)-E_0\langle\Phi,\Psi\rangle,\qquad\mathfrak e_\Sigma[\Psi]\ge0,\quad\Phi,\Psi\in\mathcal Q_\Sigma.}\tag{20.51}$ 其中 (E_0=c_R) 是原始固定的有限能量归一化常数。该恒等式在同一个物理希尔伯特空间、同一个斯通生成元与同一个闭形式定义域上成立；M11 提供自伴生成元，M12 复用同载体闭形式恒等式及源能量非负性。
 
-因此 (q\_{}$\Psi$E_0\|\|^2) 在完整形式定义域上成立。由闭半有界二次型的表示定理，\[ $
+因此 $\mathfrak q_{\rm Stone,\Sigma}[\Psi]\ge E_0\|\Psi\|^2$ 在完整形式定义域上成立。由闭半有界二次型的表示定理，\[\widehat H_\Sigma\ge E_0I.\]
 
-§20.4.3有限能量窗与有限谱投影 对$\Lambda > E_{0}$，定义 $P_{\Lambda} = P_{H}\left( \left\lbrack E_{0},\Lambda \right\rbrack \right).$ 它是有限能量窗的正交谱的投影。 只有在同一有限因果菱形物理 Hilbert 载体上另行满足有限谱重数定理的准入条件时，才有 $\boxed{rankP_{\Lambda} = N_{\Lambda} < \infty}$ 。该有限秩结论是有限因果菱形谱重数定理的独立输入，不由 Stone 谱定理、谱下界或原始迹的局部有限性推出；若只使用原始 LQ-5，则正文仅主张有界谱窗的原始迹有限，不把它改写为有限秩。
+§20.4.3有限能量窗与有限谱投影 对$\Lambda > E_{0}$，定义 $P_{\Lambda} = P_{H}\left( \left\lbrack E_{0},\Lambda \right\rbrack \right).$ 它是有限能量窗的正交谱的投影。 只有在同一有限因果菱形物理 Hilbert 载体上另行满足有限谱重数定理的准入条件时，才有 $\boxed{\operatorname{rank}P_\Lambda=N_\Lambda<\infty}$ 。该有限秩结论是有限因果菱形谱重数定理的独立输入，不由 Stone 谱定理、谱下界或原始迹的局部有限性推出；若只使用原始 LQ-5，则正文仅主张有界谱窗的原始迹有限，不把它改写为有限秩。
 
 其有限性不是从任意自伴算子的谱定理自动得来，而是使用了M3/M4的有限因果菱形/有限聚焦载体、M5端帽/角点边界数据、M6荷/轨道量子化与M9/M10的有限的-菱形希尔伯特实现的共同结论。
 
-于是有限能量子空间 $\mathcal{H}_{\Sigma,\Lambda} = P_{\Lambda}\mathcal{H}_{\Sigma}$ 是$N_{\Lambda}$-维空间，且 $H_{\Lambda} = H\mathcal{|H}\Sigma,\Lambda$ 是有限维自伴的算子，具有有限个谱值（按重数计）。
+于是有限能量子空间 $\mathcal{H}_{\Sigma,\Lambda} = P_{\Lambda}\mathcal{H}_{\Sigma}$ 是$N_{\Lambda}$-维空间，且 $H_\Lambda=H|_{\mathcal H_{\Sigma,\Lambda}}$ 是有限维自伴的算子，具有有限个谱值（按重数计）。
 
 若讨论不在该有限的-菱形准入的载体内更一般无限维希尔伯特空间，则(20.54)不能无条件外推；此时仍有投影值谱测度(20.46)与下界界(20.52)，但紧的能量区间的谱投影未必有限秩。
 
@@ -1714,11 +1714,11 @@ $\boxed{ i\hbar\left. \frac{d}{d\tau}U\_{\rm cyl}(\tau)\psi \right\|\_{\tau=0} H
 
 §20.5.2有限的-秩收缩 在M12有限的谱的窗上定义 $\boxed{C_{\beta,\Lambda} = P_{\Lambda}e^{- \beta\left( H - E_{0}I \right)/\hslash}P_{\Lambda}.}$ 由于$P_{\Lambda}$与(H)的谱函数交换，
 
-$C_{\beta,\Lambda} = \int_{\left\lbrack E_{0},\Lambda \right\rbrack}^{}e^{- \beta\left( E - E_{0} \right)/\hslash},dP_{H}(E).$ 因此 $0 \leq C_{\beta,\Lambda} \leq P_{\Lambda},\quad\quad\left| C_{\beta,\Lambda} \right| \leq 1,\quad\quad rankC_{\beta,\Lambda} \leq N_{\Lambda}.$ 它是有限秩正收缩算子。 若采用有限维截断表示，则可进一步写成有限矩阵，且 $TrC_{\beta,\Lambda} = \sum_{E_{j} \in \left\lbrack E_{0},\Lambda \right\rbrack}^{}e^{- \beta\left( E_{j} - E_{0} \right)/\hslash} \leq N_{\Lambda}.$ 这给出有限的收缩与有限分割迹的直接估计。
+$C_{\beta,\Lambda}=\int_{[E_0,\Lambda]}e^{-\beta(E-E_0)/\hbar}\,dP_H(E).$ 因此 $0\le C_{\beta,\Lambda}\le P_\Lambda,\qquad\|C_{\beta,\Lambda}\|\le1,\qquad\operatorname{rank}C_{\beta,\Lambda}\le N_\Lambda.$ 它是有限秩正收缩算子。 若采用有限维截断表示，则可进一步写成有限矩阵，且 $\operatorname{Tr}C_{\beta,\Lambda}=\sum_{E_j\in[E_0,\Lambda]}e^{-\beta(E_j-E_0)/\hbar}\le N_\Lambda.$ 这给出有限的收缩与有限分割迹的直接估计。
 
-§20.5.3有限投影的强极限恢复 令$\Lambda_{k} \uparrow \infty$。 由谱测度单调性， $P_{\Lambda_{k}}\underset{s}{\overset{}{\rightarrow}}I$ 在完整希尔伯特空间上强收敛。 于是对任意$\Psi \in \mathcal{H}_{\Sigma}$， $\lim_{k \rightarrow \infty}\left| P_{\Lambda_{k}}\Psi - \Psi \right| = 0.$ 对每个固定$\beta \geq 0$， 有 $C_{\beta,\Lambda_{k}}\underset{s}{\overset{}{\rightarrow}}C_{\beta}.$ 对洛伦兹幺正的，同样有 $P_{\Lambda_{k}}U(t)P_{\Lambda_{k}}\underset{s}{\overset{}{\rightarrow}}U(t).$ 。因此有限维谱的截断是完整希尔伯特演化的强收敛近似，不会改变无限维态的定义，也不需要把高能/类型化残差源质量直接删除。
+§20.5.3有限投影的强极限恢复 令$\Lambda_{k} \uparrow \infty$。 由谱测度单调性， $P_{\Lambda_k}\xrightarrow{s}I$ 在完整希尔伯特空间上强收敛。 于是对任意$\Psi \in \mathcal{H}_{\Sigma}$， $\lim_{k \rightarrow \infty}\left| P_{\Lambda_{k}}\Psi - \Psi \right| = 0.$ 对每个固定$\beta \geq 0$， 有 $C_{\beta,\Lambda_k}\xrightarrow{s}C_\beta.$ 对洛伦兹幺正的，同样有 $P_{\Lambda_k}U(t)P_{\Lambda_k}\xrightarrow{s}U(t).$ 。因此有限维谱的截断是完整希尔伯特演化的强收敛近似，不会改变无限维态的定义，也不需要把高能/类型化残差源质量直接删除。
 
-定理20.7（UGS内生M12：谱下界、有限谱投影与有限收缩） 假设M11已给出自伴斯通生成元(H)，并且M12有限的-菱形下界-界定理在同一物理的希尔伯特载体上证明(20.51)，有限的谱的重数定理证明(20.54)。则： ((P_H))存在并满足(20.47)–(20.49)； (H)的谱有有限下界((E_0))，满足(20.52)； 每个准入的有限的能量窗的谱的投影$P_{\Lambda}$有有限秩$N_{\Lambda}$； 平移后的半群$C_{\beta}$是正收缩； $C_{\beta,\Lambda}$是有限秩正收缩，满足(20.63)–(20.64)； $\Lambda \rightarrow \infty$时有限投影/收缩在强算子拓扑下恢复完整演化。 证明。(1)由斯通生成元的谱定理给出。M12二次的-形式估计(20.51)与(H)自伴性推出谱下界(20.52)。有限的-菱形谱的有限性给出(20.54)–(20.56)。 将函数$f\_\beta(E)=e^{-\beta(E-E_0)/\hbar}\mathbf1\_{\[E_0,\infty$}(E))作用于((P_H))，得到(20.58)–(20.60)的正收缩半群；限制到$P_{\Lambda}$得(20.61)–(20.64)。最后，单调谱投影趋于恒等式给出(20.65)–(20.68)。 证毕。
+定理20.7（UGS内生M12：谱下界、有限谱投影与有限收缩） 假设M11已给出自伴斯通生成元(H)，并且M12有限的-菱形下界-界定理在同一物理的希尔伯特载体上证明(20.51)，有限的谱的重数定理证明(20.54)。则： ((P_H))存在并满足(20.47)–(20.49)； (H)的谱有有限下界((E_0))，满足(20.52)； 每个准入的有限的能量窗的谱的投影$P_{\Lambda}$有有限秩$N_{\Lambda}$； 平移后的半群$C_{\beta}$是正收缩； $C_{\beta,\Lambda}$是有限秩正收缩，满足(20.63)–(20.64)； $\Lambda \rightarrow \infty$时有限投影/收缩在强算子拓扑下恢复完整演化。 证明。(1)由斯通生成元的谱定理给出。M12二次的-形式估计(20.51)与(H)自伴性推出谱下界(20.52)。有限的-菱形谱的有限性给出(20.54)–(20.56)。 将函数$f_\beta(E)=e^{-\beta(E-E_0)/\hbar}\mathbf1_{[E_0,\infty)}(E)作用于((P_H))，得到(20.58)–(20.60)的正收缩半群；限制到$P_{\Lambda}$得(20.61)–(20.64)。最后，单调谱投影趋于恒等式给出(20.65)–(20.68)。 证毕。
 
 M11/M12是完整状态上的确定性几何／希尔伯特增广。对真实子态更新 $X_{n + 1} = \mathbb{G}_{n}\left( X_{n},\xi_{n + 1} \right),$ 正确步骤仍是先从子态完整状态重新求值： $\mathfrak{C}_{11,12}\left( X_{n + 1} \right) = \mathfrak{C}_{11,12}\left( \mathbb{G}_{n}\left( X_{n},\xi_{n + 1} \right) \right).$ 这里重新构造子态的M3/M5柱集、M6哈密顿量接收、M9/M10希尔伯特数据与其M11/M12谱的赋值；不将父态柱集、角点、生成元或谱冻结后直接搬给子态。
 
@@ -1742,41 +1742,41 @@ M11/M12的几何输入可以回溯到M4/M5，而不是把有限希尔伯特空�
 
 本章最后指出两项类型纪律： 离散(n)只标记UGS递归深度，物理(t)来自M3/M5柱集与M6哈密顿量； UGS原始标量路径测度、希尔伯特投影值的谱测度与欧几里得收缩半群属于三种不同对象，不能合并为一个“总测度”或同一个演化核。
 
-定理20.9（M11 原始物理时间演化与 斯通生成元）。 在原始声明的固定切面物理时间定义域上，时间平移构成强连续酉一参数群 $U_{\Sigma}(t + s) = U_{\Sigma}(t)U_{\Sigma}(s),\quad\quad U_{\Sigma}(0) = I,\quad\quad U_{\Sigma}(t)^{*} = U_{\Sigma}( - t).$ 由斯通定理，存在唯一自伴生成元 (H\_)，使 $U_{\Sigma}(t) = e^{- it{\widehat{H}}_{\Sigma}/\hslash}.$ 其物理哈密顿量回代保留完整的移动嵌入与边界项，包括几何移动项 (-\_t(\_t_t)) 以及独立的标量势导数 (\_t_t^{})。因此，M11 在其原始声明的物理时间定义域上闭合；更强的 博雷尔标量化或更广泛的相位提升路线不是原始 M11 的必要条件。
+定理20.9（M11 原始物理时间演化与 斯通生成元）。 在原始声明的固定切面物理时间定义域上，时间平移构成强连续酉一参数群 $U_\Sigma(t+s)=U_\Sigma(t)U_\Sigma(s),\qquad U_\Sigma(0)=I,\qquad U_\Sigma(t)^*=U_\Sigma(-t).$ 由斯通定理，存在唯一自伴生成元 (H\_)，使 $U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.$ 其物理哈密顿量回代保留完整的移动嵌入与边界项，包括几何移动项 (-\_t(\_t_t)) 以及独立的标量势导数 (\_t_t^{})。因此，M11 在其原始声明的物理时间定义域上闭合；更强的 博雷尔标量化或更广泛的相位提升路线不是原始 M11 的必要条件。
 
 定理20.10（M12 原始 LQ-5 三阶段闭合与同一谱测度）。 固定原始切面 ()、物理 希尔伯特空间 (H\_^{})、M11 斯通生成元 (H\_) 及原始 洛伦兹迹 (\_L)。三个阶段均在同一载体上完成。
 
-阶段 I——有限下谱支撑。 同一物理 希尔伯特空间上的闭二次型恒等式为 $\mathfrak e\_\Sigma =\mathfrak q\_{{\rm Stone},\Sigma} -c\_\Sigma\langle\cdot,\cdot\rangle,\qquad \widehat H\_\Sigma\ge c\_\Sigma I,\qquad c\_\Sigma>-\infty. \tag{20.73}$
+阶段 I——有限下谱支撑。 同一物理 希尔伯特空间上的闭二次型恒等式为 $\mathfrak e_\Sigma=\mathfrak q_{\rm Stone,\Sigma}-c_\Sigma\langle\cdot,\cdot\rangle,\qquad\widehat H_\Sigma\ge c_\Sigma I,\qquad c_\Sigma> -\infty. \tag{20.73}$
 
-阶段 II——全部原始准入兼容配对有限。 对原始准入配对定义域， $\forall(F,G) \in \mathfrak{D}_{admitted},\quad\quad\left| \zeta_{L}!\left( {cl}_{\Sigma}\left( F^{\dagger}G \right) \right) \right| < \infty.$
+阶段 II——全部原始准入兼容配对有限。 对原始准入配对定义域， $\forall(F,G)\in\mathfrak D_{\rm admitted},\qquad\left|\zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))\right|<\infty.$
 
-阶段 III——UGS 原生准入希尔伯特代数与同一 斯通投影值谱测度的迹读出。 固定原始准入切割 (\*)-代数 (A\_{0,}^{})，定义 $\tau_{0,\Sigma}(a) = \zeta_{L}(cl\Sigma a).$ M9 提供原始正性、迹／切割重关联恒等式及伴随／粘合兼容性；阶段 II 给出原始准入有限配对核心上的 $\tau 0,\Sigma\left( a^{*}a \right) < \infty.$ M8 的原始有界乘子作用使左右乘法在 (L^2(*{0,})) 完成上有界。M11 的原始紧能量截断网* $e_{m} = \chi_{m}\left( {\widehat{H}}_{\Sigma} \right),\quad\quad 0 \leq \chi_{m} \leq 1,\quad\quad\chi_{m}(E) \uparrow 1\quad\left( E \geq c_{\Sigma} \right)$ *在每个有限准入字 上构成局部单位。因此原始准入代数在其 (L^2) 完成中形成 希尔伯特代数核心。由标准希尔伯特代数定理，左冯·诺伊曼闭包上存在典范的忠实正规半有限迹 (*{L,})，且其在原始有限迹核心上与 (\_L) 一致。
+阶段 III——UGS 原生准入希尔伯特代数与同一 斯通投影值谱测度的迹读出。 固定原始准入切割 (\*)-代数 (A\_{0,}^{})，定义 $\tau_{0,\Sigma}(a)=\zeta_L(\operatorname{cl}_\Sigma a).$ M9 提供原始正性、迹／切割重关联恒等式及伴随／粘合兼容性；阶段 II 给出原始准入有限配对核心上的 $\tau_{0,\Sigma}(a^*a)<\infty.$ M8 的原始有界乘子作用使左右乘法在 (L^2(*{0,})) 完成上有界。M11 的原始紧能量截断网* $e_m=\chi_m(\widehat H_\Sigma),\qquad0\le\chi_m\le1,\qquad\chi_m(E)\uparrow1\quad(E\ge c_\Sigma)$ *在每个有限准入字 上构成局部单位。因此原始准入代数在其 (L^2) 完成中形成 希尔伯特代数核心。由标准希尔伯特代数定理，左冯·诺伊曼闭包上存在典范的忠实正规半有限迹 (*{L,})，且其在原始有限迹核心上与 (\_L) 一致。
 
-M8/M9 的柱集／粘合乘法兼容性使同一个 M11 群属于该左表示；因此同一个 (H\_) 与该代数关联，且对每个博雷尔集 (B)， $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \in \mathcal{M}_{\Sigma}^{L}.$ 原始准入紧能量涂抹配对的正拉东表示与表示唯一性给出 $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}!\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由阶段 I，(\_$ 是扩展值恒等式；其有限性需要另行证明同一原始 (\_L) 上的 UGS 原生一致拉普拉斯／热迹界。该更强有限热迹命题不属于原始 M12/LQ-5 的闭合条件，亦不从目标论文附录 E.2 借入有限性假设。
+M8/M9 的柱集／粘合乘法兼容性使同一个 M11 群属于该左表示；因此同一个 (H\_) 与该代数关联，且对每个博雷尔集 (B)， $P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)\in\mathcal M_\Sigma^L.$ 原始准入紧能量涂抹配对的正拉东表示与表示唯一性给出 $\boxed{\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(\mathbf1_B(\widehat H_\Sigma)).}$ 由阶段 I，(\_$ 是扩展值恒等式；其有限性需要另行证明同一原始 (\_L) 上的 UGS 原生一致拉普拉斯／热迹界。该更强有限热迹命题不属于原始 M12/LQ-5 的闭合条件，亦不从目标论文附录 E.2 借入有限性假设。
 
 控制性依据： 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native 希尔伯特代数 与同一 斯通投影值谱测度 读出。上游输入是 M8 原始有界乘子／同载体表示、M9 原始 (\_L/\_L) 正迹配对及 M11 同一固定切面上的斯通群。
 
-§20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 ((L^2)) 完成 固定原始准入切割$\Sigma$。令(A\_{0,}^{})为原始准入切割(\*)-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值： $\tau_{0,\Sigma}(a): = \zeta_{L}(cl\Sigma a).$ M9 的正性／迹恒等式与 M12 阶段 II 给出：对原始准入有限配对域中的每个 (a)， $\tau 0,\Sigma\left( a^{*}a \right) < \infty.$
+§20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 ((L^2)) 完成 固定原始准入切割$\Sigma$。令(A\_{0,}^{})为原始准入切割(\*)-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值： $\tau_{0,\Sigma}(a): = \zeta_{L}(cl\Sigma a).$ M9 的正性／迹恒等式与 M12 阶段 II 给出：对原始准入有限配对域中的每个 (a)， $\tau_{0,\Sigma}(a^*a)<\infty.$
 
-定义有限平方可积理想及零范数理想 $\mathfrak n\_{2,\Sigma}=\left\{a\in\mathcal A\_{0,\Sigma}^{\mathrm{adm}}:\tau\_{0,\Sigma}(a^\*a)<\infty\right\},$
+定义有限平方可积理想及零范数理想 $\mathfrak n_{2,\Sigma}=\{a\in\mathcal A_{0,\Sigma}^{\rm adm}:\tau_{0,\Sigma}(a^*a)<\infty\},$
 
-$\mathfrak{n}_{0,\Sigma} = a \in \mathfrak{n}_{2,\Sigma}:\tau_{0,\Sigma}\left( a^{*}a \right) = 0.$ 在商空间上定义 $\langle\lbrack a\rbrack,\lbrack b\rbrack\rangle_{2} = \tau_{0,\Sigma}\left( a^{*}b \right),\quad\quad\left| \lbrack a\rbrack \right|2^{2} = \tau 0,\Sigma\left( a^{*}a \right),$ 并取希尔伯特完成 $\boxed{\mathcal{H}_{2,\Sigma} = {\overline{\mathfrak{n}_{2,\Sigma}/\mathfrak{n}_{0,\Sigma}}}^{,| \cdot |_{2}}.}$ 这里的零范数商空间是量子希尔伯特表示层的零向量商，不是UGS源状态、所有者、历史或类型化残差的删除。
+$\mathfrak n_{0,\Sigma}=\{a\in\mathfrak n_{2,\Sigma}:\tau_{0,\Sigma}(a^*a)=0\}.$ 在商空间上定义 $\langle[a],[b]\rangle_2=\tau_{0,\Sigma}(a^*b),\qquad\|[a]\|_2^2=\tau_{0,\Sigma}(a^*a),$ 并取希尔伯特完成 $\boxed{\mathcal H_{2,\Sigma}=\overline{\mathfrak n_{2,\Sigma}/\mathfrak n_{0,\Sigma}}^{\|\cdot\|_2}.}$ 这里的零范数商空间是量子希尔伯特表示层的零向量商，不是UGS源状态、所有者、历史或类型化残差的删除。
 
-§20.9.2 左右乘法的实际估计 对$a \in \mathcal{A}_{0,\Sigma}^{adm}$，原始M8有界-乘子作用给出 $\|a\|{\rm mult}<\infty,\qquad a^\*a\le\|a\|{\rm mult}^{,2}1. \tag{20.86}$ 对任意$x \in \mathfrak{n}_{2,\Sigma}$，由原始正迹性， $\begin{aligned} \|ax\|2^2 &=\tau{0,\Sigma}(x^\*a^\*ax)\\ &\le\|a\|{\rm mult}^{,2} \tau{0,\Sigma}(x^\*x) =\|a\|{\rm mult}^{,2}\|x\|2^2. \end{aligned} \tag{20.87}$ 故左乘法(L(a)x=ax)唯一延拓为$\mathcal{H}2,\Sigma$上的有界算子，并有 $\boxed{\|L(a)\|\le\|a\|{\rm mult}.} \tag{20.88}$ 右乘法同理。 这里的估计依赖原始乘子范数。
+§20.9.2 左右乘法的实际估计 对$a \in \mathcal{A}_{0,\Sigma}^{adm}$，原始M8有界-乘子作用给出 $\|a\|_{\rm mult}<\infty,\qquad a^*a\le\|a\|_{\rm mult}^2 1. \tag{20.86}$ 对任意$x \in \mathfrak{n}_{2,\Sigma}$，由原始正迹性， $\begin{aligned} \|ax\|_2^2&=\tau_{0,\Sigma}(x^*a^*ax)\\&\le\|a\|_{\rm mult}^2\tau_{0,\Sigma}(x^*x)=\|a\|_{\rm mult}^2\|x\|_2^2. \end{aligned} \tag{20.87}$ 故左乘法(L(a)x=ax)唯一延拓为$\mathcal{H}2,\Sigma$上的有界算子，并有 $\boxed{\|L(a)\|\le\|a\|_{\rm mult}.} \tag{20.88}$ 右乘法同理。 这里的估计依赖原始乘子范数。
 
-原始迹的恒等式给出 $\left| a^{\left| 2^{2} = \tau 0,\Sigma(aa^{)} = \tau_{0,\Sigma}\left( a^{*}a \right) = \right|}a \right|2^{2},$ 且 $\langle ab,c\rangle_{2} = \langle b,a^{*}c\rangle_{2}.$ 所以准入代数在$\mathcal{H}2,\Sigma$中满足希尔伯特代数的对合、乘法伴随与左右正则表示条件。
+原始迹的恒等式给出 $\|[a]\|_2^2=\tau_{0,\Sigma}(a^*a)=\tau_{0,\Sigma}(aa^*)=\|[a^*]\|_2^2,$ 且 $\langle ab,c\rangle_{2} = \langle b,a^{*}c\rangle_{2}.$ 所以准入代数在$\mathcal{H}2,\Sigma$中满足希尔伯特代数的对合、乘法伴随与左右正则表示条件。
 
 §20.9.3 局部单位与稠密性 取原始 M11 能量截断函数族 (\_m)，满足 $0 \leq \chi_{m}(E) \leq 1,\quad\quad\chi_{m}(E) \uparrow 1\quad\left( E \geq E_{0,\Sigma} \right),$ 并定义 $e_{m} = \chi_{m}\left( {\widehat{H}}_{\Sigma} \right).$ 这些((e_m))属于原始准入紧能量涂抹函数类。 对任一固定有限准入字(a)，其左右能量支持位于某个紧集；当(m)足够大时， $e_{m}a = ae_{m} = a.$ 故(((e_m)))是原始准入代数的局部单位网，且阶段II给出每个截断的有限原始配对。 局部单位使准入代数在其自身((L^2))完成中稠密。
 
-§20.9.4 左冯·诺伊曼代数与正规忠实半有限迹 定义左正则冯·诺伊曼代数 $\boxed{\mathcal{M}_{\Sigma}^{L} = L(a):a \in \mathcal{A}_{0,\Sigma}^{adm}\mathcal{'' \subseteq B}\left( \mathcal{H}_{2,\Sigma} \right).}$ 在(20.86)–(20.92)的希尔伯特代数条件下，标准希尔伯特代数定理给出其典范忠实正规半有限迹 $\boxed{{\overline{\tau}}_{L,\Sigma}:\left( \mathcal{M}_{\Sigma}^{L} \right) + \rightarrow \lbrack 0,\infty\rbrack.}$ 该迹在原始左乘核心的有限迹域内满足 $\overline{\tau}L,\Sigma\left( L(a)^{*}L(b) \right) = \tau_{0,\Sigma}\left( a^{*}b \right).$ 因此(20.94)是同一个原始$\tau_{L}$在同一个左表示中的正规延拓，而不是完整递归闭合定理概率期望、欧几里得迹或新的归一化的状态。 本文所用的忠实正规半有限迹扩张，来自于M12 的原始 希尔伯特代数定理，在UGS全集中证明，不在本文展示。
+§20.9.4 左冯·诺伊曼代数与正规忠实半有限迹 定义左正则冯·诺伊曼代数 $\boxed{\mathcal M_\Sigma^L=L(\mathcal A_{0,\Sigma}^{\rm adm})''\subseteq\mathcal B(\mathcal H_{2,\Sigma}).}$ 在(20.86)–(20.92)的希尔伯特代数条件下，标准希尔伯特代数定理给出其典范忠实正规半有限迹 $\boxed{\overline\tau_{L,\Sigma}:(\mathcal M_\Sigma^L)_+\to[0,\infty].}$ 该迹在原始左乘核心的有限迹域内满足 $\overline\tau_{L,\Sigma}(L(a)^*L(b))=\tau_{0,\Sigma}(a^*b).$ 因此(20.94)是同一个原始$\tau_{L}$在同一个左表示中的正规延拓，而不是完整递归闭合定理概率期望、欧几里得迹或新的归一化的状态。 本文所用的忠实正规半有限迹扩张，来自于M12 的原始 希尔伯特代数定理，在UGS全集中证明，不在本文展示。
 
 其输入不是“存在一个正泛函”这一单一条件，而是以下同一原始 切割代数 上的联合结构：准入 ∗ -代数及其伴随；原始 τ L 在有限配对域上的正性与迹恒等式；左右乘法在 L 2 完成上的有界性；对合与乘法的 希尔伯特 内积兼容；原始局部单位网及其稠密性；左正则表示及其 冯·诺伊曼 闭包。 由该 希尔伯特代数构造 得到忠实、正规、半有限的扩张迹，并在原始有限迹核心上与 τ L 一致。
 
 该扩张只作用于由原始 准入代数 生成的左表示 冯·诺依曼代数，不表示任意全算子代数、任意无限维 扇区 或任意 恒等算子 都具有有限迹。
 
-§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat{H}\Sigma$自伴，并隶属于$\mathcal{M}\Sigma^{L}$。 对每个博雷尔集(B)， $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \in \mathcal{M}_{\Sigma}^{L}.$ 定义同一迹的谱读出 $\nu_{\Sigma}(B): = {\overline{\tau}}_{L,\Sigma}\left( P_{\Sigma}(B) \right).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_{\Sigma}(g,h) = \int\overline{g(E)}h(E),d\nu_{\Sigma}(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_{\Sigma}(B) = 0 \Leftrightarrow \nu_{\Sigma}(B) = 0.$ 阶段I的全物理希尔伯特下界$\widehat{H}\Sigma\geE{0,\Sigma}I$给出 \[ \_$E_{0,\Sigma},\infty).$
+§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat{H}\Sigma$自伴，并隶属于$\mathcal{M}\Sigma^{L}$。 对每个博雷尔集(B)， $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \in \mathcal{M}_{\Sigma}^{L}.$ 定义同一迹的谱读出 $\nu_{\Sigma}(B): = {\overline{\tau}}_{L,\Sigma}\left( P_{\Sigma}(B) \right).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_{\Sigma}(g,h) = \int\overline{g(E)}h(E),d\nu_{\Sigma}(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_{\Sigma}(B) = 0 \Leftrightarrow \nu_{\Sigma}(B) = 0.$ 阶段I的全物理希尔伯特下界$\widehat{H}\Sigma\geE{0,\Sigma}I$给出 \[\operatorname{supp}\nu_\Sigma\subset[E_{0,\Sigma},\infty).\]$
 
-§20.9.6 热迹的正确范围 对$\beta \geq 0$，谱定理给出扩展值恒等式 ${\overline{\tau}}_{L,\Sigma}\left( e^{- \beta{\widehat{H}}_{\Sigma}/\hslash} \right)\int e^{- \beta E/\hslash},d\nu_{\Sigma}(E) \in \lbrack 0,\infty\rbrack.$ 阶段II的紧能量窗有限性并不单独推出(20.101)有限；还需要原始原始谱—迹条件声明的全局一致控制函数。
+§20.9.6 热迹的正确范围 对$\beta \geq 0$，谱定理给出扩展值恒等式 $\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})=\int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)\in[0,\infty].$ 阶段II的紧能量窗有限性并不单独推出(20.101)有限；还需要原始原始谱—迹条件声明的全局一致控制函数。
 
 M12 有限因果菱形定理 给出的有限秩结论只在其声明的 有限因果菱形 准入载体 与能量窗上成立；半有限迹和热迹按各自的原始定义域与一致控制估计使用。本文不把有限谱秩、有限迹和无截断热迹写成同一个结论。
 
