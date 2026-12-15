@@ -130,7 +130,7 @@ M12在同一物理希尔伯特空间上建立下谱界；核验原始准入配�
 
 # 第三部分　M1–M12 接口的逐项数学构造与定理说明
 
-M1–M3：洛伦兹几何、标架余基与有限因果菱形 6.1 几何芽的源本地 构造 设 (s) 是完整状态中的 正则 事件-芽。其父上下文给出仿射线段、实际后继速度支撑与局部源胞。 由该数据构造局部几何芽；再由芽到图册片定理确定一个具有正裕度 的图册片。这里的几何数据不是外部的闵可夫斯基预设模型，而是从同一源记录的实际速度支撑和事件位置映像中提取出来。 6.2 M1接口：洛伦兹锥与度量 在声明的正质量源胞 上，实际后继速度支撑的方向边界经线性坐标变换可写为 $\mathcal{C}_{s} = \left( v^{0},\mathbf{v} \right):\left( v^{0} \right)^{2} - c_{s}^{2}\left| \mathbf{v} \right|^{2} = 0,\ v^{0} > 0,\quad\quad c_{s} > 0.$ 相应二次型为 $g_{s}(v,v) = - \left( v^{0} \right)^{2} + c_{s}^{2}\left| \mathbf{v} \right|^{2}.$ 其惯性指数为 $(-,+,+,+)$，故给出了洛伦兹惯性符号。
+M1–M3：洛伦兹几何、标架余基与有限因果菱形 6.1 几何芽的源本地 构造 设 (s) 是完整状态中的 正则 事件-芽。其父上下文给出仿射线段、实际后继速度支撑与局部源胞。 由该数据构造局部几何芽；再由芽到图册片定理确定一个具有正裕度 的图册片。这里的几何数据不是外部的闵可夫斯基预设模型，而是从同一源记录的实际速度支撑和事件位置映像中提取出来。 6.2 M1接口：洛伦兹锥与度量 在声明的正质量源胞 上，实际后继速度支撑的方向边界经线性坐标变换可写为 $\mathcal C_s=\left\{(v^0,\mathbf v):(v^0)^2-c_s^2\left|\mathbf v\right|^2=0,\ v^0>0\right\},\quad c_s>0.$ 相应二次型为 $g_{s}(v,v) = - \left( v^{0} \right)^{2} + c_{s}^{2}\left| \mathbf{v} \right|^{2}.$ 其惯性指数为 $(-,+,+,+)$，故给出了洛伦兹惯性符号。
 
 定理 6.1（M1的源本地洛伦兹构造）。 在M1原始UGS内生生成的洛伦兹几何的载体上，实际速度支撑确定博雷尔方向锥场及相应洛伦兹二次型；该构造在真实同源图册重表达下按张量拉回自然变换，并在真实递归子上由同一状态泛函重新计算。
 
@@ -252,7 +252,7 @@ M11–M12：连续物理时间、斯通生成元与谱收缩 12.1 固定切面�
 
 本节将 固定切面圆柱群、斯通 表示、投影值谱测度与正收缩半群组织为连续算子论链条。连续性、谱下界与有限能量窗分别以其对应 希尔伯特载体 和 型定义域 表述。 定理 12.2.1A（M11 固定切面圆柱群 与 斯通 表示）。 在同一固定 切割 $\Sigma$ 上，若原始 M11 圆柱复合、恒等式 与 定向反转粘合 在声明的 准入制备域 成立，并保留原 M9 反射粘合配对，则其 作用 在该域上满足 $T_{\Sigma}(0) = I,\quad T_{\Sigma}(t + s) = T_{\Sigma}(t)T_{\Sigma}(s),\quad T_{\Sigma}(t)^{*} = T_{\Sigma}( - t).$ 因而它在该 制备闭包 上给出 幺正群。若进一步对每一对原始 准入制备 $\phi,\psi$，原始 配对 下的系数 $t \mapsto \langle\phi,T_{\Sigma}(t)\psi\rangle$ 连续（或在同一个 可分的 原始目标希尔伯特空间 的 稠密不变核心域 上 博雷尔，且对象确为实际 M11 平移族），则 弱连续性、幺正性估计 与密度给出强连续性，斯通 定理给出唯一自伴生成元 $H_{\Sigma}$，满足 $T_{\Sigma}(t) = e^{- itH_{\Sigma}/\hslash}.$ 其在共同 M6/M11 斯通可微核心域 上与完整 约化哈密顿量 识别，必须保留 移动嵌入曲面项 $- \Theta_{t}\left( \partial_{t}\iota_{t} \right)$ 和 $\partial_{t}\chi_{t}$ 贡献。
 
-证明。恒等圆柱 给 (T(0)=I)；相邻 固定切面圆柱 的 精确粘合 给群律；定向反转 与 反射配对 给 (T(t)^\*=T(-t))，从而等距并延拓为 酉的。对任意 希尔伯特向量，以 准入制备 的稠密性及 $\left| \left( T(t) - T\left( t_{0} \right) \right)\psi \right|^{2} = 2|\psi|^{2} - 2Re\langle\psi,T\left( t - t_{0} \right)\psi\rangle$ 把原始 矩阵系数连续性 从 稠密定义域 延拓至强连续性。 若使用 博雷尔路径，需先证明 实际圆柱族 的系数在同一个 原始 M9 希尔伯特空间 稠密不变核心域 上 博雷尔；之后 可分的-希尔伯特 博雷尔幺正表示定理 才给 强连续性。 斯通定理 得到唯一 $H_{\Sigma}$ 与其 导数定义域。M6 哈密顿量识别 仅在 精确共同核心域 上成立，且不得删去 移动嵌入 与 $\partial_{t}\chi_{t}$。 证毕。
+证明。恒等圆柱 给 ($T(0)=I$)；相邻 固定切面圆柱 的 精确粘合 给群律；定向反转 与 反射配对 给 ($T(t)^*=T(-t)$)，从而等距并延拓为 酉的。对任意 希尔伯特向量，以 准入制备 的稠密性及 $\left\|\left(T(t)-T(t_0)\right)\psi\right\|^2=2\|\psi\|^2-2\operatorname{Re}\langle\psi,T(t-t_0)\psi\rangle$ 把原始 矩阵系数连续性 从 稠密定义域 延拓至强连续性。 若使用 博雷尔路径，需先证明 实际圆柱族 的系数在同一个 原始 M9 希尔伯特空间 稠密不变核心域 上 博雷尔；之后 可分的-希尔伯特 博雷尔幺正表示定理 才给 强连续性。 斯通定理 得到唯一 $H_{\Sigma}$ 与其 导数定义域。M6 哈密顿量识别 仅在 精确共同核心域 上成立，且不得删去 移动嵌入 与 $\partial_{t}\chi_{t}$。 证毕。
 
 LQ-4 的连续性命题具体要求： 对每一对原始 准入制备，使用原始 M9 配对 考察 $t \mapsto \langle\phi,T_{\Sigma}(t)\psi\rangle$。在该系数连续，或在同一 可分目标希尔伯特空间 的 稠密不变核心域 上 博雷尔 时，固定的-切割 幺正群 即满足 斯通 表示所需的强连续性条件。该系数性质是 圆柱复合 与连续物理时间生成元之间的分析接口。
 
@@ -336,7 +336,7 @@ M1 的四维切向空间来自内部观察引理的父态仿射物理的线段�
 
 由实际速度标记与仿射线段读出的未来切向方向为 $\delta_{X_n}(z)=\left(1,v_n(X_n,z)\right)\in\mathbb R\oplus\mathbb R^3$。故相应的源本地方向锥是 $C_{X_n,A_0}^{+}=\overline{\operatorname{cone}}\left\{(1,v):v\in\operatorname{supp}\lambda_{X_n,A_0}\right\}$。(14.24) 只使用真实准入的后继标记。方向锥是 UGS 完整递归在物理几何读出上的结果。
 
-§14.1.2 局部几何芽：从共同父态源单元中提取 几何芽的作用是把递归历史、首根 排序、禁止集约束和所有者谱系 转成物理位置方向上的局部几何载体。内部观察引理的规范对象是 $\mathsf J_n(\alpha_{\rm src,n},\tau,\Gamma)=\operatorname{Germ}_{x_o(\tau)}\bigl(\mathcal S_n(\alpha_{\rm src,n},\tau,\Gamma)\bigr)$。$ 这里 $\alpha_{\rm src,n}$ 只记录共同父态源数据：本原父态标记、所有者谱系、分支-不变的指针/线段谱系与生成 深度； $\mathcal{S}_{n}$ 是在指定本原物理的-位置坐标上的共同源单元截面。 其约束由父态仿射线段、首根不等式、硬-核心域/禁止集来源链和所有者/线段谱系共同决定。
+§14.1.2 局部几何芽：从共同父态源单元中提取 几何芽的作用是把递归历史、首根 排序、禁止集约束和所有者谱系 转成物理位置方向上的局部几何载体。内部观察引理的规范对象是 $\mathsf J_n(\alpha_{\rm src,n},\tau,\Gamma)=\operatorname{Germ}_{x_o(\tau)}\bigl(\mathcal S_n(\alpha_{\rm src,n},\tau,\Gamma)\bigr)$。这里\alpha_{\rm src,n}$ 只记录共同父态源数据：本原父态标记、所有者谱系、分支-不变的指针/线段谱系与生成 深度； $\mathcal{S}_{n}$ 是在指定本原物理的-位置坐标上的共同源单元截面。 其约束由父态仿射线段、首根不等式、硬-核心域/禁止集来源链和所有者/线段谱系共同决定。
 
 在已登记的正则有限半代数源单元分层上，内部观察引理的芽提取器是博雷尔的。内部观察引理定理5.2给出递归更新方块：$\mathsf J_{n+1}\circ\mathsf A_n=\mathsf U_n^{\rm geom}\circ(\mathsf J_n,\operatorname{id}_{z_{n+1}})$。因此，真实父到子几何芽的变化是原始UGS构造器的派生更新。若芽提取器所需的源/所有者/线段来源链不完整，或源单元处在并列、擦触、近别名等非正则层，则不能伪造一个光滑芽；该部分应保留在既有类型化几何的残差中。
 
@@ -454,11 +454,11 @@ M3 的有限截断的边界载体是上述完整菱形的时间截断： $\boxed
 
 $X_{s}^{+}(t,n) = \left( t,x_{c}(t) + r_{s}\left( t_{+} - t \right)n \right),\quad t_{0} \leq t \leq t_{+} - \delta_{s}.$ 相应生成元切向为 $k_{-} = \left( 1,c_{s} + r_{s}n \right),\quad\quad k_{+} = \left( 1,c_{s} - r_{s}n \right).$ 代入 M1 度量： $g_{s}\left( k_{\pm},k_{\pm} \right) = - r_{s}^{2} + \left| \pm r_{s}n \right|^{2} = 0.$ 故两张边界片严格为零超曲面 线段。
 
-在两端截断时刻定义端帽： $\Sigma_{s}^{-} = t = t_{-} + \delta_{s},\ \left| x - x_{c}(t) \right| \leq r_{s}\delta_{s},$
+在两端截断时刻定义端帽： $\Sigma_s^- = \left\{t=t_-+\delta_s,\ |x-x_c(t)|\le r_s\delta_s\right\},$
 
-$\Sigma_{s}^{+} = t = t_{+} - \delta_{s},\ \left| x - x_{c}(t) \right| \leq r_{s}\delta_{s}.$ 在 端帽 上 (dt=0)，故诱导度量 为 $g_{s}\left|_{\Sigma_{s}^{\pm}} = \right|dx|^{2},$ 严格正定， 因此二者都是类空 3-球。 其边界球面分别满足 $\partial\Sigma_{s}^{-} = \mathcal{H}_{s}^{- ,\delta} \cap \Sigma_{s}^{-},\quad\quad\partial\Sigma_{s}^{+} = \mathcal{H}_{s}^{+ ,\delta} \cap \Sigma_{s}^{+}.$
+$\Sigma_s^+ = \left\{t=t_+-\delta_s,\ |x-x_c(t)|\le r_s\delta_s\right\}.$ 在 端帽 上 (dt=0)，故诱导度量 为 $g_s|_{\Sigma_s^{\pm}}=|dx|^2,$ 严格正定， 因此二者都是类空 3-球。 其边界球面分别满足 $\partial\Sigma_{s}^{-} = \mathcal{H}_{s}^{- ,\delta} \cap \Sigma_{s}^{-},\quad\quad\partial\Sigma_{s}^{+} = \mathcal{H}_{s}^{+ ,\delta} \cap \Sigma_{s}^{+}.$
 
-两 零超曲面片在中间时刻 $t = t_{0}$ 相交于共同角点 $\boxed{S_{s} = \mathcal{H}_{s}^{- ,\delta} \cap \mathcal{H}_{s}^{+ ,\delta} = t = t_{0},\ \left| x - x_{0} \right| = L_{s} \simeq S^{2}.}$ 其诱导的度量为 $q_{AB}\left( S_{s} \right) = L_{s}^{2}\gamma_{AB},$ 故 $S_s$ 是 类空二维球面， 面积严格为 $A\left( S_{s} \right) = 4\pi L_{s}^{2} = 4\pi\left( \frac{r_{s}T(s)}{2} \right)^{2} > 0.$ 两张零超曲面片与两张端帽的其余 关联 由 (14.104)–(14.111) 唯一确定；两张零超曲面片共享 (14.112) 的 零—零角点，而每张超曲面片 只与其对应 端帽 沿一个 二维球面 相交。
+两 零超曲面片在中间时刻 $t = t_{0}$ 相交于共同角点 $\boxed{S_s=\mathcal H_s^{-,\delta}\cap\mathcal H_s^{+,\delta}=\{t=t_0,\ |x-x_0|=L_s\}\simeq S^2.}$ 其诱导的度量为 $q_{AB}\left( S_{s} \right) = L_{s}^{2}\gamma_{AB},$ 故 $S_s$ 是 类空二维球面， 面积严格为 $A\left( S_{s} \right) = 4\pi L_{s}^{2} = 4\pi\left( \frac{r_{s}T(s)}{2} \right)^{2} > 0.$ 两张零超曲面片与两张端帽的其余 关联 由 (14.104)–(14.111) 唯一确定；两张零超曲面片共享 (14.112) 的 零—零角点，而每张超曲面片 只与其对应 端帽 沿一个 二维球面 相交。
 
 §14.4.6 博雷尔性、子态重新计算与可数的-深度提升
 
@@ -694,17 +694,17 @@ M5 在仿射平坦分支上的唯一结论，仍只按其原始声明的仿射�
 
 §15.4.2两张零超曲面片的零法向与横向数据 在平移坐标中，定义归一化未来零配对 $\mathcal{l}_{-} = \frac{k_{-}}{r_{s}},\quad\quad\mathcal{l}_{+} = \frac{k_{+}}{r_{s}}.$ 其内积为 $g_{s}\left( \mathcal{l}_{-},\mathcal{l}_{+} \right) = - 2.$ 由于$(c_s,r_s)$在同一状态的仿射图册上为常数且(n)沿生成元不变， $\kappa_{\pm} = 0,\quad\quad\nabla_{k_{\pm}}k_{\pm} = 0.$ 由球面恒等式$n \cdot \partial_{A}n = 0$与常系数连接， 零法丛一-形式为 $\zeta_{A}^{\pm} = 0.$ 对相反的零方向求角向导数可得横向零第二基本形式； 其迹在负向的超曲面片为(-2/R_-)，在正向的超曲面片为(+2/R_+)，相应张量均为纯迹。 故横向数据也已固定，不存在未指定的零正规的导数。 两张超曲面片的拉查杜里约束已由(15.35)–(15.37)验证； 环境空间黎曼张量为零，故高斯、科达齐和交叉的-零曲率约束同时成立。 球面切割的内禀的标量曲率为 $^{(2)}R_{\pm} = \frac{2}{R_{\pm}^{2}},$ 与(15.23)一致。
 
-§15.4.3类空端帽与零端帽匹配 M3的两张类空端帽是 $\Sigma_{s}^{-} = t = t_{-} + \delta_{s},\ \left| x - x_{c}(t) \right| \leq r_{s}\delta_{s},$
+§15.4.3类空端帽与零端帽匹配 M3的两张类空端帽是 $\Sigma_s^- = \left\{t=t_-+\delta_s,\ |x-x_c(t)|\le r_s\delta_s\right\},$
 
-$\Sigma_{s}^{+} = t = t_{+} - \delta_{s},\ \left| x - x_{c}(t) \right| \leq r_{s}\delta_{s}.$ 其未来单位正规的和边界向外的空间的单位正规的为 $u = r_{s}^{- 1}\left( \partial_{t} + c_{s}^{i}\partial_{x^{i}} \right),\quad\quad\nu = n^{i}\partial_{x^{i}}.$ 直接代入(15.13)得 $g_{s}(u,u) = - 1,\quad\quad g_{s}(\nu,\nu) = 1,\quad\quad g_{s}(u,\nu) = 0.$
+$\Sigma_s^+ = \left\{t=t_+-\delta_s,\ |x-x_c(t)|\le r_s\delta_s\right\}.$ 其未来单位正规的和边界向外的空间的单位正规的为 $u = r_{s}^{- 1}\left( \partial_{t} + c_{s}^{i}\partial_{x^{i}} \right),\quad\quad\nu = n^{i}\partial_{x^{i}}.$ 直接代入(15.13)得 $g_{s}(u,u) = - 1,\quad\quad g_{s}(\nu,\nu) = 1,\quad\quad g_{s}(u,\nu) = 0.$
 
-端帽的诱导的度量与外蕴的曲率为 $h_{ij}^{\pm} = \delta_{ij},\quad\quad K_{ij}^{\pm} = 0.$ 每张端帽的边界球面半径均为$r_{s}\delta_{s}$，于是 $q_{\partial\Sigma^{-}} = r_{s}^{2}\delta_{s}^{2}\gamma = q^{-}|t = t - + \delta_{s},$
+端帽的诱导的度量与外蕴的曲率为 $h_{ij}^{\pm} = \delta_{ij},\quad\quad K_{ij}^{\pm} = 0.$ 每张端帽的边界球面半径均为$r_{s}\delta_{s}$，于是 $q_{\partial\Sigma^-}=r_s^2\delta_s^2\gamma=q^-|_{t=t_-+\delta_s},$
 
-$q_{\partial\Sigma^{+}} = r_{s}^{2}\delta_{s}^{2}\gamma = q^{+}|t = t + - \delta_{s}.$ 零生成元与端帽正规的标架的匹配为 $k_{-} = r_{s}(u + \nu)\quad\text{on }\partial\Sigma^{-},$
+$q_{\partial\Sigma^+}=r_s^2\delta_s^2\gamma=q^+|_{t=t_+-\delta_s}.$ 零生成元与端帽正规的标架的匹配为 $k_{-} = r_{s}(u + \nu)\quad\text{on }\partial\Sigma^{-},$
 
-$k_{+} = r_{s}(u - \nu)\quad\text{on }\partial\Sigma^{+}.$ 端帽边界的欧几里得平均的曲率 $H = \frac{2}{r_{s}\delta_{s}},$ 与零膨胀率满足 $r_{s}H = \Theta_{-}\left| \partial\Sigma^{-} = \frac{2}{\delta_{s}},\quad\quad - r_{s}H = \Theta + \right|_{\partial\Sigma^{+}} = - \frac{2}{\delta_{s}}.$ 因此零端帽匹配同时包含第一基本形式、外蕴的/正规的数据和正确的定向符号。
+$k_{+} = r_{s}(u - \nu)\quad\text{on }\partial\Sigma^{+}.$ 端帽边界的欧几里得平均的曲率 $H = \frac{2}{r_{s}\delta_{s}},$ 与零膨胀率满足 $r_sH=\left.\Theta_-\right|_{\partial\Sigma^-}=\frac{2}{\delta_s},\qquad -r_sH=\left.\Theta_+\right|_{\partial\Sigma^+}=-\frac{2}{\delta_s}.$ 因此零端帽匹配同时包含第一基本形式、外蕴的/正规的数据和正确的定向符号。
 
-§15.4.4共同零—零角点与洛伦兹推进归一化 共同角点为 $S_{s} = t = t_{0},\ \left| x - x_{0} \right| = L_{s},\quad\quad L_{s} = \frac{r_{s}T_{s}}{2}.$ 两张零超曲面片在此诱导相同的二维度量： $q^{-}AB\left| S_{s} = q^{+}AB \right|S_{s} = L_{s}^{2}\gamma_{AB}.$ 因此 $A\left( S_{s} \right) = 4\pi L_{s}^{2}.$ 共同零配对保留的洛伦兹推进归一化是 $g_{s}\left( \mathcal{l}_{-},\mathcal{l}_{+} \right) = - 2.$ 它连同角点嵌入、角向的标架、定向和关联一起作为M5数据保留，不在M5中提前商空间除去。 由于$\delta_{s} = T_{s}/4$，端帽-边界与角点面积比值自动为 $\frac{A\left( \partial\Sigma^{\pm} \right)}{A\left( S_{s} \right)} = \frac{\left( r_{s}\delta_{s} \right)^{2}}{\left( r_{s}T_{s}/2 \right)^{2}} = \frac{1}{4}.$ 这是M3选择器产生的几何恒等式。
+§15.4.4共同零—零角点与洛伦兹推进归一化 共同角点为 $S_s=\{t=t_0,\ |x-x_0|=L_s\},\qquad L_s=\frac{r_sT_s}{2}.$ 两张零超曲面片在此诱导相同的二维度量： $\left.q^-_{AB}\right|_{S_s}=\left.q^+_{AB}\right|_{S_s}=L_s^2\gamma_{AB}.$ 因此 $A\left( S_{s} \right) = 4\pi L_{s}^{2}.$ 共同零配对保留的洛伦兹推进归一化是 $g_{s}\left( \mathcal{l}_{-},\mathcal{l}_{+} \right) = - 2.$ 它连同角点嵌入、角向的标架、定向和关联一起作为M5数据保留，不在M5中提前商空间除去。 由于$\delta_{s} = T_{s}/4$，端帽-边界与角点面积比值自动为 $\frac{A\left( \partial\Sigma^{\pm} \right)}{A\left( S_{s} \right)} = \frac{\left( r_{s}\delta_{s} \right)^{2}}{\left( r_{s}T_{s}/2 \right)^{2}} = \frac{1}{4}.$ 这是M3选择器产生的几何恒等式。
 
 §15.4.5M5特征的完备性：在声明解空间内的唯一重建 在M2仿射平坦类中，两张超曲面片的共同标记生成元速度为 ${\overrightarrow{k}}_{-} = c_{s} + r_{s}n,\quad\quad{\overrightarrow{k}}_{+} = c_{s} - r_{s}n.$ 因为M3两张超曲面片使用相同的角向标签(n)，由两式相加、相减可恢复 $\boxed{c_{s} = \frac{1}{2}\left( {\overrightarrow{k}}_{-} + {\overrightarrow{k}}_{+} \right),\quad\quad r_{s}n = \frac{1}{2}\left( {\overrightarrow{k}}_{-} - {\overrightarrow{k}}_{+} \right),\quad\quad r_{s} = \left| \frac{1}{2}\left( {\overrightarrow{k}}_{-} - {\overrightarrow{k}}_{+} \right) \right|.}$ 于是完整特征的配对唯一确定 $g_{s} = - r_{s}^{2}dt^{2} + \left| dx - c_{s}dt \right|^{2}.$ 端帽和角点记录再确定截断位置、边界关联、定向、正规的标架和洛伦兹推进归一化。 因此若两个M2仿射平坦状态有相同的完整M5特征的数据组，它们先由(15.102)具有相同的$(c_s,r_s)$，再由(15.103)具有相同的度量，且其端帽/角点嵌入与正规的数据也相同。 故重建映射在声明解空间上是单射的。 在此仿射平坦类内，两个辐射的极化态的确切值就是零，且该值已作为特征的数据显式记录。
 
@@ -1572,13 +1572,13 @@ $\zeta_L(\mathcal M)=\tau_L(J_{s,\Sigma}(\mathcal M))=\operatorname{Ev}_{\tau_L}
 
 定理19.7（M10原始独立不交并振幅因子化）。 对每一对满足原始条件的准入的独立字面不交协边 $\mathcal M,\mathcal N$，即两组件源/边界系统独立且不交、无共享动力学变量、无交叉的-分量相互作用，且处于原始有限的闭合配对定义域，UGS乘积源/路径律、典范的边界数据、希尔伯特/算子张量、M9原始切割配对与迹乘法给出 $\boxed{\zeta_{L}\left( \mathcal M\sqcup\mathcal N \right) = \zeta_{L}\left( \mathcal{M} \right)\zeta_{L}\left( \mathcal{N} \right),\quad\quad\zeta_{L}(\varnothing) = 1.}$ 因此，原始准入独立字面不交并定义域上的振幅因子化成立。
 
-M11–M12：连续物理时间、斯通生成元与谱—迹收缩 20.1M11：固定切面物理时间、强连续性与斯通定义域 令$\mathcal{D}_{0}$为固定切割上准入有限-范数制备的稠密线性域。 固定切面圆柱给出($U(t)$)且满足 $U(t + s) = U(t)U(s),\quad\quad U(0) = I,\quad\quad U(t)^{*} = U( - t).$ 在$\mathcal{D}_{0}$上，原始端帽-扫掠/圆柱配对连续，故矩阵系数$t \mapsto \langle\phi,U(t)\psi\rangle$连续。由酉性与稠密性，该弱连续性延拓至全希尔伯特空间。再由 $\left\|\left(U(t)-U(t_0)\right)\psi\right\|^{2}=2\|\psi\|^{2} - 2Re\langle\psi,U\left( t_{0} \right)^{*}U(t)\psi\rangle$ 得强连续性。 斯通定理给出唯一自伴生成元$\widehat H_\Sigma$，其定义域为 $\mathcal D(\widehat H_\Sigma)=\left\{\psi: \lim_{t\to0}\frac{U(t)\psi-\psi}{t} \text{ exists in }\mathcal H_\Sigma \right\}, \tag{20.3}$ 且 $U(t) = e^{- it{\widehat{H}}_{\Sigma}/\hslash},\quad\quad{\widehat{H}}_{\Sigma}\psi = i\hslash\lim_{t \rightarrow 0}\frac{U(t)\psi - \psi}{t}.$ 在共同不变可微的核心域上，生成元与完整M6约化哈密顿量识别。
+M11–M12：连续物理时间、斯通生成元与谱—迹收缩 20.1M11：固定切面物理时间、强连续性与斯通定义域 令$\mathcal{D}_{0}$为固定切割上准入有限-范数制备的稠密线性域。 固定切面圆柱给出($U(t)$)且满足 $U(t + s) = U(t)U(s),\quad\quad U(0) = I,\quad\quad U(t)^{*} = U( - t).$ 在$\mathcal{D}_{0}$上，原始端帽-扫掠/圆柱配对连续，故矩阵系数$t \mapsto \langle\phi,U(t)\psi\rangle$连续。由酉性与稠密性，该弱连续性延拓至全希尔伯特空间。再由 $\left\|\left(U(t)-U(t_0)\right)\psi\right\|^2=2\|\psi\|^2-2\operatorname{Re}\langle\psi,U(t_0)^*U(t)\psi\rangle$ 得强连续性。 斯通定理给出唯一自伴生成元$\widehat H_\Sigma$，其定义域为 $\mathcal D(\widehat H_\Sigma)=\left\{\psi: \lim_{t\to0}\frac{U(t)\psi-\psi}{t} \text{ exists in }\mathcal H_\Sigma \right\}, \tag{20.3}$ 且 $U(t) = e^{- it{\widehat{H}}_{\Sigma}/\hslash},\quad\quad{\widehat{H}}_{\Sigma}\psi = i\hslash\lim_{t \rightarrow 0}\frac{U(t)\psi - \psi}{t}.$ 在共同不变可微的核心域上，生成元与完整M6约化哈密顿量识别。
 
 完整经典哈密顿量必须保留移动的-嵌入曲面项与独立标量-势导数；固定切面的自治的一参数子群适用斯通定理，一般时变的叶状结构则是双参数传播子，不能混为一个斯通群。
 
 定理20.1（M11）。 在原始固定-切割物理-时间定义域上，(20.1)的群律、逆元、稠密域矩阵系数连续性与酉性推出强连续一参数酉群，(20.3)–(20.4)给出唯一斯通生成元；其共同核心域上的哈密顿量接收保留完整M6边界项。
 
-§20.3固定切面群的矩阵系数连续性与强连续性： 令 $\mathcal D_{\rm cyl}\subset\mathcal H_\Sigma$ 为由 准入光滑圆柱态、有限源/边界 observable 及其有限线性组合生成的稠密不变核心域。固定同一 切割 Σ 。对 $\phi,\psi\in\mathcal D_{\rm cyl}$，M3/M5 端帽嵌入、M6 边界代表元、源可观测量 与 M8 相位传输 随物理时间参数连续，故 $t \mapsto \langle\phi,U_{\Sigma}(t)\psi\rangle$ 连续。 由于 $U_\Sigma(t)$ 为酉算子， 该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，由酉性有 $\|(U_\Sigma(t)-I)\Psi\|^2=2\|\Psi\|^2-2\operatorname{Re}\langle\Psi,U_\Sigma(t)\Psi\rangle\to0\quad(t\to0),$ 故在零时刻强连续；群律继而给出任意 (t_0) 处的强连续性。 M11的强连续性说明 M6 哈密顿量的识别首先是共同核心域上的算子等式 $\widehat H_\Sigma\psi=H_{\rm M6}^{\rm red}[\xi]\psi,\qquad\psi\in\mathcal D_{\rm cyl}.$ 只有在原始 M11 核心定理证明 $\mathcal D_{\rm cyl}$ 是 $\widehat H_\Sigma$ 的核心域时，才进一步得到 $\overline{H_{\rm M6}^{\rm red}[\xi]\big|_{\mathcal D_{\rm cyl}}}=\widehat H_\Sigma.$ 因此本文不把共同定义域上的逐点等式与闭包相等混为一谈；移动嵌入边界项和 (_t_t) 项均保留。
+§20.3固定切面群的矩阵系数连续性与强连续性： 令 $\mathcal D_{\rm cyl}\subset\mathcal H_\Sigma$ 为由 准入光滑圆柱态、有限源/边界 observable 及其有限线性组合生成的稠密不变核心域。固定同一 切割 $\Sigma$ 。对 $\phi,\psi\in\mathcal D_{\rm cyl}$，M3/M5 端帽嵌入、M6 边界代表元、源可观测量 与 M8 相位传输 随物理时间参数连续，故 $t \mapsto \langle\phi,U_{\Sigma}(t)\psi\rangle$ 连续。 由于 $U_\Sigma(t)$ 为酉算子， 该矩阵系数连续性先延拓至全 希尔伯特 空间的弱连续性，由酉性有 $\|(U_\Sigma(t)-I)\Psi\|^2=2\|\Psi\|^2-2\operatorname{Re}\langle\Psi,U_\Sigma(t)\Psi\rangle\to0\quad(t\to0),$ 故在零时刻强连续；群律继而给出任意 ($t_0$) 处的强连续性。 M11的强连续性说明 M6 哈密顿量的识别首先是共同核心域上的算子等式 $\widehat H_\Sigma\psi=H_{\rm M6}^{\rm red}[\xi]\psi,\qquad\psi\in\mathcal D_{\rm cyl}.$ 只有在原始 M11 核心定理证明 $\mathcal D_{\rm cyl}$ 是 $\widehat H_\Sigma$ 的核心域时，才进一步得到 $\overline{H_{\rm M6}^{\rm red}[\xi]\big|_{\mathcal D_{\rm cyl}}}=\widehat H_\Sigma.$ 因此本文不把共同定义域上的逐点等式与闭包相等混为一谈；移动嵌入边界项 $-\Theta_t(\partial_t\iota_t)$ 和 $\partial_t\chi_t$ 项均保留。
 
 ### 20.2 M12同一物理希尔伯特、下谱界、原始迹与欧几里得热界 M12的证明必须在同一个切割、同一个物理希尔伯特空间、同一个M11斯通生成元与同一个原始未归一化$\tau_L$上完成。 M9与M11的原始闭合结果作为输入继承，不以归一化UGS路径概率替代$\tau_L$。
 
@@ -1618,7 +1618,7 @@ M9原始同源对角迹读出与阶段I的同载体能量恒等式共同识别 $
 
 定理20.3（M11固定切面柱集群与斯通表示）。 在同一固定切割$\Sigma$上，若原始M11柱集复合、恒等式与定向-反转粘合在声明的准入的制备定义域成立，并保留原M9反射-粘合配对，则其作用量在该域上满足 $T_{\Sigma}(0) = I,\quad T_{\Sigma}(t + s) = T_{\Sigma}(t)T_{\Sigma}(s),\quad T_{\Sigma}(t)^{*} = T_{\Sigma}( - t).$ 因而它在该制备闭合上给出幺正的群。若进一步对每一对原始准入的制备态$\phi,\psi$，原始配对下的系数 (t,T_(t)) 连续（或在同一个可分的原始的目标希尔伯特的稠密的不变的核心域上博雷尔，且对象确为实际M11平移族），则弱的连续性、幺正性估计与密度给出强连续性，斯通定理给出唯一自伴生成元$H_{\Sigma}$，满足 $T_{\Sigma}(t) = e^{- itH_{\Sigma}/\hslash}.$ 其在共同M6/M11可微的斯通核心域上与完整约化哈密顿量识别，必须保留移动的-嵌入曲面项$- \Theta_{t}\left( \partial_{t}\iota_{t} \right)$和$\partial_{t}\chi_{t}$贡献。
 
-证明。恒等式柱集给(T(0)=I)；相邻固定切面柱体的精确的粘合给群律；定向反转与反射配对给(T(t)^\*=T(-t))，从而等距并延拓为幺正的。 对任意希尔伯特向量，以准入的制备态的稠密性及 $\left| \left( T(t) - T\left( t_{0} \right) \right)\psi \right|^{2} = 2|\psi|^{2} - 2Re\langle\psi,T\left( t - t_{0} \right)\psi\rangle$ 把原始矩阵-系数连续性从稠密的定义域延拓至强连续性。 若使用博雷尔路径，需先证明实际的柱集族的系数在同一个原始的M9希尔伯特稠密的不变的核心域上博雷尔；之后可分的-希尔伯特博雷尔-幺正的表示定理才给强连续性。斯通定理得到唯一$H_{\Sigma}$与其导数定义域。 M6哈密顿量识别仅在精确的共同的核心域上成立，且不能删去移动的-嵌入与$\partial_{t}\chi_{t}$。 证毕。
+证明。恒等式柱集给(T(0)=I)；相邻固定切面柱体的精确的粘合给群律；定向反转与反射配对给(T(t)^\*=T(-t))，从而等距并延拓为幺正的。 对任意希尔伯特向量，以准入的制备态的稠密性及 $\left\|\left(T(t)-T(t_0)\right)\psi\right\|^2=2\|\psi\|^2-2\operatorname{Re}\langle\psi,T(t-t_0)\psi\rangle$ 把原始矩阵-系数连续性从稠密的定义域延拓至强连续性。 若使用博雷尔路径，需先证明实际的柱集族的系数在同一个原始的M9希尔伯特稠密的不变的核心域上博雷尔；之后可分的-希尔伯特博雷尔-幺正的表示定理才给强连续性。斯通定理得到唯一$H_{\Sigma}$与其导数定义域。 M6哈密顿量识别仅在精确的共同的核心域上成立，且不能删去移动的-嵌入与$\partial_{t}\chi_{t}$。 证毕。
 
 固定切面物理时间条件的连续性命题具体要求： 对每一对原始准入的制备态，使用原始M9配对考察$t \mapsto \langle\phi,T_{\Sigma}(t)\psi\rangle$。在该系数连续，或在同一可分的目标希尔伯特的稠密的不变的核心域上博雷尔时，固定切面幺正的群即满足斯通表示所需的强连续性条件。 该系数性质是柱集复合与连续物理时间生成元之间的分析接口。
 
