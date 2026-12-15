@@ -2222,20 +2222,20 @@ Direct differentiation of (15.31) gives
 \[
 \frac{d\Theta_-}{dt}
 =-\frac2{(t-t_-)^2}
-=-\frac12\Theta_-^2,
+=-\frac12\Theta_-^2.\tag{15.35}
 \]
 and
 \[
 \frac{d\Theta_+}{dt}
 =-\frac2{(t_+-t)^2}
-=-\frac12\Theta_+^2.
+=-\frac12\Theta_+^2.\tag{15.36}
 \]
 Together with vanishing shear, vanishing twist, and vanishing Ricci contraction, the Raychaudhuri equation
 \[
 \mathcal L_{\mathcal l}\Theta
 =-\frac12\Theta^2
 -\sigma_{AB}\sigma^{AB}
--R_{ab}\mathcal l^a\mathcal l^b
+-R_{ab}\mathcal l^a\mathcal l^b.\tag{15.37}
 \]
 holds term by term on both hypersurface patches.
 
@@ -2340,7 +2340,7 @@ Its constraints can equivalently be written as
 and
 \[
 \sigma_{AB}=\frac{\varrho^2}{2}
-\mathcal L_{\mathcal l}\bar q_{AB}.
+\mathcal L_{\mathcal l}\bar q_{AB}.\tag{15.49}
 \]
 On the affine, vacuum, twist-free branch, \(R_{ab}\mathcal l^a\mathcal l^b=0\), and the constraint reduces to
 \[
@@ -2367,7 +2367,7 @@ Then Stanford gravity paper v1 (3.26a)–(3.26d) gives
 \[
 \partial_v\log(\partial_u\varrho)
 =-\frac v8(\partial_v\bar q)^{AB}
-\partial_v\bar q_{AB},
+\partial_v\bar q_{AB}.\tag{15.53}
 \]
 \[
 \partial_u\varrho=p_{\epsilon,y}e^{-\Xi_y(v)},
