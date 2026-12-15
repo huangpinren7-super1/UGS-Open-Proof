@@ -4250,3 +4250,712 @@ Thus
 This is a zero of the complete product space, not merely a reduced critical point in the kernel direction. The independent connection equation, ADM constraint, and complete M6 reception are all components of this zero.
 
 This paper uses the result only on the original M7 admissible root and original analytic carrier. It does not extend it to an unconditional existence theorem on arbitrary Banach field spaces, nor does it require re-instantiating an already closed root. Specific Sobolev indices, graph-norm constants, nonlinear second-derivative bounds, and degree-ball boundary margins are supplied by the M7 original proof files to be published or by separately introduced external-paper content.
+
+### 18.4 The Five Original M8 Hypotheses in Detail
+
+The naturality of the complete recursive path law and the M6 geometric matching are the source-side and boundary-side foundations of amplitude invariance. To lift them to a Lorentzian amplitude with a Hilbert inner product and complex phase, the five common interface conditions of the original M8 Theorem 8.1 are also required.
+
+**H1 — Finiteness of global tensor observables and a common-domain Fisher structure.** The original tensor/Hilbert observables must be finite on their admissible physical carrier and satisfy the measurability/integrability conditions needed to be Hilbert observables. If the second variation is used as a Fisher identity, the full source Fisher form and that second variation must agree on the same common reduced tangent:
+\[
+G_F(u,v)=D^2\mathcal A_{\rm GC}^{\rm red}(u,v)
+\quad\text{only when this Hessian identity is the route used.}
+\tag{18.45}
+\]
+H1 itself does not force use of the Hessian identity; for example, the corresponding observable may be established directly from the complete score martingale and mean-width/tensor finiteness. Whichever route is used, owner counting, a finite first-order score, or a kinetic-energy bound cannot directly be treated as the complete Fisher form.
+
+**H2 — Distributional identity between the complete source flux and M6 endpoint reception.** H2 has two parts of different types, which must nevertheless match on the same source/owner/root/denominator.
+
+First, there is a full-support weak identity between the bulk source/Hilbert tensor and admissible test tensors:
+\[
+\langle T_H,\varphi\rangle_{\rm source}
+=\langle T_H,\varphi\rangle_{\rm covariant}.
+\tag{18.46}
+\]
+It must be interpreted using the original complete support measure, retaining actual boundary flux, RN, and coarea factors.
+
+Second, on physical births, terminal/endpoints, and admissible boundary incidences, the signed PH endpoint flux must equal the M6 matter/boundary reception distribution:
+\[
+\boxed{
+\mathcal J_{\rm PH}^{\rm end}
+=\mathcal J_{\rm M6}^{\rm receive}.
+}
+\tag{18.47}
+\]
+This is a distributional identity against all admissible compactly supported smooth test fields, not merely equality of total mass, finitely many point values, or total residual cancellation. Different events, source denominators, and owner channels cannot be mixed into one scalar to replace it.
+
+**H3 — Same-root complete source-to-on-shell-M6 tangent lift.** Fix an actual physical state \(z_\star\) at the same UGS root. The source-to-field tangent map must send admissible source directions to complete linearized tangents satisfying simultaneously
+\[
+D\mathscr E_{\rm PH}(z_\star)[\delta z]=0,
+\qquad
+D\mathscr E_{\rm conn}(z_\star)[\delta z]=0,
+\tag{18.48}
+\]
+and
+\[
+D\mathscr C_{\rm ADM}(z_\star)[\delta z]=0,
+\qquad
+D\mathscr B_{\rm M6}(z_\star)[\delta z]=0.
+\tag{18.49}
+\]
+The last term includes complete reception of edge/corner/interface/endpoint and the fixed boundary representative. Existence of a physical zero, an abstract implicit-function theorem, or a single bulk field equation cannot separately replace this same-source tangent lift.
+
+**H4 — Fisher–symplectic compatibility on the same reduced tangent space.** On the same reduced tangent \(\mathcal T_{\rm red}\), the complete recursive Fisher form \(G_F\) and M6 reduced symplectic form \(\Omega_{\rm red}\) must satisfy
+\[
+G_F(u,u)>0
+\qquad
+(u\ne0\text{ in }\mathcal T_{\rm red}),
+\tag{18.50}
+\]
+and the Fisher-null directions must coincide exactly with the PH gauge/null directions:
+\[
+\ker G_F=\ker\Omega_{\rm PH}^{\rm presymp}
+\qquad\text{before quotienting}.
+\tag{18.51}
+\]
+After reduction, \(\Omega_{\rm red}\) is nondegenerate and naturally compatible with M6/R1 chart transformations. A finite-dimensional positive Gram matrix or a curvature identity on one orbit plane cannot replace a kernel/nondegeneracy statement on the entire common reduced tangent.
+
+**H5 — Relative integrality, prequantum line, and admissible-arrow lifts.** On the fixed-root common reduced phase base \(\mathcal Q_\star\) and its relative boundary \(\partial_{\rm rel}\mathcal Q_\star\), require
+\[
+\boxed{
+\left[
+\frac{\Omega_{\rm red}}{2\pi\hbar}
+\right]
+\in H^2(\mathcal Q_\star,
+\partial_{\rm rel}\mathcal Q_\star;\mathbb Z).
+}
+\tag{18.52}
+\]
+Then there exists a Hermitian prequantum line bundle \(L\to\mathcal Q_\star\) with connection \(\nabla\) whose curvature convention is
+\[
+F_\nabla=-\frac{i}{\hbar}\Omega_{\rm red}.
+\tag{18.53}
+\]
+For every admissible invertible diffeomorphism/cut/chart/frame groupoid arrow \(a:x\to y\), require a connection-preserving lift
+\[
+\widehat a:L_x\to L_y.
+\]
+These arrows are the invertible re-expressions/matching transformations permitted by the original M8 definition. R3 parent-to-child updates remain directed correspondences and do not automatically acquire inverses under H5.
+
+**Theorem 18.5 (The Five Original M8 Hypotheses Imply Kähler and Prequantum-Amplitude Structure).** Suppose H1–H5 hold on the same common reduced domain of UGS source/metric/M6. Then \(G_F\) and \(\Omega_{\rm red}\) uniquely determine a compatible polarized complex structure \(J\). On the fixed-root common linear reduced tangent space/affine Hilbert chart, \(J\) is a constant-coefficient complex structure, so its Nijenhuis tensor vanishes and it gives a positive Kähler metric. The reduced phase base has a prequantum line bundle with curvature (18.53). Every admissible invertible arrow has a connection-preserving lift, and the discrepancy between lifts of composite arrows forms a normalized groupoid \(U(1)\) 2-cocycle.
+
+If tangent spaces at different roots are further assembled into a nonlinear smooth base, the polarization part of H1–H5 first gives a fiberwise compatible almost-Kähler structure. A global Kähler structure additionally requires integrability of \(J\) in the base directions (for example, vanishing of the corresponding Nijenhuis tensor or a flat affine identification preserving \(G_F,\Omega_{\rm red}\)). The Kähler conclusion in this chapter is understood on the common reduced linear phase chart of the original M8 definition; pointwise polarization is not unconditionally extended to an integrability theorem on an arbitrary nonlinear parameter space.
+
+**Proof.** See the complete derivation in §18.7.4 below.
+
+### 18.7.1 Correspondence of the Complete Kernel in the Complete Recursive Closure Theorem
+
+For a cut complete-history segment
+\[
+\mathfrak m:x\rightsquigarrow y,
+\]
+the transition kernel of the Complete Recursive Closure Theorem first defines a measure-valued correspondence whose endpoints are determined by the source fibers and complete conditional kernel; intermediate history variables are not marginalized out. Only on the common positive Hilbert/internal-product structure supplied by H1–H4 does this measure-valued correspondence lift to a Hilbert correspondence.
+
+Composition of two adjacent segments is conditional measure decomposition:
+\[
+\mathcal E_{\mathfrak m_2\circ\mathfrak m_1}
+\simeq
+\mathcal E_{\mathfrak m_1}
+\otimes_{\mathcal A_y}
+\mathcal E_{\mathfrak m_2}.
+\]
+The two bracketings of a three-segment composite are identified by the canonical associator from the same complete joint kernel and therefore satisfy the pentagon identity. Intermediate history, typed residuals, owner genealogy, and source denominators are retained. Endpoint marginal laws are not unitary and must not be confused with the complete correspondence.
+
+### 18.7.2 Koopman/RN and Admissible R1 Unitary Operators
+
+For an invertible R1 chart map \(F\), let \(\nu,\nu'\) be equivalent reference measures for the source fiber in the two coordinate representations, with \(F_*\nu\sim\nu'\). Define
+\[
+J_F(y)=\frac{d(F_*\nu)}{d\nu'}(y).
+\]
+Then
+\[
+(U_F\psi)(y)
+=J_F(y)^{1/2}\psi(F^{-1}y)
+\]
+defines an \(L^2\) unitary:
+\[
+\begin{aligned}
+\|U_F\psi\|_{L^2(\nu')}^2
+&=\int J_F(y)|\psi(F^{-1}y)|^2\,d\nu'(y)\\
+&=\int|\psi(x)|^2\,d\nu(x)
+=\|\psi\|_{L^2(\nu)}^2.
+\end{aligned}
+\]
+The inverse transformation uses the reciprocal RN derivative and gives
+\[
+U_F^{-1}=U_{F^{-1}}.
+\]
+If \(\nu'=F_*\nu\), then \(J_F=1\), and the formula reduces to the pure pullback Koopman unitary. This unitary is the Hilbert lift of measure/chart naturality; it does not itself determine a unique prequantum phase. The phase is fixed by the connection-preserving lift of H5.
+
+### 18.7.3 Path-Spin Phase Fiber and the Rotation Subgroup
+
+The Lorentz edge-frame action of M6B/M6C contains a rotation subgroup in the stabilizer of the generated timelike normal. Its \(SO(3)\) action can be lifted to the spin-\(j\) representation of \(SU(2)\). The center element \(-1\in SU(2)\) acts in that representation by
+\[
+(-1)^{2j}\in U(1).
+\]
+Thus the phase multiplier on the rotation-augmented R1 subgroupoid is a normalized projective cocycle: it is trivial for integer \(j\), while a sign factor appears for half-integer \(j\).
+
+If the corresponding Kirillov–Kostant–Souriau period is obtained from the M6 corner orbit, its prequantization condition is
+\[
+\frac1{2\pi\hbar}\int_{\mathcal O}
+\Omega_{\rm KKS}\in\mathbb Z.
+\tag{18.63}
+\]
+The actual \(j\) is determined by the genuine corner selector/period.
+
+This rotation-subgroup construction is one concrete source of the M8 phase fiber. Extension to all admissible cut/gluing/diffeomorphism arrows remains governed by the full admissible-arrow connection-preserving-lift condition of H5.
+
+### 18.7.4 Normalized Groupoid 2-Cocycle
+
+Let
+\[
+a:x\to y,\qquad b:y\to z,\qquad d:z\to w
+\]
+be admissible invertible arrows. Choose connection-preserving lifts compatible with composition, \((\widehat a,\widehat b,\widehat d)\), and define
+\[
+\boxed{
+\widehat b\,\widehat a
+=c(b,a)\widehat{b\circ a},
+\qquad c(b,a)\in U(1).
+}
+\]
+By associativity of composition of linear maps,
+\[
+\widehat d(\widehat b\widehat a)
+=(\widehat d\widehat b)\widehat a.
+\]
+The left side equals
+\[
+c(d,b)c(d\circ b,a)
+\widehat{d\circ b\circ a},
+\]
+while the right side equals
+\[
+c(b,a)c(d,b\circ a)
+\widehat{d\circ b\circ a}.
+\]
+Canceling the common final lift gives
+\[
+\boxed{
+c(d,b)c(d\circ b,a)
+=c(b,a)c(d,b\circ a).
+}
+\]
+Choose the lift of each identity arrow to be the identity and set
+\[
+c(1_y,a)=c(a,1_x)=1.
+\]
+Equation (18.67) is the normalized groupoid \(U(1)\) 2-cocycle. If two connections with the same curvature differ by a flat connection, a flat global-holonomy character may still remain. That character must be fixed by the prescribed global-holonomy/gauge choice in H5; uniqueness does not follow from curvature (18.53) alone.
+
+### 18.7.5 The Amplitude Pseudofunctor
+
+Let \(\mathcal L\) be the Hilbert completion of the prequantum phase line. Assign to each admissible cobordism/correspondence the corresponding unitary or Hilbert-correspondence operator \(\widehat U(\mathfrak m)\). For composable quantum arrows,
+\[
+\widehat U(\mathfrak m_2)
+\widehat U(\mathfrak m_1)
+=c(\mathfrak m_2,\mathfrak m_1)
+\widehat U(\mathfrak m_2\circ\mathfrak m_1).
+\]
+The amplitude is defined by
+\[
+\mathcal A_{\mathfrak m}
+(\psi_{\rm out},\psi_{\rm in})
+=\langle\psi_{\rm out},
+\widehat U(\mathfrak m)\psi_{\rm in}\rangle.
+\tag{18.69}
+\]
+It transforms naturally under the phase line and boundary-state transformations.
+
+### 18.8.1 Identity Decomposition at One Cut
+
+Let
+\[
+M=M_2\circ_\Sigma M_1,
+\]
+where the two sides match the M5-induced fields on the same actual cut \(\Sigma\), and M6 identifies the common edge/frame and opposite orientations. The time-composition operator satisfies
+\[
+U_M=U_{M_2}U_{M_1}.
+\]
+If \(|e_\alpha\rangle\) is a complete orthonormal basis of the common cut Hilbert fiber \(\mathcal H_\Sigma\), then
+\[
+I_{\mathcal H_\Sigma}
+=\sum_\alpha|e_\alpha\rangle\langle e_\alpha|
+\]
+with strong-operator convergence. Inserting (18.71) gives
+\[
+\boxed{
+\langle\phi|U_{M_2}U_{M_1}|\psi\rangle
+=\sum_\alpha
+\langle\phi|U_{M_2}|e_\alpha\rangle
+\langle e_\alpha|U_{M_1}|\psi\rangle.
+}
+\]
+The Hilbert space \(\mathcal H_\Sigma\) may be infinite-dimensional. Since unitary evolution preserves norms, Cauchy–Schwarz gives
+\[
+\begin{aligned}
+&\sum_\alpha
+\left|
+\langle\phi|U_{M_2}|e_\alpha\rangle
+\langle e_\alpha|U_{M_1}|\psi\rangle
+\right|\\
+&\quad\leq
+\left(
+\sum_\alpha
+|\langle e_\alpha|U_{M_2}^\dagger|\phi\rangle|^2
+\right)^{1/2}
+\left(
+\sum_\alpha
+|\langle e_\alpha|U_{M_1}|\psi\rangle|^2
+\right)^{1/2}\\
+&\quad=
+\boxed{\|\phi\|\,\|\psi\|}.
+\end{aligned}
+\]
+Thus the identity-decomposition sum in (18.72) is absolutely convergent, even when the cut has infinitely many independent intermediate states. This is absolute convergence at the amplitude level.
+
+This paper does not claim absolute convergence of arbitrary path integrals, arbitrary graph expansions, or arbitrary external series. The conclusion applies only to amplitude pairings defined by the same cut Hilbert space, complete orthonormal basis, and bounded unitary evolution.
+
+The scope of H4 is also limited to the declared original range: the complete common linear reduced tangent space at the fixed root and its declared affine Hilbert chart. It is not expanded into a uniform spectral-gap or full-space bounded-inverse theorem on arbitrary infinite-dimensional completions. Any other infinite-dimensional extension must specify its closed operator and natural domain; such an extension is not part of the original H4 proof obligation.
+
+### 18.8.2 Cancellation under Cut-Coordinate/Frame Changes on the Two Sides
+
+If the chart/frame change of the common cut is implemented by a unitary \(V_{ji}\), the incoming and outgoing factors transform respectively as
+\[
+|\psi\rangle\mapsto V_{ji}|\psi\rangle,
+\qquad
+\langle\phi|\mapsto\langle\phi|V_{ji}^{-1}.
+\]
+If a prequantum phase is present, \(V_{ji}\) includes the H5 connection-preserving lift and boundary-action phase. For the identity decomposition,
+\[
+\sum_\alpha
+V_{ji}|e_\alpha\rangle
+\langle e_\alpha|V_{ji}^{-1}
+=V_{ji}I_{\mathcal H_\Sigma}V_{ji}^{-1}
+=I_{\mathcal H_\Sigma}.
+\]
+Thus the positive-measure RN factor and phase factor of the intermediate cut combine separately according to (18.35) and (18.66). The inverse unitary/lift transformations on the two ends cancel, leaving the amplitude invariant.
+
+### 18.8.3 Error-Recovery Estimate for Multiple Cuts
+
+For a finite serial family of cobordisms \(M_1,\ldots,M_m\), let \(U_j\) be the unitary evolution between adjacent cuts and \(P_j\) the orthogonal projection onto the retained intermediate states. Restoring omitted states cut by cut, unitarity and \(\|P_j\|\leq1\) give
+\[
+\begin{aligned}
+&\left|
+\langle\phi|
+\left(
+U_m\cdots U_1
+-U_mP_{m-1}U_{m-1}\cdots P_1U_1
+\right)|\psi\rangle
+\right|\\
+&\quad\leq
+\|\phi\|
+\sum_{j=1}^{m-1}
+\left\|
+(I-P_j)U_jP_{j-1}U_{j-1}
+\cdots P_1U_1\psi
+\right\|,
+\qquad P_0:=I.
+\end{aligned}
+\]
+This inequality follows from the telescoping identity obtained by inserting the projections successively:
+\[
+\begin{aligned}
+U_m\cdots U_1
+&-U_mP_{m-1}U_{m-1}\cdots P_1U_1\\
+&=\sum_{j=1}^{m-1}
+U_m\cdots U_{j+1}(I-P_j)
+U_jP_{j-1}U_{j-1}\cdots P_1U_1.
+\end{aligned}
+\]
+The preceding factors \(U_m\cdots U_{j+1}\) are unitary, so taking operator norms gives (18.76). If each projection net converges strongly to the identity, induction over the finitely many \(j\) shows that the projected incoming states converge to the untruncated states and every term on the right tends to zero. Thus restoring all intermediate states recovers the complete amplitude for any finite subdivision. This does not require exchanging projections or physical insertions on different cuts.
+
+### 18.9.1 Admissible Diffeomorphism Invariance
+
+By (18.19)–(18.27), the complete UGS path law and relational observables are invariant under synchronized bulk/boundary diffeomorphisms. H2 ensures that source flux and M6 reception match on the same test domain; H3 ensures that the on-shell field/boundary tangent at the same source root satisfies the equations; H4–H5 supply the corresponding reduced Hilbert fiber and connection-preserving phase lift. Therefore
+\[
+\mathcal A_{f(\mathfrak m)}
+(f\psi_{\rm out},f\psi_{\rm in})
+=\mathcal A_{\mathfrak m}
+(\psi_{\rm out},\psi_{\rm in})
+\tag{18.77}
+\]
+for admissible arrows.
+
+### 18.9.2 Invariance under Homologous Cut Positions
+
+For two homologous cuts in the same matched source/geometric overlap, separating the same complete-history segment, the source-measure equality follows from (18.31)–(18.32). Equality of boundary geometry and M6 charges follows from (18.37)–(18.42). The flux of a cut sweep must be fully received by the M6 current/edge reception on the tangent domain actually used. H1–H5 guarantee the same Hilbert fiber, symplectic class, and phase transport on the common reduced phase base. Thus moving a cut within that homologous matched domain does not change the total amplitude.
+
+If a cut deformation creates an actual swept-side flux not yet included in the corresponding M6 reception, this conclusion cannot be invoked directly; that flux must first be included in the common H2/H3 domain.
+
+### 18.9.3 Gluing Invariance under Rebracketing
+
+For three cobordism segments, source-kernel composition is associative by (18.33); Hilbert-correspondence composition is identified by the associator and pentagon relation in (18.59); and the phase of the quantum lift is controlled by the 2-cocycle identity (18.66). Therefore
+\[
+(\mathfrak m_3\circ\mathfrak m_2)\circ\mathfrak m_1
+=\mathfrak m_3\circ(\mathfrak m_2\circ\mathfrak m_1),
+\]
+and the total amplitude is the same. This is invariance under cut/gluing rebracketing. It does not mean that physical insertion operators may be exchanged arbitrarily, and it does not permit changing their causal order.
+
+### 18.9.4 Invariance under Boundary-Chart/Frame Representatives
+
+Changing an internal boundary chart, screen frame, or normal-frame representative on an actual same-source overlap transforms the measure part by the RN cocycle (18.35), and the phase part by the connection-preserving lift/cocycle (18.64)–(18.67). M6 opposite-orientation charges and paired \(dY\) representatives ensure that no unpaired internal corner term remains. Hence the \(V^{-1}V\) factors in the intermediate-state sum cancel and the amplitude is unchanged.
+
+**Theorem 18.6 (Endogenous UGS Diffeomorphism, Cutting/Gluing, and Amplitude Naturality).** Suppose a UGS source–history system satisfies the complete-state recursion of the Complete Recursive Closure Theorem and the finite-to-countable compatibility of the finite-to-countable recursive theorem / Complete Recursive Closure Theorem / SW. On the admissible regular geometric domain, suppose the source-local metric, M3/M5 boundary incidence, M6 edge/gluing reception, and M7 source-to-field variational identities have been established.
+
+If the same common reduced domain also satisfies the original M8 H1–H5, then:
+
+1. Every admissible R1 diffeomorphism/chart/frame arrow is natural for the complete source path law and relational observables.
+2. Complete history admits conditional measure decomposition along any finite homologous cut decomposition; cut position and rebracketing do not change the source path law.
+3. M5/M6 boundary data, oriented gluing charges, and paired potential representatives are compatible on matched geometric cuts.
+4. The common reduced linear phase chart at each fixed root has Kähler geometry and a prequantum line defined by the Fisher–M6 symplectic polarization. A nonlinear cross-root assembly requires a separate integrability check for the complex structure.
+5. Admissible invertible diffeomorphism/cut/gluing arrows lift to connection-preserving phase maps, whose composition multipliers form a normalized groupoid \(U(1)\) 2-cocycle.
+6. For any fixed causal order of physical insertions, the Lorentzian amplitude is invariant under admissible diffeomorphisms, matched cut motion, gluing rebracketing, and intermediate chart/frame transformations.
+7. The intermediate-state decomposition at each cut is absolutely convergent in the Hilbert amplitude, and the finite multi-cut projection-recovery estimate recovers the original amplitude.
+
+**Proof.**
+
+1. **Source naturality.** The induction using N1–N4, namely (18.21)–(18.25), gives the finite-path pushforward identity (18.26). Prefix compatibility of the Complete Recursive Closure Theorem and its finite-to-countable/SW lift extend it to the complete path space. Thus admissible R1 diffeomorphisms do not change the complete source/history law. R3 remains a directed correspondence.
+2. **Cut measure decomposition.** Any finite cut decomposition is defined by complete-kernel composition (18.29). The tower property gives (18.31)–(18.32), so the source law is independent of cut position/rebracketing. This step uses neither kernel commutativity nor a change in insertion order.
+3. **Geometric boundary reception.** On the same certificate-admissible overlap, M5 pullback gives the induced metric and null/cap/corner incidence; M6 connection/edge construction gives the reference frame and momentum map; the opposite-orientation identity (18.39) of M6D cancels internal gluing charges; and the paired \(dY\) rule of M6F cancels local-representative mismatches. H2/H3 ensure that this geometric reception agrees with source flux and on-shell field tangents on the same common domain. Information-history residuals are not treated as additional geometric surfaces.
+4. **Reduced Kähler/prequantum structure.** H1–H4 give a positive Fisher form and nondegenerate M6 reduced symplectic form on the common reduced tangent. The polarization decomposition (18.55)–(18.58) gives the Kähler structure. The integrality condition in H5 gives the prequantum line and curvature (18.53).
+5. **Phase groupoid.** Use the H5 connection-preserving lift for every admissible invertible arrow. The discrepancy between lifts of two composites is a \(U(1)\) multiplier. Associativity of three-arrow composition gives the cocycle identity (18.66), and the identity lift gives normalization (18.67). Together with the associator of the complete-recursion correspondence and M6 boundary descent, this forms the amplitude pseudofunctor.
+6. **Cut amplitude.** Insert the identity decomposition on the matched cut Hilbert fiber to obtain (18.72). Unitary evolution on both sides and Cauchy–Schwarz give absolute convergence (18.73). Representative changes cancel by (18.75), and multi-cut projection recovery is controlled by (18.76). Thus cut motion, rebracketing, and intermediate chart/frame changes do not change the amplitude.
+7. **Causal order.** The entire argument uses only associativity of kernel, correspondence, and unitary-operator composition. It never exchanges distinct physical insertions. The causal order is therefore preserved.
+
+Combining these steps gives all seven conclusions. \(\square\)
+
+**Corollary 18.7 (Correct R1–R3 Compatibility).** On the domain of Theorem 18.6:
+
+- R1 chart/frame transformations are admissible invertible groupoid arrows and lift to unitary/connection-preserving phase maps.
+- R3 parent-to-child transformations preserve the complete correspondence and prefix naturality of the Complete Recursive Closure Theorem, but generally remain directed arrows.
+- Typed residual histories continue to carry their source measure and continuation kernel and are not forced into the R1 geometric groupoid.
+
+**Proof.** R1 invertibility and unitary lifting follow from (18.21)–(18.26), (18.60)–(18.61), and H5. R3 is the genuine successor construction (18.13), and (18.16) shows that its target type may change; hence no inverse arrow is supplied. Typed residuals are preserved by the complete path law and deterministic Borel projection. \(\square\)
+
+Organize M8 into five typed projection layers:
+\[
+\Pi_n=(\Pi_n^{H1},\Pi_n^{H2},\Pi_n^{H3},
+\Pi_n^{H4},\Pi_n^{H5}),
+\]
+corresponding respectively to source-law differentiability/Fisher observables; bulk tensor/current and endpoint/M6 reception distributions; physical-field/ADM/M6 solution data; reduced Fisher–symplectic/Kähler structure; and prequantum connection and phase-groupoid lifts.
+
+On the common domain, the prefix-naturality square is
+\[
+\boxed{
+\Pi_{i,n}\circ p^{\rm UGS}_{m,n}
+=p^{(i)}_{m,n}\circ\Pi_{i,m},
+\qquad m\geq n.
+}
+\tag{18.80}
+\]
+This is a typed projection law component by component. If a layer is defined only on a certificate-admissible regular carrier, its \(p^{(i)}_{m,n}\) is used only on the corresponding common domain; it cannot be extended to every typed residual. The complete information-history path remains defined by \(p^{\rm UGS}_{m,n}\) and retains all mass.
+
+For prequantum phases, finite-level connection-preserving lifts must also be compatible with the inclusion/isometric embeddings:
+\[
+\widehat\Phi_{m,n}\circ\widehat\Phi_{n,k}
+=c_{m,n,k}\widehat\Phi_{m,k},
+\]
+where \((c_{m,n,k})\) satisfies the corresponding normalized cocycle relation. Extending finite-level phase lifts to the complete countable arrow groupoid requires retaining compatibility of the line, connection, and global holonomy, not merely taking a limit of the \(L^2\) path laws. The Hilbert/polarization lift and recursive phase-generation law in the M8 amplitude-naturality construction handle these conditions at this level.
+
+### 18.12.1 Correspondence with §3.6: Matching Geometric Boundary Data
+
+Stanford gravity paper v1 §3.6 requires adjacent subregions to match tetrads, connections, null-boundary data, and normal frames on a common interface, distinguishing gauge transitions of a common frame from actual edge displacement. UGS M5 supplies same-source induced geometry, while M6B–M6F supply the relative edge frame, Lorentz charges, opposite-orientation gluing, and paired \(dY\) representative. Matching on the same interface therefore compares not only coordinates but same-source geometry and variational reception data.
+
+### 18.12.2 Correspondence with §4.1: Relative S-Matrix and Lorentzian Path Integral
+
+Stanford gravity paper v1 §4.1 uses a reference action \(I_0\), deformation \(V\), and relative S-matrix
+\[
+R_V(F)=S_I(V)^{-1}S_I(V+F),
+\]
+and obtains a Lorentzian path integral by cancellation of incoming/outgoing cap-boundary phases. The UGS M8 source-history correspondence supplies the state/measure composition at each cut. M6/M7 common boundary action and source functional fix the boundary-phase representative. H5 connection-preserving lifts make this phase consistently transportable under admissible chart transformations.
+
+### 18.12.3 Correspondence with §4.2: GNS Representation and Interference in One Inner Product
+
+The Stanford gravity paper v1 uses an incoming Gaussian state to give a Fock space in a fixed-area sector, then uses pure-state extension and GNS construction to obtain
+\[
+\langle a|b\rangle_\omega=\omega(a^\dagger b),
+\qquad
+\pi_\omega(a)|b\rangle=|ab\rangle.
+\]
+Under its corresponding pure-state condition, the representation generates a type-I factor and treats interference and intermediate-state sums in one inner product. The UGS structure uses the common reduced Hilbert/phase base supplied by M8 H1–H5, so the GNS/phase correspondence can be compared on the same cut.
+
+### 18.12.4 Correspondence with §4.4: Causal Cutting and Absolute Convergence
+
+Equation (4.29) of Stanford gravity paper v1 §4.4 is the identity decomposition on a cut; (4.30) uses Cauchy–Schwarz to prove absolute convergence of the intermediate-state amplitude sum; and (4.31) controls recovery from finite multi-cut projection truncations. Equations (18.72)–(18.76) of this chapter give the same structure at the interface of the UGS complete kernel, M6 boundary, and M8 phase lift. Incoming/outgoing frame unitaries and phase lifts on the common cut are inverse to each other, so the intermediate-coordinate change does not alter the sum.
+
+### 18.12.5 Figure 28: Equality of Changed-Cut and Uncut Amplitudes
+
+Figure 28 of Stanford gravity paper v1 explicitly requires that, for the same external states and source, the amplitude be equal whether one cuts at a particular location or does not cut at all. The UGS proof does not rely only on Markov-kernel associativity. It also uses the common reduced Hilbert fiber, H5 connection-preserving phase lift, M6 gluing cancellation, and absolute convergence (18.73), thereby genuinely lifting source-layer cut measure decomposition to amplitude-layer cut invariance.
+
+This chapter has started from the complete UGS self-referential recursion and its geometric/information double projection, and constructed/proved the continuous mathematical chain required by M8:
+
+- finite- and countable-level naturality of the complete path law under admissible R1/source-chart relabelings;
+- cut measure decomposition, tower law, and kernel-associative gluing on complete history;
+- the positive RN cocycle on the same source context, kept distinct from the \(U(1)\) phase;
+- actual M5 geometric overlaps, M6 opposite-orientation gluing cancellation, and paired \(dY\) representatives;
+- the implication of the original M8 H1–H5 for Kähler polarization and prequantization on the common linear reduced phase chart, retaining a separate integrability condition for nonlinear cross-root assembly;
+- complete-recursion correspondences, R1 Koopman/RN unitaries, path-spin phase fibers, and the normalized groupoid \(U(1)\) 2-cocycle;
+- absolute convergence of the cut identity decomposition, finite multi-cut projection-recovery estimates, and diffeomorphism/cut/gluing invariance of amplitudes at fixed causal insertion order.
+
+This chapter explicitly distinguishes source-side cut associativity, geometric boundary reception, and quantum phase gluing as three different types of theorem. M8 amplitude invariance follows only when they lie on the same admissible common domain and possess the original mathematical structure H1–H5.
+
+The next chapter, M9–M10, continues from the unified reduced Hilbert/phase-correspondence input of this chapter. It constructs positivity, GNS representation, type-I Hilbert factors, tensor/monoidal products, disjoint-union amplitude factorization, and the zero-norm quotient. These operate on the same cut inner product and ordered composition already established by M8. They do not treat discrete UGS recursion depth as continuous physical time or replace Hilbert positivity by a pure measure RN cocycle.
+
+**Theorem 18.8 (Endogenous M8 Amplitude Closure from the Original H1–H5).** On the admissible preparations, common reduced base, and original admissible cut/gluing/diffeomorphism groupoid of M8, all five original hypotheses have now been proved on their declared domains:
+
+- **H1 (complete Fisher structure):** reuse of the completed UGS/source Fisher structure and its complete response definition.
+- **H2 (first-order tensor-flux/edge-flux distributional identity):** reuse of the distributional identity for the same source/PH/M6 reception.
+- **H3 (same-source on-shell PH/ADM/M6):** reuse of the complete source-coupled PH solution, ADM data, and M6 reception.
+- **H4 (Fisher–M6 polarization):** after identifying the three kernels on the same base, the Fisher positive form and complete M6 reduced symplectic form on the same reduced tangent give the unique compatible polarization/Kähler structure.
+- **H5 (prequantum line and groupoid phase):** on the same H4 quotient, relative integrality, Hermitian prequantum line, complete M6 curvature, connection-preserving lifts of the original admissible groupoid, and normalized \(U(1)\) comparison cocycle all close.
+
+Thus the conjunction of the original H1–H5 gives
+\[
+\boxed{
+H_1\land H_2\land H_3\land H_4\land H_5
+\Longrightarrow
+\text{endogenous M8 amplitude closure}.
+}
+\]
+
+### 18.3 Fisher Hilbert Completion, Polarization Operator, and Spectral Gap
+
+#### 18.3.1 Completion of the Common Quotient Space
+
+Fix the common source–field tangent \(\mathcal T_\star\) of the original M8 H4, and use its original common-kernel condition
+\[
+K_F=\ker T_F=K_{\rm PH}=\ker T_{\rm PH}.
+\tag{18.84}
+\]
+Define the algebraic quotient
+\[
+\mathcal Q_\star=\mathcal T_\star/K_F
+\]
+with Fisher inner product
+\[
+G_F([u],[v])
+=\operatorname{Re}\langle T_Fu,T_Fv\rangle.
+\]
+Strict positivity in H4 makes (18.85) nondegenerate on the quotient.
+
+Its natural Hilbert completion is
+\[
+\boxed{
+\mathcal H_F
+:=\overline{\mathcal Q_\star}^{\|\cdot\|_F},
+\qquad
+\|[u]\|_F^2=G_F([u],[u]).
+}
+\]
+This is the actual completion of the original Fisher quotient.
+
+Let \(\overline\Omega_\star\) be the pullback of the complete M6 reduced two-form to the common quotient. If it is continuous in the Fisher norm, then
+\[
+C_\Omega<\infty,
+\qquad
+|\overline\Omega_\star(u,v)|
+\leq C_\Omega\|u\|_F\|v\|_F.
+\]
+Riesz representation gives a unique bounded operator
+\(\mathsf A\in\mathcal B(\mathcal H_F)\)
+such that
+\[
+G_F(\mathsf A u,v)=\overline\Omega_\star(u,v).
+\]
+Antisymmetry of \(\overline\Omega_\star\) gives
+\[
+\mathsf A^*=-\mathsf A,
+\qquad \|\mathsf A\|\leq C_\Omega.
+\]
+
+#### 18.3.2 Strongly Nondegenerate Case: A Bounded Polarization Operator on the Full Domain
+
+If the reduced form on the original M8 common quotient is a strong symplectic form, so that the Riesz operator \(\mathsf A\) is bounded and invertible, define
+\[
+\alpha_\star:=\|\mathsf A^{-1}\|^{-1}>0.
+\]
+Then
+\[
+-\mathsf A^2=\mathsf A^*\mathsf A
+\]
+is bounded positive self-adjoint. Its unique bounded positive self-adjoint square root
+\[
+\mathsf P=(-\mathsf A^2)^{1/2}
+\]
+satisfies
+\[
+\boxed{
+\alpha_\star I\leq\mathsf P\leq C_\Omega I,
+\qquad
+\sigma(\mathsf P)\subset[\alpha_\star,C_\Omega].
+}
+\]
+Therefore
+\[
+D(\mathsf P)=D(\mathsf A)=\mathcal H_F,
+\qquad
+D(\mathsf P^{-1})=\mathcal H_F.
+\]
+The complex structure
+\[
+J=\mathsf A\mathsf P^{-1}
+\]
+is bounded on all of \(\mathcal H_F\) and satisfies
+\[
+J^*=-J,\qquad J^2=-I.
+\]
+The Kähler/Fisher-compatible form is
+\[
+G_K(u,v)
+=\overline\Omega_\star(u,Jv)
+=G_F(u,\mathsf P v).
+\]
+
+Thus, in the strongly nondegenerate realization, the M8 polarization operator is not an unbounded operator requiring a separately guessed Sobolev domain: its natural domain is the entire Fisher Hilbert completion. What future work may need to supply are the actual continuity constant in (18.87) and the coercivity/spectral-gap constant in (18.90).
+
+#### 18.3.3 Weakly Nondegenerate Case: The Domain of \(\mathsf P^{-1}\) Cannot Be Omitted
+
+If one can prove only that \(\mathsf A\) is bounded, skew-adjoint, and injective, but cannot prove bounded invertibility, then
+\[
+\mathsf P=(-\mathsf A^2)^{1/2}
+\]
+is still bounded positive self-adjoint, but zero may belong to its continuous spectrum. In that case
+\[
+D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P
+\]
+is generally only a dense subspace and cannot be written as all of \(\mathcal H_F\). The complex structure supplied by polar decomposition must first be defined on its natural dense domain, after which a bounded extension must be proved. Moreover, the norm induced by \(G_K\) need not be equivalent to the Fisher norm.
+
+Therefore, if the unbounded notation \(\mathsf P^{-1}\) is used, one must also give (18.96), closedness/self-adjointness, zero-spectrum control, and the conditions for extending the polar decomposition. Weak nondegeneracy alone does not imply a strictly positive global spectral gap.
+
+#### 18.3.4 Scope Difference between the Finite-Dimensional N3 Readout and the Complete M8 Quotient
+
+For the M7 N3 direction, the original quotient \(\mathcal Q_\star^{\rm N3}\) has dimension at most 10. If the Fisher and M6 polarization forms are restricted to this finite-dimensional quotient, every linear operator has the whole finite-dimensional space as its domain and all norms are equivalent. If \(\mathsf P\) is strictly positive,
+\[
+\sigma(\mathsf P|_{\mathcal Q_\star^{\rm N3}})
+=\{\lambda_1,\ldots,\lambda_d\},
+\qquad \min_j\lambda_j>0.
+\]
+On the registered ten-dimensional source–field linear graph basis
+\[
+\Gamma_\star u_A=(u_A,[v_A]),
+\]
+if both the finite-dimensional Fisher Gram matrix
+\[
+G^\star=(G_{AB}^\star)
+\]
+and the complete M6 reduced symplectic matrix
+\[
+\Omega^\star=(\Omega_{AB}^\star)
+\]
+have been evaluated on the same admissible domain, the executable polarization-matrix expression is
+\[
+A^\star=(G^\star)^{-1}\Omega^\star,
+\qquad
+P^\star=(- (A^\star)^2)^{1/2}.
+\]
+Its domain is all of \(\mathbb R^{10}\). If \(G^\star>0\) and \(\Omega^\star\) is nondegenerate, then
+\[
+\lambda_{\min}(P^\star)>0.
+\]
+
+Equation (18.97) establishes a spectral gap only on this finite-dimensional N3 quotient. It does not provide a numerical value of \(\lambda_{\min}\), and it does not automatically prove that the complete M8 common quotient is finite-dimensional or has a uniform global spectral gap. The M7 quantity
+\[
+B_{\rm N3}=G_F(v_{\rm N3},\mathsf P v_{\rm N3})>0
+\]
+is a positive scalar readout along the same direction; it must not be enlarged into a full Hilbert-space operator lower bound.
+
+#### 18.3.5 External Theorem and UGS Responsibility Boundary
+
+Jordan Bell's notes on Banach weak/strong symplectic forms give the standard results: a continuous bilinear form corresponds to a bounded operator by Riesz representation; weak nondegeneracy gives only injectivity, while strong nondegeneracy gives a Banach-space isomorphism; and in the Hilbert case, polar decomposition of a skew-adjoint operator gives a positive operator and complex structure, with equivalence of the Fisher-type new norm and original norm characterized by strong symplecticity.
+
+Thus the external mathematical chain used by the paper is
+\[
+\text{Fisher completion}
++\text{bounded reduced form}
++\text{strong nondegeneracy}
+\Longrightarrow
+\text{bounded polar decomposition/Kähler-structure operator}.
+\]
+UGS must supply the common-kernel identity (18.84), continuity (18.87), and strong nondegeneracy or the corresponding weak polar-decomposition conditions. The external polarization theory is an imported mathematical tool. It supports standard use of Hilbert completion, Riesz representation, strong/weak symplectic distinctions, closed-operator domains, and spectral-projection stability. The \(\mathcal H_F\), Riesz/polarization operators, full-domain strong case, and weak-case operator domain are all specified by the formulas in this section. Any global coercivity constant or spectral gap can be asserted only after it has actually been proved on the same complete quotient space.
+
+#### 18.3.6 Strong/Weak Nondegeneracy and Polarization Domains of the Common Quotient
+
+The term “Kähler/polarization structure” in this paper is used in layers according to the carrier actually proved. If M8 gives strong nondegeneracy on the complete common quotient, \(\mathsf P^{-1}\) is bounded on the entire Fisher Hilbert completion and \(J\) is defined on the whole space. If only weak nondegeneracy is supplied, the natural domain of \(\mathsf P\) must be retained, and closedness, extension of \(J\), and completeness of the corresponding polarization norm must be proved separately. Weak nondegeneracy alone does not imply a full-space bounded polarization operator or equivalence of the Fisher and Kähler norms.
+
+Accordingly, the M8 theorem and conclusions of this paper are stated only on the original M8 common reduced carrier and the corresponding polarization domain. Strict positivity along the finite-dimensional N3 direction is used only for that direction's response; it is not extended to a spectral gap on the entire infinite-dimensional common quotient.
+
+# Chapter 19. Lorentzian Pairing Positivity, GNS, and Independent Disjoint-Union Factorization: M9–M10
+
+### 19.1 M9: Original Lorentzian Pairing, Reflection Positivity, and GNS
+
+Let \(\mathfrak P^{\rm adm}\) be the original admissible preparations, \(\mathcal A_\Sigma^0\) the original cut *-algebra, and \(\tau_L\) the original unnormalized Lorentzian closure trace. The source-local cut map
+\[
+J_\Sigma:\mathfrak P^{\rm adm}
+\to\mathfrak n_\Sigma\subset\mathcal A_\Sigma^0
+\tag{19.1a}
+\]
+intertwines with the existing M8 line/cut structure and preserves the original readout scalar for closed preparations:
+\[
+\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)
+=\tau_L(
+J_\Sigma(\mathcal M_1)^\dagger
+J_\Sigma(\mathcal M_2)).
+\]
+The existing cut-core representation satisfies
+\[
+\tau_L(a^\dagger b)
+=\langle\Psi_\Sigma(a),\Psi_\Sigma(b)\rangle_{\mathcal K_\Sigma}.
+\]
+Therefore, for any finite admissible family \(\mathcal M_i\) and complex coefficients \(c_i\),
+\[
+\begin{aligned}
+&\sum_{i,j}\overline{c_i}c_j
+\zeta_L(\mathcal M_i^\dagger\cup_\Sigma\mathcal M_j)\\
+&\qquad=
+\left\|
+\sum_jc_j
+\Psi_\Sigma(J_\Sigma(\mathcal M_j))
+\right\|^2\geq0.
+\end{aligned}
+\]
+Adjoint compatibility gives reality, (19.2a) gives reflection gluing, and (19.4) gives finite Gram positivity. The GNS quotient is taken only at the quantum representation level on zero-norm vectors; it does not change UGS source records or residual mass.
+
+**Theorem 19.1 (M9).** The source-local cut-generator coverage of all original admissible preparations, together with the existing cut-core identities (19.2a)–(19.4), gives global closure of the original M9 reality, reflection gluing, and finite Gram positivity requirements.
+
+### 19.2 M10: Independent Literal Disjoint-Union Product Law and Amplitude Factorization
+
+Let \((\mathcal M,\mathcal N)\) be an originally admissible M10 pair: the two components are literally disjoint, their source/boundary systems are independent, there are no shared dynamical variables or cross-interactions, and they belong to the original finite-closure pairing domain.
+
+Then the initial laws and every step kernel satisfy
+\[
+\nu_{A\sqcup B}=\nu_A\otimes\nu_B,
+\qquad
+K_{A\sqcup B}=K_A\otimes K_B.
+\]
+Applying Tonelli's theorem inductively to finite-cylinder indicators gives the product law at every finite depth. Prefix consistency and unique countable extension give
+\[
+\mathbb P_\infty^{A\sqcup B}
+=\mathbb P_\infty^A\otimes\mathbb P_\infty^B.
+\]
+The symplectic form of independent canonical boundary data is a direct sum, and the Hilbert/GNS completion is
+\[
+\mathcal H_{A\sqcup B}
+\cong
+\mathcal H_A\widehat\otimes\mathcal H_B.
+\]
+On the original finite-closure pairing/trace domain, the operator assignment is \((a_A,a_B)\mapsto a_A\otimes a_B\). Trace multiplicativity
+\[
+\tau_L(a_A\otimes a_B)
+=\tau_L(a_A)\tau_L(a_B)
+\]
+then gives
+\[
+\boxed{
+\zeta_L(\mathcal M\sqcup\mathcal N)
+=\zeta_L(\mathcal M)\zeta_L(\mathcal N),
+\qquad
+\zeta_L(\varnothing)=1.
+}
+\]
+The empty boundary is the monoidal unit object \(\mathbb C\); this does not mean that the trace of an arbitrary infinite-dimensional Hilbert identity operator is one.
+
+**Theorem 19.2 (M10).** For every originally admissible independent literally disjoint finite-pairing pair of boundary pieces, (19.5)–(19.9) give complete source/path product, Hilbert tensor product, and factorization of the original Lorentzian amplitude.
