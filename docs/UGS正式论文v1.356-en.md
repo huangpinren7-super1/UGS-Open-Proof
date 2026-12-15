@@ -202,3 +202,242 @@ If \(\Omega_{\rm red}/2\pi\hbar\) satisfies the relative integrality condition, 
 c(f,g)c(fg,h)=c(g,h)c(f,gh),
 \]
 and the identity arrows give the normalization condition. Hence amplitudes transform naturally under cutting and gluing, with the corresponding phase factor. \(\square\)
+
+## M9–M10 Interfaces: Positivity, Hilbert/GNS Representation, and Factorization over Disjoint Unions
+
+### 11.1 M9 Interface: Reality, Reflection Gluing, and Gram Positivity
+
+Let \(\mathcal A_\Sigma\) be the original admissible cut/preparation algebra, let \(\dagger\) be the involution induced by reflection/orientation reversal, and let \(\zeta_L\) be the original Lorentzian closure functional.
+
+M9 requires
+\[
+\zeta_L(a^\dagger)=\overline{\zeta_L(a)},
+\qquad
+\langle a,b\rangle_\Sigma=\zeta_L(a^\dagger b),
+\]
+and, for every finite admissible family \(a_1,\ldots,a_N\) and complex coefficients \(c_i\),
+\[
+\sum_{i,j}\overline{c_i}c_j\,
+\zeta_L(a_i^\dagger a_j)\geq0.
+\]
+
+**Theorem 11.1 (M9 Positivity and GNS Representation).** If (11.1)–(11.3) hold on the original admissible preparation class, then (11.2) defines a positive-semidefinite sesquilinear form. Quotienting by the zero-norm subspace and completing gives a Hilbert space \(\mathcal H_\Sigma\) and the corresponding GNS representation. This quantum null-space quotient occurs only at the representation level; it does not alter the UGS source carrier, primitive measure, owner history, kernel, denominator, or typed residuals.
+
+**Proof.** Equation (11.1) gives conjugate symmetry of the inner product, and (11.3) gives positive semidefiniteness. By the Cauchy–Schwarz inequality,
+\[
+|\langle a,b\rangle|^2\leq
+\langle a,a\rangle\langle b,b\rangle,
+\]
+the zero-norm vectors form the null subspace required for the left ideal/representation. Quotient by this subspace and complete to obtain the Hilbert space. Left multiplication induces the representation on its original domain. This construction takes a quantum zero-norm quotient only of algebra vectors; the original UGS source records are not subjected to this quotient, so source-residual mass is not deleted. \(\square\)
+
+### 11.2 M10: Factorization of Independently and Literally Disjoint Admissible Pairs
+
+The quantifier in M10 ranges over each pair of admissible, literally disjoint boundary pieces \(\mathcal M,\mathcal N\) whose source/boundary data are independent, which have no shared dynamical variables or cross-component interactions, and which belong to the originally specified finite-closure pairing domain.
+
+Independence gives
+\[
+\nu_{\mathcal M\sqcup\mathcal N}
+=\nu_{\mathcal M}\otimes\nu_{\mathcal N},
+\qquad
+K_{\mathcal M\sqcup\mathcal N}
+=K_{\mathcal M}\otimes K_{\mathcal N}.
+\]
+The product law holds on finite cylinders by induction on recursive depth. Prefix consistency and the unique countable extension then give
+\[
+\mathbb P_\infty^{\mathcal M\sqcup\mathcal N}
+=\mathbb P_\infty^{\mathcal M}\otimes
+\mathbb P_\infty^{\mathcal N}.
+\]
+The phase space of the same independent boundary system is a direct sum, and the Gaussian/Fock or GNS representation gives a Hilbert tensor product on the original domain.
+
+**Theorem 11.2 (M10 Amplitude Factorization on the Original Domain).** For every pair of originally admissible, independent, literally disjoint boundary pieces as specified above,
+\[
+\zeta_L(\mathcal M\sqcup\mathcal N)
+=\zeta_L(\mathcal M)\zeta_L(\mathcal N),
+\qquad
+\zeta_L(\varnothing)=1.
+\]
+
+**Proof.** Independence of the source systems and the componentwise continuation kernels gives the product law on finite cylinders. Prefix consistency and the unique countable extension yield the path-space identity above. The direct-sum structure of the canonical boundary data and M9 positivity give the product Hilbert/GNS representation
+\[
+\mathcal H_{\mathcal M\sqcup\mathcal N}
+\cong
+\mathcal H_{\mathcal M}\widehat\otimes
+\mathcal H_{\mathcal N}.
+\]
+The two component operators act on independent tensor factors. On the originally finite-closure pairing domain, the tensor-trace identity for the original \(\tau_L\) gives
+\[
+\tau_L(A\otimes B)=\tau_L(A)\tau_L(B),
+\]
+which proves the first identity in (11.6). The empty boundary piece is the monoidal tensor unit, whose Hilbert space is \(\mathbb C\), so its unit amplitude is 1. \(\square\)
+
+## M11–M12 Interfaces: Continuous Physical Time, the Stone Generator, and Spectral Contraction
+
+### 12.1 Fixed-Cut Cylinder and Continuous Physical Time
+
+The caps and boundary complex from M3/M5 generate a cylinder on a fixed cut \(\Sigma\). Cylinder composition and orientation reversal give
+\[
+U_\Sigma(t+s)=U_\Sigma(t)U_\Sigma(s),
+\qquad U_\Sigma(0)=I,
+\qquad U_\Sigma(t)^*=U_\Sigma(-t).
+\]
+The M6 reduced Hamiltonian is the source-local representative of this group on the common core domain. The geometric term from a moving embedding and the independent scalar-potential term are retained separately.
+
+### 12.2 M11 Interface: Strongly Continuous Unitary Group
+
+**Theorem 12.1 (M11 Continuous Physical-Time Group and Stone Generator).** On the original fixed-cut physical-time domain of M11, (12.1) defines a strongly continuous one-parameter unitary group. There is a unique self-adjoint operator \(\widehat H_\Sigma\) such that
+\[
+U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
+\]
+On the common core domain, \(\widehat H_\Sigma\) agrees with the complete M6 reduced Hamiltonian, including the moving-embedding-surface charge term and the independent \(\partial_t\chi_t^{\rm pot}\) term.
+
+**Proof.** The identity cylinder, composition, and orientation reversal give the group law, identity, and inverse. M9 reflection positivity supplies the Hilbert norm; M8 phase transport supplies natural composition of phases; and M6 flux balance ensures that the boundary pairing is preserved under cylinder evolution. Thus \(U_\Sigma(t)\) is unitary on the original Hilbert space. Continuity of the original fixed-cut cap sweep gives continuity of matrix coefficients on the dense admissible-preparation core. By unitarity,
+\[
+\|(U(t)-U(t_0))\psi\|^2
+=2\|\psi\|^2
+-2\operatorname{Re}\langle\psi,U(t-t_0)\psi\rangle.
+\]
+Hence weak continuity on the core implies strong continuity there; uniform boundedness extends it to the Hilbert completion. Stone's theorem gives the unique self-adjoint generator. Comparing the infinitesimal cylinder variation with the M6 reduced Hamiltonian gives exact identification on the common core. The moving-embedding term and scalar-potential term arise respectively from geometric and scalar variations and must not be merged. \(\square\)
+
+### 12.3 M12 Interface: Spectral Measure, Lower Bound, and Finite Compatible Contractions
+
+By Stone's theorem and the spectral theorem,
+\[
+\widehat H_\Sigma=\int_{\mathbb R}E\,dP_\Sigma(E),
+\]
+where \(P_\Sigma\) is a projection-valued measure. The original M12 spectral-trace requirements are: a finite lower spectral bound on the same physical Hilbert space; finiteness of every originally admissible compatible pairing; and the same readout of the original Lorentzian trace on the Stone spectral projections.
+
+Suppose the closed quadratic form on this same carrier satisfies
+\[
+\mathfrak e_\Sigma
+=\mathfrak q_{\mathrm{Stone},\Sigma}
+-c_\Sigma\langle\cdot,\cdot\rangle,
+\qquad \mathfrak e_\Sigma\geq0.
+\]
+Then \(\widehat H_\Sigma\geq c_\Sigma I\), with \(c_\Sigma>-\infty\). For the original admissible compatible domain \(\mathfrak D_{\rm adm}\),
+\[
+\left|\zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))\right|<\infty,
+\qquad (F,G)\in\mathfrak D_{\rm adm}.
+\]
+On the original spectral-projection/trace-readout domain, define
+\[
+\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(P_\Sigma(B)).
+\]
+This is a positive measure with support in \([c_\Sigma,\infty)\). For originally admissible compact-energy smearing functions \((g,h)\),
+\[
+\zeta_L(\operatorname{cl}_\Sigma
+(F_{\Sigma,g}^\dagger F_{\Sigma,h}))
+=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)<\infty.
+\]
+
+**Theorem 12.2 (M12 Spectral Pairing and Finiteness Requirements).** On the same original cut, physical Hilbert space, M11 Stone generator, and original \(\tau_L\), Stage I's lower bound, Stage II's finiteness of admissible pairings, and Stage III's Hilbert-algebra trace/projection-valued-measure lift jointly give (12.6)–(12.8), and satisfy the finite spectral-window and compatible-contraction requirements of the original spectral-trace construction.
+
+**Proof.** By the nonnegative closed quadratic form in (12.4) and the representation theorem for quadratic forms, the Stone generator is bounded below by \(c_\Sigma\) on the complete original physical Hilbert space, giving (12.7). Stage II supplies finiteness of the original admissible compatible products, so the original Lorentzian pairing of compact-energy smearing functions is finite.
+
+The Hilbert-algebra construction theory in the M12 proof section of the UGS corpus constructs the original unnormalized trace \(\tau_L\) on the admissible algebra using positivity, Cauchy–Schwarz, and local energy cutoffs. Its value on the Stone spectral projections defines (12.6). The spectral theorem gives (12.8), and Stage II guarantees that the right-hand side is finite for the original admissible pairings. On bounded spectral windows, the original trace-projection bound gives finite spectral weight; positive contraction functional calculus then supplies the originally admissible finite contraction operators. This proof does not require \(\tau_L(I_{\mathcal H})<\infty\), nor does it replace \(\tau_L\) by normalized UGS path probabilities. \(\square\)
+
+### Theorem 12.2.1: M11 Continuous-Time Representation and M12 Spectral-Contraction Theorem
+
+This section organizes the fixed-cut cylinder group, Stone representation, projection-valued spectral measure, and positive contraction semigroup into a continuous operator-theoretic chain. Continuity, the spectral lower bound, and finite-energy windows are each stated on their corresponding Hilbert carrier and form domain.
+
+**Theorem 12.2.1A (M11 Fixed-Cut Cylinder Group and Stone Representation).** On the same fixed cut \(\Sigma\), suppose the original M11 cylinder composition, identity, and orientation-reversal gluing hold on the declared admissible-preparation domain, and retain the original M9 reflection-gluing pairing. Then the action on that domain satisfies
+\[
+T_\Sigma(0)=I,\qquad
+T_\Sigma(t+s)=T_\Sigma(t)T_\Sigma(s),\qquad
+T_\Sigma(t)^*=T_\Sigma(-t).
+\]
+It therefore gives a unitary group on the completion of that preparation domain. If, in addition, for every pair of original admissible preparations \(\phi,\psi\), the coefficient
+\[
+t\longmapsto\langle\phi,T_\Sigma(t)\psi\rangle
+\]
+is continuous in the original pairing (or is Borel on a dense invariant core in the same separable target Hilbert space, with the family being the actual M11 translation family), then weak continuity, the unitary estimate, and density give strong continuity. Stone's theorem gives a unique self-adjoint generator \(H_\Sigma\) satisfying
+\[
+T_\Sigma(t)=e^{-itH_\Sigma/\hbar}.
+\]
+On the common M6/M11 Stone-differentiable core, it must be identified with the complete reduced Hamiltonian, retaining both the moving-embedding-surface term \(-\Theta_t(\partial_t\iota_t)\) and the contribution \(\partial_t\chi_t\).
+
+**Proof.** The identity cylinder gives \(T(0)=I\); exact gluing of adjacent fixed-cut cylinders gives the group law; orientation reversal and the reflection pairing give \(T(t)^*=T(-t)\), hence isometry and unitary extension. For any Hilbert vector, density of admissible preparations and
+\[
+\|(T(t)-T(t_0))\psi\|^2
+=2\|\psi\|^2
+-2\operatorname{Re}\langle\psi,T(t-t_0)\psi\rangle
+\]
+extend continuity of the original matrix coefficients from the dense domain to strong continuity. If a Borel-path condition is used, one must first prove that the coefficients of the actual cylinder family are Borel on a dense invariant core in the same original M9 Hilbert space. Only then does the theorem for Borel unitary representations on a separable Hilbert space yield strong continuity. Stone's theorem gives the unique \(H_\Sigma\) and its derivative domain. Identification with the M6 Hamiltonian holds only on the exact common core and may not omit the moving-embedding term or \(\partial_t\chi_t\). \(\square\)
+
+The specific continuity requirement of LQ-4 is the following: for every pair of original admissible preparations, use the original M9 pairing to examine
+\[
+t\longmapsto\langle\phi,T_\Sigma(t)\psi\rangle.
+\]
+When this coefficient is continuous, or Borel on a dense invariant core of the same separable target Hilbert space, the fixed-cut unitary group satisfies the strong-continuity condition required for the Stone representation. This coefficient property is the analytic interface between cylinder composition and the generator of continuous physical time.
+
+# Part IV. Complete Technical Proofs of All Mathematical Interfaces M1–M12
+
+## Chapter 13. Common Analytic Framework, Function Spaces, and External Theorems
+
+### 13.1 Complete Source Probability Space and Path Carrier
+
+#### 13.1.1 Complete Source Probability Space
+
+Let \((\mathsf X,\mathcal B(\mathsf X))\) be the standard Borel complete-state space, with state
+\[
+x=(s,o,h_{\rm act},r_{\rm typ},\Gamma,p,i,k,d).
+\]
+Here \(s\) is primitive-source identity; \(o\) is internal observation; \(h_{\rm act}\) is active physical history; \(r_{\rm typ}\) is the typed residual/history record; \(\Gamma\) is the owner registry; \(p\) contains pointer/segment/chart data; \(i\) contains frontier/incidence data; \(k\) is the continuation kernel; and \(d\) is the original measure/denominator/Radon–Nikodym provenance chain.
+
+Let \(\mathsf Z\) be a standard Borel mark space, let \(\Lambda(x,dz)\) be the complete entry probability kernel, and let \(\mathbb G:\mathsf X\times\mathsf Z\to\mathsf X\) be the Borel constructor. Define the one-step kernel by
+\[
+K(x,A)=\int_{\mathsf Z}
+\mathbf 1_A(\mathbb G(x,z))\,\Lambda(x,dz).
+\]
+The physical and typed-residual destinations form a measurable disjoint union,
+\[
+\mathsf X=\mathsf X_{\rm phys}\,\dot\cup\,
+\mathsf X_{\rm typed},
+\qquad K(x,\mathsf X)=1. \tag{13.2}
+\]
+Thus the mass of the physical part may be less than one, while the complete row remains a probability row.
+
+If \(\nu_0\) is the initial probability law, the finite path law is
+\[
+\mathbb P_n(dx_0\cdots dx_n)
+=\nu_0(dx_0)\prod_{j=0}^{n-1}K(x_j,dx_{j+1}).
+\]
+For any cylinder set \(A\subseteq\mathsf X^n\),
+\[
+\mathbb P_{n+1}(A\times\mathsf X)
+=\int_A K(x_n,\mathsf X)\,d\mathbb P_n
+=\mathbb P_n(A).
+\]
+Hence the finite path laws are prefix-consistent. The standard Borel condition and complete probability kernel allow the Ionescu–Tulcea theorem to be applied, giving the unique countable-path law \(\mathbb P_\infty\).
+
+### 13.2 Geometric Regularity and Analytic Domains
+
+Geometric constructions are carried out on a compact truncated event chart \(\overline{\mathcal D}\). To avoid conflating finite-dimensional differentiation with infinite-dimensional analysis, the paper uses the following domains separately:
+
+- **M1–M3:** on each regular chart, the metric/coframe/embedding is at least \(C^2\). If curvature or the Weyl tensor is required, a \(C^2\) metric (equivalently, an appropriately regular \(C^2\) coframe and \(C^1\) connection) is used, and all boundary embeddings are at least \(C^2\).
+- **M4:** the null embedding and screen metric are at least \(C^2\), so that \(B_{AB}\), \(\theta\), \(\sigma_{AB}\), and the Jacobi map are defined. Caustic exclusion additionally requires a strictly positive lower bound for the area density on the retained interval.
+- **M5:** characteristic fields, normal data, and matching traces have sufficient regularity for the relevant pullbacks and boundary traces to exist. In the affine-flat reconstruction class identified in this paper, these fields are explicit smooth functions.
+- **M6:** variation is first performed on admissible smooth compactly supported field variations, or variations satisfying the fixed boundary-trace conditions; completion is taken only afterward on the declared reduced carrier. A vanishing pullback on a smooth subfamily alone does not imply that the presymplectic form vanishes on the complete first-order tangent space.
+- **M7:** use the gauge-fixed Fredholm pair and its graph norm supplied by the original material. Its Banach completion must be compatible with the weak topology of source/PH/ADM/M6 reception.
+- **M8:** the Fisher form and reduced symplectic form are defined on the same source–field tangent-space quotient. The Hilbert completion and operator domains must make the Riesz representation and polarization functional calculus meaningful.
+- **M9–M10:** operators are first defined on the common dense left-acting domain of the original admissible *-algebra; closure and traces are taken only in representation domains where they have been established.
+- **M11–M12:** the domain of the Stone generator is defined by strong differentiation; the M12 energy form is a closed, lower-semibounded quadratic form on the same physical Hilbert space.
+
+These distinctions are part of the proof. An external theorem is used only when its function-space, closedness, measurability, and domain hypotheses are satisfied.
+
+### 13.3 External Mathematical Theorems Used
+
+The UGS structure directly generates the mathematical interfaces M1–M12 endogenously. External mathematical results are used only for the following standard steps:
+
+- **Ionescu–Tulcea theorem:** standard Borel states and complete probability kernels; used only for countable-path extension.
+- **Radon–Nikodym chain rule:** genuine common-source overlaps and mutual absolute continuity; not used for a directed parent-to-child kernel.
+- **Effros–Borel support selection:** standard Borel measure kernels and a fixed countable basis; used only for support selection on regular geometric carriers.
+- **Lorentz-frame/coframe algebra:** a nondegenerate metric with fixed signature; it does not replace the source-geometric construction.
+- **Raychaudhuri/Sachs equations:** regular null geodesic families, affine parameters, and existence of the relevant curvature components; they do not replace actual generation of the null sheets.
+- **Fredholm/Lyapunov–Schmidt/degree theory:** Banach spaces, a closed Fredholm operator, bounded splittings, a continuous reduced map, boundary exclusion of zeros, and a defined degree; these do not replace construction of the M7 residual map.
+- **Geometric prequantization:** relative integrality and specified connection curvature; a groupoid cocycle additionally requires connection-preserving lifts and associativity.
+- **GNS theorem:** positivity of the original admissible *-functional.
+- **Stone's theorem:** a strongly continuous one-parameter unitary group.
+- **Closed-form representation and spectral theorem:** a closed semibounded form and self-adjoint operator on the same Hilbert space; these do not automatically imply trace-class properties or finiteness of every spectral window.
+- **Hilbert-algebra trace theorem:** multiplication, involution, local units, and finite-pairing conditions in the original admissible algebra; it does not automatically extend to an arbitrary full operator algebra.
+
