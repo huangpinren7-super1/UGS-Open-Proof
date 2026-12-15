@@ -8126,7 +8126,7 @@ J_{ji}(y)
 These equations are retained as original-number cross-references; the detailed derivations remain in the corresponding translated chapters. This crosswalk preserves source numbering without silently renumbering the underlying mathematical statements.
 
 
-The complete product-space residual target is also cited in the original source as equation (17.73); in the detailed English exposition it is displayed in the M7 Fredholm product-space definition.
+The complete product-space residual target is also cited in the original source as equation (17.73): \(Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete}\).\tag{17.73} in the detailed English exposition it is displayed in the M7 Fredholm product-space definition.
 ## References
 
 [1] V. Chandrasekaran, *Algebraic Quantization of Gravity from the Null Cone*, preprint platform:2611.34924v1, 2026.
