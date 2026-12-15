@@ -1018,7 +1018,7 @@ and hence
 \[
 \overline{\mathcal D}_s=J^+(p_s)\cap J^-(q_s)
 =\{(t,y):t_-\le t\le t_+,
-\ \|y\|\le r_s\min(t-t_-,t_+-t)\}.
+\ \|y\|\le r_s\min(t-t_-,t_+-t)\}.\tag{14.11}
 \]
 The explicit generators \(k_\pm=(1,c_s\pm r_sn)\) satisfy \(g_s(k_\pm,k_\pm)=0\). On the caps, where \(dt=0\), the induced metric is positive definite. Their intermediate intersection is a sphere \(S^2\) of radius \(L_s=r_sT_s/2\), with area \(4\pi L_s^2>0\).
 
@@ -1871,6 +1871,11 @@ The proof chain is unchanged and complete: M1 follows from the A0 positive-mass 
 The preceding chapter began with the original UGS self-observation cycle and proved how one and the same complete state generates a source-local Lorentzian cone, the M2 coframe, the Internal Observation Lemma/D16 event chart, and the M3 finite causal diamond.
 
 The optical and characteristic geometry in this chapter comes from two complementary source-native constructions. M4A gives the screen geometry, area density, expansion, zero shear, and caustic exclusion for the two M3 truncated null hypersurface patches on the canonical affine-flat branch. The M6 variational sublemma/3F, in turn, obtains nonzero Weyl tidal anisotropy from a source-conditioned fiber on the finite source–chart carrier and, through the Sachs/Jacobi equation, yields nonzero optical shear.
+
+The source-conditioned nonzero-shear branch is governed by the Sachs/Jacobi optical equation
+\[
+\frac{dB}{d\lambda}=-B^2-\mathcal R_{\rm screen}.\tag{15.6}
+\]
 
 The newborn-position variable and flow-event-position variable retain their respective original conditioning variables and coarea expressions. M5A uses the same M2/M3 geometry to generate the null characteristic data package, caps, corner, and matching, and gives parameter reconstruction in the affine-flat characteristic class.
 
@@ -4379,7 +4384,7 @@ Consequently,
 \kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}>0,
 \qquad
 G_N=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
-\in(0,\infty).
+\in(0,\infty).\tag{17.13i}
 \]
 The negative sign comes from independent complete M6 geometric reception and the final rectangle; \(A_{\rm N3}>0\) comes from Riesz positivity on the same identifiable Fisher quotient. Ultimately, both responses are paired on the same root, same direction, and same complete domain.
 
@@ -4511,6 +4516,15 @@ i\hbar\,\partial_\tau
 \Delta_{d_2}\mathsf T
 =\Delta_{d_2}\mathsf H_{\rm M11}.
 \]
+The four contributions retained on the common parent–child rectangle are
+\[
+\mathfrak q_{\rm UGS+bulk},\quad
+\mathfrak q_{\rm owner},\quad
+\mathfrak b_{\rm moving\ cut},\quad
+\mathfrak b_{\rm corner+\partial_\tau\chi}.
+\tag{17.13a}
+\]
+
 The final same-rectangle theorem, on the same actual parent–child on-shell \(C^2\) solution family, same complete M6 reception, and same original M11 common core, directly proves the action-value mixed identity
 \[
 \partial_\tau\mathscr A_{d_2}(\tau)
@@ -4529,6 +4543,7 @@ This equality does not follow from the \(C^2\) chain rule alone. It is the final
 -i\hbar\Delta_{d_2}\mathsf T(\tau)]
 =\partial_\tau\mathscr R_{d_2}(\tau)=0,
 \end{aligned}
+\tag{17.13b}
 \]
 and therefore \(\mathscr R_{d_2}(0)=0\).
 
