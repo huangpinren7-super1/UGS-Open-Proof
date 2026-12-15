@@ -1927,3 +1927,795 @@ g_s(u,u)=-1,\qquad
 g_s(\nu,\nu)=1,\qquad
 g_s(u,\nu)=0.
 \]
+
+The induced metric and extrinsic curvature of each cap are
+\[
+h_{ij}^\pm=\delta_{ij},\qquad K_{ij}^\pm=0.
+\]
+The boundary sphere of each cap has radius \(r_s\delta_s\). Hence
+\[
+q_{\partial\Sigma^-}
+=r_s^2\delta_s^2\gamma
+=q^-|_{t=t_-+\delta_s},
+\]
+and
+\[
+q_{\partial\Sigma^+}
+=r_s^2\delta_s^2\gamma
+=q^+|_{t=t_+-\delta_s}.
+\]
+The matching of the null generators with the cap normal frames is
+\[
+k_-=r_s(u+\nu)
+\quad\text{on }\partial\Sigma^-,
+\]
+and
+\[
+k_+=r_s(u-\nu)
+\quad\text{on }\partial\Sigma^+.
+\]
+The Euclidean mean curvature of the cap boundary is
+\[
+H=\frac2{r_s\delta_s}.
+\]
+It matches the null expansion according to
+\[
+r_sH=\left.\Theta_-\right|_{\partial\Sigma^-}
+=\frac2{\delta_s},
+\qquad
+-r_sH=\left.\Theta_+\right|_{\partial\Sigma^+}
+=-\frac2{\delta_s}.
+\]
+Thus null–cap matching includes the first fundamental form, extrinsic/normal data, and the correct orientation signs.
+
+### 15.4.4 The Common Null–Null Corner and Lorentzian-Boost Normalization
+
+The common corner is
+\[
+S_s=\{t=t_0,\ |x-x_0|=L_s\},
+\qquad L_s=\frac{r_sT_s}{2}.
+\]
+The two null hypersurface patches induce the same two-dimensional metric there:
+\[
+\left.q^-_{AB}\right|_{S_s}
+=\left.q^+_{AB}\right|_{S_s}
+=L_s^2\gamma_{AB}.
+\]
+Therefore
+\[
+A(S_s)=4\pi L_s^2.
+\]
+The retained Lorentzian-boost normalization of the common null pair is
+\[
+g_s(\mathcal l_-,\mathcal l_+)=-2.
+\]
+Together with the corner embedding, angular frame, orientation, and incidence data, this is retained as part of the M5 data; it is not quotiented out prematurely in M5.
+
+Since \(\delta_s=T_s/4\), the ratio of a cap-boundary area to the corner area is automatically
+\[
+\frac{A(\partial\Sigma^\pm)}{A(S_s)}
+=\frac{(r_s\delta_s)^2}{(r_sT_s/2)^2}
+=\frac14.
+\]
+This is a geometric identity produced by the M3 selector.
+
+### 15.4.5 Completeness of M5 Characteristic Data: Unique Reconstruction within the Declared Solution Space
+
+In the M2 affine-flat class, the common-label generator velocities of the two hypersurface patches are
+\[
+\overrightarrow{k}_-=c_s+r_sn,
+\qquad
+\overrightarrow{k}_+=c_s-r_sn.
+\]
+Because the two M3 hypersurface patches use the same angular label \(n\), addition and subtraction recover
+\[
+\boxed{
+c_s=\frac12(\overrightarrow{k}_-+\overrightarrow{k}_+),
+\qquad
+r_sn=\frac12(\overrightarrow{k}_--\overrightarrow{k}_+),
+\qquad
+r_s=\left|\frac12(\overrightarrow{k}_--\overrightarrow{k}_+)\right|.
+}
+\]
+The complete characteristic pair therefore uniquely determines
+\[
+g_s=-r_s^2dt^2+|dx-c_sdt|^2.
+\]
+The cap and corner records further determine the truncation locations, boundary incidence, orientation, normal frame, and Lorentzian-boost normalization. Thus, if two M2 affine-flat states have the same complete M5 characteristic data package, they first have the same \((c_s,r_s)\) by (15.102), then the same metric by (15.103), and also the same cap/corner embeddings and normal data. The reconstruction map is therefore injective on the declared solution space. Within this affine-flat class, the exact value of both radiative polarization states is zero, and that value is explicitly recorded in the characteristic data.
+
+### 15.4.6 Exact Input from the M5 Corner to the M6 Momentum Map
+
+The M8 theorem/10 performs a source-root substitution between the same M5 corner and the M6B rotational charge. On the registered \(N=101\), \(R_\star\), T/P branch, the corner radius and area selected by M3 are
+\[
+L_\sigma=\frac{r_\star T_\sigma}{2}
+=\frac{\lambda T_\sigma}{20000},
+\]
+\[
+A_\sigma=4\pi L_\sigma^2
+=\frac{\pi\lambda^2T_\sigma^2}{10^8},
+\qquad \sigma\in\{T,P\}.
+\]
+Applying the M6B Palatini–Holst corner momentum map to this M5 corner gives
+\[
+Q_{S_\sigma}[\lambda_N]
+=-\frac{A_\sigma}{\kappa\gamma_H}
+=-\frac{\pi\lambda^2T_\sigma^2}
+{10^8\kappa\gamma_H}.
+\]
+The corresponding Kirillov–Kostant–Souriau orbit radius, period, and spin selector are
+\[
+|\mathbf J_\sigma|
+=\frac{A_\sigma}{\kappa|\gamma_H|},
+\qquad
+\mathcal P_\sigma
+=\frac{4\pi^2\lambda^2T_\sigma^2}
+{10^8\kappa|\gamma_H|},
+\]
+and
+\[
+j_\sigma
+=\frac{\pi\lambda^2T_\sigma^2}
+{10^8\kappa|\gamma_H|\hbar},
+\qquad 2j_\sigma\in\mathbb Z_{\geq0}.
+\]
+This shows that the M5 corner is not merely a topological intersection curve: it carries the area, frame, orientation, and common-corner embedding needed for the subsequent M6 charge/orbit construction.
+
+The branchwise M3 minimum-rational-time selector formula and strict center bound have now been recorded. The M6D opposite-orientation gluing cancellation and the M6F paired-\(dY\) representative rule can be applied directly on the corresponding registered M5 boundary complex.
+
+**Theorem 15.5 (Completeness of the Endogenous UGS M5 Characteristic–Cap–Corner Data).** For every \(s\in\mathsf G_{\rm reg}\), the package \(\mathfrak C_5(s)\), defined from the M2/M3 construction of the preceding chapter and the M4 optical fields of this chapter, satisfies the following on the M2 affine-flat solution class:
+
+1. The conformal cuts, area scales, expansion, shear, affine normalization, non-affinity, normal-bundle connection, and transverse-null data of both null hypersurface patches are fully determined.
+2. The \(h,K,u,\nu\) data of both spacelike caps are fully determined and match the null patches exactly.
+3. The \(q_S\), embedding, frame, orientation, Lorentzian-boost normalization, and incidence data of the common corner match exactly.
+4. The reconstruction map from characteristic data to \((c_s,r_s,g_s)\) is injective.
+5. The entire data package is a Borel observable of the complete state and has a countable UGS-genealogy extension.
+
+**Proof.** Equations (15.79)–(15.84) follow by direct calculation from (15.21)–(15.32) and the constant-coefficient M2 metric. Equations (15.85)–(15.95) are the pullback of the M2 metric to the M3 cap embeddings and the normal decomposition. Equations (15.96)–(15.100) follow from the common middle section of the two M3 hypersurface patches and \(\delta_s=T_s/4\). Equations (15.101)–(15.103) give the explicit inverse map on the specified affine-flat solution class. Every constructed quantity is an algebraic/smooth function of complete-state fields and the established Borel least-rational selector, so the package is Borel. On a successor \(s'=\mathbb G(s,z)\), recompute \(\mathfrak C_5(s')\) from the complete successor state. No equality of parent/child metrics, diamonds, or characteristic tuples is required. Finite-depth prefix consistency and the target-by-target countable extension of the finite-to-countable recursive theorem / Complete Recursive Closure Theorem / UGS Finite-to-Countable Evolution Theorem therefore apply. \(\square\)
+
+The unique reconstruction statement for M5 is an injectivity result only on the declared M2 affine-flat solution class. Equations (15.101)–(15.103) recover \((c_s,r_s)\) from the paired null-generator directions and then recover that affine-flat metric. They do not imply that an arbitrary nonflat radiative solution class is uniquely reconstructed from the same characteristic data. What the nonzero-shear branch shares with the affine-flat M5 main branch is the proved source-local M3/M5 incidence construction and the boundary pullbacks applicable to it. A uniqueness theorem on the nonflat branch would require a separate theorem for that solution class.
+
+The M4/M5 derived geometry does not change its primitive source records. In particular:
+
+- the original A0 source measure and each context-specific denominator remain unchanged;
+- the actual continuation kernel and conditional laws are not replaced by the optical/characteristic maps;
+- primitive-owner identity, owner-once genealogy, first-root history, and Internal Observation Lemma pointer/segment genealogy are preserved;
+- the D16 chart provenance chain, M2 coframe, M3 selector/endpoints, and RN cocycle are unchanged;
+- finite-depth M4/M5 geometric observables are deterministic Borel augmentations of paths of the complete Complete Recursive Closure Theorem;
+- terminal, no-birth, stopped, unresolved, defective, pending-restart, nonregular, and geometrically unavailable destinations retain their original types, mass, owner/history, and denominator provenance.
+
+At each finite depth, adding \(\mathfrak O_4(X_j)\) or \(\mathfrak C_5(X_j)\) to the complete path law is only a deterministic Borel pushforward. Its prefix restriction automatically commutes with the path measure of the original Complete Recursive Closure Theorem. The finite-to-countable recursive theorem / Complete Recursive Closure Theorem / UGS Finite-to-Countable Evolution Theorem then supplies the finite-to-countable lift, giving marked optical/characteristic fields along the countable genealogy. This does not claim that the optical or characteristic data package by itself forms an autonomous Markov chain, and it does not delete or set residuals to zero as a failure branch.
+
+### 15.5.1 Parent-State Geometric Germ, Canonical Local Patch, and Source-Atlas Residual
+
+The geometric carrier of M4/M5 is not obtained by arbitrarily assigning a neighborhood to an abstract “event point.” The UGS recursive-structure / Recursive Projection Naturality Lemma gives the complete route: generate a local geometric germ from common parent-state source geometry, then generate a unique local patch from that germ together with the actual source-cell chart.
+
+The Internal Observation Lemma/D16 chart and the M4/M5 optical/characteristic fields in this chapter have a canonical source-local carrier. They are not windows independently chosen for convenience by the T/P appearance terms. Let \(\alpha_{\rm src,n}\) denote the parent-state physical mark, primitive owner and ordered genealogy, branch-invariant physical-line/segment pointers, source context, and generation depth retained by the common source quotient. The same parent-state affine geometry gives
+\[
+\mathscr L_n(\alpha_{\rm src,n})
+=\{L_{j,r}(\alpha;t)=a_{j,r}(\alpha)+tV_{j,r}(\alpha)\}_{(j,r)\in I_n}.
+\tag{15.108}
+\]
+For any unordered source-local segment pair \(e=(L,L')\), set
+\[
+r_e=a_L-a_{L'},\qquad
+w_e=V_L-V_{L'},
+\]
+and
+\[
+P_e(\alpha,t)=|r_e(\alpha)+tw_e(\alpha)|^2-\epsilon^2.
+\]
+On the regular incoming-root strata, the discriminant, lower-root branch, incoming flux, thin-layer membership, and first-root ordering give a Borel family of constraints labeled by source ID. The forbidden-set balls and their primitive-owner provenance chains also come from the same parent state. Together they determine the regular source cell
+\[
+\mathcal C_n(\tau,\Gamma)
+=\{\alpha:\text{parent hard-core, first-root, incoming-root,
+owner/segment genealogy, and current-history-prefix constraints hold}\}.
+\tag{15.110}
+\]
+Let \(o(\tau)\) be the anchor owner specified by the ordered owner genealogy, and let \(x_o(\alpha)\) be its common physical position. Fixing the remaining common source coordinates, take the physical-position section \(\mathcal S_n(\alpha,\tau,\Gamma)\) of this cell. The canonical germ of the UGS recursive structure is
+\[
+\boxed{
+\kappa_n=
+\operatorname{Germ}_0\left[
+\epsilon^{-1}
+\left(\mathcal S_n(\alpha,\tau,\Gamma)-x_o(\alpha)\right)
+\right].
+}
+\]
+The Internal Observation Lemma theorem holds on registered regular finite semialgebraic source contexts: when parent-state affine coefficients, anchor owner, forbidden-set centers, and constraint coefficients are Borel functions on the common source quotient, germ extraction is Borel. If every quotient fiber also fixes the source/owner/segment genealogy above, the germ is invariant on that quotient fiber. If a coarse quotient deletes the parent-state physical mark, owner genealogy, segment pointers, or forbidden-set provenance chain, the existing theorem does not permit the same fiber-invariance claim; that part remains a typed geometric residual.
+
+The abstract germ alone cannot next be treated as a fixed-scale local patch. D16 Lemma 2.1 proves that two sets can have the same anchor germ but different sections at any prescribed larger radius. Therefore uniqueness of the local patch must use the actual parent-state chart/carrier as well.
+
+Let \(C_n(\alpha)\) be the regular source-chart cell carrying the same germ, and let \(\mathscr Q=(Q_1,Q_2,\ldots)\) be a theory-wide pre-fixed, duplicate-free enumeration of rational compact boxes with diameter less than 1. Define
+\[
+k_n(\alpha)=\min\{k:Q_k\subset C_n(\alpha)\},
+\qquad
+A_n(\alpha)=a_n(\alpha)+\epsilon E_n(\alpha)Q_{k_n(\alpha)}.
+\]
+Under the D16 declared regular finite-cell assumptions (a nonempty open source cell, Borel chart/anchor/frame, and finitely many continuous polynomial strict-sign constraints), each feasibility predicate \(Q_k\subset C_n(\alpha)\) is Borel. When the feasible set is nonempty, the well-ordering of the natural numbers gives a unique least index. Hence
+\[
+A_n\text{ is Borel and unique},\qquad
+\operatorname{diam}A_n(\alpha)
+=\epsilon\operatorname{diam}Q_{k_n(\alpha)}<\epsilon.
+\]
+If no admissible rational box exists, no local patch is fabricated; the output is a typed geometric-local-patch-unavailable residual.
+
+Two “least selectors” must be distinguished here. The M3 least positive rational \(T_s\) selects the time/truncation scale of the causal diamond. D16's \(\mathsf{Sel}_{\rm rat}\) selects a compact local box inside the parent-state source cell. The former determines the parameters of the M3 null patches/caps/corner; the latter determines the canonical local patch carrying the geometric germ. Both are countable and Borel, but their target spaces, input constraints, and output types differ; neither can replace the other.
+
+The UGS recursive structure extends D16 from one regular cell to a countable registered source atlas. Disjointize the cell family \(\{C_j\}\) in a fixed enumeration to obtain pairwise disjoint Borel cells \(\widehat C_j\). Split each cell into a regular stratum \(R_j\) and a nonregular/no-regular-germ stratum \(N_j\); split \(R_j\) further according to selector success into local-patch success \(S_j\) and geometric residual \(G_j\). Thus
+\[
+\Omega_{\rm atlas}
+=\underbrace{\bigsqcup_jS_j}_{\Omega_{\rm patch}}
+\sqcup
+\underbrace{\bigsqcup_j(G_j\sqcup N_j)}_{\Omega_{\rm geo-res}},
+\tag{15.114}
+\]
+and on the original common third-generation source measure there is the exact restriction identity
+\[
+\nu_3^Y|_{\Omega_{\rm atlas}}
+=\nu_3^Y|_{\Omega_{\rm patch}}
++\nu_3^Y|_{\Omega_{\rm geo-res}}.
+\tag{15.115}
+\]
+This is additivity of the same \(\nu_3^Y\), not separate normalization of the patch and residual, and it does not require the residual mass to vanish.
+
+On the source atlas with fixed common mother-kernel fibers, M-skeleton/\(\pi_*\), finite labels, and finite thin layers, the UGS recursive structure uses source-construction data/162A/255's word-free finite first-root recursion and the D16 geometric selector. These divide decorated W-histories into mutually exclusive destinations: geometric local patches, regular certificates/geometric data, and typed defects. In particular,
+\[
+\boxed{
+D_3(Y)=\nu_3^Y(\Omega_{\rm patch}^Y)+\mathcal R_3^Y,
+\qquad
+\mathcal R_3^Y
+=\nu_3^Y((\Omega_{\rm patch}^Y)^c)\geq0.
+}
+\tag{15.116}
+\]
+This is retained residual mass under the same mother source and same \(D_3(Y)\); it does not become zero merely because the “abstract W language has been exhausted.” Across different M-bases, partitions, grafts, and restarts, the mother-kernel atlas must still satisfy the genuine-overlap, endpoint, measure, selector/suffix, and cocycle compatibilities G1–G5. One cannot directly add the \(D_3(Y)\) values of separate fibers or call that a completed global mother-kernel source gluing.
+
+For M4/M5, this Internal Observation Lemma–Recursive Projection Naturality Lemma theorem imposes a strict rule: construct optical/characteristic geometry only on existing regular source cells, parent-state charts, and certificate-admissible gates. Uncertified, nonregular, chart-unavailable, and chart-uncovered source mass remains in the original typed-history/residual channel. M4/M5 fields are deterministic Borel geometric augmentations of the source records of the complete Complete Recursive Closure Theorem. They do not replace \(K_n\), alter \(\nu_3^Y\), introduce a new denominator, or rename a residual as a fictitious null surface.
+
+### 15.5.2 R1 Frame Transformations and R3 State Updates
+
+For a genuine R1 chart re-expression of the same physical point, the coframe construction theorem already gives the coframe pullback identity. Its frame transformation belongs to \(SO^+(1,3)\) and preserves the metric, orientation, time orientation, and selected bivector branch. The M4/M5 screen tensors, expansion, shear, and characteristic tuple transform naturally by the corresponding pullback.
+
+For a genuine R3 parent-to-child update, \(c_{s'}\), \(r_{s'}\), \(T_{s'}\), and the boundary data package may all change. The correct statements are
+\[
+\mathfrak O_4(s')=\mathfrak O_4(\mathbb G(s,z)),
+\qquad
+\mathfrak C_5(s')=\mathfrak C_5(\mathbb G(s,z)).
+\]
+This means that the same canonical constructor is recomputed on the complete successor state. It does not mean
+\[
+g_{s'}=g_s,\qquad
+\mathcal D_{s'}=\mathcal D_s,\qquad
+\mathfrak C_5(s')=\mathfrak C_5(s).
+\]
+
+### 15.5.3 The Non-Identity of the Internal-Observation-to-M5 Pullback and the Finite-to-Countable Evolution Front
+
+For the registered \(N=101\) T/P source cell, the M8 H2-assumption Internal Observation Lemma/M5 direct-pullback theorem proves that the M3 selector margin places the entire M5 null/cap/corner boundary in the same Internal Observation Lemma/D16 chart, and gives exact formulas for the Internal Observation Lemma preimages of the two null hypersurface patches.
+
+The Internal Observation Lemma/M5 pullback theorem proves the exact representation of the existing M5 boundary in the Internal Observation Lemma chart. It does not prove that every later event pairing is received by this M5 boundary. If a reception/endpoint argument needs \(e_{23}\) as actual boundary input, there must be a separate same-event, source-preserving M6 boundary realization. The present M5 diamond must not be artificially extended to cover that pairing.
+
+The Internal Observation Lemma relative-position point and the \(d_2\) center point of the Finite-to-Countable Evolution front are related by D16's relative marker \(\epsilon_u\). The three-dimensional front of the Q2 hard-core-domain world tube and the M5 null hypersurface patches, constant-time caps, and two-dimensional corner have different dimensions and incidence types. They retain their respective geometric types on open local patches; the M5 boundary complex is generated by the endogenous M3 diamond.
+
+### 15.6.1 Correspondence with §3.2: Null Initial Data
+
+Stanford gravity paper v1 §3.2 (3.20)–(3.25) first defines \(K_{AB}\), \(\Theta\), and \(\sigma_{AB}\), then uses the Raychaudhuri constraint to determine the evolution of \(\varrho\) along the generators. Equations (15.27)–(15.37) of this chapter obtain the same data directly on the M3 patches generated by UGS. Its second-order equation (3.25f) is explicitly matched by (15.39).
+
+The shear-sensitive integrals (3.26)–(3.27) of the Stanford paper are supplied by (15.53)–(15.58) of this chapter. The M4A affine-flat branch corresponds to the baseline \(\bar q=\gamma\), \(\Xi=0\). The event-position nonflat selected-component geometry of the M6 variational sublemma supplies local nonzero Weyl shear and, through (15.77), a positive shear-history contribution. Together, these show that the UGS geometric generator has distinguishable shear-free and shear-sensitive branches.
+
+### 15.6.2 Correspondence with §3.2: Caustics and the Adjacent-Diamond Mechanism
+
+Stanford gravity paper v1 §3.2 explains that when a null congruence focuses or develops a caustic before reaching the target cut, an adjacent causal diamond and a new truncated boundary can be used to continue the local geometric description. Equations (15.40)–(15.43) of M4A give positive area and caustic exclusion for every retained M3 segment. If an actual null geodesic develops a caustic under a longer shear-sensitive extension, UGS does not place the segment, whose regular embedding has been lost, into the same regular chart. Instead, it selects another available event germ according to the complete-state type and source/history provenance, or retains a geometric-unavailability/residual marker.
+
+### 15.6.3 Correspondence with §3.6: Matching Fields across Subregions
+
+The M5 null patches, caps, and corner in this chapter provide the boundary-geometric carrier required by §3.6. The objects compared on the two sides are the pullbacks of the metric/coframe, connection, and compatible characteristic data on the same actual cut/overlap. The common-corner normalization
+\[
+g(\mathcal l_-,\mathcal l_+)=-2
+\]
+and the cap/null matching (15.90)–(15.99) are geometric inputs. However, existence of the M5 geometry alone must not be identified with all subregion connection variables, edge-mode symplectic forms, Hamiltonian boundary charges, or quantum gluing laws.
+
+### 15.6.4 Results Established in This Chapter
+
+This chapter has derived the geometric objects required by M4 and M5 from the complete UGS recursive chain:
+
+- From the M2 metric and two M3 null patches, it obtains the M4 screen metric, area, expansion, shear, Raychaudhuri equation, and caustic exclusion on the truncated segments.
+- From the same source-conditioned geometry, it obtains the M5 null normals, non-affinity, normal-bundle connection, transverse-null data, spacelike caps, null–cap matching, and common corner.
+- On the M2 affine-flat class, it inverts the complete characteristic generators to recover \((c_s,r_s)\), proving injectivity of metric reconstruction within that class.
+- Complete-successor-state recomputation, Borel pushforward, and the finite-to-countable recursive theorem / Complete Recursive Closure Theorem / UGS Finite-to-Countable Evolution Theorem provide finite-to-countable recursive propagation.
+- The independent event-position selected-component metric on the finite source–chart carrier shows that UGS source-conditioned geometry can generate nonzero Weyl tidal shear and, according to Stanford gravity paper v1 (3.26)–(3.27), a positive shear-history clock effect.
+- The Internal Observation Lemma–Recursive Projection Naturality Lemma connects common parent-state source-cell germs, canonical rational local patches, the registered chart Borel decomposition, and the fixed mother-source residual-mass identity to the actual M4/M5 geometric carrier.
+- The area and frame/orientation data of the M5 corner are passed exactly to the M6B charge/Kirillov–Kostant–Souriau formula, retaining the branchwise selector values and the original restrictions on the common spin sector.
+
+The next mathematical interface, M6, starts from the \(e,\omega\) fields, two null patches, caps, corner, normalization, and characteristic data already supplied by M5. It constructs the first-order phase space, edge modes, presymplectic/symplectic structure, boundary flux, and corner charges. M6 continuous physical evolution is then established through the corresponding boundary Hamiltonian and the subsequent Stone generator.
+
+**Theorem 15.6 (Global Optical and Characteristic-Boundary Closure of M4–M5 on the Regular Carrier).** For the two truncated null hypersurface patches on the regular Lorentzian event-germ carrier generated by M3, the statewise Borel optical constructor of M4, its optical scalars and shear readout, caustic/conjugate-point exclusion, and countable-depth lift hold for every admissible state in the declared carrier. Thus M4 satisfies its original definition.
+
+On the M2 affine-flat solution class and the exact M3 truncated null-patch/spacelike-cap/common-corner boundary complex, the M5 characteristic/cap/corner data package, matching conditions, completeness and uniqueness within the declared class, and complete-state Borel/recursive lift are all closed. Thus M5 satisfies its original definition.
+
+**Dependencies and non-expansion of scope.** M4 receives the same metric, coframe, event chart, and truncated null-hypersurface segments generated in the preceding chapters. M5 receives the same-source geometry of M2/M3/M4 and the exact null/cap/corner complex.
+
+# Chapter 16. First-Order Variation, Edge Modes, and the Reduced Boundary Phase Space: M6
+
+### 16.1 M6: Palatini–Holst Variation, Edge Modes, and Corner Charges
+
+On the affine-flat regular Lorentzian carrier generated by M2/M3 and the M5 boundary complex, define
+\[
+P_{IJ}(e)=\frac12\epsilon_{KLIJ}e^K\wedge e^L
++\gamma^{-1}e_I\wedge e_J,
+\]
+and the Palatini–Holst Lagrangian
+\[
+L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ}(\omega).
+\]
+Its standard first-order presymplectic potential is
+\[
+\theta_{\rm PH}(\delta)
+=\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ}.\tag{16.2}
+\]
+The corresponding current is
+\[
+\varpi_{\rm PH}(\delta_1,\delta_2)
+=\frac1{2\kappa}
+\left(
+\delta_1P_{IJ}\wedge\delta_2\omega^{IJ}
+-\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}
+\right).\tag{16.3}
+\]
+On linearized solutions of the equations of motion, \(d\varpi=0\). Stokes' theorem for a region bounded by two homologous hypersurfaces and a side boundary gives
+\[
+\int_{\Sigma_2}\varpi
+-\int_{\Sigma_1}\varpi
++\int_{\mathcal B}\varpi=0.\tag{16.4}
+\]
+This is the complete first-order tangent flux. The pullback of \(\varpi_{\rm PH}\) may vanish when restricted to an affine family, but that does not imply that the complete current vanishes.
+
+The normal/screen decomposition of M5 determines the reference boundary-frame bundle. The relative Lorentz frame \(v\) is an extended phase-space coordinate, not a new random source. The extended potential is
+\[
+\Theta_\Sigma^{\rm ext}
+=\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}
++\frac1{2\kappa}\int_{\partial\Sigma}
+P_{IJ}(\delta v\,v^{-1})^{IJ}.\tag{16.5}
+\]
+For a field-independent Lorentz parameter \(\lambda\), the corner charge
+\[
+Q_S[\lambda]
+=-\frac1{2\kappa}\int_S P_{IJ}\lambda^{IJ}
+\]
+is obtained by contraction with the extended potential and is integrable on the declared integrability domain. The Maurer–Cartan identity gives the Lorentz algebra. When the induced orientations on the two sides of a common interface are opposite,
+\[
+Q_{S_L}[\lambda]+Q_{S_R}[\lambda]=0,
+\]
+so the diagonal gluing constraint is first class.
+
+If the potential representative is changed by \(+dY\), Stokes' theorem gives the bulk-potential change \(+\int_S Y\). The paired edge representative changes simultaneously by \(-\int_S Y\), so the total extended potential, its field-space derivative, and the charge/gluing system are invariant. Unpaired \(dY\) shifts and additional independent boundary actions are outside this conclusion.
+
+The allowed \(Y\) in this paper is a field-space one-form on the declared field-space/boundary chart, valued in spacetime two-forms, with sufficient field-variable regularity for \(dY\), its variation on admissible tangents, its boundary pullback, and the corner integral to be defined. Its domain must be compatible with the fixed M6 variational representative, M5 boundary embedding, and corresponding tangent space. An allowed representative transformation is not an arbitrary formal \(dY\): the change of the bulk potential must be exactly compensated by the opposite edge/corner representative. Only under this paired condition are the total extended potential, its field-space differential, charges, and gluing constraints invariant. Unpaired \(dY\) shifts and additional independent boundary actions are not covered.
+
+**Theorem 16.1 (M6).** On the affine-flat regular Lorentzian carrier and its M3/M5 boundary complex originally declared for M6, equations (16.1)–(16.7) give the connection/coframe variation, complete first-order covariant current, Lorentz edge extension, integrable corner charges, opposite-orientation gluing constraint, and paired-representative invariance. Closedness, nondegeneracy, and boundary compatibility of the reduced two-form hold on the original reduced carrier. This proof does not assert that an arbitrary nonflat radiative UGS background has been constructed.
+
+### 16.2 Detailed Proof of M6: Endogenous First-Order Phase Space, Lorentz Edge Modes, and Boundary Charges
+
+The proof uses the mathematical structure of complete recursion, finite-to-countable evolution, and the common source–field–phase correspondence and its naturality theorems.
+
+**Theorem 16.2 (Endogenous UGS Palatini–Holst Boundary Phase Space and M6 Reception).** Let \(X\) be a complete UGS state of the Complete Recursive Closure Theorem. Suppose the regular geometric readouts of Chapters 6 and 7 give, on the same source/owner/history record, a nondegenerate coframe \(e\), the M2 dual Plebanski branch, the M5 null/cap/corner complex, and the actual orientations/overlaps. Fix the original Immirzi-parameter convention and
+\[
+P_{IJ}(e)
+=\frac12\epsilon_{KLIJ}e^K\wedge e^L
++\gamma^{-1}e_I\wedge e_J,
+\qquad
+L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ}(\omega).
+\]
+Then, on the regular affine/first-order domains specified item by item in this chapter, M6A–M6F form a compatible collection: bulk connection/coframe variation, extended boundary potential, Lorentz edge-frame extension, integrable corner charges, opposite-orientation gluing constraints, nonflat first-order presymplectic flux, and covariance under paired \(dY\) representatives. All objects are determined by the same UGS-generated \(e\), the same \(\omega\), the same M5 boundary complex, and the same original source record.
+
+**Proof.**
+
+1. **From the coframe to first-order momentum.** Define \(P(e)\) from the M2 coframe and the fixed internal-orientation convention. This is not an arbitrary choice of a bivector field \(B\): on the M2 dual Plebanski branch, \(B_-=*_\eta(e\wedge e)\), and the fixed Holst map then gives \(P\). The bulk action used by M6 is the Palatini–Holst functional evaluated on this source-native coframe/connection.
+
+2. **Bulk variation and the connection equation.** Vary independently at first order:
+   \[
+   S_{\rm PH}[e,\omega]
+   =\frac1{2\kappa}\int_M P_{IJ}(e)\wedge F^{IJ}(\omega).
+   \]
+   Then
+   \[
+   \delta S_{\rm PH}
+   =\frac1{2\kappa}\int_M
+   \left(
+   \delta P_{IJ}\wedge F^{IJ}
+   +P_{IJ}\wedge D_\omega\delta\omega^{IJ}
+   \right).
+   \]
+   Integration by parts gives the bulk Euler terms \(E_I\) and \(D_\omega P_{IJ}\), and the boundary presymplectic potential
+   \[
+   \theta_{\rm M6}
+   =\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ}.
+   \]
+   By invertibility of the Holst map on the fixed-\(\gamma\), nondegenerate-coframe branch, the connection equation is compatible with the torsion/Cartan equation adopted in this chapter.
+
+3. **Edge-frame extension.** On the boundary introduce the relative Lorentz frame \(v\), transforming as \(v\mapsto h^{-1}v\) in synchrony with the gauge action on the bulk connection. The extended potential is
+   \[
+   \Theta_\Sigma^{\rm ext}
+   =\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}
+   +\frac1{2\kappa}\int_{\partial\Sigma}
+   P_{IJ}(\delta v\,v^{-1})^{IJ}.
+   \]
+   The second term records the edge degree of freedom of the relative frame, and
+   \(\omega^v=v^{-1}dv\) is the edge-frame connection.
+
+4. **Corner charges and gluing.** For fixed field-independent \(\lambda\), define
+   \[
+   Q_S[\lambda]
+   =-\frac1{2\kappa}\int_S P_{IJ}\lambda^{IJ}.
+   \]
+   Contraction of the extended potential gives this momentum map directly. On the declared integrability domain its Hamiltonian variation is exact, and
+   \[
+   \{Q[\lambda],Q[\mu]\}
+   =Q[[\lambda,\mu]].
+   \]
+   Two adjacent regions use the same pullback of \(P\) on their common cut but have opposite induced orientations, so
+   \[
+   Q_{S_L}[\lambda]+Q_{S_R}[\lambda]=0.
+   \]
+   This quotients the two-sided charges by the diagonal gluing constraint; the constraint is first class.
+
+5. **General first-order tangents and paired representatives.** For complete first-order variations \((\delta e,\delta\omega)\),
+   \[
+   \varpi(\delta_1,\delta_2)
+   =\frac1{2\kappa}
+   \left(
+   \delta_1P_{IJ}\wedge\delta_2\omega^{IJ}
+   -\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}
+   \right).
+   \]
+   On solutions of the linearized equations, \(d\varpi=0\). If the potential is shifted by an admissible \(\theta\mapsto\theta+dY\), the boundary/edge representative is simultaneously shifted by the paired compensation \(-\int_{\partial\Sigma}Y\). Stokes' theorem then leaves the total extended potential and its field-space exterior derivative invariant. Unpaired \(dY\) shifts are outside the theorem.
+
+6. **Recursion and provenance.** The geometric and boundary outputs above are derived readouts of the complete state. For a genuine successor \(X'=\mathbb G(X,\xi)\), recompute \(e',\omega',P'\), the boundary complex, and reception data on the complete successor state; do not freeze the parent geometry. Residuals without geometric certificates retain their original types and measures and are not reinterpreted as boundary surfaces. The finite-to-countable lift of the Complete Recursive Closure Theorem applies only to the Borel/typed augmentation on the corresponding declared carrier. \(\square\)
+
+The M6 geometric, variational, and boundary objects form a source-local reception package on the common regular affine first-order carrier. M6A–M6E give the connection, edge frame, corner, and nonflat covariant current; M6F incorporates the fixed boundary representative and paired \(dY\) compensation into the same extended phase space. The Palatini–Holst parameters \((\kappa,\gamma)\) are used according to the action convention fixed in this chapter; the next chapter continues with the source-coupled variational analysis.
+
+### Compatibility of the M6 Affine-Flat Background with the M7 Physical Root
+
+The original UGS background of M6 is the affine-flat regular Lorentzian carrier generated by M2:
+\[
+e_s^0=r_s\,dt,\qquad
+e_s^i=dx^i-c_s^i dt,\qquad
+\omega_s=0,\qquad F_s=0.
+\]
+This does not mean that the complete first-order covariant tangent space of M6 contains only affine-flat variations. The restricted affine-family tangents of M6A satisfy
+\[
+\delta_{\rm aff}\omega=0.
+\]
+M6E, on the same background, retains the independent first-order variables \(e,\omega\), and its linearized solutions satisfy
+\[
+d(\delta e^I)+\delta\omega^I{}_J\wedge e_s^J=0,
+\qquad
+\delta F^{IJ}=d(\delta\omega^{IJ}).
+\]
+Thus, in general, \(\delta\omega\ne0\) and \(\delta F\ne0\) are allowed. These are different-sized tangent spaces at the same background and are not contradictory.
+
+The M7 \(z_\star\) is the common physical zero of the complete PH/coframe, independent-connection, ADM, and M6-reception residuals on a fixed original source root. The vector \(v_{\rm N3}\) is a registered tangent of the source-to-field map on that same root. The M7 N3 readout retains \(\delta e_{\rm N3}\), \(\delta\omega_{\rm N3}\), \(\delta F_{\rm N3}\), and the complete M6 bulk/edge/moving-cut/corner/gluing/interface/paired-\(dY\) reception. Thus the correct M6-to-M7 statement is complete first-order reception and on-shell field-space compatibility on the same source root. It should not be misstated as “M6 has constructed arbitrary finite nonflat UGS backgrounds and their recursive path laws,” nor does the original M6/M7 interface require that stronger claim.
+
+This distinction also explains why the restricted result of M6A cannot replace the complete first-order response of M7 N3. M7 must use the complete first-order covariant current and complete M6 reception of M6E, rather than compressing all N3 variations back into the restricted affine-family tangent space.
+
+The specific data received by the next chapter are \(e,\omega,P,F\) on the same source root; the source-compatible Hilbert pairing; the M6 bulk/edge/corner/gluing/paired-\(dY\) representatives; and the common admissible metric/first-order tangent. M7 then differentiates the original Gibbs source action with respect to the same metric, constructs \(T_H\), and compares source and geometric responses on that same M6 reception domain.
+
+The proof basis of this chapter is the coframe construction theorem, M5A, and M6A–M6F; §§16.1–16.11 below expand all definitions and formulas. The Lorentzian metric, coframe, and finite causal diamond have been generated from the complete UGS state, and the optical data, characteristic data, caps, and corner are generated on the same M3 boundary complex.
+
+M6 now answers the following question: how do the four-frame, null boundary, caps, and corner already generated by UGS uniquely determine a source-local connection, and how are the first-order covariant phase space, boundary-frame extension, Lorentz momentum map, gluing matching, and fixed-representative gluing law established on it?
+
+Two basic conventions are required.
+
+First, what UGS endogenously supplies here is the geometric background, boundary carrier, source/owner/history, and recursive measure structure. The Palatini–Holst functional and its constants \(\kappa,\gamma\), used by M6, are first-order gravitational variational data declared by this interface. We vary that functional directly, but do not claim that the UGS probability recursion alone derives the form of the action or the numerical values of its constants. The fixed Plebanski simplicity branch and coframe of M2 provide the geometric input to this functional.
+
+Second, “global” in M6 is relative to the UGS-generated regular Lorentzian affine carrier \(S_{\rm reg}^{\rm aff}\) and its complete path law under the Complete Recursive Closure Theorem. It does not assign the same Lorentzian boundary bundle to arbitrary PSC states, all typed residuals, or arbitrary finite nonflat spacetimes. All residual, terminal, unresolved, pending-restart, and geometrically unavailable records remain in their original types and measures.
+
+### 16.1.1 Complete State and Unique Recursive Mother Kernel
+
+Start again from the complete state of the Complete Recursive Closure Theorem and retain the recursive description:
+\[
+X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
+\Gamma_n,P_n,I_n,K_n,D_n).\tag{16.8}
+\]
+Internal observation \(O_n\) determines the source-conditioned entry, while \(\Gamma_n\) records primitive owners and genealogy. One step is
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),
+\qquad
+\xi_{n+1}\sim\Lambda(\mathcal O_n(X_n),d\xi),
+\]
+and
+\[
+K_n(X_n,B)=
+\int\mathbf1_B(\mathbb G_n(X_n,\xi))
+\,\Lambda(\mathcal O_n(X_n),d\xi).
+\]
+M6 introduces no new random source, independent connection kernel, or independent boundary-event generator. It only maps the existing complete state to a collection of typed geometric-variational observables.
+
+### 16.1.2 M2 Coframe and M5 Boundary Complex
+
+For any \(s\) on the declared regular affine carrier, M2 gives
+\[
+e_s^0=r_sdt,\qquad
+e_s^i=dx^i-c_s^i dt,\qquad r_s>0,
+\]
+and
+\[
+g_s=\eta_{IJ}e_s^I\otimes e_s^J
+=-r_s^2dt^2+|dx-c_sdt|^2.
+\]
+Here \((c_s,r_s)\) are constant on the affine event chart of each state. M5 gives, on the same state,
+\[
+\partial\mathcal R_s
+=\mathcal H_s^-\cup\mathcal H_s^+
+\cup\Sigma_s^-\cup\Sigma_s^+,
+\qquad
+S_s=\mathcal H_s^-\cap\mathcal H_s^+,
+\]
+together with cap/null incidence, the common corner, orientation, and normalized null pair
+\[
+\mathcal l_- =\frac{k_-}{r_s},\qquad
+\mathcal l_+ =\frac{k_+}{r_s},\qquad
+g_s(\mathcal l_-,\mathcal l_+)=-2.
+\]
+On a common geometric interface shared by two sides, the M5 pullback identifies the same induced metric, coframe, and common frame; the induced orientations of the two regions are opposite.
+
+These are the core inputs to M6. The connection, momentum bivector, edge frame, and corner charges are all constructed on the same state, same source root, and same boundary incidence in (16.11)–(16.14).
+
+### 16.2.1 The Connection Is Not Assigned from Outside
+
+Each component of the M2 coframe is a constant-coefficient one-form on the declared affine chart:
+\[
+de_s^0=0,\qquad de_s^i=0.
+\]
+The torsion-free Cartan equation is
+\[
+T_s^I=de_s^I+\omega_s^I{}_J\wedge e_s^J=0.
+\]
+Since \(e_s\) is nondegenerate, the metric-compatible torsion-free connection is unique. Equations (16.15)–(16.16) therefore give
+\[
+\boxed{\omega_s^{IJ}=0.}
+\]
+Hence
+\[
+F_s^{IJ}=d\omega_s^{IJ}
++\omega_s^I{}_K\wedge\omega_s^{KJ}=0,
+\qquad T_s^I=0.
+\]
+This is the Levi–Civita spin connection uniquely determined by the UGS-generated M2 four-frame through the Cartan equation.
+
+For a tangent to the same affine family,
+\[
+\delta_{\rm aff}e^0=(\delta r)dt,
+\qquad
+\delta_{\rm aff}e^i=-(\delta c^i)dt.\tag{16.19}
+\]
+The quantities \(\delta r,\delta c^i\) are spacetime-coordinate independent on the chart. Therefore \(d(\delta_{\rm aff}e^I)=0\). Varying (16.16) and using \(\omega_s=0\) gives
+\[
+d(\delta_{\rm aff}e^I)
++\delta_{\rm aff}\omega^I{}_J\wedge e_s^J=0.
+\tag{16.20}
+\]
+The unique solution for the nondegenerate coframe is
+\[
+\boxed{\delta_{\rm aff}\omega_s^{IJ}=0.}
+\tag{16.21}
+\]
+This conclusion holds throughout the chart for the restricted affine tangent family.
+
+### 16.2.2 Palatini–Holst Momentum, Potential, and Restricted Presymplectic Pullback
+
+Define
+\[
+P_{IJ}(e)=
+\frac12\epsilon_{KLIJ}e^K\wedge e^L
++\frac1\gamma e_I\wedge e_J,
+\]
+and use the Palatini–Holst Lagrangian fixed in this chapter:
+\[
+L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ}.
+\tag{16.23}
+\]
+The standard bulk potential is
+\[
+\boldsymbol\theta_{\rm PH}(\delta)
+=\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ}.
+\tag{16.24}
+\]
+By (16.21),
+\[
+\boldsymbol\theta_{\rm PH}|_{\mathcal V_{\rm aff}}=0.
+\tag{16.25}
+\]
+Its field-space exterior derivative is
+\[
+\boldsymbol\varpi_{\rm PH}(\delta_1,\delta_2)
+=\frac1{2\kappa}
+\left(
+\delta_1P_{IJ}\wedge\delta_2\omega^{IJ}
+-\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}
+\right).
+\tag{16.26}
+\]
+On the fixed-frame affine family declared in (16.19),
+\[
+\boxed{
+\boldsymbol\varpi_{\rm PH}|_{\mathcal V_{\rm aff}}=0.
+}
+\tag{16.27}
+\]
+The Palatini and Holst parts separately satisfy this restricted identity.
+
+### 16.2.3 The Restricted Zero Flux Does Not Contradict the Complete First-Order Flux
+
+Equation (16.27) of M6A says only that the pullback of the covariant presymplectic form vanishes on a particular, smaller affine-family tangent subspace. It does not mean that the symplectic flux of the complete gravitational phase space vanishes.
+
+M6E considers independent first-order variables \((e,\omega)\) on the same UGS background and their complete first-order tangents. Direct variation of (16.23) gives
+\[
+\delta L_{\rm PH}
+=E_I\wedge\delta e^I
+-\frac1{2\kappa}DP_{IJ}\wedge\delta\omega^{IJ}
++d\boldsymbol\theta_{\rm PH}(\delta),
+\tag{16.28}
+\]
+where \(E_I=0\) is the coframe equation and \(DP_{IJ}=0\) is the connection equation. On the nondegenerate-coframe branch and the declared non-self-dual parameter range, (16.29) is equivalent to the torsion-free branch. At the linearized level,
+\[
+\delta(DP_{IJ})=0,\qquad \delta E_I=0.
+\]
+By (16.26), a general \(\delta\omega\) remains allowed on the complete tangent space, and its current need not vanish:
+\[
+\boxed{
+\boldsymbol\varpi_{\rm PH}(\delta_1,\delta_2)
+=\frac1{2\kappa}
+\left(
+\delta_1P_{IJ}\wedge\delta_2\omega^{IJ}
+-\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}
+\right).
+}
+\tag{16.31}
+\]
+On two solutions of the linearized equations, antisymmetrized second variation gives
+\[
+d\boldsymbol\varpi_{\rm PH}(\delta_1,\delta_2)=0.
+\tag{16.32}
+\]
+The relationship between M6A and M6E is therefore the standard subspace-restriction relationship:
+\[
+T\mathcal V_{\rm aff}
+\subset T_{\rm PH}^{(1)}(e_s,\omega_s),
+\qquad
+\boldsymbol\varpi_{\rm PH}|_{T\mathcal V_{\rm aff}}=0,
+\tag{16.33}
+\]
+while the complete linearized first-order tangent space retains its nontrivial pairing. Thus M6E is a first-order tangent theorem based on the endogenous UGS structure.
+
+### 16.2.4 Lifting Admissible UGS Source Tangents to Complete PH First-Order Tangents
+
+Let \(T\mathsf{UGS}_{\rm adm}(X_\star)\) denote the originally admissible differentiable source-arrow tangents at a fixed UGS source root, and let \(T_{\rm PH}^{(1)}(z_\star)\) denote the solution space of the linearized complete first-order PH field equations at the same physical root \(z_\star=(e_\star,\omega_\star,\ldots)\). Differentiating the source-to-field constructor defines
+\[
+\mathfrak L_\star:
+T\mathsf{UGS}_{\rm adm}(X_\star)
+\longrightarrow T_{\rm PH}^{(1)}(z_\star),
+\qquad
+u\longmapsto\delta z_u.
+\]
+Here \(\delta z_u\) must include both \(\delta e_u\) and the independent connection variation \(\delta\omega_u\). If, on the nondegenerate torsion-free branch, \(\delta\omega_u\) is eliminated by Cartan reconstruction, that reconstruction must retain its equivalence to the linearized connection equation; the independent connection equation cannot simply be discarded.
+
+The acceptance identities for the admissible lift are
+\[
+\begin{aligned}
+D\mathscr E_{\rm PH}(z_\star)\delta z_u&=0,\\
+D\mathscr E_{\rm conn}(z_\star)\delta z_u&=0,\\
+D\mathscr C_{\rm ADM}(z_\star)\delta z_u&=0,\\
+D\mathscr B_{\rm M6}(z_\star)\delta z_u&=0.
+\end{aligned}
+\]
+The last term includes complete reception by the bulk, edge, moving cut, corner, gluing, interface, and paired \(dY\) representative. Thus the source tangent used in this paper is not an arbitrary formal PH variation: after lifting by \(\mathfrak L_\star\), it lies in the on-shell M6 reception domain at the same root.
+
+### 16.3.1 The Reference Boundary Frame Is Determined by M2/M5
+
+On a null hypersurface patch, define from the M5-normalized null pair
+\[
+U=\frac{\mathcal l_-+\mathcal l_+}{2},
+\qquad
+N=\frac{\mathcal l_--\mathcal l_+}{2}.
+\]
+Equation (16.14) verifies
+\[
+g(U,U)=-1,\qquad
+g(N,N)=1,\qquad
+g(U,N)=0.
+\]
+The screen plane is the orthogonal complement of the normal plane \(\operatorname{span}(U,N)\). On each regular angular chart, choose an oriented orthonormal screen frame pair \((E_{1,\alpha},E_{2,\alpha})\). Then
+\[
+\mathcal F_{\alpha,s}
+=(U,N,E_{1,\alpha},E_{2,\alpha})
+\]
+is an oriented orthonormal frame. Its components in the internal M2 frame give
+\[
+\Lambda_{\alpha,s}\in SO^+(1,3).
+\]
+On chart overlaps,
+\[
+\Lambda_{\beta,s}
+=\Lambda_{\alpha,s}h_{\alpha\beta,s},
+\qquad
+h_{\alpha\beta,s}\in SO(2)_{\rm screen}.
+\tag{16.38}
+\]
+This uses the frame bundle of the existing screen metric; it does not assume the existence of a global smooth tangent-frame pair on the entire sphere \(S^2\).
+
+Thus the M6B reference boundary-frame bundle is the oriented frame bundle of the normal/screen decomposition already generated by M5:
+\[
+TM|_B=\mathcal N_B\oplus\mathcal S_B.
+\]
+It adds no metric, normal, cut, endpoint, or boundary incidence.
+
+### 16.3.2 The Relative Lorentz Frame Is an Extended Phase-Space Coordinate, Not a New Random Source
+
+On the reference frame bundle introduce the relative Lorentz frame
+\[
+v_{\alpha,s}:U_\alpha\cap B\to SO^+(1,3),
+\]
+and let the physical boundary frame be
+\[
+\widehat\Lambda_{\alpha,s}
+=\Lambda_{\alpha,s}v_{\alpha,s}.
+\]
+This recovers a frame adapted to M5; a generally nonconstant \(v(x)\) records the actual change of the boundary frame relative to the bulk frame.
+
+The \(\Lambda_{\alpha,s}\) and their transition functions are generated endogenously by UGS M2/M5 geometry. The variable \(v\) is a relative-frame coordinate added in the boundary variational phase space. This preserves both the original UGS geometry and the variational freedom of boundary edge modes.
+
+Use the M6B left-action convention
+\[
+e\mapsto ge,\qquad
+\omega\mapsto g\omega g^{-1}+g\,dg^{-1},
+\qquad
+v\mapsto gv.
+\]
+Define dressed fields
+\[
+e^v=v^{-1}e,\qquad
+\omega^v=v^{-1}\omega v+v^{-1}dv.
+\]
+They are invariant under the simultaneous transformation. On the UGS affine-flat background,
+\[
+\boxed{
+\omega_s^v=v^{-1}dv,
+\qquad
+F[\omega_s^v]=v^{-1}F[\omega_s]v=0.
+}
+\]
+Thus the relative boundary frame can have a nontrivial Maurer–Cartan connection even when the bulk canonical frame has \(\omega_s=0\); this does not amount to adding a new curvature source to the bulk.
+
+### 16.3.3 Extended Palatini–Holst Potential
+
+For a three-dimensional hypersurface \(\Sigma\) and two-dimensional corner \(S=\partial\Sigma\), M6B chooses
+\[
+\boxed{
+\Theta_\Sigma^{\rm ext}
+=\frac1{2\kappa}\int_\Sigma
+P_{IJ}\wedge\delta\omega^{IJ}
++\frac1{2\kappa}\int_S
+P_{IJ}(\delta v\,v^{-1})^{IJ}.
+}
+\tag{16.45}
+\]
+The second term is a field-space one-form defined independently on the two-dimensional corner. It is not an erroneous pullback of a bulk spacetime three-form to a two-dimensional surface.
+
+Write \(\chi=\delta v\,v^{-1}\). The right Maurer–Cartan identity gives
+\[
+\delta\chi=\frac12[\chi,\chi].
+\]
+Hence the edge presymplectic contribution is
+\[
+\boxed{
+\Omega_S^{\rm edge}
+=\frac1{2\kappa}\int_S
+\left(
+\delta P_{IJ}\,\chi^{IJ}
++\frac12P_{IJ}[\chi,\chi]^{IJ}
+\right).
+}
+\tag{16.48}
+\]
+Together with the bulk \(\delta P\wedge\delta\omega\) term, this forms the extended presymplectic structure. Nondegeneracy of the presymplectic form is not assumed at this stage.
