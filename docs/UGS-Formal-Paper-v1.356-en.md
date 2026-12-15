@@ -1621,7 +1621,7 @@ e_s^0\wedge e_s^1\wedge e_s^2\wedge e_s^3
 \]
 Moreover, \(r_s>0\) and the future cone is selected by \(\tau=dt\geq0\), so \(e_s^0\) agrees with the source-generated future orientation. Equations (14.75)–(14.77) simultaneously establish metric compatibility, nondegeneracy, orientation, and time orientation.
 
-Since \((c_s,r_s)\) are Borel selectors and (14.73) consists of algebraic operations, \(s\mapsto e_s^I,g_s\) is a Borel field on the regular carrier.
+Since \((c_s,r_s)\) are Borel selectors and (14.74) consists of algebraic operations, \(s\mapsto e_s^I,g_s\) is a Borel field on the regular carrier.
 
 ### 14.3.2 The Dual Plebanski Simplicity Branch
 
@@ -1685,9 +1685,9 @@ The successor values \((c_{s'},r_{s'})\) may change. What M2 preserves is the re
 
 On the A0 single-owner free-flight witness of Proposition 14.5, \((c_s,r_s)\) are constant in the affine chart, so the coframe is constant there; the torsion-free spin connection can be chosen to vanish in that chart.
 
-**Theorem 14.7 (M2: Endogenous UGS Oriented Coframe and Fixed Dual Plebanski Branch).** On the regular Lorentzian carrier admissible under the Global Geometric Lifting Lemma as declared for M1, the Borel selectors \((c_s,r_s)\) of the same complete UGS state determine, pointwise by (14.73), a unique invertible, positively oriented, time-oriented coframe and the same M1 metric. Under the fixed internal convention (14.79), (14.80) gives the dual Plebanski simplicity branch. This field is natural on verified R1 overlaps and is recomputed by the same constructor on genuine R3 successor states. Therefore M2 holds on the declared regular Lorentzian carrier and verified R1 atlas.
+**Theorem 14.7 (M2: Endogenous UGS Oriented Coframe and Fixed Dual Plebanski Branch).** On the regular Lorentzian carrier admissible under the Global Geometric Lifting Lemma as declared for M1, the Borel selectors \((c_s,r_s)\) of the same complete UGS state determine, pointwise by (14.74), a unique invertible, positively oriented, time-oriented coframe and the same M1 metric. Under the fixed internal convention (14.79), (14.80) gives the dual Plebanski simplicity branch. This field is natural on verified R1 overlaps and is recomputed by the same constructor on genuine R3 successor states. Therefore M2 holds on the declared regular Lorentzian carrier and verified R1 atlas.
 
-**Proof.** Invertibility, orientation, time orientation, and the metric identity follow directly from (14.73)–(14.77). The simple dual branch follows from its definition in (14.80) and the nonzero four-volume. R1 pullback and Lorentz-frame covariance follow from (14.81)–(14.82); R3 state-functional recomputation follows from (14.83). Borel measurability follows from the Borel property of \((c_s,r_s)\) and the algebraic operations in the formulas. \(\square\)
+**Proof.** Invertibility, orientation, time orientation, and the metric identity follow directly from (14.74)–(14.78). The simple dual branch follows from its definition in (14.80) and the nonzero four-volume. R1 pullback and Lorentz-frame covariance follow from (14.81)–(14.82); R3 state-functional recomputation follows from (14.83). Borel measurability follows from the Borel property of \((c_s,r_s)\) and the algebraic operations in the formulas. \(\square\)
 
 The M3 construction introduces no new spacetime. It combines the already generated M1/M2 pair \((g_s,e_s)\) with the parent-state affine owner segment of the Internal Observation Lemma, the source-cell local patch of D16, and the event-chart endpoint estimates to generate a finite causal diamond from one complete UGS state.
 
