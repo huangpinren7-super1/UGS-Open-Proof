@@ -846,7 +846,7 @@ $\Lambda_{\alpha,s}$及其转移函数是UGS M2/M5几何内生生成的；(v)是
 
 采用M6B左作用约定 $e \mapsto ge,\quad\quad\omega \mapsto g\omega g^{- 1} + g,dg^{- 1},\quad\quad v \mapsto gv.$ 定义着装的场 $e^{v} = v^{- 1}e,\quad\quad\omega^{v} = v^{- 1}\omega v + v^{- 1}dv.$ 在同时变换下它们不变。对UGS仿射平坦背景， $\boxed{\omega_{s}^{v} = v^{- 1}dv,\quad\quad F\left\lbrack \omega_{s}^{v} \right\rbrack = v^{- 1}F\left\lbrack \omega_{s} \right\rbrack v = 0.}$ 因此相对的边界标架可以有非平凡毛雷尔–嘉当联络，即使体区典范的标架中$\omega_{s} = 0$；这不等于给体区添加新的曲率源。
 
-§16.3.3扩展的帕拉蒂尼–霍尔斯特势 对三维超曲面 $\Sigma$ 与二维角点 $S=\partial\Sigma$，M6B选择 $\boxed{\Theta_\Sigma^{\rm ext}=\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}+\frac1{2\kappa}\int_S P_{IJ}(\delta v\,v^{-1})^{IJ}}$。(16.45) 第二项是独立定义在二维角点上的场-空间1-形式；它不是将体区时空3-形式错误地拉回二维面后积分。记 $\chi=\delta v\,v^{-1}$。右毛雷尔–嘉当恒等式给出 $\delta\chi=\frac12[\chi,\chi]$，故边缘预辛贡献为 $\boxed{\Omega_S^{\rm edge}=\frac1{2\kappa}\int_S\left(\delta P_{IJ}\,\chi^{IJ}+\frac12P_{IJ}[\chi,\chi]^{IJ}\right)$。(16.48) 它与体区 $\delta P\wedge\delta\omega$ 项共同构成扩展的预辛形式。此处不要求预辛形式已经非退化。
+§16.3.3扩展的帕拉蒂尼–霍尔斯特势 对三维超曲面 $\Sigma$ 与二维角点 $S=\partial\Sigma$，M6B选择 $\boxed{\Theta_\Sigma^{\rm ext}=\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}+\frac1{2\kappa}\int_S P_{IJ}(\delta v\,v^{-1})^{IJ}}$。(16.45) 第二项是独立定义在二维角点上的场-空间1-形式；它不是将体区时空3-形式错误地拉回二维面后积分。记 $\chi=\delta v\,v^{-1}$。右毛雷尔–嘉当恒等式给出 $\delta\chi=\frac12[\chi,\chi]$，故边缘预辛贡献为 $\boxed{\Omega_S^{\rm edge}=\frac1{2\kappa}\int_S\left(\delta P_{IJ}\,\chi^{IJ}+\frac12P_{IJ}[\chi,\chi]^{IJ}\right)}$。(16.48) 它与体区 $\delta P\wedge\delta\omega$ 项共同构成扩展的预辛形式。此处不要求预辛形式已经非退化。
 
 对场-独立的边界参数 $\lambda:S\to\mathfrak{so}(1,3)$，并保持角点嵌入/定向固定，M6B边缘作用量的动量映射为 $\boxed{Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}P_{IJ}\lambda^{IJ}.}$ 变分得到 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\delta P_{IJ}\lambda^{IJ}.$ 由于$\lambda$在场空间中固定，右侧就是(16.50)的精确场-空间微分，因此荷可积。 若$\lambda$依赖$(e,\omega,v)$，则 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\left( \delta P_{IJ}\lambda^{IJ} + P_{IJ}\delta\lambda^{IJ} \right),$ 不能省略第二项；本节的可积性命题不作场-依赖的参数的额外扩张。
 
@@ -862,7 +862,7 @@ $Q_S^{\rm H}[\lambda]=-\frac1{2\kappa\gamma}\int_S e_I\wedge e_J\,\lambda^{IJ}.\
 
 M5的同源拉回和共同内部的-标架识别给出 $\iota_{L}^{*}P_{IJ} = \iota_{R}^{*}P_{IJ},$ 而诱导定向满足 $or\left( S_{L} \right) = - or\left( S_{R} \right).$ 对于同一个已识别的场-独立的$\lambda$，(16.50)、(16.59)与(16.60)直接推出 $\boxed{Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0.}$ 这不是令每一侧的荷单独为零，而是同一动量双向量在两个相反诱导方向下的定向抵消。 粘合前两侧可有独立相对的标架((v_L,v_R))。
 
-对角洛伦兹生成元为 $\mathcal{J}_{S}\lbrack\lambda\rbrack: = Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack.$ 匹配约束是 $\boxed{\mathcal{J}_{S}\lbrack\lambda\rbrack = 0\quad\text{对所有}\lambda:S\mathfrak{\rightarrow so}(1,3).}$ 结合两侧M6C荷代数， $\boxed{\mathcal{J}_{S}\lbrack\lambda\rbrack,\mathcal{J}_{S}\lbrack\mu\rbrack = \mathcal{J}_{S}\left\lbrack \lbrack\lambda,\mu\rbrack \right\rbrack.}$ 所以约束是第一类。 施加约束并对角商空间后，保留的是两区域之间的相对的标架数据。
+对角洛伦兹生成元为 $\mathcal J_S[\lambda]:=Q_{S_L}[\lambda]+Q_{S_R}[\lambda]$。匹配约束是 $\boxed{\mathcal J_S[\lambda]=0\quad\text{对所有 }\lambda:S\to\mathfrak{so}(1,3)}$。结合两侧M6C荷代数，$\boxed{\{\mathcal J_S[\lambda],\mathcal J_S[\mu]\}=\mathcal J_S[[\lambda,\mu]]}$。所以约束是第一类。施加约束并对角商空间后，保留的是两区域之间的相对标架数据。
 
 M5的零端帽接合处与零—零角点已有同一诱导的二-度量、归一化的零配对和共同的内部的标架，故(16.59)–(16.64)是实际M3/M5关联上的计算，不是抽象假设。 对有限个相邻区域求和时，每个内部的接口都成对出现、方向相反，内部荷项逐对抵消。
 
@@ -1558,7 +1558,7 @@ M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配�
 
 §19.11.3GNS表示与左正则作用 定理19.3的M9实性/反射/正性作用于原始准入的制备类。 共同准入有限配对 (\*)-代数上的左正则作用为 $\pi_{\cap}(a)\Psi_{\Sigma}(b) = \Psi_{\Sigma}(ab).$ 其乘法、伴随与单位作用量在该表示域上与原始切割配位兼容； 相应的闭包与正规性按希尔伯特表示的迹-密度、有界性与共同域结构确定。
 
-§19.11.4M10独立不交并因子化 M10 的输入是原始定义中的独立字面不交协边配对：$\mathcal M,\mathcal N)\in\mathfrak D_{\mathrm{ind}}^{\mathrm{adm,fc}$。 两组件具有独立本原源变量、无共享动力学变量、无交叉的相互作用，并具有有限闭合的配对。 由逐分量的UGS递归得到乘积源/路径律，再由典范的边界希尔伯特构造、乘积GNS与算子张量赋值得到 $\mathcal{H}_{\mathcal{M \sqcup N}} \cong \mathcal{H}_{\mathcal{M}} \otimes \mathcal{H}_{\mathcal{N}}.$ 连通的填充体具有不连通的边界、相关的分量与共享的-源相互作用属于不同的源类型，不采用上述独立乘积构造。 §19.11.5向连续时间与谱表示需求的证明输出 本章输出了下一章所需要的两项希尔伯特数据： 其一是由M9正的切割配对完成的固定切面希尔伯特/GNS空间； 其二是由M10独立的字面不交配对生成的典范的张量希尔伯特结构与逐因子的算子赋值。
+§19.11.4M10独立不交并因子化 M10 的输入是原始定义中的独立字面不交协边配对：$(\mathcal M,\mathcal N)\in\mathfrak D_{\mathrm{ind}}^{\mathrm{adm,fc}}$。 两组件具有独立本原源变量、无共享动力学变量、无交叉的相互作用，并具有有限闭合的配对。 由逐分量的UGS递归得到乘积源/路径律，再由典范的边界希尔伯特构造、乘积GNS与算子张量赋值得到 $\mathcal{H}_{\mathcal{M \sqcup N}} \cong \mathcal{H}_{\mathcal{M}} \otimes \mathcal{H}_{\mathcal{N}}.$ 连通的填充体具有不连通的边界、相关的分量与共享的-源相互作用属于不同的源类型，不采用上述独立乘积构造。 §19.11.5向连续时间与谱表示需求的证明输出 本章输出了下一章所需要的两项希尔伯特数据： 其一是由M9正的切割配对完成的固定切面希尔伯特/GNS空间； 其二是由M10独立的字面不交配对生成的典范的张量希尔伯特结构与逐因子的算子赋值。
 
 在下一章它们将与其他数学接口M3/M5柱集几何、M6约化哈密顿量结合，构造出连续物理时间表示、斯通生成元与谱函数演算。
 
