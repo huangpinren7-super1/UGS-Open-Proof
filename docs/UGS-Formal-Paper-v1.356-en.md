@@ -1170,7 +1170,7 @@ The future tangent directions read from actual velocity marks and affine segment
 Thus the source-local direction cone is
 \[
 C_{X_n,A_0}^+
-=\overline{\operatorname{cone}}
+=\overline{\operatorname{cone\,conv}}
 \{(1,v):v\in\operatorname{supp}\lambda_{X_n,A_0}\}.
 \]
 Equation (14.24) uses only genuinely admissible successor marks. The direction cone is the result of the complete UGS recursion as read out geometrically.
