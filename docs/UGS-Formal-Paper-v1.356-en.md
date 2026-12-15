@@ -612,7 +612,7 @@ The caps and boundary complex from M3/M5 generate a cylinder on a fixed cut \(\S
 \[
 U_\Sigma(t+s)=U_\Sigma(t)U_\Sigma(s),
 \qquad U_\Sigma(0)=I,
-\qquad U_\Sigma(t)^*=U_\Sigma(-t).
+\qquad U_\Sigma(t)^*=U_\Sigma(-t).\tag{12.1}
 \]
 The M6 reduced Hamiltonian is the source-local representative of this group on the common core domain. The geometric term from a moving embedding and the independent scalar-potential term are retained separately.
 
@@ -620,7 +620,7 @@ The M6 reduced Hamiltonian is the source-local representative of this group on t
 
 **Theorem 12.1 (M11 Continuous Physical-Time Group and Stone Generator).** On the original fixed-cut physical-time domain of M11, (12.1) defines a strongly continuous one-parameter unitary group. There is a unique self-adjoint operator \(\widehat H_\Sigma\) such that
 \[
-U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
+U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.\tag{12.2}
 \]
 On the common core domain, \(\widehat H_\Sigma\) agrees with the complete M6 reduced Hamiltonian, including the moving-embedding-surface charge term and the independent \(\partial_t\chi_t^{\rm pot}\) term.
 
@@ -636,7 +636,7 @@ Hence weak continuity on the core implies strong continuity there; uniform bound
 
 By Stone's theorem and the spectral theorem,
 \[
-\widehat H_\Sigma=\int_{\mathbb R}E\,dP_\Sigma(E),
+\widehat H_\Sigma=\int_{\mathbb R}E\,dP_\Sigma(E).\tag{12.3}
 \]
 where \(P_\Sigma\) is a projection-valued measure. The original M12 spectral-trace requirements are: a finite lower spectral bound on the same physical Hilbert space; finiteness of every originally admissible compatible pairing; and the same readout of the original Lorentzian trace on the Stone spectral projections.
 
@@ -645,22 +645,25 @@ Suppose the closed quadratic form on this same carrier satisfies
 \mathfrak e_\Sigma
 =\mathfrak q_{\mathrm{Stone},\Sigma}
 -c_\Sigma\langle\cdot,\cdot\rangle,
-\qquad \mathfrak e_\Sigma\geq0.
+\qquad \mathfrak e_\Sigma\geq0.\tag{12.4}
 \]
 Then \(\widehat H_\Sigma\geq c_\Sigma I\), with \(c_\Sigma>-\infty\). For the original admissible compatible domain \(\mathfrak D_{\rm adm}\),
 \[
 \left|\zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))\right|<\infty,
-\qquad (F,G)\in\mathfrak D_{\rm adm}.
+\qquad (F,G)\in\mathfrak D_{\rm adm}.\tag{12.5}
 \]
 On the original spectral-projection/trace-readout domain, define
 \[
-\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(P_\Sigma(B)).
+\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(P_\Sigma(B)).\tag{12.6}
 \]
-This is a positive measure with support in \([c_\Sigma,\infty)\). For originally admissible compact-energy smearing functions \((g,h)\),
+This is a positive measure with support
+\[
+\operatorname{supp}\nu_\Sigma\subseteq[c_\Sigma,\infty).\tag{12.7}
+\] For originally admissible compact-energy smearing functions \((g,h)\),
 \[
 \zeta_L(\operatorname{cl}_\Sigma
 (F_{\Sigma,g}^\dagger F_{\Sigma,h}))
-=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)<\infty.
+=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)<\infty.\tag{12.8}
 \]
 
 **Theorem 12.2 (M12 Spectral Pairing and Finiteness Requirements).** On the same original cut, physical Hilbert space, M11 Stone generator, and original \(\tau_L\), Stage I's lower bound, Stage II's finiteness of admissible pairings, and Stage III's Hilbert-algebra trace/projection-valued-measure lift jointly give (12.6)–(12.8), and satisfy the finite spectral-window and compatible-contraction requirements of the original spectral-trace construction.
