@@ -3264,7 +3264,7 @@ and
 \[
 K_n(X_n,B)=
 \int\mathbf1_B(\mathbb G_n(X_n,\xi))
-\,\Lambda(\mathcal O_n(X_n),d\xi).
+\,\Lambda(\mathcal O_n(X_n),d\xi).\tag{16.10}
 \]
 M6 introduces no new random source, independent connection kernel, or independent boundary-event generator. It only maps the existing complete state to a collection of typed geometric-variational observables.
 
