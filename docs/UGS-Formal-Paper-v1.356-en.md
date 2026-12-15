@@ -1260,7 +1260,8 @@ By continuity of \(f_0\), there are an open neighborhood \(U\) and \(c_0>0\) suc
 \[
 f_0(x,v)\geq c_0>0\qquad ((x,v)\in U).
 \tag{14.34}
-] Fix a rational position box \(Q_x\), a rational velocity center \(v_c\in\mathbb Q^3\), and a rational radius \(r>0\) such that
+\]
+Fix a rational position box \(Q_x\), a rational velocity center \(v_c\in\mathbb Q^3\), and a rational radius \(r>0\) such that
 \[
 \overline Q_x\times\overline B_r(v_c)\subset U.
 \tag{14.35}
