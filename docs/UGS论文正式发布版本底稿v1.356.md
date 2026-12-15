@@ -336,7 +336,7 @@ M1 的四维切向空间来自内部观察引理的父态仿射物理的线段�
 
 由实际速度标记与仿射线段读出的未来切向方向为 $\delta_{X_n}(z)=\left(1,v_n(X_n,z)\right)\in\mathbb R\oplus\mathbb R^3$。故相应的源本地方向锥是 $C_{X_n,A_0}^{+}=\overline{\operatorname{cone}}\left\{(1,v):v\in\operatorname{supp}\lambda_{X_n,A_0}\right\}$。(14.24) 只使用真实准入的后继标记。方向锥是 UGS 完整递归在物理几何读出上的结果。
 
-§14.1.2 局部几何芽：从共同父态源单元中提取 几何芽的作用是把递归历史、首根 排序、禁止集约束和所有者谱系 转成物理位置方向上的局部几何载体。内部观察引理的规范对象是 $\mathsf J_n(\alpha_{\rm src,n},\tau,\Gamma)=\operatorname{Germ}_{x_o(\tau)}\bigl(\mathcal S_n(\alpha_{\rm src,n},\tau,\Gamma)\bigr)$。这里\alpha_{\rm src,n}$ 只记录共同父态源数据：本原父态标记、所有者谱系、分支-不变的指针/线段谱系与生成 深度； $\mathcal{S}_{n}$ 是在指定本原物理的-位置坐标上的共同源单元截面。 其约束由父态仿射线段、首根不等式、硬-核心域/禁止集来源链和所有者/线段谱系共同决定。
+§14.1.2 局部几何芽：从共同父态源单元中提取 几何芽的作用是把递归历史、首根 排序、禁止集约束和所有者谱系 转成物理位置方向上的局部几何载体。内部观察引理的规范对象是 $\mathsf J_n(\alpha_{\rm src,n},\tau,\Gamma)=\operatorname{Germ}_{x_o(\tau)}\bigl(\mathcal S_n(\alpha_{\rm src,n},\tau,\Gamma)\bigr)$。这里 $\alpha_{\rm src,n}$ 只记录共同父态源数据：本原父态标记、所有者谱系、分支-不变的指针/线段谱系与生成 深度； $\mathcal{S}_{n}$ 是在指定本原物理的-位置坐标上的共同源单元截面。 其约束由父态仿射线段、首根不等式、硬-核心域/禁止集来源链和所有者/线段谱系共同决定。
 
 在已登记的正则有限半代数源单元分层上，内部观察引理的芽提取器是博雷尔的。内部观察引理定理5.2给出递归更新方块：$\mathsf J_{n+1}\circ\mathsf A_n=\mathsf U_n^{\rm geom}\circ(\mathsf J_n,\operatorname{id}_{z_{n+1}})$。因此，真实父到子几何芽的变化是原始UGS构造器的派生更新。若芽提取器所需的源/所有者/线段来源链不完整，或源单元处在并列、擦触、近别名等非正则层，则不能伪造一个光滑芽；该部分应保留在既有类型化几何的残差中。
 
