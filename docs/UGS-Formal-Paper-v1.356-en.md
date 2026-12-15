@@ -376,7 +376,7 @@ From the event chart, internal affine-segment anchor, and positive chart margin 
  \delta_s=\frac{T(s)}4,\qquad
  \overline{\mathcal D}_s^\delta
  =\overline{\mathcal D}_s\cap
- \{t_-+\delta_s\le t\le t_+-\delta_s}.
+ \{t_-+\delta_s\le t\le t_+-\delta_s\}.
 \]
 whose boundary consists of two null patches, two spacelike caps, and a common corner.
 
