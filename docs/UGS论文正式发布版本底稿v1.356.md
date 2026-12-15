@@ -1010,7 +1010,7 @@ $$ K_n(X_n,\mathsf X_{n+1}^{\rm phys}) +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1. 
 
 §17.1.2原始吉布斯源作用量 在离散递归作用原理§16的原始共同源—历史—图册载体源上下文上， 固定活动参数$\mu = \epsilon^{- 2}$，令完整源微观权重由原始((f_0))、硬-核心域定义域、禁止集和原始因子的/活动因子确定。 其源自由能为 $\boxed{ \mathcal A_{\rm GC}(s) =-\log Z_\epsilon(F_s) =\inf_Q\left\{ D(Q\Vert m)+\mathbb E_QH_s \right\}.} \tag{17.19}$ 这里((H_s))是源状态所决定的原始微观的源能量；(m)是原始参考测度。
 
-相应的分割泛函保留原始源限制和归一化： $Z_\epsilon(F_s) =\sum_{N\ge0}\frac{\mu^N}{N!} \int\mathbf1_{\mathcal D_N^{\rm hc}\cap F_s} \prod_{j=1}^N f_0(z_j),dz_j. \tag{17.20}$ 式中$\mathcal{D}_{N}^{hc}$表示原始硬核准入的定义域； 实际((F_s))、上下文-特定的分母与所有源/RN数据沿用UGS递归结构的定义，不作替换。
+相应的分割泛函保留原始源限制和归一化： $Z_\epsilon(F_s) =\sum_{N\ge0}\frac{\mu^N}{N!} \int\mathbf1_{\mathcal D_N^{\rm hc}\cap F_s} \prod_{j=1}^N f_0(z_j)\,dz_j. \tag{17.20}$ 式中$\mathcal{D}_{N}^{hc}$表示原始硬核准入的定义域； 实际((F_s))、上下文-特定的分母与所有源/RN数据沿用UGS递归结构的定义，不作替换。
 
 对可微源方向(u)，原始源作用量的导数是 $a(u):=D\mathcal A_{\rm GC}(s)\[u\] =-D\log Z_\epsilon(F_s)\[u\]. \tag{17.21}$ 在移动硬-核心域/源定义域的情形，(17.21)必须按完整变分计算： 内部得分、中心化的得分、选择器/定义域运动、RN/余面积项及有符号雷诺边界通量均保留。
 
@@ -1018,7 +1018,7 @@ $$ K_n(X_n,\mathsf X_{n+1}^{\rm phys}) +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1. 
 
 对注册的可微的事件分层，完整联合行的内部得分具有原始源密度对应的形式，例如中心事件-时间提升下 $S^{\rm joint}{u,\rm int} =\epsilon\nu{\rm evt}(1-q_0) \partial_{x_x}\log f_0(x_2,v_2), \tag{17.25}$ 式中 $\nu_{evt} = \lambda_{ins}/\epsilon$是该事件-时间提升的运动系数，不是引力耦合常数$\kappa_{UGS}$。
 
-而完整测度导数仍为 $D_u!\left(\int_{\mathcal D_m(u)}\varphi,p_m\right) \int_{\mathcal D_m(u)}\varphi,p_m,S^{\rm joint}{u,\rm int} + \int{\partial\mathcal D_m(u)} \varphi,p_m,W_u\cdot n,d\mathcal H^{d-1}. \tag{17.26}$ 所以精确的归一化子抵消不代表微观的得分为零，也不代表带符号的雷诺通量消失。完整UGS源作用量必须以完整行而不是单独的边缘分布因子进行比较。
+而完整测度导数仍为 $D_u\left(\int_{\mathcal D_m(u)}\varphi\,dp_m\right)=\int_{\mathcal D_m(u)}\varphi\,S_{u,\rm int}^{\rm joint}\,dp_m+\int_{\partial\mathcal D_m(u)}\varphi\,p_m\,W_u\cdot n\,d\mathcal H^{d-1}.\tag{17.26}$ 所以精确的归一化子抵消不代表微观的得分为零，也不代表带符号的雷诺通量消失。完整UGS源作用量必须以完整行而不是单独的边缘分布因子进行比较。
 
 §17.2.1十维源可实现的洛伦兹度量图册 在M7所在的正则洛伦兹源载体上，十个源几何坐标为 $\Theta = \left( r,c^{1},c^{2},c^{3},Q_{11},Q_{22},Q_{33},Q_{12},Q_{13},Q_{23} \right),\quad\quad r > 0,\quad Q = Q^{T} > 0.$ 取$H = Q^{- 1}$，UGS的同源度量构造器写为 $g^{\star} = r^{2}\left\lbrack - dt^{2} + (dx - c,dt)^{T}Q^{- 1}(dx - c,dt) \right\rbrack,$
 
@@ -1552,7 +1552,7 @@ M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配�
 
 证明。第1–2项由定理19.3及§19.4得到；第3项由(19.34)–(19.36)；第4项由(19.38)–(19.50)；第5–6项由(19.51)–(19.60)。 两个定理的量词分别保持为M9原始准入的制备类与M10原始独立的有限的闭合配对配对，不互相扩大。 证毕。
 
-§19.11.1 洛伦兹闭合标量与源期望读出 本章的 M9 标量是原始洛伦兹闭合标量 (_L)，其配对由原始迹 (_L) 给出： $\zeta_L(\mathcal M)=\tau_L(J_{s,\Sigma}(\mathcal M))=\operatorname{Ev}_{\tau_L}(\Psi_\Sigma(J_{s,\Sigma}(\mathcal M))).$ 若采用源期望表示 $\zeta_{L}\left( \mathcal{M} \right) = \int_{\Omega_{\infty}}^{}a_{\mathcal{M}},d\mathbb{P}_{\infty},$ 则该积分由相应源本地求值映射与原始测度读出；它是同一标量的另一种表示，原始$\tau_{L}$配对与其来源链保持不变。
+§19.11.1 洛伦兹闭合标量与源期望读出 本章的 M9 标量是原始洛伦兹闭合标量 $\zeta_L$，其配对由原始迹 $\tau_L$ 给出： $\zeta_L(\mathcal M)=\tau_L(J_{s,\Sigma}(\mathcal M))=\operatorname{Ev}_{\tau_L}(\Psi_\Sigma(J_{s,\Sigma}(\mathcal M))).$ 若采用源期望表示 $\zeta_{L}\left( \mathcal{M} \right) = \int_{\Omega_{\infty}}^{}a_{\mathcal{M}},d\mathbb{P}_{\infty},$ 则该积分由相应源本地求值映射与原始测度读出；它是同一标量的另一种表示，原始$\tau_{L}$配对与其来源链保持不变。
 
 §19.11.2格拉姆正性与算子迹 有限格拉姆正性给出由准入的制备族生成的正半定半双线性的形式，并完成相应正的切割-希尔伯特/GNS空间。 对算子的迹则按其希尔伯特表示、定义域与迹-类性质处理。 M10的迹乘法性在原始有限的闭合配对定义域中成立； 一般无限维算子的迹由相应的迹-类或有限维实现确定。
 
@@ -1694,7 +1694,7 @@ $\boxed{i\hbar\left.\frac{d}{d\tau}U_{\rm cyl}(\tau)\psi\right|_{\tau=0}=H_{\rm 
 
 §20.3.3 M6 哈密顿量 与 斯通 生成元的核心域及闭包识别 斯通 定理给出唯一自伴生成元 H ^ Σ 。 令 D c y l 为实际 M11 圆柱构造 所生成的稠密不变域。完整 M6 约化哈密顿量 在该域上的 回代 恒等式为 $\widehat H_\Sigma\psi=H_{\rm M6}^{\rm red}[\xi]\psi,\qquad\psi\in\mathcal D_{\rm cyl}.$ 这里的等式首先是共同核心域上的算子等式。只有在 UGS-M11 精确的 固定切面圆柱定理 进一步证明 D c y l 是 H ^ Σ 的 核心域 后，才能推出闭包识别 $\overline{H_{\rm M6}^{\rm red}[\xi]\big|_{\mathcal D_{\rm cyl}}}=\widehat H_\Sigma.$
 
-§20.4.1投影值的谱测度 对自伴算子(H)，谱定理给出唯一投影值测度 $P_H:\mathcal B(\mathbb R)\to\operatorname{Proj}(\mathcal H_\Sigma),$ 使得 $\boxed{H = \int_{\mathbb{R}}^{}E,dP_{H}(E).}$ 对任意$\Psi \in \mathcal{H}_{\Sigma}$，其标量谱测度为 $\mu_{\Psi}(\Delta) = \langle\Psi,P_{H}(\Delta)\Psi\rangle.$ 这里$P_{H}(\Delta)$是算子投影，$\mu_{\Psi}$是由希尔伯特向量导出的正标量测度；两者都不是UGS原始源测度$\nu_{3}^{Y}$。 原始源/历史测度仍负责决定希尔伯特状态和可观测量，斯通谱测度则由自伴物理时间生成元决定。
+§20.4.1投影值的谱测度 对自伴算子(H)，谱定理给出唯一投影值测度 $P_H:\mathcal B(\mathbb R)\to\operatorname{Proj}(\mathcal H_\Sigma),$ 使得 $\boxed{H = \int_{\mathbb{R}}^{}E,dP_{H}(E).}$ 对任意$\Psi \in \mathcal{H}_{\Sigma}$，其标量谱测度为 $\mu_\Psi(\Delta)=\langle\Psi,P_H(\Delta)\Psi\rangle.$ 这里$P_{H}(\Delta)$是算子投影，$\mu_{\Psi}$是由希尔伯特向量导出的正标量测度；两者都不是UGS原始源测度$\nu_{3}^{Y}$。 原始源/历史测度仍负责决定希尔伯特状态和可观测量，斯通谱测度则由自伴物理时间生成元决定。
 
 时间演化具有谱表示 $\boxed{U(t)=\int_{\mathbb R}e^{-iEt/\hbar}\,dP_H(E).}$ 对任意$\Psi$， $\|U(t)\Psi\|^2=\int_{\mathbb R}|e^{-iEt/\hbar}|^2\,d\mu_\Psi(E)=\|\Psi\|^2,$ 再次验证洛伦兹演化是幺正的。
 
@@ -1710,7 +1710,7 @@ $\boxed{i\hbar\left.\frac{d}{d\tau}U_{\rm cyl}(\tau)\psi\right|_{\tau=0}=H_{\rm 
 
 若讨论不在该有限的-菱形准入的载体内更一般无限维希尔伯特空间，则(20.54)不能无条件外推；此时仍有投影值谱测度(20.46)与下界界(20.52)，但紧的能量区间的谱投影未必有限秩。
 
-§20.5.1平移后的正的半群 由(20.52)， $H - E_{0}I \geq 0.$ 对欧几里得/适当的-时间参数$\beta \geq 0$，定义 $C_\beta=e^{-\beta(H-E_0I)/\hbar}=\int_{[E_0,\infty)}e^{-\beta(E-E_0)/\hbar}\,dP_H(E)$ 由于$0\le e^{-\beta(E-E_0)/\hbar}\le1$， $0 \leq C_{\beta} \leq I,\quad\quad\left| C_{\beta} \right| \leq 1,$ 并且 $C_{\beta_{1}}C_{\beta_{2}} = C_{\beta_{1} + \beta_{2}},\quad\quad C_{0} = I.$ 所以$C_{\beta}$是正自伴的收缩半群。 它不是洛伦兹时间群(U(t))，也不替代其幺正性；它是由同一个自伴的(H)的下界经谱函数演算导出的正收缩。
+§20.5.1平移后的正的半群 由(20.52)， $H - E_{0}I \geq 0.$ 对欧几里得/适当的-时间参数$\beta \geq 0$，定义 $C_\beta=e^{-\beta(H-E_0I)/\hbar}=\int_{[E_0,\infty)}e^{-\beta(E-E_0)/\hbar}\,dP_H(E)$ 由于$0\le e^{-\beta(E-E_0)/\hbar}\le1$， $0\le C_\beta\le I,\qquad\|C_\beta\|\le1,$ 并且 $C_{\beta_{1}}C_{\beta_{2}} = C_{\beta_{1} + \beta_{2}},\quad\quad C_{0} = I.$ 所以$C_{\beta}$是正自伴的收缩半群。 它不是洛伦兹时间群(U(t))，也不替代其幺正性；它是由同一个自伴的(H)的下界经谱函数演算导出的正收缩。
 
 §20.5.2有限的-秩收缩 在M12有限的谱的窗上定义 $\boxed{C_{\beta,\Lambda} = P_{\Lambda}e^{- \beta\left( H - E_{0}I \right)/\hslash}P_{\Lambda}.}$ 由于$P_{\Lambda}$与(H)的谱函数交换，
 
@@ -1774,7 +1774,7 @@ $\mathfrak n_{0,\Sigma}=\{a\in\mathfrak n_{2,\Sigma}:\tau_{0,\Sigma}(a^*a)=0\}.$
 
 该扩张只作用于由原始 准入代数 生成的左表示 冯·诺依曼代数，不表示任意全算子代数、任意无限维 扇区 或任意 恒等算子 都具有有限迹。
 
-§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat H_\Sigma$自伴，并隶属于$\mathcal M_\Sigma^L$。 对每个博雷尔集(B)， $P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)\in\mathcal M_\Sigma^L.$ 定义同一迹的谱读出 $\nu_\Sigma(B):=\overline\tau_{L,\Sigma}(P_\Sigma(B)).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_\Sigma(g,h)=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_{\Sigma}(B) = 0 \Leftrightarrow \nu_{\Sigma}(B) = 0.$ 阶段I的全物理希尔伯特下界$\widehat H_\Sigma\ge E_{0,\Sigma}I$给出 \[\operatorname{supp}\nu_\Sigma\subset[E_{0,\Sigma},\infty).\]
+§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat H_\Sigma$自伴，并隶属于$\mathcal M_\Sigma^L$。 对每个博雷尔集(B)， $P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)\in\mathcal M_\Sigma^L.$ 定义同一迹的谱读出 $\nu_\Sigma(B):=\overline\tau_{L,\Sigma}(P_\Sigma(B)).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_\Sigma(g,h)=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_\Sigma(B)=0\Longleftrightarrow\nu_\Sigma(B)=0.$ 阶段I的全物理希尔伯特下界$\widehat H_\Sigma\ge E_{0,\Sigma}I$给出 \[\operatorname{supp}\nu_\Sigma\subset[E_{0,\Sigma},\infty).\]
 
 §20.9.6 热迹的正确范围 对$\beta \geq 0$，谱定理给出扩展值恒等式 $\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})=\int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)\in[0,\infty].$ 阶段II的紧能量窗有限性并不单独推出(20.101)有限；还需要原始原始谱—迹条件声明的全局一致控制函数。
 
