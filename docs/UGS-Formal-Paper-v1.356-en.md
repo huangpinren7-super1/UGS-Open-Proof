@@ -2627,7 +2627,7 @@ M5 introduces no new null cone. It combines the M2 coframe/metric, the M3 bounda
 &h^\pm,K^\pm,u^\pm,\nu^\pm;
 q_S,\mathcal l_-,\mathcal l_+,
 \text{frame},\text{orientation},\text{incidence}).
-\end{aligned}
+\end{aligned}\tag{15.79}
 \]
 Here \(\kappa_\pm\) is the non-affinity of the generators, \(\zeta^\pm\) is the null normal-bundle connection, and \(\underline\chi^\pm\) is the transverse null second fundamental form. All these fields are computed from the same M2/M3 affine-flat geometry.
 
@@ -2636,11 +2636,11 @@ Here \(\kappa_\pm\) is the non-affinity of the generators, \(\zeta^\pm\) is the 
 In translated coordinates, define the normalized future null pair
 \[
 \mathcal l_- =\frac{k_-}{r_s},\qquad
-\mathcal l_+ =\frac{k_+}{r_s}.
+\mathcal l_+ =\frac{k_+}{r_s}.\tag{15.80}
 \]
 Their inner product is
 \[
-g_s(\mathcal l_-,\mathcal l_+)=-2.
+g_s(\mathcal l_-,\mathcal l_+)=-2.\tag{15.81}
 \]
 Since \((c_s,r_s)\) are constant in the affine chart of the same state and \(n\) is constant along each generator,
 \[
@@ -2653,7 +2653,13 @@ By the sphere identity \(n\cdot\partial_A n=0\) and the constant-coefficient con
 \zeta_A^\pm=0.
 \tag{15.83}
 \]
-Taking angular derivatives in the opposite null direction gives the transverse null second fundamental form. Its trace on the negative hypersurface patch is \(-2/R_-\), and on the positive patch is \(+2/R_+\); the corresponding tensors are pure trace. Thus the transverse data are fixed as well, with no unspecified transverse-null derivative remaining.
+Taking angular derivatives in the opposite null direction gives the transverse null second fundamental form. Its trace on the negative hypersurface patch is \(-2/R_-\), and on the positive patch is \(+2/R_+\); the corresponding tensors are pure trace. Thus
+\[
+\operatorname{tr}\underline\chi^-=-\frac2{R_-},
+\qquad
+\operatorname{tr}\underline\chi^+=\frac2{R_+}.\tag{15.84}
+\]
+the transverse data are fixed as well, with no unspecified transverse-null derivative remaining.
 
 The Raychaudhuri constraints on the two hypersurface patches were verified in (15.35)–(15.37). The ambient Riemann tensor vanishes, so the Gauss, Codazzi, and cross-null curvature constraints hold simultaneously. The intrinsic scalar curvature of a spherical cut is
 \[
@@ -2666,12 +2672,12 @@ consistent with (15.23).
 The two spacelike caps of M3 are
 \[
 \Sigma_s^-=
-\{t=t_-+\delta_s,\ |x-x_c(t)|\leq r_s\delta_s\},
+\{t=t_-+\delta_s,\ |x-x_c(t)|\leq r_s\delta_s\},\tag{15.85}
 \]
 and
 \[
 \Sigma_s^+=
-\{t=t_+-\delta_s,\ |x-x_c(t)|\leq r_s\delta_s\}.
+\{t=t_+-\delta_s,\ |x-x_c(t)|\leq r_s\delta_s\}.\tag{15.86}
 \]
 Their future unit normal and outward spatial unit normal at the boundary are
 \[
@@ -2691,7 +2697,7 @@ g_s(u,\nu)=0.
 
 The induced metric and extrinsic curvature of each cap are
 \[
-h_{ij}^\pm=\delta_{ij},\qquad K_{ij}^\pm=0.
+h_{ij}^\pm=\delta_{ij},\qquad K_{ij}^\pm=0.\tag{15.89}
 \]
 The boundary sphere of each cap has radius \(r_s\delta_s\). Hence
 \[
@@ -2721,7 +2727,7 @@ k_+=r_s(u-\nu)
 \]
 The Euclidean mean curvature of the cap boundary is
 \[
-H=\frac2{r_s\delta_s}.
+H=\frac2{r_s\delta_s}.\tag{15.94}
 \]
 It matches the null expansion according to
 \[
@@ -2756,7 +2762,7 @@ A(S_s)=4\pi L_s^2.
 \]
 The retained Lorentzian-boost normalization of the common null pair is
 \[
-g_s(\mathcal l_-,\mathcal l_+)=-2.
+g_s(\mathcal l_-,\mathcal l_+)=-2.\tag{15.99}
 \]
 Together with the corner embedding, angular frame, orientation, and incidence data, this is retained as part of the M5 data; it is not quotiented out prematurely in M5.
 
@@ -2775,7 +2781,7 @@ In the M2 affine-flat class, the common-label generator velocities of the two hy
 \[
 \overrightarrow{k}_-=c_s+r_sn,
 \qquad
-\overrightarrow{k}_+=c_s-r_sn.
+\overrightarrow{k}_+=c_s-r_sn.\tag{15.101}
 \]
 Because the two M3 hypersurface patches use the same angular label \(n\), addition and subtraction recover
 \[
@@ -2785,7 +2791,7 @@ c_s=\frac12(\overrightarrow{k}_-+\overrightarrow{k}_+),
 r_sn=\frac12(\overrightarrow{k}_--\overrightarrow{k}_+),
 \qquad
 r_s=\left|\frac12(\overrightarrow{k}_--\overrightarrow{k}_+)\right|.
-}
+}\tag{15.102}
 \]
 The complete characteristic pair therefore uniquely determines
 \[
