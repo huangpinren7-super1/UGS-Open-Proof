@@ -990,7 +990,7 @@ $\lambda$-变分给简单性约束；$\omega$-变分给$D\omegaP=0$；(B)-变分
 
 第五步（牛顿提取与N3条件校准）。 在同一个度量切向$\Phi_{u} = Ju$上，若同根场方程$G = \kappa_{UGS}T_{H}$与源身份同时成立，则 $\langle G,Ju\rangle=-2\kappa_{\rm UGS}D_u\mathcal A_{\rm GC}.$ 对$D_{u}\mathcal{A}_{GC} \neq 0$，形式上得 $G_N=\frac{\kappa_{\rm UGS}}{8\pi} =-\frac{\langle G,Ju\rangle}{16\pi D_u\mathcal A_{\rm GC}}.$ 这是同根提取公式与表示不变性。 N3成立的最终证明。 在完整完整递归闭合定理条件的概率律满足均方微分、有限费歇尔极限等条件时，完整递归得分鞅 $S_{m,A} = \sum_{n < m}^{}\sigma_{n,A},\quad\quad I_{AB}^{(m)} = \sum_{n < m}^{}\mathbb{E}\left\lbrack \sigma_{n,A}\sigma_{n,B} \right\rbrack.$ 给出内生费歇尔形式(I)， 源协向量$a = D\mathcal{A}_{GC}$的里斯方向是 $v_{N3} = I^{+}a,\quad\quad A_{N3} = a^{T}I^{+}a > 0.$ 将同一方向送过原始度量/余基标架/联络/曲率构造器，定义独立的 $C_{N3} =D_\theta\mathcal I_{\rm PH}^{\rm geom}(\theta_\star)[v_{\rm N3}].$ 若且仅若完整均方微分/费歇尔、可微生成器可达性、同一M6载体接收以及独立的有限严格负号$C_{N3} < 0$均成立， 才可得 $\kappa_{\rm UGS} =-\frac{C_{N3}}{2A_{N3}}\in(0,\infty),\qquad G_N=-\frac{C_{N3}}{16\pi A_{N3}}\in(0,\infty).$ 证毕。
 
-本文所用的 源到度量微分 $J_{\star} = D_{\theta}g|\theta = \theta \star .$ 定义在原始十维 admitted 源图册 $\Theta = \left( r,c^{1},c^{2},c^{3},Q_{11},Q_{22},Q_{33},Q_{12},Q_{13},Q_{23} \right),\quad r > 0,\ Q > 0$ 的切空间上。其满秩/可逆性只在该声明图册与非退化参数域内使用：$r > 0$ 保证时间 余基标架 非退化，$Q > 0$ 保证空间形状矩阵可逆；十个独立参数对应同一源本地度量图的十个独立分量。 该结论不表示 J 在所有 UGS 状态、所有 类型化残差目的地 或任意更大函数空间上均为满秩映射。
+本文所用的源到度量微分 $J_\star=\left.D_\theta g\right|_{\theta=\theta_\star}$，定义在原始十维准入源图册 $\Theta=(r,c^1,c^2,c^3,Q_{11},Q_{22},Q_{33},Q_{12},Q_{13},Q_{23})$、$r>0$、$Q>0$ 的切空间上。其满秩/可逆性只在该声明图册与非退化参数域内使用：$r>0$ 保证时间余基标架非退化，$Q>0$ 保证空间形状矩阵可逆；十个独立参数对应同一源本地度量图的十个独立分量。该结论不表示 $J_\star$ 在所有UGS状态、所有类型化残差目的地或任意更大函数空间上均为满秩映射。
 
 源 covector 的 希尔伯特–Riesz 表示及 T H 的唯一性，均按此十维 admitted 图册 与原始 配对 定义。
 
@@ -1016,7 +1016,7 @@ $$ K_n(X_n,\mathsf X_{n+1}^{\rm phys}) +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1. 
 
 §17.1.3配分函数比值余循环在完整母核中的正确位置 在注册的((d_2))插入纤维上，令$h'=h\cdot d_2$，则 $R_{2|1}\left( h;d_{2} \right) = \frac{Z_{\epsilon}\left( F_{h'} \right)}{Z_{\epsilon}\left( F_{h} \right)},\quad\quad 0 < R_{2|1} < 1.$ 单看((d_2))边缘分布时，源自由能有正增量 $\mathcal A_{\rm GC}(h')-\mathcal A_{\rm GC}(h) =-\log R_{2|1}(h;d_2)>0. \tag{17.23}$ 但完整递归的下一步是子态-条件化的残差GC延续，其条件密度包含$Z_{\epsilon}\left( F_{h'} \right)^{- 1}$。 两阶段条件密度的归一化因子只出现一次。由 $R_{2|1}(h;d_2)=Z_\epsilon(F_{h'})/Z_\epsilon(F_h)$，与子态条件延续密度中的 $Z_\epsilon(F_{h'})^{-1}$ 相乘，得到 $\boxed{R_{2|1}(h;d_2)\,Z_\epsilon(F_{h'})^{-1}=\frac{Z_\epsilon(F_{h'})}{Z_\epsilon(F_h)}\,\frac{1}{Z_\epsilon(F_{h'})}=\frac{1}{Z_\epsilon(F_h)}.}$ 不再额外乘入第二个 $Z_\epsilon(F_{h'})^{-1}$。因此 (17.23) 是边缘化时出现的配分函数比值余循环；完整联合行的内部得分、RN/余面积项和带符号 Reynolds 边界通量仍按 (17.25)–(17.26) 保留。
 
-对注册的可微的事件分层，完整联合行的内部得分具有原始源密度对应的形式，例如中心事件-时间提升下 $S^{\rm joint}{u,\rm int} =\epsilon\nu{\rm evt}(1-q_0) \partial_{x_x}\log f_0(x_2,v_2), \tag{17.25}$ 式中 $\nu_{evt} = \lambda_{ins}/\epsilon$是该事件-时间提升的运动系数，不是引力耦合常数$\kappa_{UGS}$。
+对注册的可微事件分层，完整联合行的内部得分具有原始源密度对应的形式。例如，在中心事件-时间提升下，$S_{u,\rm int}^{\rm joint}=\epsilon\nu_{\rm evt}(1-q_0)\,\partial_{x_x}\log f_0(x_2,v_2)$。(17.25) 式中 $\nu_{\rm evt}=\lambda_{\rm ins}/\epsilon$ 是该事件-时间提升的运动系数，不是引力耦合常数 $\kappa_{\rm UGS}$。
 
 而完整测度导数仍为 $D_u\left(\int_{\mathcal D_m(u)}\varphi\,dp_m\right)=\int_{\mathcal D_m(u)}\varphi\,S_{u,\rm int}^{\rm joint}\,dp_m+\int_{\partial\mathcal D_m(u)}\varphi\,p_m\,W_u\cdot n\,d\mathcal H^{d-1}.\tag{17.26}$ 所以精确的归一化子抵消不代表微观的得分为零，也不代表带符号的雷诺通量消失。完整UGS源作用量必须以完整行而不是单独的边缘分布因子进行比较。
 
@@ -1034,7 +1034,7 @@ $a_r=\rho_g r\left[T_H^{00}-\frac{2\operatorname{tr}(QA_Q)}{\rho_g r^2}\right].$
 
 $\boxed{T_H^{0i}=c^iT_H^{00}+\frac{(Qa_c)^i}{\rho_g r^2}.}$
 
-$\boxed{T_{H}^{ij} = Q\left\lbrack \frac{2A_{Q}}{\rho_{g}r^{2}} + \frac{a_{c}}{\rho_{g}r^{2}}(Hc)^{T} + (Hc)\frac{a_{c}^{T}}{\rho_{g}r^{2}} + T_{H}^{00}(Hc)(Hc)^{T} \right\rbrack Q.}$ 故原始吉布斯源协向量在已声明的十维准入的度量切向上有唯一对称希尔伯特代表元。 所有十个(a)-分量仍来自同一个$- logZ\epsilon\left( F_{s} \right)$。
+$\boxed{T_{H}^{ij} = Q\left\lbrack \frac{2A_{Q}}{\rho_{g}r^{2}} + \frac{a_{c}}{\rho_{g}r^{2}}(Hc)^{T} + (Hc)\frac{a_{c}^{T}}{\rho_{g}r^{2}} + T_{H}^{00}(Hc)(Hc)^{T} \right\rbrack Q.}$ 故原始吉布斯源协向量在已声明的十维准入的度量切向上有唯一对称希尔伯特代表元。 所有十个 $a$-分量仍来自同一个 $-\log Z_\epsilon(F_s)$。
 
 定理17.3（UGS源作用量的十维希尔伯特表示） 在十维源切向方向族的正则源图册、原始GC可微性定义域与M7共同的度量载体的交集上，(17.32)–(17.33)唯一决定对称希尔伯特张量((T_H))，其分量为(17.38)–(17.40)。 对任何准入的源切向(u)， $\boxed{ D\mathcal A_{\rm GC}[u] =-\frac12\langle T_H,Ju\rangle.} \tag{17.41}$
 
