@@ -1034,7 +1034,6 @@ and hence
 =\{(t,y):t_-\le t\le t_+,
 \ \|y\|\le r_s\min(t-t_-,t_+-t)\}.\tag{14.11}
 \]
-The capped boundary carrier is
 \[
 \overline{\mathcal D}_s^\delta
 :=\overline{\mathcal D}_s\cap
