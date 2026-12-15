@@ -2022,9 +2022,41 @@ The preceding chapter began with the original UGS self-observation cycle and pro
 
 The optical and characteristic geometry in this chapter comes from two complementary source-native constructions. M4A gives the screen geometry, area density, expansion, zero shear, and caustic exclusion for the two M3 truncated null hypersurface patches on the canonical affine-flat branch. The M6 variational sublemma/3F, in turn, obtains nonzero Weyl tidal anisotropy from a source-conditioned fiber on the finite source–chart carrier and, through the Sachs/Jacobi equation, yields nonzero optical shear.
 
+On the canonical affine-flat M3 branch, the two truncated null sheets are
+\[
+X_-(t,n)=\left(t,x_c(t)+r_s(t-t_-)n\right),\qquad
+X_+(t,n)=\left(t,x_c(t)+r_s(t_+-t)n\right).\tag{15.1}
+\]
+Their screen metrics are
+\[
+q^-_{AB}=r_s^2(t-t_-)^2\gamma_{AB},\qquad
+q^+_{AB}=r_s^2(t_+-t)^2\gamma_{AB}.\tag{15.2}
+\]
+For either null generator (k), define
+\[
+B_{AB}=\frac12\mathcal L_kq_{AB},\qquad
+\theta=q^{AB}B_{AB},\qquad
+\sigma_{AB}=B_{AB}-\frac12\theta q_{AB}.\tag{15.3}
+\]
+Direct differentiation gives
+\[
+\theta_- =\frac2{t-t_-},\qquad
+\theta_+ =-\frac2{t_+-t},\qquad
+\sigma^-_{AB}=\sigma^+_{AB}=0.\tag{15.4}
+\]
+With the affine parameter \(\lambda=t\), the vacuum, twist-free Raychaudhuri identity reduces to
+\[
+\frac{d\theta_\pm}{d\lambda}=-\frac12\theta_\pm^2.\tag{15.5}
+\]
+
 The source-conditioned nonzero-shear branch is governed by the Sachs/Jacobi optical equation
 \[
 \frac{dB}{d\lambda}=-B^2-\mathcal R_{\rm screen}.\tag{15.6}
+\]
+At the common M5 corner, the normalized null pair satisfies
+\[
+\ell_\pm=\frac{k_\pm}{r_s},\qquad
+ g_s(\ell_-,\ell_+)=-2.\tag{15.7}
 \]
 
 The newborn-position variable and flow-event-position variable retain their respective original conditioning variables and coarea expressions. M5A uses the same M2/M3 geometry to generate the null characteristic data package, caps, corner, and matching, and gives parameter reconstruction in the affine-flat characteristic class.
