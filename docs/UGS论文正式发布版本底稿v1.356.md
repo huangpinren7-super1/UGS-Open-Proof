@@ -782,7 +782,7 @@ $$Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0,$$
 
 第一步（余基标架到一阶动量）。 由M2已证明的(e)及固定内部定向约定定义(P(e))。 这不是任意取一个B-场；在M2对偶普莱班斯基分支上，$B_-=*_\eta(e\wedge e)$，再以固定霍尔斯特映射得到(P)。 M6所用体区作用量是在该源原生余基标架/联络上评估的帕拉蒂尼–霍尔斯特泛函。
 
-第二步（体区变分与连接方程）。对 $S_{\rm PH}[e,\omega] =\frac1{2\kappa}\int_M P_{IJ}(e)\wedge F^{IJ}(\omega).$ 作独立一阶变分： $\delta S_{\rm PH} =\frac1{2\kappa}\int_M \left( \delta P_{IJ}\wedge F^{IJ} +P_{IJ}\wedge D_\omega\delta\omega^{IJ} \right).$ 分部积分给出体区欧拉术语((E_I))与$D_\omega P_{IJ}$，边界预辛势 $\theta_{\rm M6} =\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ}.$ 由固定$\gamma$与非退化余基标架分支上的霍尔斯特映射可逆性，联络方程与本章约定的挠率/嘉当方程相容。
+第二步（体区变分与连接方程）。对 $S_{\rm PH}[e,\omega] =\frac1{2\kappa}\int_M P_{IJ}(e)\wedge F^{IJ}(\omega).$ 作独立一阶变分： $\delta S_{\rm PH} =\frac1{2\kappa}\int_M \left( \delta P_{IJ}\wedge F^{IJ} +P_{IJ}\wedge D_\omega\delta\omega^{IJ} \right).$ 分部积分给出体区欧拉术语 $E_I$与$D_\omega P_{IJ}$，边界预辛势 $\theta_{\rm M6} =\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ}.$ 由固定$\gamma$与非退化余基标架分支上的霍尔斯特映射可逆性，联络方程与本章约定的挠率/嘉当方程相容。
 
 第三步（边缘-标架扩张）。 边界上引入相对洛伦兹标架(v)，其变换为$v \mapsto h^{- 1}v$并与体区联络的规范作用量同步。 扩展的势是 $\Theta_\Sigma^{\rm ext} =\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ} +\frac1{2\kappa}\int_{\partial\Sigma} P_{IJ}(\delta v,v^{-1})^{IJ}.$ 第二项记录相对标架的边缘自由度； $\omega^{v} = v^{- 1}dv$是边缘-标架联络。
 
@@ -860,7 +860,7 @@ $Q_S^{\rm H}[\lambda]=-\frac1{2\kappa\gamma}\int_S e_I\wedge e_J\,\lambda^{IJ}.\
 
 取两个相邻区域$\mathcal{R}_{L},\mathcal{R}_{R}$，其共同界面为(S)。
 
-M5的同源拉回和共同内部的-标架识别给出 $\iota_{L}^{*}P_{IJ} = \iota_{R}^{*}P_{IJ},$ 而诱导定向满足 $or\left( S_{L} \right) = - or\left( S_{R} \right).$ 对于同一个已识别的场-独立的$\lambda$，(16.50)、(16.59)与(16.60)直接推出 $\boxed{Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0.}$ 这不是令每一侧的荷单独为零，而是同一动量双向量在两个相反诱导方向下的定向抵消。 粘合前两侧可有独立相对的标架((v_L,v_R))。
+M5的同源拉回和共同内部的-标架识别给出 $\iota_{L}^{*}P_{IJ} = \iota_{R}^{*}P_{IJ},$ 而诱导定向满足 $\operatorname{or}(S_L)=-\operatorname{or}(S_R).$ 对于同一个已识别的场-独立的$\lambda$，(16.50)、(16.59)与(16.60)直接推出 $\boxed{Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0.}$ 这不是令每一侧的荷单独为零，而是同一动量双向量在两个相反诱导方向下的定向抵消。 粘合前两侧可有独立相对的标架((v_L,v_R))。
 
 对角洛伦兹生成元为 $\mathcal J_S[\lambda]:=Q_{S_L}[\lambda]+Q_{S_R}[\lambda]$。匹配约束是 $\boxed{\mathcal J_S[\lambda]=0\quad\text{对所有 }\lambda:S\to\mathfrak{so}(1,3)}$。结合两侧M6C荷代数，$\boxed{\{\mathcal J_S[\lambda],\mathcal J_S[\mu]\}=\mathcal J_S[[\lambda,\mu]]}$。所以约束是第一类。施加约束并对角商空间后，保留的是两区域之间的相对标架数据。
 
@@ -1052,11 +1052,11 @@ $\boxed{D_\omega(J_\gamma B)=0.}$
 
 $\boxed{\frac1{2\kappa_{\rm UGS}}J_\gamma^\dagger F(\omega)+(D\mathcal C_-(B))^*\lambda=0.}\tag{17.52}$ 把解限制在UGS内生生成的正则简单性分支； (17.51)因$J_{\gamma}$可逆且洛伦兹-等变的，等价于M6联络方程 $D_\omega P=0$。 对于(17.52)，将B变化分解为约束像的切向量和共法向法向量：
 
-切向分量湮灭$D\mathcal{C}_{-}$，给出由$P=J_\gamma B$回拉的完整M6余基标架方程； 法向分量由秩-20共法向映射$\left( D\mathcal{C}_{-} \right)^{*}$唯一吸收，重建唯一乘子$\lambda$。 反方向同样成立： 若M6P-侧边余基标架方程成立，则(17.52)的第一项湮灭$T_B\widehat{\mathscrS}-$，因而属于其共法向；秩条件给出唯一$\lambda$。 所以环境空间B欧拉–拉格朗日系统与受约束的M6P-侧边系统在声明正则分支上逐项对应。 在约束面上， $S_B\big|_{\mathcal C_-=0}=S_{\rm PH}[e,\omega]+S_{\partial}^{\rm M6}[P(e),\omega,v].\tag{17.53}$ 体区预辛势为 $\theta_B=\frac1{2\kappa_{\rm UGS}}(J_\gamma B)_{IJ}\wedge\delta\omega^{IJ}=\frac1{2\kappa_{\rm UGS}}P_{IJ}\wedge\delta\omega^{IJ}=\theta_{\rm M6}.\tag{17.54}$ 故其场-空间外部的导数、边缘势、角点荷、联合约束和配对的-(dY)代表元均按同一个$J_{\gamma}$精确回拉。
+切向分量湮灭$D\mathcal{C}_{-}$，给出由$P=J_\gamma B$回拉的完整M6余基标架方程； 法向分量由秩-20共法向映射$\left( D\mathcal{C}_{-} \right)^{*}$唯一吸收，重建唯一乘子$\lambda$。 反方向同样成立： 若M6P-侧边余基标架方程成立，则(17.52)的第一项湮灭$T_B\widehat{\mathscr S}_-$，因而属于其共法向；秩条件给出唯一$\lambda$。 所以环境空间B欧拉–拉格朗日系统与受约束的M6P-侧边系统在声明正则分支上逐项对应。 在约束面上， $S_B\big|_{\mathcal C_-=0}=S_{\rm PH}[e,\omega]+S_{\partial}^{\rm M6}[P(e),\omega,v].\tag{17.53}$ 体区预辛势为 $\theta_B=\frac1{2\kappa_{\rm UGS}}(J_\gamma B)_{IJ}\wedge\delta\omega^{IJ}=\frac1{2\kappa_{\rm UGS}}P_{IJ}\wedge\delta\omega^{IJ}=\theta_{\rm M6}.\tag{17.54}$ 故其场-空间外部的导数、边缘势、角点荷、联合约束和配对的-(dY)代表元均按同一个$J_{\gamma}$精确回拉。
 
 定理17.4（UGS受约束的(B)-作用量与M6(P)-作用量的逐分支等价） 在标架余基构造定理正则对偶普莱班斯基分支、秩-20共法向假设与M6边界定义域上，(17.49)是真正环境空间独立的-(B)作用量。 其完整(B)、联络、乘子欧拉–拉格朗日方程与M6P-侧边方程逐分支等价；作用量、体区预辛势/流、洛伦兹边缘荷、联合约束和配对的-(dY)边界代表元由(17.48)与共法向乘子同构交换。
 
-证明。$\lambda$-变分给出(17.50)，联络变分给出(17.51)。 B变化在$T\widehat{\mathscr S}_-\oplus N^*\widehat{\mathscr S}_-$分解；切向方程是M6余基标架方程，法向方程因$D\mathcal{C}_{-}$满秩而具有唯一乘子解。 反向同理由切向解与共法向同构得到。 约束面上的作用量和势由$P=J_\gammaB$逐项相等，故其场-空间导数及所有采用同一(P)的M6边界对象亦相等。 证毕。 此定理只在UGS内生生成的正则简单性分支上成立。
+证明。$\lambda$-变分给出(17.50)，联络变分给出(17.51)。 B变化在$T\widehat{\mathscr S}_-\oplus N^*\widehat{\mathscr S}_-$分解；切向方程是M6余基标架方程，法向方程因$D\mathcal{C}_{-}$满秩而具有唯一乘子解。 反向同理由切向解与共法向同构得到。 约束面上的作用量和势由$P=J_\gamma B$逐项相等，故其场-空间导数及所有采用同一(P)的M6边界对象亦相等。 证毕。 此定理只在UGS内生生成的正则简单性分支上成立。
 
 §17.4.1 总泛函及独立变量。前一章已建立固定 M6 体区/边缘/角点/接口代表元。定义未缩放的 Palatini–Holst 几何泛函 $\mathcal I_{\rm PH}^{\rm geom}[e,\omega]:=\int_M P_{IJ}(e)\wedge F^{IJ}(\omega)$，其中 $P_{IJ}(e)=B_{IJ}(e)+\gamma^{-1}\Sigma_{IJ}(e)$，$B=*_\eta\Sigma$。于是 $S_{\rm PH}[e,\omega]=(2\kappa_{\rm UGS})^{-1}\mathcal I_{\rm PH}^{\rm geom}[e,\omega]$。为明确区分两个系数，记 $\lambda_{\rm src}$ 为原始源作用量项的无量纲乘子，并定义 $S_{\lambda_{\rm src}}:=S_{\rm PH}+\lambda_{\rm src}\mathcal A_{\rm GC}+S_{\partial}^{\rm M6}$；原始总泛函就是 $S_{\rm tot}=S_{\lambda_{\rm src}=1}$，即 $\boxed{S_{\rm tot}=\frac{1}{2\kappa_{\rm UGS}}\mathcal I_{\rm PH}^{\rm geom}+\mathcal A_{\rm GC}+S_{\partial}^{\rm M6}.}$ 因而 $\lambda_{\rm src}=1$ 表示源作用量采用其原始单位权重，不表示 $\kappa_{\rm UGS}=1$；$\kappa_{\rm UGS}$ 已作为 Palatini–Holst 项的系数进入变分残差，并在 N3 校准中确定其有限正值。源身份、所有者谱系、完整递归闭合定理核、原始测度和状态依赖分母沿用 (17.14)–(17.21)；$e,\omega$ 是一阶变量，$v$ 是 M6 相对边缘标架。
 
@@ -1166,7 +1166,7 @@ $\mathbb H_\star=\begin{pmatrix}A_\star&C_\star^*\\C_\star&B_\star\end{pmatrix}:
 
 这里没有把收缩定理额外加入原始M7的定义，也没有要求再实例化一个已经关闭的M7根。此节只是把已使用的LS/度工具写成数学读者能够逐项核验的函数分析命题。
 
-§17.3.9 M7分析实现的定义域与估计 M7的柳维尔–施密特与度论证在一对具体巴拿赫空间及闭弗雷德霍姆算子上进行。 完整残差空间取为 $Y = Y_{PH,bulk} \oplus Y_{ADM} \oplus Y_{M6,complete}.$ 各分量分别对应 PH 体内方程、独立联络方程、阿尔诺维特–德西特–米斯纳约束与 M6 完整边界接收项，不能投影删除其中任何分量。 令 $L_0:D(L_0)\subset X_0\to Y_0$ 为规范固定线性化，令$(P,Q)$为核与值域补空间上的有界投影。 其弗雷德霍姆指标、定义域图范数、投影范数、非线性二阶导数界及度论证所需的边界裕度，均须相对于所选巴拿赫完成明确给出； 本文以$\beta,c,M_{C},M_{2},\delta_{R}$等符号表示相应界。
+§17.3.9 M7分析实现的定义域与估计 M7的柳维尔–施密特与度论证在一对具体巴拿赫空间及闭弗雷德霍姆算子上进行。 完整残差空间取为 $Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}\oplus Y_{\rm M6,complete}$。 各分量分别对应 PH 体内方程、独立联络方程、阿尔诺维特–德西特–米斯纳约束与 M6 完整边界接收项，不能投影删除其中任何分量。 令 $L_0:D(L_0)\subset X_0\to Y_0$ 为规范固定线性化，令$(P,Q)$为核与值域补空间上的有界投影。 其弗雷德霍姆指标、定义域图范数、投影范数、非线性二阶导数界及度论证所需的边界裕度，均须相对于所选巴拿赫完成明确给出； 本文以$\beta,c,M_{C},M_{2},\delta_{R}$等符号表示相应界。
 
 在相应假设成立时，正值域块与正舒尔补给出逆算子估计；连续柳维尔–施密特约化及非零边界条件则使度为一的论证适用。
 
