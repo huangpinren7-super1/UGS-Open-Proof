@@ -4909,7 +4909,7 @@ G_F(u,u)>0
 \]
 and the Fisher-null directions must coincide exactly with the PH gauge/null directions:
 \[
-\ker G_F=\ker\Omega_{\rm PH}^{\rm presymp}
+\ker\!\left(G_F|_{\mathcal T_\star}\right)=\ker\Omega_{\rm PH}^{\rm presymp}
 \qquad\text{before quotienting}.
 \tag{18.51}
 \]
