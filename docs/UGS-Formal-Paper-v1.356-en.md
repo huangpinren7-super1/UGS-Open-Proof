@@ -7395,3 +7395,74 @@ Looking across the UGS proof paper as a whole, we may have found a purely infini
 2026-12-12
 
 <https://github.com/huangpinren7-super1/UGS-Open-Proof/tree/main>
+
+## 20.10 Original M12 LQ-5: Same-Carrier Three-Stage Closure and the Same Spectral Measure
+
+Fix the original cut \(\Sigma\), physical Hilbert space \(\mathcal H_\Sigma\), M11 Stone generator \(\widehat H_\Sigma\), and original Lorentzian trace \(\tau_L\). All three stages are completed on this same carrier.
+
+**Stage I — Finite lower spectral support.** The closed-form identity on the same physical Hilbert space is
+\[
+\mathfrak e_\Sigma
+=\mathfrak q_{\rm Stone,\Sigma}
+-c_\Sigma\langle\cdot,\cdot\rangle,
+\qquad
+\widehat H_\Sigma\geq c_\Sigma I,
+\qquad c_\Sigma>-\infty.
+\]
+
+**Stage II — Finiteness of all originally admissible compatible pairings.** On the original admissible pairing domain,
+\[
+\forall(F,G)\in\mathfrak D_{\rm admitted},
+\quad
+|\zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))|<\infty.
+\]
+
+**Stage III — UGS-native admissible Hilbert algebra and trace readout of the same Stone projection-valued spectral measure.** Fix the original admissible cut *-algebra \(\mathcal A_{0,\Sigma}^{\rm adm}\) and define
+\[
+\tau_{0,\Sigma}(a)
+=\zeta_L(\operatorname{cl}_\Sigma a).
+\]
+M9 supplies original positivity, trace/cut-reassociation identities, and adjoint/gluing compatibility. Stage II gives
+\[
+\tau_{0,\Sigma}(a^*a)<\infty
+\]
+on the original admissible finite-pairing core. The original bounded-multiplier action of M8 makes left and right multiplication bounded on the \(L^2(\tau_{0,\Sigma})\) completion. The original compact-energy truncation net of M11,
+\[
+e_m=\chi_m(\widehat H_\Sigma),
+\quad 0\leq\chi_m\leq1,
+\quad \chi_m(E)\uparrow1
+\quad(E\geq c_\Sigma),
+\]
+forms local units on every finite admissible word. Hence the original admissible algebra forms a Hilbert-algebra core in its own \(L^2\) completion. The standard Hilbert-algebra theorem gives the left von Neumann closure a canonical faithful normal semifinite trace \(\overline\tau_{L,\Sigma}\), agreeing with \(\tau_L\) on the original finite-trace core.
+
+M8/M9 cylinder/gluing multiplication compatibility places the same M11 group in this left representation. Thus the same \(\widehat H_\Sigma\) is affiliated with the represented algebra, and for every Borel set \(B\),
+\[
+P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
+\in\mathcal M_\Sigma^L.
+\]
+The positive Radon representation of original admissible compact-energy smearing pairings and uniqueness of representation give
+\[
+\boxed{
+\nu_\Sigma(B)
+=\overline\tau_{L,\Sigma}
+(\mathbf1_B(\widehat H_\Sigma)).
+}
+\]
+By Stage I, \(\overline\tau_{L,\Sigma}
+(e^{-\beta\widehat H_\Sigma/\hbar})\)
+is an extended-value identity; its finiteness requires a separate UGS-native uniform Laplace/heat-trace bound on the same original \(\tau_L\). This stronger finite heat-trace proposition is not a closure condition of original M12/LQ-5 and does not borrow a finiteness assumption from Appendix E.2 of the target paper.
+
+**Controlling bases.** Stage I uses the M12 lower bound on the full physical Hilbert space; Stage II uses finiteness of all original admissible pairings; Stage III uses the M12 UGS-native Hilbert algebra and trace readout of the same Stone projection-valued spectral measure. Upstream inputs are the original bounded-multiplier/same-carrier representation of M8, the original positive \(\tau_L/\overline\tau_{L,\Sigma}\) pairing of M9, and the Stone group on the same fixed cut of M11.
+
+### 20.11 Correspondence with the Target Paper's Finite Spectral and Euclidean Structures
+
+The original M12/LQ-5 conclusion is limited to the same physical Hilbert space, lower-bounded Stone generator, finite original admissible pairings, and finite trace on bounded spectral windows. A finite untruncated Euclidean heat trace requires an additional uniform Laplace bound on the same original trace. It is not inferred from local finiteness alone.
+
+On the admissible finite-causal-diamond carrier, the finite spectral-multiplicity theorem gives finite-rank energy-window projections. The shifted semigroup
+\[
+e^{-\beta(\widehat H_\Sigma-c_\Sigma I)/\hbar}
+\]
+is a positive contraction. These objects provide the spectral/trace inputs for the target paper's finite-clock and Euclidean constructions, but the target paper's own finite-clock, Gaussian-state, and low-energy conditions remain separately required.
+
+**Theorem 20.11 (Original M12 Closure Without an Untruncated Heat-Trace Assumption).** On the original M12 carrier, Stages I–III establish the spectral lower bound, finiteness of all original admissible compatible pairings, and the readout by the original \(\tau_L\) of the same Stone projection-valued measure, including finite trace on bounded spectral windows. The theorem does not require \(\tau_L(I)<\infty\) or unconditional finiteness of the untruncated heat trace. \(\square\)
+
