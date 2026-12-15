@@ -4959,3 +4959,689 @@ then gives
 The empty boundary is the monoidal unit object \(\mathbb C\); this does not mean that the trace of an arbitrary infinite-dimensional Hilbert identity operator is one.
 
 **Theorem 19.2 (M10).** For every originally admissible independent literally disjoint finite-pairing pair of boundary pieces, (19.5)–(19.9) give complete source/path product, Hilbert tensor product, and factorization of the original Lorentzian amplitude.
+
+# Chapter 19. Detailed Proofs of M9–M10: Endogenous Positivity, GNS Representation, and Tensor Factorization
+
+The mathematical structures used in this chapter are the Complete Recursive Closure Theorem; the M8 amplitude-naturality construction–01D; the original M9 cut–trace theorem; the M9 cut-representation correspondence; the source-native M9 cut GNS representation; the M10 original-definition back-substitution; and M10 disjoint-union factorization.
+
+The preceding chapter established measurable covariance on complete UGS history, cut measure decomposition, conditional-kernel associativity, source-chart Radon–Nikodym cocycles, and, on their respective admissible domains, correspondence associators, M6 boundary naturality, and phase-groupoid structure. This chapter continues from those inputs and completes two distinct but connected quantum interfaces:
+
+- **M9:** reality/adjoint compatibility of the original Lorentzian amplitude, reflection-gluing pairing, and finite Gram positive semidefiniteness for every finite admissible preparation family, placing that positive pairing in the existing cut-GNS/Hilbert representation.
+- **M10:** for the independent literally disjoint cobordism pairs in the original definition, construct the same-source UGS product path law, boundary Hilbert tensor product, product GNS representation/zero-norm quotient, disjoint-union operator assignment, and original closed-pairing amplitude-trace factorization.
+
+The order involves three mathematical chains that cannot replace one another:
+
+1. **Source/history chain:** complete UGS state, source identity, owner genealogy, history, continuation kernel, original measure, and every denominator/RN provenance chain.
+2. **Quantum-positivity chain:** original cut *-algebra, original Lorentzian closure trace, reflection pairing, Gram positive-semidefinite form, and quantum zero-norm quotient.
+3. **Independent-factorization chain:** product source/path law for two noninteracting components, independent canonical boundary systems, Hilbert tensor product, operator tensor product, and trace multiplicativity.
+
+### M9: First the Source-Local Cut Representation, Then Gram Positivity
+
+The proof order for M9 is not: “assume the target Hilbert representation first, use it to prove original positivity, and finally claim positivity constructed the representation.” The original proof uses the already established source-local cut generator
+\[
+J_{s,\Sigma}:\mathfrak P_{M9}^{\rm adm}
+\longrightarrow\mathfrak n_\Sigma
+\subset\mathcal A_\Sigma^0,
+\]
+whose definition covers every originally admissible preparation and preserves the dagger, gluing, complete source/owner/history/mother-kernel/denominator data, and RN provenance. It intertwines with the existing M8 line-bundle section and satisfies, for the original unnormalized trace \(\tau_L\),
+\[
+\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)
+=\tau_L(
+J_{s,\Sigma}(\mathcal M_1)^\dagger
+J_{s,\Sigma}(\mathcal M_2)).
+\]
+Here \(\tau_L\) is the original Lorentzian cut/closure evaluation, not a normalized D37 path-probability expectation.
+
+### 19.0.1 Common Complete UGS State and Authoritative Dictionary
+
+Continue to use the authoritative complete state of the Complete Recursive Closure Theorem:
+\[
+X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
+\Gamma_n,P_n,I_n,K_n,D_n).
+\]
+Its components retain their earlier UGS definitions. The original recursion is
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),
+\qquad
+\xi_{n+1}\sim\Lambda(\mathcal O_n(X_n),d\xi),
+\]
+and the complete one-step kernel is
+\[
+K_n(x,B)
+=\int\mathbf1_B(\mathbb G_n(x,\xi))
+\,\Lambda(\mathcal O_n(x),d\xi).
+\]
+Its destination is the complete disjoint union of physical and typed-residual outcomes. All source mass is transported by the same complete kernel; the physical subkernel is not separately renormalized as a replacement for the complete UGS law.
+
+### 19.0.2 Locking the Types of Time and Measure
+
+The symbol \(n\) in this chapter remains UGS recursive generation depth, not physical time; the continuous parameter in later chapters is denoted by \(\tau\). The objects appearing here must retain the following type distinctions:
+\[
+\begin{aligned}
+\mathbb P_\infty
+&:\text{source/path probability law of complete recursive closure},\\
+\tau_L
+&:\text{original Lorentzian cut/closure trace},\\
+\langle\cdot,\cdot\rangle_{\mathcal K_\Sigma}
+&:\text{quantum cut Hilbert inner product},\\
+\nu_\Sigma\text{ or }\mu_\Psi
+&:\text{spectral measure induced by the Stone generator}.
+\end{aligned}
+\]
+These objects are not interchangeable. This chapter does not define \(\tau_L\) as a normalized probability expectation of the Complete Recursive Closure Theorem, and does not treat the UGS source measure as a Stone spectral measure.
+
+### 19.1.1 A Cut Retains the Complete State, Not Merely the Endpoint Marginals
+
+Let
+\[
+(\Omega_\infty,\mathcal F_\infty,\mathbb P_\infty)
+\]
+be the admissible complete path space of the Complete Recursive Closure Theorem. For an admissible cut \(\Sigma\), write its complete cut state as
+\[
+X_\Sigma=
+(S_\Sigma,O_\Sigma,H_\Sigma^{\rm act},
+R_\Sigma^{\rm typed},\Gamma_\Sigma,
+P_\Sigma,I_\Sigma,K_\Sigma,D_\Sigma).
+\]
+It is not composed only of geometric endpoints or endpoint marginal distributions. It retains source identity, owner genealogy, history prefix, segment/root/pointer data, the complete conditional kernel, the respective parent-state/RN provenance chains, and the types of physical/terminal/typed-residual destinations.
+
+The standard Borel measure disintegration of the Complete Recursive Closure Theorem permits the past and future conditional laws to be written on admissible cut states. For a complete history segment \(g\), the M8 amplitude-naturality construction uses
+\[
+\mathsf E_g=L^2(\Gamma_g,\Pi_g)
+\]
+as a Hilbert correspondence between source and target boundary algebras. If \(g_1:x\to y\) and \(g_2:y\to z\) are composable, the complete intermediate history is retained, and
+\[
+\mathsf E_{g_1}
+\widehat\otimes_{\mathcal A_y}
+\mathsf E_{g_2}
+\cong
+\mathsf E_{g_2\circ g_1}.
+\]
+By concatenation of complete histories and the same measure disintegration, the associator of composition satisfies the pentagon identity. If the intermediate history is discarded and only the endpoint kernel retained, one generally obtains a conditional expectation rather than a unitary correspondence. The complete-history carrier of M8 is therefore an essential upstream input to this chapter.
+
+### 19.1.2 Exact Reuse of Phase and Geometric Results
+
+The mathematical inputs from the preceding section are used within the following scopes:
+
+- the complete path law of the Complete Recursive Closure Theorem has prefix consistency on its admissible carrier;
+- complete-history correspondences compose by conditional measure disintegration;
+- genuine R1 chart/frame re-expressions have Koopman/RN unitarity on the verified domain;
+- the path-spin phase fiber and normalized rotation-subgroup cocycle in the M8 amplitude-naturality construction hold on their certified rotation-augmented R1 subgroupoid;
+- M8 amplitude-naturality construction M6 oriented gluing, paired \(dY\), and corresponding boundary naturality hold on their declared M6/M8 cut domains;
+- the M8 amplitude-naturality construction combines these structures into a phase-sensitive amplitude pseudofunctor, whose complete groupoid-amplitude conclusion is conditional on the corresponding prequantum/common-reduced-domain hypotheses.
+
+The H1–H5 structure supplies the complete-history correspondence, phase line, M6 boundary descent, and amplitude-pseudofunctor input to this chapter. The original M9 reflection-gluing scalar, in turn, is determined by the source-local cut generator and the original \(\tau_L\) pairing. The two constructions meet on the common admissible cut pairing.
+
+### 19.1.3 R1, R3, and the Directional Discipline for the Adjoint
+
+R1 is an invertible chart/frame re-expression of the same physical source point and may use Koopman/RN unitarity on its verified domain. R3 is genuine parent-to-child generation, a directed complete-history correspondence. It does not automatically have an inverse arrow and is therefore not automatically a unitary Markov evolution.
+
+The adjoint of an M9 preparation is the quantum involution defined by cobordism/orientation reversal and source conjugation. It is not reversal of the directed R3 transition kernel of the Complete Recursive Closure Theorem, nor an assumption that stochastic recursion is time-reversible. The M9 proof uses the already established source-local adjoint/cut antiunitary and the adjoint law of the original trace.
+
+Let \(\mathfrak P_{M9}^{\rm adm}\) be the original admissible M9 preparation class, \(\mathcal A_\Sigma^0\) the original cut *-algebra on a common cut \(\Sigma\), \(\tau_L\) the original Lorentzian closure trace, and \(\zeta_L\) the scalar amplitude defined by original Lorentzian closure evaluation. The original M9 requirements are exactly the following three.
+
+### 19.2.1 M9 R Condition: Reality/Adjoint
+
+For the orientation-reversal/source-conjugation adjoint of an originally admissible preparation, require
+\[
+\boxed{
+\zeta_L(\mathcal M^\dagger)
+=\overline{\zeta_L(\mathcal M)}.
+}
+\]
+
+### 19.2.2 M9 G Condition: Reflection Gluing
+
+For any admissible pair with matching cut boundary data, require
+\[
+\boxed{
+\langle\mathcal M_1|\mathcal M_2\rangle_\Sigma
+=\zeta_L(\mathcal M_1^\dagger
+\cup_\Sigma\mathcal M_2).
+}
+\]
+
+### 19.2.3 M9 P Condition: Finite Gram Positive Semidefiniteness
+
+Given any finite admissible family
+\(\mathcal M_1,\ldots,\mathcal M_m\), define
+\[
+G_{ij}
+=\zeta_L(\mathcal M_i^\dagger
+\cup_\Sigma\mathcal M_j).
+\]
+For every \(c_1,\ldots,c_m\in\mathbb C\), require
+\[
+\boxed{
+\sum_{i,j=1}^m\overline c_i c_jG_{ij}\geq0.
+}
+\]
+This is positive semidefiniteness, not strict positive definiteness. A nonzero preparation vector is allowed to have zero quantum norm; the zero-norm identification occurs only at the Hilbert/GNS representation level.
+
+M9 does not additionally require that every nonzero preparation have strictly positive norm, that every finite Gram matrix be strictly positive definite, that every complete path of the Complete Recursive Closure Theorem possess a geometric face/corner, that \(\tau_L\) equal a normalized probability expectation of the Complete Recursive Closure Theorem, that a canonical root-value instance be registered for every preparation, or that the Gram matrix/GNS representation be recomputed from scratch. The proof uses the already proved source-local cut generator, original \(\tau_L\) pairing, and cut-core Hilbert representation as theorem inputs.
+
+### 19.3.1 Cut Generator on the Entire Original Admissible Class
+
+The existing source-local cut-generator theorem gives
+\[
+\boxed{
+J_{s,\Sigma}:
+\mathfrak P_{M9}^{\rm adm}
+\longrightarrow
+\mathfrak n_\Sigma\subset\mathcal A_\Sigma^0.
+}
+\]
+Here \(\mathfrak n_\Sigma\) is the existing finite-pairing cut-core domain. Coverage of the full original admissible preparation class, adjoint/gluing compatibility, and source/owner/history/mother-kernel/denominator/RN naturality are supplied by the controlling theorem back-substitution. This map is not defined only at one canonical root or on one local numerical cell.
+
+The same cut vector intertwines with the existing M8 line section:
+\[
+\boxed{
+\mathcal L_{M8}(\mathcal M)
+\cong
+\Psi_\Sigma(J_{s,\Sigma}(\mathcal M)).
+}
+\]
+The right-hand side is the existing M9 cut-evaluation vector, and \(\Psi_\Sigma\) is the existing cut-core representation map.
+
+### 19.3.2 Intertwining of the Original \(\tau_L\) Pairing
+
+For every originally admissible matching pair, the theorem directly gives the identity between the original scalar and original trace:
+\[
+\boxed{
+\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)
+=
+\tau_L(
+J_{s,\Sigma}(\mathcal M_1)^\dagger
+J_{s,\Sigma}(\mathcal M_2)).
+}
+\]
+The M9 cut-core representation already satisfies
+\[
+\boxed{
+\tau_L(a^\dagger b)
+=\langle\Psi_\Sigma(a),\Psi_\Sigma(b)
+\rangle_{\mathcal K_\Sigma}
+}
+\]
+on its original cut-core pairing domain. Hence
+\[
+\boxed{
+\begin{aligned}
+&\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)\\
+&\quad=
+\tau_L(J_{s,\Sigma}(\mathcal M_1)^\dagger
+J_{s,\Sigma}(\mathcal M_2))\\
+&\quad=
+\left\langle
+\Psi_\Sigma(J_{s,\Sigma}(\mathcal M_1)),
+\Psi_\Sigma(J_{s,\Sigma}(\mathcal M_2))
+\right\rangle_{\mathcal K_\Sigma}.
+\end{aligned}
+}
+\]
+Equations (19.23)–(19.25) are the decisive M9 intertwining square. The left side remains the original \(\zeta_L\), the middle remains the original unnormalized Lorentzian trace \(\tau_L\), and the right side is the existing cut Hilbert inner product.
+
+### 19.3.3 Theorem 19.3: Original Global M9 R/G/P Closure
+
+**Theorem 19.3 (Global Reality, Reflection Gluing, and Finite Gram Positivity on the Original M9 Domain).** For every originally admissible preparation
+\(\mathcal M\in\mathfrak P_{M9}^{\rm adm}\), and every finite admissible family
+\(\mathcal M_1,\ldots,\mathcal M_m\), all of (19.17)–(19.20) hold.
+
+**Proof.**
+
+1. **Cut evaluation on the entire original domain.** By (19.21), every originally admissible preparation has an image under the source-local cut generator. By (19.22), the same cut vector intertwines with the existing M8 line section. Source identity, owner genealogy, history, mother kernel, original measure, denominator/RN provenance, and typed destinations are preserved by this map.
+2. **Reflection gluing.** By (19.23) and (19.24),
+   \[
+   \begin{aligned}
+   &\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)\\
+   &\quad=
+   \tau_L(J_{s,\Sigma}(\mathcal M_1)^\dagger
+   J_{s,\Sigma}(\mathcal M_2))\\
+   &\quad=
+   \langle
+   \Psi_\Sigma(J_{s,\Sigma}(\mathcal M_1)),
+   \Psi_\Sigma(J_{s,\Sigma}(\mathcal M_2))
+   \rangle_{\mathcal K_\Sigma}.
+   \end{aligned}
+   \]
+   This is precisely the original reflection-gluing pairing and requires no probability renormalization of the amplitude.
+3. **Finite Gram positivity.** Let
+   \[
+   v_j=\Psi_\Sigma(J_{s,\Sigma}(\mathcal M_j)).
+   \]
+   Then
+   \[
+   \begin{aligned}
+   \sum_{i,j}\overline c_i c_jG_{ij}
+   &=\sum_{i,j}\overline c_i c_j
+   \langle v_i,v_j\rangle_{\mathcal K_\Sigma}\\
+   &=\left\|\sum_jc_jv_j\right\|_{\mathcal K_\Sigma}^2
+   \geq0.
+   \end{aligned}
+   \]
+   This holds for every finite admissible family, so the Gram matrix is positive semidefinite.
+4. **Reality/adjoint.** The adjoint law of the original \(\tau_L\) satisfies
+   \[
+   \tau_L(a^\dagger)=\overline{\tau_L(a)}
+   \]
+   on its original trace domain. The source-local map is compatible with the adjoint/existing cut antiunitary. Substituting (19.27) back into the original scalar evaluation gives the M9 R condition.
+
+Thus the M9 R, G, and P conditions all hold. \(\square\)
+
+The M9 positivity proof uses the source-local cut generator on the original admissible preparation class and its intertwining with the M8 line section. For an originally admissible matching pair, the original unnormalized Lorentzian trace satisfies
+\[
+\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)
+=\tau_L(
+J_{s,\Sigma}(\mathcal M_1)^\dagger
+J_{s,\Sigma}(\mathcal M_2)).
+\]
+On the original cut-core representation, \(\tau_L(a^\dagger b)\) equals the corresponding Hilbert inner product. The finite Gram quadratic form is therefore a squared vector norm. The derivation retains the original trace and original admissible domain.
+
+### 19.4.1 Pre-Hilbert Space Induced by the Original Cut Pairing
+
+On the existing finite-pairing core domain of the original cut *-algebra, define
+\[
+\mathcal N_\Sigma
+=\{a\in\mathcal A_\Sigma^0:
+\tau_L(a^\dagger a)=0\}.
+\]
+By the original positive-semidefinite pairing, the sesquilinear form on the quotient,
+\[
+\langle[a],[b]\rangle_{\tau_L}
+=\tau_L(a^\dagger b),
+\]
+is well-defined and positive semidefinite. Quotient by zero-norm vectors to obtain a pre-Hilbert space; its completion gives the corresponding cut-GNS/Hilbert completion. By (19.24), this completion is identified with the existing M9 cut-core representation \(\mathcal K_\Sigma\) through its established isometry.
+
+### 19.4.2 The Quantum Zero-Norm Quotient Is Entirely Different from the UGS Source State
+
+The quotient of \(\mathcal N_\Sigma\) occurs only at the quantum cut-algebra/Hilbert-representation level. It does not quotient any source/history component in
+\[
+S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
+\Gamma_n,P_n,I_n,K_n,D_n;
+\]
+it does not delete any source point, owner, typed residual, or its positive mass; and it does not change the original denominator, RN cocycle, or continuation kernel.
+
+Thus, if a preparation has zero norm in \(\mathcal K_\Sigma\), this means only that it is a zero vector under that quantum positive-semidefinite form. It does not mean that the UGS history behind it does not exist or that its source mass is zero.
+
+### 19.4.3 Exact Scope of the Left-Regular Operator Action
+
+The source-native cut GNS representation of M9 further gives a left-regular action on the common admissible finite-pairing domain
+\(\mathcal A_{\Sigma,\cap}^0\):
+\[
+\pi_{\rm cap}(a)\Psi_\Sigma(b)
+=\Psi_\Sigma(ab),
+\qquad a,b\in\mathcal A_{\Sigma,\cap}^0.
+\]
+Multiplication, adjoint, and unit identities are proved on this common domain.
+
+A bounded/C*- or faithful/normal extension requires future work to supply the corresponding finiteness, trace-density, and normality hypotheses.
+
+Accordingly, the original global M9 R/G/P closure is established by Theorem 19.3. The GNS/left-regular operator representation on the common cut-core domain is closed on the declared domain \(\mathcal A_{\Sigma,\cap}^0\). A faithful normal semifinite left-regular extension to the entire original cut algebra does not follow automatically from the preceding two results and requires its own trace-density/normal-extension hypotheses.
+
+UGS gives two distinct readouts of the same complete mother state:
+\[
+\mathsf B_{\rm info}
+=\text{source/owner/history/kernel/measure/RN/typed-residual spine},
+\]
+and
+\[
+\mathsf B_{\rm geom}^{\rm cert}
+=\text{faces/edges/corners/incidences with genuine geometric certificates}.
+\]
+In general,
+\[
+\boxed{
+\mathsf B_{\rm geom}^{\rm cert}
+\ne\mathsf B_{\rm info}.
+}
+\]
+The information-history route preserves all sources, owner genealogy, active and typed histories, continuation kernels, original measures, and denominator/RN provenance. The geometric-incidence route supplies orientations, faces, corners, and boundary representatives only on arrows or overlaps with genuine geometric certificates. The two routes use existing paired readout/comparison theorems only on overlaps where a common cut/certificate actually exists.
+
+Therefore M9's original global R/G/P conclusions do not require every information-history residual to become a geometric boundary. A residual without a geometric certificate is not forced to acquire a face or corner. No source/history record is deleted merely to obtain a quantum cut. Source probability, geometric flux, and Lorentzian closure trace remain different types of object. This two-route discipline is retained component by component in the M10 product construction and continues to apply on future fixed-cylinder/physical Hilbert carriers.
+
+### 19.7.1 Component Complete States and Separate Retention of Original Denominators
+
+Let \(\mathfrak D_{\rm ind}^{\rm adm,fc}\) denote the admissible cobordism pairs in the original M10 definition. The pair \((\mathcal M,\mathcal N)\) must satisfy simultaneously:
+
+- \(\mathcal M\) and \(\mathcal N\) are each admissible;
+- their disjoint union is literally disjoint;
+- the two boundary systems and corresponding source systems are mutually disjoint;
+- there are no shared dynamical/source variables;
+- there are no cross-component interactions;
+- the closed-pairing amplitude belongs to the original finite-closure pairing domain.
+
+The original M10 conclusion is
+\[
+\boxed{
+\zeta_L(\mathcal M\sqcup\mathcal N)
+=\zeta_L(\mathcal M)\zeta_L(\mathcal N),
+\qquad
+\zeta_L(\varnothing)=1.
+}
+\]
+
+For \((\mathcal M,\mathcal N)\in\mathfrak D_{\rm ind}^{\rm adm,fc}\), denote their complete augmented UGS carriers by
+\[
+\mathfrak U_A
+=(S_A,\nu_A,K_A,H_A^{\rm hist},R_A^{\rm typed}),
+\]
+and
+\[
+\mathfrak U_B
+=(S_B,\nu_B,K_B,H_B^{\rm hist},R_B^{\rm typed}).
+\]
+Each symbol denotes the component restriction of the same typed state dictionary of the Complete Recursive Closure Theorem, not a compression to endpoint probabilities. Each component retains its own source identity, owner registry, history pointers, segment/root marks, physical and typed-residual destinations, continuation kernel, and denominator/RN provenance.
+
+The original M10 independence/no-shared-source/no-cross-interaction clauses imply product laws for the two component source systems and componentwise recursive updates. Therefore
+\[
+\boxed{
+\nu_{A\sqcup B}=\nu_A\otimes\nu_B,
+\qquad
+K_{A\sqcup B}((x_A,x_B),\cdot)
+=K_A(x_A,\cdot)\otimes K_B(x_B,\cdot).
+}
+\]
+The proof source for this step is the original independence condition and the componentwise recursive constructor. Equation (19.34) cannot be inferred from a marked coproduct alone.
+
+Original M10 independence does not follow from geometric literal disjointness alone. The original definition also requires independent source systems and boundary systems, no shared dynamical variables, no cross-component interactions, and membership in the original finite-closure pairing domain. Only under these original conditions do the product source law and product kernel above hold. Induction on finite cylinders using the initial product law and stepwise product kernel, followed by unique countable extension of the complete path law, gives
+\[
+\mathbb P_\infty^{A\sqcup B}
+=\mathbb P_\infty^A\otimes\mathbb P_\infty^B.
+\]
+Each component retains physical and typed-residual destinations and its original denominator/RN provenance. One cannot first condition on “both components produce regular physical successors” and then renormalize.
+
+### 19.7.2 Finite-Cylinder Induction
+
+Let \((\mathbb P_n^A,\mathbb P_n^B)\) be the depth-\(n\) path laws of the respective complete recursions of the Complete Recursive Closure Theorem. From the initial product law and product transition kernel in (19.34), every finite cylinder \(C_A\times C_B\) satisfies
+\[
+\mathbb P_n^{A\sqcup B}(C_A\times C_B)
+=\mathbb P_n^A(C_A)\mathbb P_n^B(C_B).
+\]
+The proof is by induction on generation depth. At \(n=0\), it is the product initial law. If it holds at depth \(n\), use the product kernel at the next step and apply Tonelli/Fubini to the nonnegative cylinder indicator, separating the two component integrals. This gives the identity at depth \(n+1\).
+
+The prefix-consistent complete path laws of the Complete Recursive Closure Theorem have unique countable extensions. Hence
+\[
+\boxed{
+\mathbb P_\infty^{A\sqcup B}
+=\mathbb P_\infty^A\otimes\mathbb P_\infty^B.
+}
+\]
+
+### 19.7.3 Product Carrier with Residuals Retained
+
+Every component in (19.34)–(19.36) is a complete physical/typed-residual law. Thus the product carrier includes every pairing of component destinations: physical/physical, physical/typed, typed/physical, and typed/typed. At no step is the product conditioned on “both components have regular physical successors” and renormalized.
+
+Each component's original \((D_A,D_B)\) and source/RN provenance chain are retained separately. They do not form a new common denominator and are not added together in the product construction. If one component has terminal, unresolved, defective, pending-restart, or geometrically unavailable destinations, those types and their mass enter the product path law. This proves the independent-component product source/path realization required by M10.
+
+### 19.8.1 Direct-Sum Symplectic Structure
+
+Let the admissible reduced canonical boundary spaces of the two components be
+\[
+(\mathcal P_A,\Omega_A),
+\qquad
+(\mathcal P_B,\Omega_B).
+\]
+Literal disjointness and absence of cross-interaction imply that the independent canonical coordinate sets do not overlap. Therefore
+\[
+\boxed{
+\mathcal P_{A\sqcup B}
+=\mathcal P_A\times\mathcal P_B,
+\qquad
+\Omega_{A\sqcup B}=\Omega_A\oplus\Omega_B.
+}
+\]
+Consequently, cross-component Poisson brackets vanish. Each component's existing M6 edge variables, corner data, oriented gluing constraints, and canonical pairing are retained separately. Disjoint union does not artificially add a shared edge frame or cross-component charge constraint.
+
+### 19.8.2 Finite-Mode Gaussian Hilbert Tensor Product
+
+Let the admissible canonical mode sets of the components be finite sets \((L_A,L_B)\). Their configuration Hilbert spaces are
+\[
+\mathcal H_{A,L_A}
+=L^2(\mathbb R^{|L_A|},dq_A),
+\qquad
+\mathcal H_{B,L_B}
+=L^2(\mathbb R^{|L_B|},dq_B).
+\]
+For normalized Gaussian reference vectors \(\Omega_A,\Omega_B\), define
+\[
+\Omega_{AB}(q_A,q_B)
+=\Omega_A(q_A)\Omega_B(q_B).
+\]
+By Fubini and separate normalization,
+\[
+\begin{aligned}
+\|\Omega_{AB}\|^2
+&=\int_{\mathbb R^{|L_A|}\times\mathbb R^{|L_B|}}
+|\Omega_A(q_A)|^2|\Omega_B(q_B)|^2\,dq_A\,dq_B\\
+&=\|\Omega_A\|^2\|\Omega_B\|^2=1.
+\end{aligned}
+\]
+For elementary tensors,
+\[
+\langle\phi_A\otimes\phi_B,
+\psi_A\otimes\psi_B\rangle
+=\langle\phi_A,\psi_A\rangle_A
+\langle\phi_B,\psi_B\rangle_B.
+\]
+Completion of this positive inner product on the algebraic tensor product gives
+\[
+\boxed{
+\mathcal H_{AB}
+\cong\mathcal H_A\widehat\otimes\mathcal H_B.
+}
+\]
+
+### 19.8.3 Infinite-Mode Bosonic Fock Factorization
+
+Let \((K_A,K_B)\) be the single-particle mode spaces of the two independent canonical systems. The bosonic Fock functor gives the canonical unitary
+\[
+\boxed{
+\Gamma_s(K_A\oplus K_B)
+\cong
+\Gamma_s(K_A)\widehat\otimes\Gamma_s(K_B).
+}
+\]
+The proof can be completed on finite-particle occupation bases: a finite occupation configuration on the disjoint union uniquely decomposes into a pair of occupation configurations on A and B, and the corresponding basis inner products factor. Thus the map on elementary finite-particle vectors is isometric and has dense range; extension to the Hilbert completions gives (19.44).
+
+### 19.8.4 Product Normal State and GNS Representation/Zero-Norm Quotient
+
+Let \(\mathcal A_A,\mathcal A_B\) be the admissible observable/cut algebras of the components, and let \(\omega_A,\omega_B\) be the positive normalized states supplied by M9 on their respective component domains.
+
+Define on the spatial/minimal tensor product
+\[
+\omega_{AB}=\omega_A\otimes\omega_B.
+\]
+For elementary tensors,
+\[
+\omega_{AB}((a_A\otimes a_B)^*
+(a_A\otimes a_B))
+=\omega_A(a_A^*a_A)\,
+\omega_B(a_B^*a_B)\geq0.
+\]
+More generally, the product representation gives a positive product state on the spatial tensor algebra:
+\[
+\omega_{AB}(X^*X)\geq0.
+\]
+The corresponding product GNS representation is
+\[
+\boxed{
+\mathcal H_{\omega_{AB}}
+\cong
+\mathcal H_{\omega_A}\widehat\otimes
+\mathcal H_{\omega_B},
+\qquad
+\pi_{AB}(a_A\otimes a_B)
+=\pi_A(a_A)\otimes\pi_B(a_B).
+}
+\]
+
+On finite algebraic tensors, the isomorphism is defined by
+\[
+\sum_k a_k\otimes b_k
+\longmapsto
+\sum_k[a_k]_{\omega_A}\otimes[b_k]_{\omega_B}.
+\]
+Its inner-product preservation follows from
+\[
+\begin{aligned}
+&\left\langle
+\sum_i[a_i]_{\omega_A}\otimes[b_i]_{\omega_B},
+\sum_j[a'_j]_{\omega_A}\otimes[b'_j]_{\omega_B}
+\right\rangle\\
+&\quad=
+\sum_{i,j}
+\omega_A(a_i^*a'_j)\,
+\omega_B(b_i^*b'_j)\\
+&\quad=
+\omega_{AB}\left[
+\left(\sum_i a_i\otimes b_i\right)^*
+\left(\sum_j a'_j\otimes b'_j\right)
+\right].
+\end{aligned}
+\]
+It is therefore isometric on the product zero-norm quotient, and completion of elementary tensor classes gives (19.48). This GNS zero-norm quotient still applies only to quantum zero-norm vectors of the product positive form. It does not quotient the UGS source carriers \(\mathfrak U_A\) or \(\mathfrak U_B\), and does not change either component's owner genealogy, history, original denominator, or typed-residual mass.
+
+### 19.9.1 Operators Act on Independent Tensor Factors
+
+For an originally M10-admissible independent pair, literal disjoint locality, the direct-sum canonical data (19.38), and the Hilbert/GNS tensor and M8 correspondence naturality (19.43)–(19.48) jointly give
+\[
+\boxed{
+\widehat a_{\mathcal M\sqcup\mathcal N}
+=\widehat a_{\mathcal M}\otimes
+\widehat a_{\mathcal N}.
+}
+\]
+Thus an A-component operator acts only on the A Hilbert factor, and a B-component operator acts only on the B factor; cross-component observables commute. This does not assert (19.51) for a connected cobordism whose boundary is disconnected. A connected filling may prepare an entangled state in a tensor-product Hilbert space, which is consistent with M10.
+
+### 19.9.2 Trace Multiplicativity on the Original Finite-Closure Pairing Domain
+
+In a trace-class realization, if
+\[
+A=\widehat a_{\mathcal M}\in\mathcal L^1(\mathcal H_A),
+\qquad
+B=\widehat a_{\mathcal N}\in\mathcal L^1(\mathcal H_B),
+\]
+then \(A\otimes B\) is trace-class and
+\[
+\boxed{
+\operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}
+(A\otimes B)
+=
+\operatorname{Tr}_{\mathcal H_A}(A)
+\operatorname{Tr}_{\mathcal H_B}(B).
+}
+\]
+For orthonormal bases \((e_i)\), \((f_j)\), the tensor basis gives
+\[
+\begin{aligned}
+\operatorname{Tr}(A\otimes B)
+&=\sum_{i,j}
+\langle e_i,Ae_i\rangle
+\langle f_j,Bf_j\rangle\\
+&=
+\left(\sum_i\langle e_i,Ae_i\rangle\right)
+\left(\sum_j\langle f_j,Bf_j\rangle\right)\\
+&=\operatorname{Tr}(A)\operatorname{Tr}(B).
+\end{aligned}
+\]
+Absolute convergence follows from trace-class membership, for example
+\[
+\sum_i|\langle e_i,Ae_i\rangle|
+\leq\|A\|_1,
+\qquad
+\sum_j|\langle f_j,Bf_j\rangle|
+\leq\|B\|_1.
+\]
+Equations (19.52)–(19.55) give the standard trace-class/finite-dimensional realization.
+
+On the original M10 domain, scalar semantics remain
+\[
+\zeta_L(\mathcal M)
+=\tau_L(\widehat a_{\mathcal M}),
+\]
+together with its M9 cut-pairing representation. Combining (19.51) with the original finite-closure pairing trace identity gives
+\[
+\begin{aligned}
+\zeta_L(\mathcal M\sqcup\mathcal N)
+&=\operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}
+(\widehat a_{\mathcal M}\otimes\widehat a_{\mathcal N})\\
+&=\operatorname{Tr}_{\mathcal H_A}(\widehat a_{\mathcal M})
+\operatorname{Tr}_{\mathcal H_B}(\widehat a_{\mathcal N})\\
+&=\zeta_L(\mathcal M)\zeta_L(\mathcal N).
+\end{aligned}
+\]
+
+Trace multiplicativity for M10 is used only on the original admissible independent literally disjoint finite-closure pairing domain. In the standard trace-class realization, if \(A\in\mathcal L^1(\mathcal H_A)\) and \(B\in\mathcal L^1(\mathcal H_B)\), then \(A\otimes B\) is trace-class and satisfies the displayed trace identity. But this is only a standard realization; the original M10 conclusion comes from the original UGS trace-multiplicativity theorem and is not proved here. One cannot infer that arbitrary closed operators are trace-class from finite source mass, Gram positivity, or existence of a Hilbert tensor product.
+
+The value \(\zeta_L(\varnothing)=1\) comes only from the one-dimensional monoidal tensor unit \(\mathcal H_\varnothing=\mathbb C\). It does not mean that the identity operator on a general infinite-dimensional Hilbert space has trace 1 or finite trace.
+
+### 19.9.3 The Empty Cobordism Is the Monoidal Unit
+
+The empty cobordism is the unit object of the disjoint-union monoidal category. Its Hilbert space and unit vector are
+\[
+\mathcal H_\varnothing=\mathbb C,
+\qquad
+\mathbf1_\varnothing=1_{\mathbb C}.
+\]
+Use the one-dimensional normalized scalar trace:
+\[
+\boxed{
+\zeta_L(\varnothing)
+=\operatorname{Tr}_{\mathbb C}(1_{\mathbb C})=1.
+}
+\]
+The unit law is
+\[
+\mathcal M\sqcup\varnothing\cong\mathcal M,
+\qquad
+\mathcal H_A\widehat\otimes\mathbb C
+\cong\mathcal H_A.
+\]
+This is the one-dimensional normalization of the monoidal unit, not a convention that sets the trace of a general infinite-dimensional Hilbert identity operator to one. Usually \(\operatorname{Tr}_{\mathcal H}(I)\) is not finite.
+
+**Theorem 19.4 (M10 Original-Domain Disjoint-Union Amplitude Factorization).** Let
+\[
+(\mathcal M,\mathcal N)
+\in\mathfrak D_{\rm ind}^{\rm adm,fc}.
+\]
+Then the complete UGS component source/path laws, independent canonical boundary data, M8 admissible correspondence/tensor naturality, M9 finite-pairing cut representation, and original M10 trace multiplicativity jointly give
+\[
+\boxed{
+\zeta_L(\mathcal M\sqcup\mathcal N)
+=\zeta_L(\mathcal M)\zeta_L(\mathcal N),
+\qquad
+\zeta_L(\varnothing)=1.
+}
+\]
+
+**Proof.** The original M10 independence/no-shared-source/no-cross-interaction conditions give the product source law and product kernel in (19.34). Finite-cylinder induction and uniqueness of countable path extension in the Complete Recursive Closure Theorem give (19.35)–(19.36). The two independent M6 canonical boundary systems give (19.38); finite/infinite-mode Gaussian/Fock product representations give (19.43)–(19.44). The M9 positive component pairings and spatial tensor product give the product GNS representation/zero-norm quotient (19.45)–(19.50). The previously established admissible correspondence naturality and literal disjoint locality give the operator tensor assignment (19.51). The original M10 finite-closure pairing domain trace identity gives (19.56), and the one-dimensional monoidal unit gives (19.58). Every step retains each component's source identity, owner genealogy, history, mother kernel, respective measure/denominator/RN provenance, and all physical/typed-residual destinations. \(\square\)
+
+**Theorem 19.5 (Endogenous UGS Positive Cut Representation and Independent Monoidal Factorization).** On the complete UGS source/history carrier of the Complete Recursive Closure Theorem, suppose the M9 originally admissible preparations have the source-local cut generator/original \(\tau_L\) pairing of Theorem 19.3, and let \((\mathcal M,\mathcal N)\) belong to the original M10 admissible independent literally disjoint finite-closure pairing domain. Then:
+
+1. The original M9 R/G/P conditions close globally on \(\mathfrak P_{M9}^{\rm adm}\).
+2. The original cut positive form gives the existing cut Hilbert/GNS completion, whose quantum zero-norm quotient does not affect the complete UGS source/history law.
+3. For an M10-admissible independent pair, the complete UGS component law strictly factors into a product path law.
+4. The independent canonical boundary spaces, Gaussian/Fock representations, and product GNS representation give a canonical Hilbert tensor product.
+5. The disjoint-union operator action is factorwise, and the original Lorentzian closure amplitude trace factorizes on the finite-closure pairing domain.
+6. The empty cobordism is the one-dimensional normalized monoidal unit.
+
+The dependency diagram is
+\[
+\boxed{
+\begin{gathered}
+\text{Complete mother law of the Complete Recursive Closure Theorem}
++\text{M8 admissible cut/correspondence inputs}\\
+\Downarrow\\
+\text{M9 original }\tau_L\text{ reflection pairing}
+\Downarrow\\
+\text{M9 R/G/P and cut-GNS positivity}
++\text{M10 original independent-pair condition}\\
+\Downarrow\\
+\text{UGS product path law}
+\Downarrow\\
+\text{product GNS/Fock Hilbert tensor}
+\Downarrow\\
+\text{operator tensor product and trace factorization}.
+\end{gathered}
+}
+\]
