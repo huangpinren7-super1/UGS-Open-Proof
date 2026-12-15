@@ -2047,7 +2047,7 @@ with
 \[
 K_n(X_n,B)=
 \int\mathbf1_B(\mathbb G_n(X_n,\xi))
-\,\Lambda(\mathcal O_n(X_n),d\xi).
+\,\Lambda(\mathcal O_n(X_n),d\xi).\tag{15.10}
 \]
 No second random source is added. The M4/M5 geometric fields are measurable derived quantities of the complete state and its actual source-local continuation kernel.
 
@@ -2060,7 +2060,7 @@ and D16 gives its source-cell chart
 \[
 \chi_s(t,u)=
 \left(t,x_o+tv_o+\epsilon E_ou\right),
-\qquad E_o^TE_o=I.
+\qquad E_o^TE_o=I.\tag{15.12}
 \]
 The M1/M2 geometric fields on this carrier are
 \[
@@ -2323,19 +2323,19 @@ K_{AB}=E_B^\mu\nabla_A\mathcal l_\mu,
 \qquad
 \Theta=q^{AB}K_{AB},
 \qquad
-\sigma_{AB}=K_{AB}-\frac12\Theta q_{AB}.
+\sigma_{AB}=K_{AB}-\frac12\Theta q_{AB}.\tag{15.46}
 \]
 Its constraints can equivalently be written as
 \[
 \mathcal L_{\mathcal l}\Theta
 =-K_{AB}K^{AB}
--R_{ab}\mathcal l^a\mathcal l^b,
+-R_{ab}\mathcal l^a\mathcal l^b.\tag{15.47}
 \]
 \[
 \mathcal L_{\mathcal l}q_{AB}
 =2\sigma_{AB}+\Theta q_{AB},
 \qquad
-\Theta=\frac{2\mathcal L_{\mathcal l}\varrho}{\varrho},
+\Theta=\frac{2\mathcal L_{\mathcal l}\varrho}{\varrho}.\tag{15.48}
 \]
 and
 \[
@@ -2387,7 +2387,7 @@ p_{\epsilon,y}[u(v,y)-u(\epsilon,y)]
 Since \(\bar q\) is a positive-definite two-dimensional unit-determinant metric,
 \[
 (\partial_v\bar q)^{AB}\partial_v\bar q_{AB}\geq0,
-\qquad \Xi_y(v)\geq0.
+\qquad \Xi_y(v)\geq0.\tag{15.57}
 \]
 Thus the normalized affine clock is
 \[
@@ -2418,7 +2418,7 @@ s_t=s_{99}+\frac{\lambda}{\epsilon}t,
 \[
 u(t)=\bar{\mathcal l}_2
 +s_t(q_2-v_{99}^+)
-+s_{99}(v_{99}^+-v_{99}^-),
++s_{99}(v_{99}^+-v_{99}^-).\tag{15.60}
 \]
 and let the future-root vector be
 \[
@@ -2524,7 +2524,7 @@ C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma}
 Choose the null direction in a local orthonormal frame
 \[
 k=e_{\widehat0}+e_{\widehat y},
-\qquad E_1=e_{\widehat x},\qquad E_2=e_{\widehat z}.
+\qquad E_1=e_{\widehat x},\qquad E_2=e_{\widehat z}.\tag{15.71}
 \]
 The screen tidal matrix is
 \[
@@ -2550,7 +2550,7 @@ D(\eta)=\eta I_2-\frac{\eta^3}{6}\mathcal R_0
 and
 \[
 B=D'D^{-1}
-=\frac1\eta I_2-\frac\eta3\mathcal R_0+O(\eta^2).
+=\frac1\eta I_2-\frac\eta3\mathcal R_0+O(\eta^2).\tag{15.75}
 \]
 Taking the trace-free part and using the fact that the Ricci contribution is pure trace on the screen gives
 \[
