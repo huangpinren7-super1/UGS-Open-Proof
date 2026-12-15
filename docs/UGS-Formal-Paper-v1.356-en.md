@@ -4922,9 +4922,6 @@ If tangent spaces at different roots are further assembled into a nonlinear smoo
 
 **Proof.** See the complete derivation in §18.7.4 below.
 
-### 18.7.0 Complete State, Typed Destinations, and Source-Atlas RN Descent
-
-The M8 construction retains the complete recursive state and its genuine successor update:
 \[
 X_{n+1}=\mathbb G_n(X_n,\xi),
 \qquad
@@ -4933,47 +4930,38 @@ X_{n+1}=\mathbb G_n(X_n,\xi),
 \sqcup\mathsf X_{n+1}^{\rm typed}.
 \tag{18.11}
 \]
-The complete state is
 \[
 X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
 \Gamma_n,P_n,I_n,K_n,D_n).
 \tag{18.12}
 \]
-The full destination space is the disjoint union of physical and typed-residual outcomes:
 \[
 \mathsf X_{n+1}
 =\mathsf X_{n+1}^{\rm phys}
 \sqcup\mathsf X_{n+1}^{\rm typed}.
 \tag{18.15}
 \]
-The complete one-step row retains both parts and has total mass one:
 \[
 K_n(X_n,\mathsf X_{n+1}^{\rm phys})
 +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1.
 \tag{18.16}
 \]
-The countable-depth information/history spine is
 \[
 \mathsf H_\infty^{\rm info}
-=\varprojlim_n(\mathsf H_n^{\rm info},p_{m,n}),
+=\varprojlim_n(\mathsf H_n^{\rm info},p_{m,n}).
 \tag{18.17}
 \]
-and the certified geometric boundary is included in that complete information carrier:
 \[
 \mathsf B_{\rm geom}^{\rm cert}
 \hookrightarrow\mathsf H_\infty^{\rm info}.
 \tag{18.18}
 \]
-This is an inclusion, not an equality.
-
-For two matched source charts \((U_i,U_j)\), let \(\Xi_{ij}\) be the actual chart transition and let \(\nu_i,\nu_j\) be the coordinate representations of the same mother-source measure. On a genuine overlap where the measures are mutually absolutely continuous, the Radon–Nikodym density is
 \[
 J_{ji}(y)
 =\frac{d(\nu_j|_{U_{ji}})}
 {d((\Xi_{ij})_*(\nu_i|_{U_{ij}}))}(y).
 \tag{18.34}
 \]
-It is defined on the matched overlap and is not a density between unrelated source measures.
 
 ### 18.7.1 Correspondence of the Complete Kernel in the Complete Recursive Closure Theorem
 
