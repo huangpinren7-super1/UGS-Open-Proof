@@ -1230,7 +1230,7 @@ $$ K_n(X_n,\mathsf X_{n+1}^{\rm phys}) +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1. 
 
 这项区分是M8数学接口的源端基础：完整路径测度可以在完整状态空间中作测度分解；几何匹配只能在实际认证的重叠上进行；振幅的切割缝合则需要量子相位层的兼容。
 
-§18.2.1准入的微分同胚的同时作用 令(f)是一个准入的时空微分同胚。 它不能只作用于体区度量，同时冻结边界嵌入或标架。正确变换为 $g \mapsto f^{*}g,\quad\quad X\lbrack g\rbrack \mapsto X\left\lbrack f^{*}g \right\rbrack = f^{- 1} \circ X\lbrack g\rbrack,$ 且关系的边界几何同时变换。 于是 $X[f^*g]^*(f^*g)=X[g]^*g. 故由该关系的嵌入诱导的边界度量、余基标架与几何可观测量在同步变换下不变。
+§18.2.1准入的微分同胚的同时作用 令(f)是一个准入的时空微分同胚。 它不能只作用于体区度量，同时冻结边界嵌入或标架。正确变换为 $g \mapsto f^{*}g,\quad\quad X\lbrack g\rbrack \mapsto X\left\lbrack f^{*}g \right\rbrack = f^{- 1} \circ X\lbrack g\rbrack,$ 且关系的边界几何同时变换。 于是 $X[f^*g]^*(f^*g)=X[g]^*g.$ 故由该关系的嵌入诱导的边界度量、余基标架与几何可观测量在同步变换下不变。
 
 如果只变换体区、却固定(X)和物理的边缘标架，则(18.20)不再描述纯重表达；这是一个真实的边缘位移/正规的-标架变分，携带M6荷，必须计入物理边界响应。 M8的微分同胚不变性不把这类物理边缘的真实运动当成规范冗余。
 
@@ -1238,7 +1238,7 @@ $$ K_n(X_n,\mathsf X_{n+1}^{\rm phys}) +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1. 
 
 §18.2.3N1–N4：从UGS生成器得到源本地自然性 对准入的同源表示变换(f)，设((F_n))是完整状态上的博雷尔重新标记，$\zeta_{f,n}$是源标记的相应变换，((G_n^f))是变换后同一母构造器的表示。M8的原始假设定理的自然性条件是： $\boxed{F_{n + 1}\left( \mathbb{G}_{n}(x,z) \right) = \mathbb{G}_{n}^{f}\left( F_{n}x,\zeta_{f,n}(z) \right).}$ 这表示完整后继构造与同步重表达交换。
 
-源标记条件律满足 $(\zeta_{f,n})_*Q_n(x,\cdot)=Q_n^f(F_nx,\cdot).$ 同时，源/所有者/历史与测度分母保持匹配： $\mathfrak{S}{n + 1}^{f}\left( F_{n + 1}x' \right) = F_{\mathfrak{S}}\mathfrak{S}_{n + 1}(x'),$
+源标记条件律满足 $(\zeta_{f,n})_*Q_n(x,\cdot)=Q_n^f(F_nx,\cdot).$ 同时，源/所有者/历史与测度分母保持匹配： $\mathfrak S_{n+1}^f(F_{n+1}x')=F_{\mathfrak S}\mathfrak S_{n+1}(x'),$
 
 $\mathfrak{D}_{n}^{f}\left( F_{n}x \right) = \mathfrak{D}_{n}(x)\quad\text{仅在已证明的同一源、同一上下文}\text{/}\text{同一分母表示中}.$ 这表示在合法的同源图册重表达中，原分母及其RN来源链按正确拉回变换。
 
@@ -1247,7 +1247,7 @@ $$\mathcal{O}_{n}^{f}\left( F_{n}x \right) = \mathcal{O}_{n}(x).$$
 定理18.3（UGS有限深度路径律的R1协变性） 在(18.21)–(18.25)成立的准入的源/图册定义域上，对每一个有限深度(m)，完整路径测度按((F_{0:m}))推前后与变换后的路径律相同： $(F_{0:m})_*\mathbb P_{0:m}=\mathbb P_{0:m}^f.$ 对任何有界博雷尔关系的可观测量 $\mathcal{O}$， $\int\mathcal O^f\,d\mathbb P_{0:m}^f=\int\mathcal O\,d\mathbb P_{0:m}.$
 
 证明。对(m=0)，(18.26)是初始源律的N3兼容性。 假设深度(m)成立；由(18.21)，子态映射与状态变换交换；由(18.22)，条件标记律也按同一推前变换。因此对任意有界博雷尔$\varphi$， $\begin{matrix}
- & \int\varphi\left( F_{m + 1}x' \right)K_{m}(x,dx'),\mathbb{P}_{0:m}(dx) & \quad = \int\varphi(y')K_{m}^{f}\left( F_{m}x,dy' \right),\mathbb{P}_{0:m}(dx),
+ &\int\varphi(F_{m+1}x')K_m(x,dx')\,d\mathbb P_{0:m}(x)&=\int\varphi(y')K_m^f(F_mx,dy')\,d\mathbb P_{0:m}(x),
 \end{matrix}$ 再用归纳假设即得深度(m+1)的推前等式。 故(18.26)对所有有限(m)成立。 (18.27)由可观测量自然性(18.25)与测度推前得出。 证毕。
 
 §18.2.4可数深度推广 设$\mathbb{P}_{0:m}$的有限路径律满足完整递归闭合定理前缀限制： $(p_{m,n})_*\mathbb P_{0:m}=\mathbb P_{0:n},\qquad m\ge n.$ 由于(F)同样与前缀映射交换，(18.26)的有限层等式构成一个投射地相容的族。 有限到可数递归定理–完整递归闭合定理/UGS-有限到可数演化定理的有限到可数路径定理遂给出完整路径-空间上的推前等式。
@@ -1262,13 +1262,13 @@ $$\mathcal{O}_{n}^{f}\left( F_{n}x \right) = \mathcal{O}_{n}(x).$$
 
 证明。(18.29)是有限多个马尔可夫核的标准复合。 对三段分解，利用条件期望塔性质得(18.31)，核复合对有界博雷尔函数的积分定义给出结合律(18.33)。 重复此论证得到任意有限括号化的相同结果。 由于证明中从未交换核或插入算子，物理因果序自然保持。 证毕。
 
-在两个匹配源图册((U_i,U_j))中，令$\Xi_{ij}$是实际图册转移，$\nu_{i},\nu_{j}$是同一母源测度在两个表示中的坐标表达。 若两者互相绝对连续，则 $J_{ji}(y)=\frac{d\bigl((\Xi_{ij})_*(\nu_i|_{U_{ij}})\bigr)}{d(\nu_j|_{U_{ji}})}(y). \tag{18.34}$ 定义对应的RN密度。 对三个重叠图册((U_i,U_j,U_k))，令(=*{jk}*{ij})。按定义，(J*{ji}) 是(U_j)上的密度，(J_{kj})与(J_{ki})是(U_k)上的密度。拉东–尼科迪姆链规则因此给出 $\boxed{J_{ki}(z)=J_{kj}(z)J_{ji}(\Xi_{jk}^{-1}(z)),\qquad z\in U_k,\ \nu_k\text{-几乎处处}.}$ 这就是源图册正余循环。
+在两个匹配源图册((U_i,U_j))中，令$\Xi_{ij}$是实际图册转移，$\nu_{i},\nu_{j}$是同一母源测度在两个表示中的坐标表达。 若两者互相绝对连续，则 $J_{ji}(y)=\frac{d\bigl((\Xi_{ij})_*(\nu_i|_{U_{ij}})\bigr)}{d(\nu_j|_{U_{ji}})}(y). \tag{18.34}$ 定义对应的RN密度。 对三个重叠图册((U_i,U_j,U_k))，令 $\Xi_{ik}=\Xi_{jk}\circ\Xi_{ij}$。按定义，(J*{ji}) 是(U_j)上的密度，(J_{kj})与(J_{ki})是(U_k)上的密度。拉东–尼科迪姆链规则因此给出 $\boxed{J_{ki}(z)=J_{kj}(z)J_{ji}(\Xi_{jk}^{-1}(z)),\qquad z\in U_k,\ \nu_k\text{-几乎处处}.}$ 这就是源图册正余循环。
 
 若(h)是一条跨图册的完整历史，路径密度按每一步的RN因子相乘；中间图册的((J_{ji}))与逆向表示中的因子相消。 故切面在已注册重叠中移动或改变坐标，不会改变完整路径测度的值。
 
 不过，正RN余循环只处理测度密度。 它不自动给出量子(U(1))相位、希尔伯特-空间幺正的提升或预量子联络整体绕行。后者是M8H5的独立结构。 二者在振幅中同时出现，但类型不同： $\text{正的}\text{ Radon–Nikodym }\text{余循环} \in \mathbb{R}_{> 0},\quad\quad\text{相位余循环} \in U(1).$ 不能用(18.35)代替(18.36)的后半部分。
 
-§18.5.1同一实际重叠上的几何匹配 对两个相邻几何区域$\mathcal{R}_{1},\mathcal{R}_{2}$，其共同切面(S)必须来自同一个凭证认证的源重叠。 M5提供 $q^{(1)}|_\Sigma=q^{(2)}|_\Sigma,$ 以及同一实际角点/正规的定向数据。 M6把它提升为共同的联络、动量双向量与边缘参考标架的匹配。 若(S)是内部界面，两个区域诱导方向相反： $or\left( \Sigma_{1} \right) = - or\left( \Sigma_{2} \right).$ 由M6D的联合矩-映射定理， $Q_{\Sigma_{1}}\lbrack\lambda\rbrack + Q_{\Sigma_{2}}\lbrack\lambda\rbrack = 0,$ 并且对角的约束 $\mathcal J_\Sigma[\lambda]:=Q_{\Sigma_1}[\lambda]+Q_{\Sigma_2}[\lambda]=0$ 是第一类。 两侧相对标架在商空间前仍作为边缘数据保留。
+§18.5.1同一实际重叠上的几何匹配 对两个相邻几何区域$\mathcal{R}_{1},\mathcal{R}_{2}$，其共同切面(S)必须来自同一个凭证认证的源重叠。 M5提供 $q^{(1)}|_\Sigma=q^{(2)}|_\Sigma,$ 以及同一实际角点/正规的定向数据。 M6把它提升为共同的联络、动量双向量与边缘参考标架的匹配。 若(S)是内部界面，两个区域诱导方向相反： $\operatorname{or}(\Sigma_1)=-\operatorname{or}(\Sigma_2).$ 由M6D的联合矩-映射定理， $Q_{\Sigma_{1}}\lbrack\lambda\rbrack + Q_{\Sigma_{2}}\lbrack\lambda\rbrack = 0,$ 并且对角的约束 $\mathcal J_\Sigma[\lambda]:=Q_{\Sigma_1}[\lambda]+Q_{\Sigma_2}[\lambda]=0$ 是第一类。 两侧相对标架在商空间前仍作为边缘数据保留。
 
 §18.5.2M6F的配对的(dY)与代表依赖 对固定的M6变分的代表元$\theta_{0}$，若局部势改写为 $\theta_{i} = \theta_{0} + dY_{i},$ 体区超曲面势会增加$\int_{S}^{}Y_{i}$。 M6F的配对的边界规定同时取 $\Theta_{S,i}^{\rm edge}=\Theta_{S,0}^{\rm edge}-\int_S Y_i. \tag{18.42}$ 于是体区与边缘相加后严格不变，取场-空间导数得扩展的预辛形式不变。 相邻区域的((Y_1-Y_2))不匹配在共同切割上按相反诱导定向抵消。 这是固定代表下的配对的不变性。
 
@@ -1299,19 +1299,19 @@ H5—相对积分性、预量子线与准入箭头提升 在固定根的共同�
 §18.7.1完整递归闭合定理完整核对应 对一个带切割的完整历史线段$\mathfrak{m:}x \rightsquigarrow y$，完整递归闭合定理转移核首先定义一个带测度的对应，其两端由源纤维与完整条件的核确定，中间历史变量不被边缘化掉。 在H1–H4给出的共同正希尔伯特/内部的-乘积结构上，该带测度的对应才提升为希尔伯特对应。 两个相邻线段的复合是条件测度分解： $\mathcal{E}_{\mathfrak{m}_{2} \circ \mathfrak{m}_{1}} \simeq \mathcal{E}_{\mathfrak{m}_{1}} \otimes_{\mathcal{A}_{y}}\mathcal{E}_{\mathfrak{m}_{2}}.$ 三段复合的两种括号化由同一个完整联合核给出的典范的结合子识别，因而满足五边形恒等式。 此处保留中间的历史、类型化残差、所有者谱系和源分母；端点边缘分布律不是一个幺正的，也不能与完整对应混同。
 
 §18.7.2库普曼/RN与准入的R1幺正算子 对可逆R1图册映射(F)，设$\nu$与$\nu'$是源纤维在两个坐标表示中的等价参考测度，且$F_{\nu} \sim \nu'$。 定义 $J_F(y)=\frac{d(F_*\nu)}{d\nu'}(y).$ 则 $\left( U_{F}\psi \right)(y) = J_{F}(y)^{1/2}\psi\left( F^{- 1}y \right)$ 定义((L^2))幺正的： $\begin{matrix}
-\left| U_{F}\psi \right|{L^{2}(\nu')}^{2} & = \int J_{F}(y)\left| \psi\left( F^{- 1}y \right) \right|^{2},d\nu'(y)\  & = \int\left| \psi(x) \right|^{2},d\nu(x) = |\psi|{L^{2}(\nu)}^{2}.
-\end{matrix}$ 反向变换使用倒数的RN导数，给出$U_{F}^{- 1} = UF^{- 1}$。 若$\nu' = F*\nu$，则$J_{F} = 1$，公式退化为纯拉回库普曼幺正的。 该幺正是测度/图册自然性的希尔伯特提升；它本身不决定一个唯一的预量子相位。相位必须由H5的连接保持提升加以确定。
+\|U_F\psi\|_{L^2(\nu')}^2=\int J_F(y)|\psi(F^{-1}y)|^2\,d\nu'(y)=\int|\psi(x)|^2\,d\nu(x)=\|\psi\|_{L^2(\nu)}^2.
+\end{matrix}$ 反向变换使用倒数的RN导数，给出 $U_F^{-1}=U_{F^{-1}}$。若 $\nu'=F_*\nu$，则 $J_F=1$，公式退化为纯拉回库普曼幺正的。 该幺正是测度/图册自然性的希尔伯特提升；它本身不决定一个唯一的预量子相位。相位必须由H5的连接保持提升加以确定。
 
-§18.7.3路径自旋相位纤维与旋转子群 M6B/M6C的洛伦兹边缘-标架作用量在已生成类时的正规的稳定子上含有旋转子群。 其(SO(3))作用量可由(SU(2))自旋-(j)提升表示。 中心元$-1\inSU(2)$在该表示上作用为 $( - 1)^{2j} \in U(1).$ 因此转动-增广的R1子群胚上的相位乘子为归一化投射的余循环； 整数(j)时中心乘子平凡，半整数(j)时出现符号因子。 若由M6角点轨道得到相应基尔林–科斯坦特–苏里奥周期，则 $\frac1{2\pi\hbar}\int_{\mathcal O}\Omega_{\rm KKS} \in\mathbb Z \tag{18.63}$ 是其预量子整性条件。 具体(j)由真实角点选择器/周期决定。
+§18.7.3路径自旋相位纤维与旋转子群 M6B/M6C的洛伦兹边缘-标架作用量在已生成类时的正规的稳定子上含有旋转子群。 其(SO(3))作用量可由(SU(2))自旋-(j)提升表示。 中心元 $-1\in SU(2)$在该表示上作用为 $( - 1)^{2j} \in U(1).$ 因此转动-增广的R1子群胚上的相位乘子为归一化投射的余循环； 整数(j)时中心乘子平凡，半整数(j)时出现符号因子。 若由M6角点轨道得到相应基尔林–科斯坦特–苏里奥周期，则 $\frac1{2\pi\hbar}\int_{\mathcal O}\Omega_{\rm KKS} \in\mathbb Z \tag{18.63}$ 是其预量子整性条件。 具体(j)由真实角点选择器/周期决定。
 
 这条转动-子群构造是M8相位-纤维的具体来源之一；扩张到全部准入的切割/粘合/微分同胚箭头时，仍由H5的全部-准入的-箭头联络-保持提升条件统摄。
 
-§18.7.4归一化的群胚2-余循环 令$a:x \rightarrow y$、$b:y \rightarrow z$、$d:z \rightarrow w$为准入的可逆箭头。选定与复合相容的保连接提升 (a,b,d,,,)，定义 $\boxed{\widehat b\,\widehat a=c(b,a)\widehat{b\circ a},\qquad c(b,a)\in U(1).}$ 对三个可复合箭头(a,b,d)，由线性映射复合的结合律， $\widehat d(\widehat b\widehat a)=(\widehat d\widehat b)\widehat a.$ 左边等于 $c(d,b)c(d \circ b,a)\widehat{d \circ b \circ a},$ 右边等于 $c(b,a)c(d,b \circ a)\widehat{d \circ b \circ a}.$ 由于共同最终提升可约去， $\boxed{c(d,b)c(d\circ b,a)=c(b,a)c(d,b\circ a).}$ 恒等箭头(1_x)的提升取恒等式，并令 $c\left( 1_{y},a \right) = c\left( a,1_{x} \right) = 1.$ –(18.67) 就是归一化(U(1))群胚2-余循环。 若同曲率连接相差平坦的联络，则仍可能相差平坦的整体绕行特征；该特征必须由H5的规定整体绕行/规范选择固定，不能只从曲率(18.53)推出唯一性。
+§18.7.4归一化的群胚2-余循环 令$a:x \rightarrow y$、$b:y \rightarrow z$、$d:z \rightarrow w$为准入的可逆箭头。选定与复合相容的保连接提升 $(\widehat a,\widehat b,\widehat d)$，定义 $\boxed{\widehat b\,\widehat a=c(b,a)\widehat{b\circ a},\qquad c(b,a)\in U(1).}$ 对三个可复合箭头(a,b,d)，由线性映射复合的结合律， $\widehat d(\widehat b\widehat a)=(\widehat d\widehat b)\widehat a.$ 左边等于 $c(d,b)c(d \circ b,a)\widehat{d \circ b \circ a},$ 右边等于 $c(b,a)c(d,b \circ a)\widehat{d \circ b \circ a}.$ 由于共同最终提升可约去， $\boxed{c(d,b)c(d\circ b,a)=c(b,a)c(d,b\circ a).}$ 恒等箭头(1_x)的提升取恒等式，并令 $c\left( 1_{y},a \right) = c\left( a,1_{x} \right) = 1.$ –(18.67) 就是归一化(U(1))群胚2-余循环。 若同曲率连接相差平坦的联络，则仍可能相差平坦的整体绕行特征；该特征必须由H5的规定整体绕行/规范选择固定，不能只从曲率(18.53)推出唯一性。
 
 §18.7.5振幅拟函子 令$\mathcal{L}$是预量子相位线上的希尔伯特完备化，并将每一个准入的协边/对应映射为相应的幺正的或希尔伯特对应算子$\widehat{U}\left( \mathfrak{m} \right)$。 对可复合的量子箭头， $\widehat{U}\left( \mathfrak{m}_{2} \right)\widehat{U}\left( \mathfrak{m}_{1} \right) = c\left( \mathfrak{m}_{2},\mathfrak{m}_{1} \right)\widehat{U}\left( \mathfrak{m}_{2} \circ \mathfrak{m}_{1} \right).$ 于是振幅 $\mathcal A_{\mathfrak m}(\psi_{\rm out},\psi_{\rm in}) =\langle\psi_{\rm out}, \widehat U(\mathfrak m)\psi_{\rm in}\rangle \tag{18.69}$ 按相位线与边界态的自然变换规律定义。
 
 §18.8.1一次切面的恒等分解 令$M=M_2\circ_\Sigma M_1$，其两侧在同一个实际切割$\Sigma$上匹配M5诱导的场，并由M6识别共同边缘/标架与相反定向。 时间合成算子满足 $U_{M} = U_{M_{2}}U_{M_{1}}.$ 若$|e_{\alpha}\rangle$是共同切割希尔伯特纤维$\mathcal{H}_{\Sigma}$的完整正交基，则 $I_{\mathcal{H}_{\Sigma}} = \sum_{\alpha}^{}\left| e_{\alpha}\rangle\langle e_{\alpha} \right|$ 以强算子意义收敛。插入(18.71)得 $\boxed{\langle\phi|U_{M_2}U_{M_1}|\psi\rangle=\sum_\alpha\langle\phi|U_{M_2}|e_\alpha\rangle\langle e_\alpha|U_{M_1}|\psi\rangle.}$ 设$\mathcal{H}_{\Sigma}$可无限维。 由于幺正的演化保持范数，柯西–施瓦茨给出 $\begin{matrix}
- & \sum_{\alpha}^{}\left| \langle\phi\left| U_{M_{2}} \right|e_{\alpha}\rangle\langle e_{\alpha}\left| U_{M_{1}} \right|\psi\rangle \right|\  & \quad\quad \leq \left( \sum_{\alpha}^{}\left| \langle e_{\alpha} \right|U_{M_{2}}^{\dagger}\left| \phi\rangle \right|^{2} \right)^{1/2}\left( \sum_{\alpha}^{}\left| \langle e_{\alpha} \right|U_{M_{1}}\left| \psi\rangle \right|^{2} \right)^{1/2}\  & \quad\quad = \boxed{|\phi|,|\psi|}.
+ & \sum_{\alpha}^{}\left| \langle\phi\left| U_{M_{2}} \right|e_{\alpha}\rangle\langle e_{\alpha}\left| U_{M_{1}} \right|\psi\rangle \right|\  & \quad\quad \leq \left( \sum_{\alpha}^{}\left| \langle e_{\alpha} \right|U_{M_{2}}^{\dagger}\left| \phi\rangle \right|^{2} \right)^{1/2}\left( \sum_{\alpha}^{}\left| \langle e_{\alpha} \right|U_{M_{1}}\left| \psi\rangle \right|^{2} \right)^{1/2}\  & \quad\quad =\boxed{\|\phi\|\,\|\psi\|}.
 \end{matrix}$ 所以(18.72)的恒等式-分解求和绝对收敛，即使切割上有无穷多个独立中间态也成立。这是振幅层的绝对收敛。
 
 本文不声称任意路径积分、任意图展开或任意外部级数均绝对收敛；结论只适用于同一 切割希尔伯特空间、完整正交基和有界酉演化所定义的振幅配对。 另，H4的范围只在本文声明范围及原始固定根的完整共同线性约化切空间及其声明的仿射 Hilbert 图册；不将它扩大为任意无限维完备化上的统一谱隙或全空间有界逆定理。 若讨论另一个无限维扩张空间，必须另行说明闭算子及其自然定义域；该扩张不是原始 H4 之内的证明责任。
@@ -1326,7 +1326,7 @@ H5—相对积分性、预量子线与准入箭头提升 在固定根的共同�
 
 均为幺正的，故取算子范数后得到(18.76)。 当各投影网强收敛到恒等式时，对有限个(j)逐步归纳可知已投影的入射态收敛到未截断态，右侧每项均趋于零。 因此恢复所有中间态可恢复任意有限细分的完整振幅。该结论不要求把不同切割上的投影或物理插入彼此交换。
 
-§18.9.1准入的微分同胚不变性 由(18.19)–(18.27)，完整UGS路径律与关系的观测量在同步体区/边界微分同胚下保持不变。 H2确保源流与M6接收在相同测试定义域上匹配；H3确保同一源根的壳上场/边界切向符合方程；H4–H5则给出相应约化的希尔伯特纤维和连接保持相位提升。因此 $\mathcal A_{f(\mathfrak m)} (f\psi_{\rm out},f\psi_{\rm in}) \mathcal A_{\mathfrak m}(\psi_{\rm out},\psi_{\rm in}) \tag{18.77}$ 对准入的箭头成立。
+§18.9.1准入的微分同胚不变性 由(18.19)–(18.27)，完整UGS路径律与关系的观测量在同步体区/边界微分同胚下保持不变。 H2确保源流与M6接收在相同测试定义域上匹配；H3确保同一源根的壳上场/边界切向符合方程；H4–H5则给出相应约化的希尔伯特纤维和连接保持相位提升。因此 $\mathcal A_{f(\mathfrak m)}(f\psi_{\rm out},f\psi_{\rm in})=\mathcal A_{\mathfrak m}(\psi_{\rm out},\psi_{\rm in})\tag{18.77}$ 对准入的箭头成立。
 
 §18.9.2同调等价的切面位置不变性 对处于相同匹配的源/几何重叠中、分离同一完整历史的两个同调等价的切面，源测度的等式来自(18.31)–(18.32)；边界几何与M6荷的等式来自(18.37)–(18.42)；切割-扫掠的通量必须由所用切向定义域上的M6流/边缘接收完整接收。 H1–H5在共同约化的相位基底上保证同一希尔伯特纤维、辛类和相位传输。因此切割在该同调等价的匹配的域内移动，不改变总振幅。
 
@@ -1380,21 +1380,21 @@ H1（完整费歇尔结构）： 复用已完成的UGS/源费歇尔结构及其�
 
 其自然希尔伯特完成定义为 $\boxed{\mathcal H_F:=\overline{\mathcal Q_\star}^{\|\cdot\|_F},\qquad\|[u]\|_F^2=G_F([u],[u]).}$ 是原始费歇尔商空间的实际完成空间定义。
 
-令${\overline{\Omega}}_{\star}$为完整M6约化二形式在共同商空间上的拉回。 若它在费歇尔范数下连续，则存在 $C_{\Omega} < \infty,\quad\quad\left| {\overline{\Omega}}_{\star}(u,v) \right| \leq C_{\Omega}|u|F|v|F.$ 里斯表示给出唯一有界算子$\mathsf A\in\mathcal B(\mathcal H_F)$， 满足 $G_F(\mathsf A u,v)=\overline\Omega_\star(u,v).$ 由$\overline{\Omega} \star$的反对称性， $\mathsf A^*=-\mathsf A,\qquad\|\mathsf A\|\le C_\Omega.$
+令${\overline{\Omega}}_{\star}$为完整M6约化二形式在共同商空间上的拉回。 若它在费歇尔范数下连续，则存在 $C_\Omega<\infty,\qquad|\overline\Omega_\star(u,v)|\le C_\Omega\|u\|_F\|v\|_F.$ 里斯表示给出唯一有界算子$\mathsf A\in\mathcal B(\mathcal H_F)$， 满足 $G_F(\mathsf A u,v)=\overline\Omega_\star(u,v).$ 由$\overline\Omega_\star$的反对称性， $\mathsf A^*=-\mathsf A,\qquad\|\mathsf A\|\le C_\Omega.$
 
-18.3.2强非退化情形：全定义域的有界极化算子 若M8原始共同商空间上的约化形式是强辛形式，即里斯算子$\mathsf{A}$为有界可逆算子， 则定义 $\alpha_{\star}: = \left| \mathsf{A}^{- 1} \right|^{- 1} > 0.$ 此时 $-\mathsf A^2=\mathsf A^*\mathsf A$ 是有界正自伴算子，故 $\mathsf P=(-\mathsf A^2)^{1/2}$ 是唯一有界正自伴平方根，并且 $\boxed{\alpha_\star I\le\mathsf P\le C_\Omega I,\qquad\sigma(\mathsf P)\subset[\alpha_\star,C_\Omega].}$ 因此 $D\left( \mathsf{P} \right) = D\left( \mathsf{A} \right) = \mathcal{H}_{F},\quad\quad D\left( \mathsf{P}^{- 1} \right) = \mathcal{H}_{F}.$ 复结构 $J=\mathsf A\mathsf P^{-1}$ 在整个$\mathcal{H}_{F}$上有界，满足 $J^{*} = - J,\quad\quad J^{2} = - I.$ 凯勒/费歇尔兼容形式为 $G_K(u,v)=\overline\Omega_\star(u,Jv)=G_F(u,\mathsf P v).$
+18.3.2强非退化情形：全定义域的有界极化算子 若M8原始共同商空间上的约化形式是强辛形式，即里斯算子$\mathsf{A}$为有界可逆算子， 则定义 $\alpha_\star:=\|\mathsf A^{-1}\|^{-1}>0.$ 此时 $-\mathsf A^2=\mathsf A^*\mathsf A$ 是有界正自伴算子，故 $\mathsf P=(-\mathsf A^2)^{1/2}$ 是唯一有界正自伴平方根，并且 $\boxed{\alpha_\star I\le\mathsf P\le C_\Omega I,\qquad\sigma(\mathsf P)\subset[\alpha_\star,C_\Omega].}$ 因此 $D\left( \mathsf{P} \right) = D\left( \mathsf{A} \right) = \mathcal{H}_{F},\quad\quad D\left( \mathsf{P}^{- 1} \right) = \mathcal{H}_{F}.$ 复结构 $J=\mathsf A\mathsf P^{-1}$ 在整个$\mathcal{H}_{F}$上有界，满足 $J^{*} = - J,\quad\quad J^{2} = - I.$ 凯勒/费歇尔兼容形式为 $G_K(u,v)=\overline\Omega_\star(u,Jv)=G_F(u,\mathsf P v).$
 
 故在强非退化实现中，M8极化算子并非一个必须另行猜测索伯列夫定义域的无界算子：其自然定义域就是整个费歇尔希尔伯特完备化；未来需要后续研究补充的是(18.87)的连续性常数和(18.90)的强制性/谱-谱隙常数。
 
-18.3.3弱非退化情形：不能省略((P^{-1}))的定义域 若只能证明$\mathsf{A}$有界、斜自伴且单射的，而不能证明其有界可逆，则 $\mathsf{P =}\left( - \mathsf{A}^{2} \right)^{1/2}$ 仍是有界正自伴算子，但(0)可以属于其连续谱。 此时 $D\left( \mathsf{P}^{- 1} \right) = Ran\mathsf{P}$ 一般只是稠密子空间，不能写成整个$\mathcal{H}_{F}$。 极分解给出的复结构须先在自然稠密定义域上定义，再证明其有界延拓；此外((G_K))的范数未必与费歇尔范数等价。
+18.3.3弱非退化情形：不能省略((P^{-1}))的定义域 若只能证明$\mathsf{A}$有界、斜自伴且单射的，而不能证明其有界可逆，则 $\mathsf{P =}\left( - \mathsf{A}^{2} \right)^{1/2}$ 仍是有界正自伴算子，但(0)可以属于其连续谱。 此时 $D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P$ 一般只是稠密子空间，不能写成整个$\mathcal{H}_{F}$。 极分解给出的复结构须先在自然稠密定义域上定义，再证明其有界延拓；此外((G_K))的范数未必与费歇尔范数等价。
 
-因此，若采用无界$\mathsf{P}^{- 1}$记号，必须同时给出(18.96)、闭性/自伴性、零谱控制及极分解延拓条件。 不能仅由$rad\left( {\overline{\Omega}}_{\star} \right) = 0$推出一个严格正的全局谱隙。
+因此，若采用无界$\mathsf{P}^{- 1}$记号，必须同时给出(18.96)、闭性/自伴性、零谱控制及极分解延拓条件。 不能仅由$\operatorname{rad}(\overline\Omega_\star)=0$推出一个严格正的全局谱隙。
 
 18.3.4N3有限维读数与完整M8商空间的范围区别 在M7的N3方向，原始商空间$\mathcal{Q}_{\star}^{N3}$的维数不超过10。 若仅在该有限维商空间上取费歇尔与M6极化形式，则所有线性算子定义域自动是整个有限维空间，所有范数等价； 在$\mathsf{P}$严格正的条件下， $\sigma(\mathsf P|_{\mathcal Q_\star^{N3}})=\{\lambda_1,\ldots,\lambda_d\},\qquad\min_j\lambda_j>0.$ 在已登记的十维源–场线性图基础$\Gamma_\star u_A=(u_A,[v_A])$上， 若该有限维费歇尔格拉姆$G^{\star} = \left( G_{AB}^{\star} \right)$与完整M6约化二形式矩阵$\Omega^{\star} = \left( \Omega_{AB}^{\star} \right)$ 均已在同一准入定义域评估，则极化矩阵的可执行表达式是 $A^\star=(G^\star)^{-1}\Omega^\star,\qquad P^\star=(- (A^\star)^2)^{1/2}.$ 其定义域是整个$\mathbb{R}^{10}$； 若$G^{\star} > 0$且$\Omega^{\star}$非退化，则 $\lambda_{\min}\left( P^{\star} \right) > 0$。
 
 (18.97)只说明该有限维N3商空间的谱隙存在，不提供数值$\lambda_{\min}$，也不自动证明完整M8共同商空间是有限维或具有统一全局谱隙。 M7所用 $B_{N3}=G_F(v_{N3},\mathsf P v_{N3})>0$ 是同一方向的正标量读数；不把一个方向上的正读数扩大成全希尔伯特空间的算子下界。
 
-18.3.5外部定理与UGS的责任边界 乔丹·贝尔的巴拿赫弱/强辛形式讲义给出： 连续双线性形式通过里斯表示对应有界算子；弱非退化性只给单射性，而强非退化性才给巴拿赫-空间同构； 在希尔伯特情形，斜自伴算子的极化分解给出正算子与复结构，且费歇尔型新范数与原范数等价的条件正是强辛。\[4\] 因此M8的外部论文引入数学链已经明确： $\text{费歇尔完备化} + \text{有界约化型} + \text{强非退化性} \Rightarrow \text{bounded }\text{极分解／卡勒结构算子}.$ UGS必须提供的是(18.84)的同核、(18.87)的连续性以及强非退化或相应的弱极分解条件。 外部极化理论引入。外部理论支持采用一般的希尔伯特完备化、里斯表示、强／弱辛形式区分、闭算子定义域与谱投影稳定性等标准工具； 本节的$\mathcal{H}_{F}$、里斯/极化算子、强情形全定义域与弱情形算子域均按正文公式给出；任何全局强制性常数或谱隙，只有在同一完整商空间上实际证明后才能写成数值结论。
+18.3.5外部定理与UGS的责任边界 乔丹·贝尔的巴拿赫弱/强辛形式讲义给出： 连续双线性形式通过里斯表示对应有界算子；弱非退化性只给单射性，而强非退化性才给巴拿赫-空间同构； 在希尔伯特情形，斜自伴算子的极化分解给出正算子与复结构，且费歇尔型新范数与原范数等价的条件正是强辛。[4] 因此M8的外部论文引入数学链已经明确： $\text{费歇尔完备化} + \text{有界约化型} + \text{强非退化性} \Rightarrow \text{bounded }\text{极分解／卡勒结构算子}.$ UGS必须提供的是(18.84)的同核、(18.87)的连续性以及强非退化或相应的弱极分解条件。 外部极化理论引入。外部理论支持采用一般的希尔伯特完备化、里斯表示、强／弱辛形式区分、闭算子定义域与谱投影稳定性等标准工具； 本节的$\mathcal{H}_{F}$、里斯/极化算子、强情形全定义域与弱情形算子域均按正文公式给出；任何全局强制性常数或谱隙，只有在同一完整商空间上实际证明后才能写成数值结论。
 
 18.3.6共同商空间的强/弱非退化与极化定义域： 本文中“Kähler/极化结构”的表述按其实际证明的载体分层使用。 若 M8 在完整共同商空间上提供强非退化，则 (P^{-1}) 在整个费歇尔 Hilbert 完备化上有界，复结构 (J) 可在全空间定义；若只提供弱非退化，则必须保留 (P) 上的自然定义域，并另行证明 (J) 的闭性、延拓性及相应极化范数的完备性。弱非退化本身不蕴含全空间有界极化算子，也不蕴含 费歇尔 范数与 Kähler 范数等价。
 
