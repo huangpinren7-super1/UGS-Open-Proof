@@ -995,6 +995,8 @@ The UGS structure directly generates the mathematical interfaces M1–M12 endoge
 
 ### Step 3: The Actual Finite Causal Diamond
 
+## Chapter 14. Detailed Source-Local Proofs of the Lorentzian Geometry and Finite Causal Diamond
+
 The Internal Observation Lemma gives \(L_o(t)=x_o+tv_o\), while D16 gives the source-cell box center \(u_s\) and positive interior margin \(m_s\). Note that \(v_o\) and the center \(c_s\) of the M1 support ball are two distinct constructed quantities; they are not assumed equal. Define
 \[
 T_s=\min\left\{q_k>0:
@@ -4810,6 +4812,8 @@ This paper uses the result only on the original M7 admissible root and original 
 
 ### 18.4 The Five Original M8 Hypotheses in Detail
 
+# Chapter 18. Diffeomorphism, Cut-and-Glue Naturality, and Amplitude Phases: M8
+
 The naturality of the complete recursive path law and the M6 geometric matching are the source-side and boundary-side foundations of amplitude invariance. To lift them to a Lorentzian amplitude with a Hilbert inner product and complex phase, the five common interface conditions of the original M8 Theorem 8.1 are also required.
 
 **H1 — Finiteness of global tensor observables and a common-domain Fisher structure.** The original tensor/Hilbert observables must be finite on their admissible physical carrier and satisfy the measurability/integrability conditions needed to be Hilbert observables. If the second variation is used as a Fisher identity, the full source Fisher form and that second variation must agree on the same common reduced tangent:
@@ -5518,6 +5522,8 @@ The empty boundary is the monoidal unit object \(\mathbb C\); this does not mean
 **Theorem 19.2 (M10).** For every originally admissible independent literally disjoint finite-pairing pair of boundary pieces, (19.5)–(19.9) give complete source/path product, Hilbert tensor product, and factorization of the original Lorentzian amplitude.
 
 # Chapter 19. Detailed Proofs of M9–M10: Endogenous Positivity, GNS Representation, and Tensor Factorization
+
+## Detailed Proofs of M9–M10: Endogenous Positivity, GNS Representation, and Tensor Factorization
 
 The mathematical structures used in this chapter are the Complete Recursive Closure Theorem; the M8 amplitude-naturality construction–01D; the original M9 cut–trace theorem; the M9 cut-representation correspondence; the source-native M9 cut GNS representation; the M10 original-definition back-substitution; and M10 disjoint-union factorization.
 
@@ -7562,6 +7568,8 @@ is a positive contraction. These objects provide the spectral/trace inputs for t
 
 ## The Stanford Gravity Paper and Its Input Structure
 
+## Chapter 21. Synthesis: UGS Interfaces and the Target Gravity-Quantization Paper
+
 This paper takes V. Chandrasekaran, *Algebraic Quantization of Gravity from the Null Cone*, preprint platform:2611.34924v1, as the target downstream paper. The Stanford gravity paper connects several distinct mathematical layers: null-cone reduced phase space, boundary symplectic structure and Hamiltonian with edge modes, observable algebras and Hilbert representations, Lorentzian path-integral gluing and absolute convergence, finite-causal-diamond Hilbert spaces and area spectra, entropy, and semiclassical Einstein equations.
 
 The logical relation between this paper and the Stanford gravity paper is that the independent recursive mathematical construction of UGS supplies the input structures required by the Stanford gravity paper. The downstream theorems in that paper can be applied when their respective additional conditions hold, so that their proofs need no longer begin from an uninstantiated assumption.
@@ -8023,3 +8031,157 @@ Looking across the UGS proof paper as a whole, we may have found a purely infini
 2026-12-12
 
 <https://github.com/huangpinren7-super1/UGS-Open-Proof/tree/main>
+
+
+## A.7 Original Equation-Number Preservation Crosswalk
+
+The following original numbered relations are reproduced here to preserve the source equation labels where the detailed English exposition uses expanded numbering in the technical-proof chapters.
+
+**Palatini–Holst action and first variation (original §§8.1–8.2):**
+\[
+L_{\rm PH}
+=\frac1{2\kappa}P_{IJ}(e)\wedge F^{IJ}(\omega).
+\tag{8.3}
+\]
+\[
+\delta L_{\rm PH}
+=E_e\cdot\delta e+E_\omega\cdot\delta\omega
++d\theta_{\rm PH}(\delta).
+\tag{8.4}
+\]
+\[
+\varpi_{\rm PH}(\delta_1,\delta_2)
+=\delta_1\theta_{\rm PH}(\delta_2)
+-\delta_2\theta_{\rm PH}(\delta_1).
+\tag{8.5}
+\]
+
+**M3 rational time selector and exact diamond (original Chapter 14):**
+\[
+T=\min\left\{q_j>0:
+\left[t_0-\frac{q_j}{2},t_0+\frac{q_j}{2}\right]\subset I_o,
+\quad
+\frac{q_j}{2\epsilon}(\|c-v_o\|+r)<m
+\right\}.
+\tag{14.9}
+\]
+\[
+J^+(p)\cap J^-(q)
+=\left\{(t,y):
+t_-\leq t\leq t_+,
+\quad
+\|y\|\leq r\min(t-t_-,t_+-t)
+\right\}.
+\tag{14.11}
+\]
+
+**M4 Jacobi/optical deformation equation (original Chapter 15):**
+\[
+\frac{dB}{d\lambda}
+=-B^2-\mathcal R_{\rm screen}.
+\tag{15.6}
+\]
+
+**M7 complete residual and same-rectangle diagonal response (original Chapter 17):**
+\[
+\mathscr R_1:X_{\rm gf}\to
+Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
+\oplus Y_{\rm M6,complete}.
+\tag{17.6}
+\]
+\[
+\mathfrak q_{\rm UGS+bulk},\quad
+\mathfrak q_{\rm owner},\quad
+\mathfrak b_{\rm moving\ cut},\quad
+\mathfrak b_{\rm corner+\partial_\tau\chi}.
+\tag{17.13a}
+\]
+\[
+\mathfrak E_{\rm mix}=0.
+\tag{17.13b}
+\]
+\[
+\begin{aligned}
+C_{\rm N3}
+&=D\mathcal I_{\rm PH}^{\rm geom}(z_\star)[v_{\rm N3}]\\
+&=\langle G[g_\star],h_{\rm N3}\rangle_{\rm bulk}
++\langle\mathcal E_\omega,\delta\omega_{\rm N3}\rangle
++\mathfrak B_{\rm M6}^{\rm full}
+[\delta e_{\rm N3},\delta\omega_{\rm N3}].
+\end{aligned}
+\tag{17.13d}
+\]
+\[
+C_{\rm N3}=-B_{\rm N3}<0,
+\qquad
+B_{\rm N3}>0.
+\tag{17.13e}
+\]
+\[
+B_{\rm N3}
+=B_{\rm geom}(v_{\rm N3},v_{\rm N3})
+=I_\star(v_{\rm N3},\mathsf P v_{\rm N3})>0.
+\tag{17.13f}
+\]
+\[
+v_{\rm N3}=I_\star^\sharp a_\star,
+\qquad
+A_{\rm N3}=a_\star(v_{\rm N3})
+=I_\star(v_{\rm N3},v_{\rm N3})>0.
+\tag{17.13g}
+\]
+\[
+C_{\rm N3}=-2\kappa A_{\rm N3}.
+\tag{17.13h}
+\]
+\[
+\kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}>0,
+\qquad
+G_N=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
+\in(0,\infty).
+\tag{17.13i}
+\]
+
+**M8 complete-state, typed-destination, and RN-overlap relations (original Chapter 18):**
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi),
+\qquad
+\mathsf X_{n+1}
+=\mathsf X_{n+1}^{\rm phys}
+\sqcup\mathsf X_{n+1}^{\rm typed}.
+\tag{18.11}
+\]
+\[
+X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
+\Gamma_n,P_n,I_n,K_n,D_n).
+\tag{18.12}
+\]
+\[
+\mathsf X_{n+1}
+=\mathsf X_{n+1}^{\rm phys}
+\sqcup\mathsf X_{n+1}^{\rm typed}.
+\tag{18.15}
+\]
+\[
+K_n(X_n,\mathsf X_{n+1}^{\rm phys})
++K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1.
+\tag{18.16}
+\]
+\[
+\mathsf H_\infty^{\rm info}
+=\varprojlim_n(\mathsf H_n^{\rm info},p_{m,n}).
+\tag{18.17}
+\]
+\[
+\mathsf B_{\rm geom}^{\rm cert}
+\hookrightarrow\mathsf H_\infty^{\rm info}.
+\tag{18.18}
+\]
+\[
+J_{ji}(y)
+=\frac{d(\nu_j|_{U_{ji}})}
+{d((\Xi_{ij})_*(\nu_i|_{U_{ij}}))}(y).
+\tag{18.34}
+\]
+
+These equations are retained as original-number cross-references; the detailed derivations remain in the corresponding translated chapters. This crosswalk preserves source numbering without silently renumbering the underlying mathematical statements.
