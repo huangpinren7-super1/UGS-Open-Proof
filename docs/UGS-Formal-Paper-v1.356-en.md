@@ -3295,7 +3295,7 @@ together with cap/null incidence, the common corner, orientation, and normalized
 \[
 \mathcal l_- =\frac{k_-}{r_s},\qquad
 \mathcal l_+ =\frac{k_+}{r_s},\qquad
-g_s(\mathcal l_-,\mathcal l_+)=-2.
+g_s(\mathcal l_-,\mathcal l_+)=-2.\tag{16.14}
 \]
 On a common geometric interface shared by two sides, the M5 pullback identifies the same induced metric, coframe, and common frame; the induced orientations of the two regions are opposite.
 
@@ -3310,7 +3310,7 @@ de_s^0=0,\qquad de_s^i=0.
 \]
 The torsion-free Cartan equation is
 \[
-T_s^I=de_s^I+\omega_s^I{}_J\wedge e_s^J=0.
+T_s^I=de_s^I+\omega_s^I{}_J\wedge e_s^J=0.\tag{16.16}
 \]
 Since \(e_s\) is nondegenerate, the metric-compatible torsion-free connection is unique. Equations (16.15)–(16.16) therefore give
 \[
@@ -3321,7 +3321,7 @@ Hence
 \[
 F_s^{IJ}=d\omega_s^{IJ}
 +\omega_s^I{}_K\wedge\omega_s^{KJ}=0,
-\qquad T_s^I=0.
+\qquad T_s^I=0.\tag{16.18}
 \]
 This is the Levi–Civita spin connection uniquely determined by the UGS-generated M2 four-frame through the Cartan equation.
 
@@ -3400,7 +3400,11 @@ M6E considers independent first-order variables \((e,\omega)\) on the same UGS b
 +d\boldsymbol\theta_{\rm PH}(\delta),
 \tag{16.28}
 \]
-where \(E_I=0\) is the coframe equation and \(DP_{IJ}=0\) is the connection equation. On the nondegenerate-coframe branch and the declared non-self-dual parameter range, (16.29) is equivalent to the torsion-free branch. At the linearized level,
+where \(E_I=0\) is the coframe equation and \(DP_{IJ}=0\) is the connection equation. On the nondegenerate-coframe branch and the declared non-self-dual parameter range, the connection equation is equivalent to the torsion-free branch:
+\[
+D_\omega P_{IJ}=0\quad\Longleftrightarrow\quad T^I=0.\tag{16.29}
+\]
+At the linearized level,
 \[
 \delta(DP_{IJ})=0,\qquad \delta E_I=0.
 \tag{16.30}
@@ -3461,7 +3465,7 @@ On a null hypersurface patch, define from the M5-normalized null pair
 \[
 U=\frac{\mathcal l_-+\mathcal l_+}{2},
 \qquad
-N=\frac{\mathcal l_--\mathcal l_+}{2}.
+N=\frac{\mathcal l_--\mathcal l_+}{2}.\tag{16.34}
 \]
 Equation (16.14) verifies
 \[
@@ -3502,7 +3506,7 @@ It adds no metric, normal, cut, endpoint, or boundary incidence.
 
 On the reference frame bundle introduce the relative Lorentz frame
 \[
-v_{\alpha,s}:U_\alpha\cap B\to SO^+(1,3),
+v_{\alpha,s}:U_\alpha\cap B\to SO^+(1,3).\tag{16.40}
 \]
 and let the physical boundary frame be
 \[
@@ -3768,7 +3772,7 @@ Package all M6 objects as
 &\theta_{\rm PH},\varpi_{\rm PH},
 \Theta^{\rm ext},\Omega^{\rm ext},
 Q_S,\mathcal J_S,[dY]_{\rm paired}).
-\end{aligned}
+\end{aligned}\tag{16.72}
 \]
 The reference section of \(\mathcal P_{\partial\mathcal R_s}\) comes from M2/M5, and \(v\) is the relative-frame coordinate on it. Every entry is a function of an existing Borel state field, chart map, pullback, finite-dimensional Lorentz-group operation, or compact-corner integral. Thus this tuple is a Borel observable on the declared regular carrier.
 
@@ -3798,7 +3802,7 @@ Then the exact recomputation identity is
 \boxed{
 \mathfrak C_6\circ\mathbb G_n
 =\mathsf U_n^6\circ(\mathfrak C_6,\operatorname{id}).
-}
+}\tag{16.76}
 \]
 This evaluates the same source-local constructor afresh on each complete successor state.
 
