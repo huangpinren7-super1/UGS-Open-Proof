@@ -4973,7 +4973,7 @@ K_n(X_n,\mathsf X_{n+1}^{\rm phys})
 \[
 J_{ji}(y)
 =\frac{d(\nu_j|_{U_{ji}})}
-{d((\Xi_{ij})_*(\nu_i|_{U_{ij}}))}(y).
+{d((\chi_{ij})_*(\nu_i|_{U_{ij}}))}(y).
 \tag{18.34}
 \]
 
