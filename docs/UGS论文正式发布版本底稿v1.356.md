@@ -258,7 +258,7 @@ LQ-4 的连续性命题具体要求： 对每一对原始 准入制备，使用�
 
 # 第四部分　M1–M12全部数学接口的完整技术证明
 
-共同分析框架、函数空间与外部定理 13.1 完整源概率空间与路径载体 13.1.1 完整源概率空间 设 $(\mathsf X,\mathcal B(\mathsf X))$ 为标准博雷尔完整状态空间，状态写作 $x=(s,o,h_{\rm act},r_{\rm typ},\Gamma,p,i,k,d).$ 其中 (s) 为本原源身份，(o) 为内部观察，$h_{\rm act}$ 为活动物理历史，$r_{\rm typ}$ 为带类型残差／历史记录，$\Gamma$ 为所有者登记表，(p) 为指针／线段／图册数据，(i) 为前沿／关联数据，(k) 为延续核，(d) 为原始测度/分母/拉东–尼科迪姆来源链。 令 $\mathsf{Z}$ 为标准博雷尔标记空间，$\Lambda(x,dz)$ 为完整入口概率核，$\mathbb G:\mathsf X\times\mathsf Z\to\mathsf X$ 为博雷尔 构造器。 一步核定义为 $K(x,A)=\int_{\mathsf Z}\mathbf1_A(\mathbb G(x,z))\,\Lambda(x,dz).$ 物理与类型化-残差目的地构成可测不交并 $\mathsf X=\mathsf X_{\rm phys},\dot\cup,\mathsf X_{\rm typed}, \qquad K(x,\mathsf X)=1. \tag{13.2}$ 因此物理部分的质量可以小于一；完整行仍为概率行。
+共同分析框架、函数空间与外部定理 13.1 完整源概率空间与路径载体 13.1.1 完整源概率空间 设 $(\mathsf X,\mathcal B(\mathsf X))$ 为标准博雷尔完整状态空间，状态写作 $x=(s,o,h_{\rm act},r_{\rm typ},\Gamma,p,i,k,d).$ 其中 (s) 为本原源身份，(o) 为内部观察，$h_{\rm act}$ 为活动物理历史，$r_{\rm typ}$ 为带类型残差／历史记录，$\Gamma$ 为所有者登记表，(p) 为指针／线段／图册数据，(i) 为前沿／关联数据，(k) 为延续核，(d) 为原始测度/分母/拉东–尼科迪姆来源链。 令 $\mathsf{Z}$ 为标准博雷尔标记空间，$\Lambda(x,dz)$ 为完整入口概率核，$\mathbb G:\mathsf X\times\mathsf Z\to\mathsf X$ 为博雷尔 构造器。 一步核定义为 $K(x,A)=\int_{\mathsf Z}\mathbf1_A(\mathbb G(x,z))\,\Lambda(x,dz).$ 物理与类型化-残差目的地构成可测不交并 $\mathsf X=\mathsf X_{\rm phys}\,\dot\cup\,\mathsf X_{\rm typed},\qquad K(x,\mathsf X)=1. \tag{13.2}$ 因此物理部分的质量可以小于一；完整行仍为概率行。
 
 若$\nu_{0}$为初始概率律，则有限路径律为 $\mathbb P_n(dx_0\cdots dx_n)=\nu_0(dx_0)\prod_{j=0}^{n-1}K(x_j,dx_{j+1}).$ 对任意柱集 $A \subseteq \mathsf{X}^{n}$， $\mathbb P_{n+1}(A\times\mathsf X)=\int_A K(x_n,\mathsf X)\,d\mathbb P_n=\mathbb P_n(A).$ 故有限路径律前缀一致。 标准博雷尔条件和完整概率核使伊奥内斯库–图尔恰定理适用，得到唯一的可数路径律 $\mathbb{P}_{\infty}$。
 
@@ -1774,7 +1774,7 @@ $\mathfrak n_{0,\Sigma}=\{a\in\mathfrak n_{2,\Sigma}:\tau_{0,\Sigma}(a^*a)=0\}.$
 
 该扩张只作用于由原始 准入代数 生成的左表示 冯·诺依曼代数，不表示任意全算子代数、任意无限维 扇区 或任意 恒等算子 都具有有限迹。
 
-§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat H_\Sigma$自伴，并隶属于$\mathcal M_\Sigma^L$。 对每个博雷尔集(B)， $P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)\in\mathcal M_\Sigma^L.$ 定义同一迹的谱读出 $\nu_\Sigma(B):=\overline\tau_{L,\Sigma}(P_\Sigma(B)).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_\Sigma(g,h)=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_\Sigma(B)=0\Longleftrightarrow\nu_\Sigma(B)=0.$ 阶段I的全物理希尔伯特下界$\widehat H_\Sigma\ge E_{0,\Sigma}I$给出 \[\operatorname{supp}\nu_\Sigma\subset[E_{0,\Sigma},\infty).\]
+§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat H_\Sigma$自伴，并隶属于$\mathcal M_\Sigma^L$。 对每个博雷尔集(B)， $P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)\in\mathcal M_\Sigma^L.$ 定义同一迹的谱读出 $\nu_\Sigma(B):=\overline\tau_{L,\Sigma}(P_\Sigma(B)).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_\Sigma(g,h)=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(\mathbf1_B(\widehat H_\Sigma)).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_\Sigma(B)=0\Longleftrightarrow\nu_\Sigma(B)=0.$ 阶段I的全物理希尔伯特下界$\widehat H_\Sigma\ge E_{0,\Sigma}I$给出 \[\operatorname{supp}\nu_\Sigma\subset[E_{0,\Sigma},\infty).\]
 
 §20.9.6 热迹的正确范围 对$\beta \geq 0$，谱定理给出扩展值恒等式 $\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})=\int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)\in[0,\infty].$ 阶段II的紧能量窗有限性并不单独推出(20.101)有限；还需要原始原始谱—迹条件声明的全局一致控制函数。
 
