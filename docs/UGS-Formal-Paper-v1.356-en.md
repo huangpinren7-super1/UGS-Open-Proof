@@ -3558,7 +3558,11 @@ P_{IJ}(\delta v\,v^{-1})^{IJ}.
 \]
 The second term is a field-space one-form defined independently on the two-dimensional corner. It is not an erroneous pullback of a bulk spacetime three-form to a two-dimensional surface.
 
-Write \(\chi=\delta v\,v^{-1}\). The right Maurer–Cartan identity gives
+Write
+\[
+\chi=\delta v\,v^{-1}.\tag{16.46}
+\]
+The right Maurer–Cartan identity gives
 \[
 \delta\chi=\frac12[\chi,\chi].
 \tag{16.47}
