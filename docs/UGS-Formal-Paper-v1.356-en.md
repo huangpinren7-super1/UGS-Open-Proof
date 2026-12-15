@@ -484,29 +484,29 @@ Construct the constrained bivector image from the M2 simplicity branch and use t
 
 On the original source/physical carrier with a fixed primitive root, a complete physical state is a nonempty on-shell zero satisfying the source, connection, Arnowitt–Deser–Misner (ADM), and M6 reception conditions simultaneously. Its existence is established by a Fredholm/Lyapunov–Schmidt or degree argument for the complete residual map; a local approximate solution cannot replace a complete zero.
 
-### 9.4 Diagonal Polarization along \(\mathbf u_{\mathbf{N3}}\) and Newton Normalization
+### 9.4 Diagonal Polarization along \(v_{\rm N3}\) and Newton Normalization
 
-Along the same tangent direction \(u_{\rm N3}\), denote the positive Fisher/source response by \(A_{u_{N3}}>0\), and the independent negative geometric response by \(B_{u_{N3}}>0\). The complete same-root diagonal polarization identity is
+Along the same tangent direction \(v_{\rm N3}\), denote the positive Fisher/source response by \(A_{\rm N3}>0\), and the independent negative geometric response by \(B_{\rm N3}>0\). The complete same-root diagonal polarization identity is
 \[
-C_{u_{N3}}=-2\kappa_\star A_{u_{N3}},
+C_{\rm N3}=-2\kappa_\star A_{\rm N3},
 \qquad
-C_{u_{N3}}=-B_{u_{N3}}<0.
+C_{\rm N3}=-B_{\rm N3}<0.\tag{9.2}
 \]
 Consequently,
 \[
-\kappa_\star=\frac{B_{u_{N3}}}{2A_{u_{N3}}}>0,
+\kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}>0,
 \qquad
 G_N=\frac{\kappa_\star}{8\pi}
-=\frac{B_{u_{N3}}}{16\pi A_{u_{N3}}}\in(0,\infty).
+=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}\in(0,\infty).\tag{9.3}
 \]
 
-**Theorem 9.1 (Endogenous UGS Construction of a Finite Positive Newton Coupling).** On the same-root source/physical/M6-reception carrier specified by the original definition of M7, suppose that the complete source mean-square differential/Fisher response, the admissible tangent realization of \(u_{\rm N3}\), the complete nonempty on-shell physical state, and the independent finite strictly negative geometric response satisfy their original hypotheses. Then (9.2)–(9.3) uniquely determine a finite positive Newton coupling.
+**Theorem 9.1 (Endogenous UGS Construction of a Finite Positive Newton Coupling).** On the same-root source/physical/M6-reception carrier specified by the original definition of M7, suppose that the complete source mean-square differential/Fisher response, the admissible tangent realization of \(v_{\rm N3}\), the complete nonempty on-shell physical state, and the independent finite strictly negative geometric response satisfy their original hypotheses. Then (9.2)–(9.3) uniquely determine a finite positive Newton coupling.
 
-**Proof.** Positive definiteness of the Fisher form ensures that \(A_{u_{N3}}\) is finite and strictly positive. Admissibility of \(u_{\rm N3}\), together with the common source-to-metric map, ensures that the source and geometric responses act on the same tangent direction, rather than on two unrelated directions. The independent geometric calculation gives \(B_{u_{N3}}>0\), hence \(C_{u_{N3}}=-B_{u_{N3}}\). Substitution into the first identity yields
+**Proof.** Positive definiteness of the Fisher form ensures that \(A_{\rm N3}\) is finite and strictly positive. Admissibility of \(v_{\rm N3}\), together with the common source-to-metric map, ensures that the source and geometric responses act on the same tangent direction, rather than on two unrelated directions. The independent geometric calculation gives \(B_{\rm N3}>0\), hence \(C_{\rm N3}=-B_{\rm N3}\). Substitution into the first identity yields
 \[
-\kappa_\star=\frac{B_{u_{N3}}}{2A_{u_{N3}}},
+\kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}},
 \]
-which is finite and strictly positive. If an admissible representation is changed, the source and geometric pairing transform simultaneously under the same map, so their ratio is invariant. Crucially, both \(A_{u_{N3}}\) and \(B_{u_{N3}}\) are computed independently of the unknown \(\kappa_\star\); thus no circular substitution of the unknown coupling occurs. \(\square\)
+which is finite and strictly positive. If an admissible representation is changed, the source and geometric pairing transform simultaneously under the same map, so their ratio is invariant. Crucially, both \(A_{\rm N3}\) and \(B_{\rm N3}\) are computed independently of the unknown \(\kappa_\star\); thus no circular substitution of the unknown coupling occurs. \(\square\)
 
 ## M8 Interface: Diffeomorphisms, Cut-and-Glue Naturality, and Amplitude Phases
 
@@ -790,26 +790,26 @@ Construct the constrained bivector image from the M2 simplicity branch and use t
 
 On the original source/physical carrier with a fixed primitive root, a complete physical state is a nonempty on-shell zero satisfying source, connection, Arnowitt–Deser–Misner (ADM), and M6 reception conditions simultaneously. Its existence is established by a Fredholm/Lyapunov–Schmidt or degree argument for the complete residual map; a local approximate solution cannot replace a complete zero.
 
-### 9.4 Diagonal Polarization along \(\mathbf u_{\rm N3}\) and Newton Normalization
+### 9.4 Diagonal Polarization along \(v_{\rm N3}\) and Newton Normalization
 
-Along the same tangent direction \(u_{\rm N3}\), denote the positive Fisher/source response by \(A_{u_{\rm N3}}>0\), and the independent negative geometric response by \(B_{u_{\rm N3}}>0\). The complete same-root diagonal polarization identity is
+Along the same tangent direction \(v_{\rm N3}\), denote the positive Fisher/source response by \(A_{\rm N3}>0\), and the independent negative geometric response by \(B_{\rm N3}>0\). The complete same-root diagonal polarization identity is
 \[
-C_{u_{\rm N3}}=-2\kappa_\star A_{u_{\rm N3}},
+C_{\rm N3}=-2\kappa_\star A_{\rm N3},
 \qquad
-C_{u_{\rm N3}}=-B_{u_{\rm N3}}<0.
+C_{\rm N3}=-B_{\rm N3}<0.
 \]
 Consequently,
 \[
-\kappa_\star=\frac{B_{u_{\rm N3}}}{2A_{u_{\rm N3}}}>0,
+\kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}>0,
 \qquad
 G_N=\frac{\kappa_\star}{8\pi}
-=\frac{B_{u_{\rm N3}}}{16\pi A_{u_{\rm N3}}}
+=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
 \in(0,\infty).
 \]
 
-**Theorem 9.1 (Endogenous UGS Construction of a Finite Positive Newton Coupling).** On the same-root source/physical/M6-reception carrier specified by the original definition of M7, suppose the complete source mean-square differential/Fisher response, admissible tangent realization of \(u_{\rm N3}\), complete nonempty on-shell physical state, and independent finite strictly negative geometric response satisfy their original hypotheses. Then the diagonal identities uniquely determine a finite positive Newton coupling.
+**Theorem 9.1 (Endogenous UGS Construction of a Finite Positive Newton Coupling).** On the same-root source/physical/M6-reception carrier specified by the original definition of M7, suppose the complete source mean-square differential/Fisher response, admissible tangent realization of \(v_{\rm N3}\), complete nonempty on-shell physical state, and independent finite strictly negative geometric response satisfy their original hypotheses. Then the diagonal identities uniquely determine a finite positive Newton coupling.
 
-**Proof.** Positive definiteness of the Fisher form makes \(A_{u_{\rm N3}}\) finite and strictly positive. Admissibility of \(u_{\rm N3}\) and the common source-to-metric map put source and geometric responses on the same tangent direction. The independent geometric calculation gives \(B_{u_{\rm N3}}>0\), hence \(C_{u_{\rm N3}}=-B_{u_{\rm N3}}\). Substitution gives \(\kappa_\star=B_{u_{\rm N3}}/(2A_{u_{\rm N3}})\), finite and strictly positive. Both responses are computed independently of the unknown coupling, so no circular substitution occurs. \(\square\)
+**Proof.** Positive definiteness of the Fisher form makes \(A_{\rm N3}\) finite and strictly positive. Admissibility of \(v_{\rm N3}\) and the common source-to-metric map put source and geometric responses on the same tangent direction. The independent geometric calculation gives \(B_{\rm N3}>0\), hence \(C_{\rm N3}=-B_{\rm N3}\). Substitution gives \(\kappa_\star=B_{\rm N3}/(2A_{\rm N3})\), finite and strictly positive. Both responses are computed independently of the unknown coupling, so no circular substitution occurs. \(\square\)
 
 ## M8: Diffeomorphism, Cut-and-Glue Naturality, and Amplitude Phases
 
