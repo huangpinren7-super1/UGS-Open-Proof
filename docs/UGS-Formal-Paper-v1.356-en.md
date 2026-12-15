@@ -7986,7 +7986,7 @@ L_{\rm PH}
 \delta L_{\rm PH}
 =E_e\cdot\delta e+E_\omega\cdot\delta\omega
 +d\theta_{\rm PH}(\delta).
-\quad\text{(original equation 8.4)}
+\quad\tag{8.4}
 \]
 \[
 \varpi_{\rm PH}(\delta_1,\delta_2)
@@ -8011,14 +8011,14 @@ t_-\leq t\leq t_+,
 \quad
 \|y\|\leq r\min(t-t_-,t_+-t)
 \right\}.
-\quad\text{(original equation 14.11)}
+\quad\tag{14.11}
 \]
 
 **M4 Jacobi/optical deformation equation (original Chapter 15):**
 \[
 \frac{dB}{d\lambda}
 =-B^2-\mathcal R_{\rm screen}.
-\quad\text{(original equation 15.6)}
+\quad\tag{15.6}
 \]
 
 **M7 complete residual and same-rectangle diagonal response (original Chapter 17):**
@@ -8033,11 +8033,11 @@ Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
 \mathfrak q_{\rm owner},\quad
 \mathfrak b_{\rm moving\ cut},\quad
 \mathfrak b_{\rm corner+\partial_\tau\chi}.
-\quad\text{(original equation 17.13a)}
+\quad\tag{17.13a}
 \]
 \[
 \mathfrak E_{\rm mix}=0.
-\quad\text{(original equation 17.13b)}
+\quad\tag{17.13b}
 \]
 \[
 \begin{aligned}
@@ -8048,7 +8048,7 @@ C_{\rm N3}
 +\mathfrak B_{\rm M6}^{\rm full}
 [\delta e_{\rm N3},\delta\omega_{\rm N3}].
 \end{aligned}
-\quad\text{(original equation 17.13d)}
+\quad\tag{17.13d}
 \]
 \[
 C_{\rm N3}=-B_{\rm N3}<0,
@@ -8078,7 +8078,7 @@ C_{\rm N3}=-2\kappa A_{\rm N3}.
 \qquad
 G_N=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
 \in(0,\infty).
-\quad\text{(original equation 17.13i)}
+\quad\tag{17.13i}
 \]
 
 **M8 complete-state, typed-destination, and RN-overlap relations (original Chapter 18):**
@@ -8088,39 +8088,39 @@ X_{n+1}=\mathbb G_n(X_n,\xi),
 \mathsf X_{n+1}
 =\mathsf X_{n+1}^{\rm phys}
 \sqcup\mathsf X_{n+1}^{\rm typed}.
-\quad\text{(original equation 18.11)}
+\quad\tag{18.11}
 \]
 \[
 X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
 \Gamma_n,P_n,I_n,K_n,D_n).
-\quad\text{(original equation 18.12)}
+\quad\tag{18.12}
 \]
 \[
 \mathsf X_{n+1}
 =\mathsf X_{n+1}^{\rm phys}
 \sqcup\mathsf X_{n+1}^{\rm typed}.
-\quad\text{(original equation 18.15)}
+\quad\tag{18.15}
 \]
 \[
 K_n(X_n,\mathsf X_{n+1}^{\rm phys})
 +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1.
-\quad\text{(original equation 18.16)}
+\quad\tag{18.16}
 \]
 \[
 \mathsf H_\infty^{\rm info}
 =\varprojlim_n(\mathsf H_n^{\rm info},p_{m,n}).
-\quad\text{(original equation 18.17)}
+\quad\tag{18.17}
 \]
 \[
 \mathsf B_{\rm geom}^{\rm cert}
 \hookrightarrow\mathsf H_\infty^{\rm info}.
-\quad\text{(original equation 18.18)}
+\quad\tag{18.18}
 \]
 \[
 J_{ji}(y)
 =\frac{d(\nu_j|_{U_{ji}})}
 {d((\Xi_{ij})_*(\nu_i|_{U_{ij}}))}(y).
-\quad\text{(original equation 18.34)}
+\quad\tag{18.34}
 \]
 
 These equations are retained as original-number cross-references; the detailed derivations remain in the corresponding translated chapters. This crosswalk preserves source numbering without silently renumbering the underlying mathematical statements.
