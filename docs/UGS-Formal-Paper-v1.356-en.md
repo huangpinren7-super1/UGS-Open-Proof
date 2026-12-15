@@ -7980,19 +7980,19 @@ The following original numbered relations are reproduced here to preserve the so
 \[
 L_{\rm PH}
 =\frac1{2\kappa}P_{IJ}(e)\wedge F^{IJ}(\omega).
-\tag{8.3}
+\quad\text{(original equation 8.3)}
 \]
 \[
 \delta L_{\rm PH}
 =E_e\cdot\delta e+E_\omega\cdot\delta\omega
 +d\theta_{\rm PH}(\delta).
-\tag{8.4}
+\quad\text{(original equation 8.4)}
 \]
 \[
 \varpi_{\rm PH}(\delta_1,\delta_2)
 =\delta_1\theta_{\rm PH}(\delta_2)
 -\delta_2\theta_{\rm PH}(\delta_1).
-\tag{8.5}
+\quad\text{(original equation 8.5)}
 \]
 
 **M3 rational time selector and exact diamond (original Chapter 14):**
@@ -8002,7 +8002,7 @@ T=\min\left\{q_j>0:
 \quad
 \frac{q_j}{2\epsilon}(\|c-v_o\|+r)<m
 \right\}.
-\tag{14.9}
+\quad\text{(original equation 14.9)}
 \]
 \[
 J^+(p)\cap J^-(q)
@@ -8011,14 +8011,14 @@ t_-\leq t\leq t_+,
 \quad
 \|y\|\leq r\min(t-t_-,t_+-t)
 \right\}.
-\tag{14.11}
+\quad\text{(original equation 14.11)}
 \]
 
 **M4 Jacobi/optical deformation equation (original Chapter 15):**
 \[
 \frac{dB}{d\lambda}
 =-B^2-\mathcal R_{\rm screen}.
-\tag{15.6}
+\quad\text{(original equation 15.6)}
 \]
 
 **M7 complete residual and same-rectangle diagonal response (original Chapter 17):**
@@ -8026,18 +8026,18 @@ t_-\leq t\leq t_+,
 \mathscr R_1:X_{\rm gf}\to
 Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
 \oplus Y_{\rm M6,complete}.
-\tag{17.6}
+\quad\text{(original equation 17.6)}
 \]
 \[
 \mathfrak q_{\rm UGS+bulk},\quad
 \mathfrak q_{\rm owner},\quad
 \mathfrak b_{\rm moving\ cut},\quad
 \mathfrak b_{\rm corner+\partial_\tau\chi}.
-\tag{17.13a}
+\quad\text{(original equation 17.13a)}
 \]
 \[
 \mathfrak E_{\rm mix}=0.
-\tag{17.13b}
+\quad\text{(original equation 17.13b)}
 \]
 \[
 \begin{aligned}
@@ -8048,37 +8048,37 @@ C_{\rm N3}
 +\mathfrak B_{\rm M6}^{\rm full}
 [\delta e_{\rm N3},\delta\omega_{\rm N3}].
 \end{aligned}
-\tag{17.13d}
+\quad\text{(original equation 17.13d)}
 \]
 \[
 C_{\rm N3}=-B_{\rm N3}<0,
 \qquad
 B_{\rm N3}>0.
-\tag{17.13e}
+\quad\text{(original equation 17.13e)}
 \]
 \[
 B_{\rm N3}
 =B_{\rm geom}(v_{\rm N3},v_{\rm N3})
 =I_\star(v_{\rm N3},\mathsf P v_{\rm N3})>0.
-\tag{17.13f}
+\quad\text{(original equation 17.13f)}
 \]
 \[
 v_{\rm N3}=I_\star^\sharp a_\star,
 \qquad
 A_{\rm N3}=a_\star(v_{\rm N3})
 =I_\star(v_{\rm N3},v_{\rm N3})>0.
-\tag{17.13g}
+\quad\text{(original equation 17.13g)}
 \]
 \[
 C_{\rm N3}=-2\kappa A_{\rm N3}.
-\tag{17.13h}
+\quad\text{(original equation 17.13h)}
 \]
 \[
 \kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}>0,
 \qquad
 G_N=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
 \in(0,\infty).
-\tag{17.13i}
+\quad\text{(original equation 17.13i)}
 \]
 
 **M8 complete-state, typed-destination, and RN-overlap relations (original Chapter 18):**
@@ -8088,43 +8088,45 @@ X_{n+1}=\mathbb G_n(X_n,\xi),
 \mathsf X_{n+1}
 =\mathsf X_{n+1}^{\rm phys}
 \sqcup\mathsf X_{n+1}^{\rm typed}.
-\tag{18.11}
+\quad\text{(original equation 18.11)}
 \]
 \[
 X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
 \Gamma_n,P_n,I_n,K_n,D_n).
-\tag{18.12}
+\quad\text{(original equation 18.12)}
 \]
 \[
 \mathsf X_{n+1}
 =\mathsf X_{n+1}^{\rm phys}
 \sqcup\mathsf X_{n+1}^{\rm typed}.
-\tag{18.15}
+\quad\text{(original equation 18.15)}
 \]
 \[
 K_n(X_n,\mathsf X_{n+1}^{\rm phys})
 +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1.
-\tag{18.16}
+\quad\text{(original equation 18.16)}
 \]
 \[
 \mathsf H_\infty^{\rm info}
 =\varprojlim_n(\mathsf H_n^{\rm info},p_{m,n}).
-\tag{18.17}
+\quad\text{(original equation 18.17)}
 \]
 \[
 \mathsf B_{\rm geom}^{\rm cert}
 \hookrightarrow\mathsf H_\infty^{\rm info}.
-\tag{18.18}
+\quad\text{(original equation 18.18)}
 \]
 \[
 J_{ji}(y)
 =\frac{d(\nu_j|_{U_{ji}})}
 {d((\Xi_{ij})_*(\nu_i|_{U_{ij}}))}(y).
-\tag{18.34}
+\quad\text{(original equation 18.34)}
 \]
 
 These equations are retained as original-number cross-references; the detailed derivations remain in the corresponding translated chapters. This crosswalk preserves source numbering without silently renumbering the underlying mathematical statements.
 
+
+The complete product-space residual target is also cited in the original source as equation (17.73); in the detailed English exposition it is displayed in the M7 Fredholm product-space definition.
 ## References
 
 [1] V. Chandrasekaran, *Algebraic Quantization of Gravity from the Null Cone*, preprint platform:2611.34924v1, 2026.
