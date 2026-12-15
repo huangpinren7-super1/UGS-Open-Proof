@@ -436,7 +436,7 @@ M3 的构造不再引入新的时空。 它将 M1/M2 已经生成的 ((g_s,e_s))
 
 D16 规范选择的紧的有理的源单元盒 $Q_{s} \Subset C_{s} \subset \mathbb{R}^{3},$ 中心 ((u_s)) 与正内半径 $m_{s} > 0$； 已登记的正交的父态几何标架 ((E_o)) 与相应事件图册。 事件图表为 $\chi_{s}(t,u) = \left( t,x_{o} + tv_{o} + \epsilon E_{o}u \right),\quad\quad E_{o}^{T}E_{o} = I.$ 这里的 ((c_s)) 是速度-支撑球的中心，((v_o)) 是内部观察引理所有者 线段的速度；通常不应无证明地把二者设为相等。两者的差异由下述 图册-裕度选择器精确控制。
 
-§14.4.2 由源单元裕度内生选择正时间宽度 预先固定一个正有理数枚举 $\left( q_{k} \right)k \geq 1$。 对每个 $s\mathsf{\in G}reg$，令 $T(s)=\min\left\{q_k:\begin{array}{l}[t_0-q_k/2,t_0+q_k/2]\subset I_o,\\[2pt]\dfrac{q_k}{2\epsilon}(\|c_s-v_o\|+r_s)<m_s\end{array}\right\}. \tag{14.87}$ 这样的 $q_{k} > 0$ 必定存在： 因为 ((t_0)) 是 ((I_o)) 的内点、$m_{s} > 0$，且 ((c_s,v_o,r_s)) 均为有限量，所以对充分小的正有理数，两项严格不等式同时成立。 每项测试都是完整状态的博雷尔谓词；在固定可数枚举中取最小可行指标，故 (T(s)) 是博雷尔 函数。
+§14.4.2 由源单元裕度内生选择正时间宽度 预先固定一个正有理数枚举 $\left( q_{k} \right)k \geq 1$。 对每个 $s\mathsf{\in G}reg$，令 $T(s)=\min\left\{q_k:\begin{array}{l}[t_0-q_k/2,t_0+q_k/2]\subset I_o,\\\dfrac{q_k}{2\epsilon}(\|c_s-v_o\|+r_s)<m_s\end{array}\right\}. \tag{14.87}$ 这样的 $q_{k} > 0$ 必定存在： 因为 ((t_0)) 是 ((I_o)) 的内点、$m_{s} > 0$，且 ((c_s,v_o,r_s)) 均为有限量，所以对充分小的正有理数，两项严格不等式同时成立。 每项测试都是完整状态的博雷尔谓词；在固定可数枚举中取最小可行指标，故 (T(s)) 是博雷尔 函数。
 
 记 $t_{-} = t_{0} - \frac{T(s)}{2},\quad\quad t_{+} = t_{0} + \frac{T(s)}{2},\quad\quad\delta_{s} = \frac{T(s)}{4}.$ 由 D16 盒 中心定义中间事件 $x_{0} = x_{o} + t_{0}v_{o} + \epsilon E_{o}u_{s},$ 并以 M1未来锥的中心速度 ((c_s)) 定义中心线 $x_{c}(t) = x_{0} + c_{s}\left( t - t_{0} \right).$
 
@@ -788,7 +788,7 @@ $$Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0,$$
 
 第四步（角点荷与联合）。 对固定场-独立的$\lambda$，定义 $Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}P_{IJ}\lambda^{IJ}.$ 由扩展的势的收缩直接得到该动量映像； 在声明的积分性域中其哈密顿量变分精确的，且 $Q\lbrack\lambda\rbrack,Q\lbrack\mu\rbrack = Q\left\lbrack \lbrack\lambda,\mu\rbrack \right\rbrack.$ 两个相邻区域的共同切割使用同一个拉回的(P)，但诱导定向相反，故 $Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0.$ 这是把两侧荷在对角的联合约束上作商空间；相应约束为第一类。
 
-第五步（一般一阶切向与配对代表）。 对完整的一阶变化 $(\delta e,\delta\omega)$， $\varpi\left( \delta_{1},\delta_{2} \right) = \frac{1}{2\kappa}\left( \delta_{1}P_{IJ} \land \delta_{2}\omega^{IJ} - \delta_{2}P_{IJ} \land \delta_{1}\omega^{IJ} \right).$ 在满足线性化方程的解上有$d\varpi = 0$。 若势作准入的平移$\theta \mapsto \theta + dY$，则边界/边缘代表元同步作$- \int_{\partial\Sigma}^{}Y$的配对的补偿；由斯托克斯定理总扩展的势与其场-空间外部的导数保持不变。 未配对的(dY)平移不在本定理范围内。
+第五步（一般一阶切向与配对代表）。 对完整的一阶变化 $(\delta e,\delta\omega)$， $\varpi\left( \delta_{1},\delta_{2} \right) = \frac{1}{2\kappa}\left( \delta_1P_{IJ}\wedge\delta_2\omega^{IJ}-\delta_2P_{IJ}\wedge\delta_1\omega^{IJ} \right).$ 在满足线性化方程的解上有$d\varpi = 0$。 若势作准入的平移$\theta \mapsto \theta + dY$，则边界/边缘代表元同步作$- \int_{\partial\Sigma}^{}Y$的配对的补偿；由斯托克斯定理总扩展的势与其场-空间外部的导数保持不变。 未配对的(dY)平移不在本定理范围内。
 
 第六步（递归和来源链）。 上述几何与边界输出都是完整状态上的派生读出。 对真实子态$X\mathbb{' = G}(X,\xi)$，在子态完整状态上重新计算$e',\omega',P'$、边界复形和接收数据；不冻结父态几何。 没有几何证书的残差仍保留原类型和测度，不被解释为边界面。 完整递归闭合定理有限的-到-可数的提升仅对相应声明载体的博雷尔/类型化增广进行。 证毕。
 
@@ -846,7 +846,7 @@ $\Lambda_{\alpha,s}$及其转移函数是UGS M2/M5几何内生生成的；(v)是
 
 采用M6B左作用约定 $e \mapsto ge,\quad\quad\omega \mapsto g\omega g^{- 1} + g,dg^{- 1},\quad\quad v \mapsto gv.$ 定义着装的场 $e^{v} = v^{- 1}e,\quad\quad\omega^{v} = v^{- 1}\omega v + v^{- 1}dv.$ 在同时变换下它们不变。对UGS仿射平坦背景， $\boxed{\omega_{s}^{v} = v^{- 1}dv,\quad\quad F\left\lbrack \omega_{s}^{v} \right\rbrack = v^{- 1}F\left\lbrack \omega_{s} \right\rbrack v = 0.}$ 因此相对的边界标架可以有非平凡毛雷尔–嘉当联络，即使体区典范的标架中$\omega_{s} = 0$；这不等于给体区添加新的曲率源。
 
-§16.3.3扩展的帕拉蒂尼–霍尔斯特势 对三维超曲面$\Sigma$与二维角点$S = \partial\Sigma$，M6B选择 $\boxed{ \Theta_\Sigma^{\rm ext} =\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ} +\frac1{2\kappa}\int_S P_{IJ}(\delta v,v^{-1})^{IJ}.} \tag{16.45}$ 第二项是独立定义在二维角点上的场-空间1-形式；它不是将体区时空3-形式错误地拉回二维面后积分。 记 $\chi = \delta v,v^{- 1}.$ 右毛雷尔–嘉当恒等式给出 $\delta\chi = \frac{1}{2}\lbrack\chi,\chi\rbrack,$ 故边缘预辛贡献为 $\boxed{ \Omega_S^{\rm edge} =\frac1{2\kappa}\int_S \left(\delta P_{IJ},\chi^{IJ} +\frac12P_{IJ}\[\chi,\chi\]^{IJ}\right).} \tag{16.48}$ 它与体区$\delta P \land \delta\omega$项共同构成扩展的预辛形式。 此处不要求预辛形式已经非退化。
+§16.3.3扩展的帕拉蒂尼–霍尔斯特势 对三维超曲面$\Sigma$与二维角点$S = \partial\Sigma$，M6B选择 $\boxed{ \Theta_\Sigma^{\rm ext} =\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ} +\frac1{2\kappa}\int_S P_{IJ}(\delta v,v^{-1})^{IJ}.} \tag{16.45}$ 第二项是独立定义在二维角点上的场-空间1-形式；它不是将体区时空3-形式错误地拉回二维面后积分。 记 $\chi=\delta v\,v^{-1}.$ 右毛雷尔–嘉当恒等式给出 $\delta\chi = \frac{1}{2}\lbrack\chi,\chi\rbrack,$ 故边缘预辛贡献为 $\boxed{ \Omega_S^{\rm edge} =\frac1{2\kappa}\int_S \left(\delta P_{IJ},\chi^{IJ} +\frac12P_{IJ}\[\chi,\chi\]^{IJ}\right).} \tag{16.48}$ 它与体区$\delta P\wedge\delta\omega$项共同构成扩展的预辛形式。 此处不要求预辛形式已经非退化。
 
 对场-独立的边界参数 $\lambda:S\mathfrak{\rightarrow so}(1,3),$ 并保持角点嵌入/定向固定，M6B边缘作用量的动量映射为 $\boxed{Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}P_{IJ}\lambda^{IJ}.}$ 变分得到 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\delta P_{IJ}\lambda^{IJ}.$ 由于$\lambda$在场空间中固定，右侧就是(16.50)的精确场-空间微分，因此荷可积。 若$\lambda$依赖$(e,\omega,v)$，则 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\left( \delta P_{IJ}\lambda^{IJ} + P_{IJ}\delta\lambda^{IJ} \right),$ 不能省略第二项；本节的可积性命题不作场-依赖的参数的额外扩张。
 
