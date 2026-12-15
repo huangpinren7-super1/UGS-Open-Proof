@@ -718,6 +718,11 @@ L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ}(\omega).\tag{8.3}
 \]
 The first-order presymplectic potential is
 \[
+\delta L_{\rm PH}
+=E_e\cdot\delta e+E_\omega\cdot\delta\omega
++d\theta_{\rm PH}(\delta).\tag{8.4}
+\]
+\[
 \theta_{\rm PH}(\delta)
 =\frac1{2\kappa}P_{IJ}\wedge\delta\omega^{IJ},
 \]
@@ -2943,7 +2948,7 @@ e_s^i=dx^i-c_s^i dt,\qquad
 \]
 This does not mean that the complete first-order covariant tangent space of M6 contains only affine-flat variations. The restricted affine-family tangents of M6A satisfy
 \[
-\delta_{\rm aff}\omega=0.\tag{18.43}
+\delta_{\rm aff}\omega=0.
 \]
 M6E, on the same background, retains the independent first-order variables \(e,\omega\), and its linearized solutions satisfy
 \[
@@ -3432,8 +3437,7 @@ Without pairing, both the bulk potential and the corner presymplectic form would
 M6F defines the paired edge/corner representative by
 \[
 \Theta_{S,Y}^{\rm edge}
-:=\Theta_{S,0}^{\rm edge}-\int_SY.\tag{18.42}
-\tag{16.70}
+:=\Theta_{S,0}^{\rm edge}-\int_SY.\tag{16.70}
 \]
 Therefore
 \[
