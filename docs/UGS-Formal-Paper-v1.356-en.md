@@ -2659,7 +2659,7 @@ Taking angular derivatives in the opposite null direction gives the transverse n
 \qquad
 \operatorname{tr}\underline\chi^+=\frac2{R_+}.\tag{15.84}
 \]
-the transverse data are fixed as well, with no unspecified transverse-null derivative remaining.
+The transverse data are fixed as well, with no unspecified transverse-null derivative remaining.
 
 The Raychaudhuri constraints on the two hypersurface patches were verified in (15.35)–(15.37). The ambient Riemann tensor vanishes, so the Gauss, Codazzi, and cross-null curvature constraints hold simultaneously. The intrinsic scalar curvature of a spherical cut is
 \[
@@ -2810,7 +2810,7 @@ L_\sigma=\frac{r_\star T_\sigma}{2}
 \[
 A_\sigma=4\pi L_\sigma^2
 =\frac{\pi\lambda^2T_\sigma^2}{10^8},
-\qquad \sigma\in\{T,P\}.
+\qquad \sigma\in\{T,P\}.\tag{15.104}
 \]
 Applying the M6B Palatini–Holst corner momentum map to this M5 corner gives
 \[
@@ -2835,7 +2835,7 @@ and
 j_\sigma
 =\frac{\pi\lambda^2T_\sigma^2}
 {10^8\kappa|\gamma_H|\hbar},
-\qquad 2j_\sigma\in\mathbb Z_{\geq0}.
+\qquad 2j_\sigma\in\mathbb Z_{\geq0}.\tag{15.107}
 \]
 This shows that the M5 corner is not merely a topological intersection curve: it carries the area, frame, orientation, and common-corner embedding needed for the subsequent M6 charge/orbit construction.
 
