@@ -1118,7 +1118,7 @@ M7的所有度量/希尔伯特/PH对象都是在完整UGS源记录上形成的�
 
 源比率的严格性。 对实际 618D 第二次插入， $R_{2|1}\left( h;d_{2} \right) = \frac{Z_{\epsilon}\left( F_{Y_{E}} \cup Q_{d_{2}} \right)}{Z_{\epsilon}\left( F_{Y_{E}} \right)} =\mathbb P_{F_{Y_E}}\left(N(Q_{d_2}\setminus F_{Y_E})=0\right).$ 准入的 (d_2) 源胞是开集，(f_0) 在该源胞严格为正；且 (d_2) 严格位于既有排斥球之外，故新禁入区域 $(Q_{d_2}\setminus F_{Y_E})$ 含有一个非空开邻域 (W)。原始残余巨正则源律赋予 (W) 中至少出现一个残余点的事件严格正质量，于是上述空穴概率严格小于一。 另一方面，原始分区函数比率下界给出 $R_{2|1}>0$。故 $0<R_{2|1}<1,\qquad0< -\log R_{2|1}\le\mu<\infty.$
 
-DRA-01 到原始 N3 负响应。 在同一父子两端的壳上 (C^2) 族上，DRA-01 路径恒等式右侧的PH体区与独立联络Euler残差按各自场方程为零；完整M6接收仍保留在左侧。因此 $0=\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}}{2\kappa_\star} -\log R_{2\|1} -\Delta_{d_2}C_{\rm M6}^{fixed},$ 即 $\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}}{2\kappa_\star} -\Delta_{d_2}C_{\rm M6}^{fixed} =\log R_{2\|1}<0.$ 终局同方向回代将该完整接收微分识别为原始 (v_{N3}) 上的 (C_{N3})，并给出 $C_{\rm N3}=D\mathcal I_{\rm PH}^{\rm geom}(z_\star)[v_{\rm N3}]=-B_{\rm N3}<0.$ 结合 (A_{N3}>0) 及 $C_{\rm N3}=-2\kappa_\star A_{\rm N3}$，即得式(17.112)的有限正耦合。此处负号来自独立的同矩形PH/M6接收，不由预设 (_>0) 推出。
+DRA-01 到原始 N3 负响应。 在同一父子两端的壳上 (C^2) 族上，DRA-01 路径恒等式右侧的PH体区与独立联络Euler残差按各自场方程为零；完整M6接收仍保留在左侧。因此 $0=\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}}{2\kappa_\star} -\log R_{2|1} -\Delta_{d_2}C_{\rm M6}^{fixed},$ 即 $\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{geom}}{2\kappa_\star} -\Delta_{d_2}C_{\rm M6}^{fixed} =\log R_{2\|1}<0.$ 终局同方向回代将该完整接收微分识别为原始 (v_{N3}) 上的 (C_{N3})，并给出 $C_{\rm N3}=D\mathcal I_{\rm PH}^{\rm geom}(z_\star)[v_{\rm N3}]=-B_{\rm N3}<0.$ 结合 (A_{N3}>0) 及 $C_{\rm N3}=-2\kappa_\star A_{\rm N3}$，即得式(17.112)的有限正耦合。此处负号来自独立的同矩形PH/M6接收，不由预设 (_>0) 推出。
 
 原始推导：618D父子源比率与严格性证明；完整子态到PH/ADM/M6的二阶场输出提升；M7 N3终局对角极化定理。
 
@@ -1148,9 +1148,9 @@ $Y = RanL_{0} \oplus C,\quad\quad P + Q = I_{Y}.$ 这里(K)是有限维核，(C)
 
 原始舒尔/度回代给出同一完整PH/阿尔诺维特–德西特–米斯纳（阿尔诺维特–德西特–米斯纳）/M6海森矩阵的分块
 
-$\mathbb H_\star=\begin{pmatrix}
-A_\star&C_\star^*\\C_\star&B_\star
-在登记的有界自伴变分实现中，$ 在登记的有界自伴变分实现中， 已有严格正数$\beta,c$使 $B_\star\ge\beta I_{X_1},\qquad A_\star-C_\star^*B_\star^{-1}C_\star\ge cI_K.$ 因此可直接推出 $\|B_\star^{-1}\|\le\beta^{-1},\qquad\|S_\star^{-1}\|\le c^{-1},\qquad S_\star=A_\star-C_\star^*B_\star^{-1}C_\star.$ 若 $M_C:=\|C_\star\|_{\mathcal L(K,X_1)}<\infty.$ 则块分解 $\mathbb H_\star=\begin{pmatrix}I&C_\star^*B_\star^{-1}\\0&I\end{pmatrix}\begin{pmatrix}S_\star&0\\0&B_\star\end{pmatrix}\begin{pmatrix}I&0\\B_\star^{-1}C_\star&I\end{pmatrix}.\tag{17.121}$ 给出可核验的逆算子估计 $\boxed{ \|\mathbb H_\star^{-1}\| \le \left(1+\frac{M_C}{\beta}\right)^2 \max\left\{\frac1c,\frac1\beta\right\}. } \tag{17.122}$ 是由原始舒尔分块直接推导的符号估计。
+$\mathbb H_\star=\begin{pmatrix}A_\star&C_\star^*\\C_\star&B_\star\end{pmatrix}:K\oplus X_1\to K\oplus X_1.$
+
+在登记的有界自伴变分实现中， 已有严格正数$\beta,c$使 $B_\star\ge\beta I_{X_1},\qquad A_\star-C_\star^*B_\star^{-1}C_\star\ge cI_K.$ 因此可直接推出 $\|B_\star^{-1}\|\le\beta^{-1},\qquad\|S_\star^{-1}\|\le c^{-1},\qquad S_\star=A_\star-C_\star^*B_\star^{-1}C_\star.$ 若 $M_C:=\|C_\star\|_{\mathcal L(K,X_1)}<\infty.$ 则块分解 $\mathbb H_\star=\begin{pmatrix}I&C_\star^*B_\star^{-1}\\0&I\end{pmatrix}\begin{pmatrix}S_\star&0\\0&B_\star\end{pmatrix}\begin{pmatrix}I&0\\B_\star^{-1}C_\star&I\end{pmatrix}.\tag{17.121}$ 给出可核验的逆算子估计 $\boxed{ \|\mathbb H_\star^{-1}\| \le \left(1+\frac{M_C}{\beta}\right)^2 \max\left\{\frac1c,\frac1\beta\right\}. } \tag{17.122}$ 是由原始舒尔分块直接推导的符号估计。
 
 §17.3.8 非线性余项、值域选择器与度边界 在(h=a+x)分解下，原始端点残差写为 $\mathcal R_1(e_0+h)=L_0h+g_0+A_0h+\widetilde N(h),\qquad\widetilde N(0)=D\widetilde N(0)=0.$ 若在闭球$\overline{B}R$上进一步给出 $\sup_{\|h\|_{X_{\rm gf}}\le R}\|D^2\widetilde N(h)\|\le M_2<\infty,$ 则巴拿赫空间泰勒公式给出 $\|D\widetilde N(h)\|\le M_2\|h\|,\qquad\|\widetilde N(h)\|\le\frac{M_2}{2}\|h\|^2.$ 这些是标准余项估计。 原始终局证明给出值域选择器在度球上的唯一正则选择与一致舒尔正性，但没有在同一记录中给出(17.124)的((M_2))、其取值范数、选择器的图范数导数界或局部半径数值。
 
