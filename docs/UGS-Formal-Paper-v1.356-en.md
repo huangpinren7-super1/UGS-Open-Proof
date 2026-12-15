@@ -1784,7 +1784,7 @@ Consequently, every point \(x\) in the closed diamond has chart coordinate \(u\)
 <m_s.
 \end{aligned}\tag{14.95}
 \]
-The final inequality is exactly the second condition in (14.87). Thus not only the center line, but the entire closed causal diamond, lies strictly inside the same Internal Observation Lemma/D16 event chart.
+The final inequality is exactly the second condition in (14.88). Thus not only the center line, but the entire closed causal diamond, lies strictly inside the same Internal Observation Lemma/D16 event chart.
 
 ### 14.4.4 Exact Formula for the Causal Diamond
 
@@ -1805,7 +1805,7 @@ Use translated coordinates
 y=x-c_st-(x_0-c_st_0).
 \tag{14.98}
 \]
-Then the M1 metric (14.75) becomes
+Then the M1 metric (14.76) becomes
 \[
 g_s=-r_s^2dt^2+|dy|^2.
 \tag{14.99}
@@ -1830,7 +1830,7 @@ t_-\leq t\leq t_+,\\
 }
 \tag{14.102}
 \]
-The reverse inclusion also holds: for any point satisfying (14.101), the straight segments from \(p_s\) to that point and from that point to \(q_s\), in the constant-coefficient coordinates (14.98), are causal. Hence the point belongs to both causal sets, proving the exact equality.
+The reverse inclusion also holds: for any point satisfying (14.102), the straight segments from \(p_s\) to that point and from that point to \(q_s\), in the constant-coefficient coordinates (14.98), are causal. Hence the point belongs to both causal sets, proving the exact equality.
 
 The finite truncated boundary carrier of M3 is the time truncation of this complete diamond:
 \[
@@ -1841,7 +1841,7 @@ The finite truncated boundary carrier of M3 is the time truncation of this compl
 \qquad \delta_s=T(s)/4.
 }\tag{14.103}
 \]
-The complete diamond is the parent region; (14.102) is the finite truncated carrier used for the M3 boundary structure.
+The complete diamond is the parent region; (14.103) is the finite truncated carrier used for the M3 boundary structure.
 
 ### 14.4.5 Two Null Hypersurface Patches, Two Spacelike Caps, and a Common Corner
 
@@ -1918,11 +1918,11 @@ A(S_s)=4\pi L_s^2
 =4\pi\left(\frac{r_sT(s)}2\right)^2>0.
 \tag{14.115}
 \]
-All remaining incidence relations among the two null patches and two caps are uniquely determined by (14.104)–(14.111). The two null patches share the null-null corner (14.112), and each null patch intersects only its corresponding cap along a two-sphere.
+All remaining incidence relations among the two null patches and two caps are uniquely determined by (14.104)–(14.113). The two null patches share the null-null corner (14.113), and each null patch intersects only its corresponding cap along a two-sphere.
 
 ### 14.4.6 Borel Measurability, Successor-State Recalculation, and Countable-Depth Lifting
 
-By the selectors \((c_s,r_s)\) from the Global Geometric Lifting Lemma, the Internal Observation Lemma data \((o,x_o,v_o,I_o,t_0)\), the D16 data \((Q_s,u_s,m_s,E_o)\), and the fixed rational enumeration, all endpoints, embeddings, caps, corners, and areas in (14.87)–(14.119) are Borel functions of the complete state.
+By the selectors \((c_s,r_s)\) from the Global Geometric Lifting Lemma, the Internal Observation Lemma data \((o,x_o,v_o,I_o,t_0)\), the D16 data \((Q_s,u_s,m_s,E_o)\), and the fixed rational enumeration, all endpoints, embeddings, caps, corners, and areas in (14.87)–(14.115) are Borel functions of the complete state.
 
 For a genuine UGS successor state \(s'=\mathbb G(s,z)\), the diamond is reconstructed by the same function:
 \[
@@ -1951,14 +1951,14 @@ For the finite path law (14.70), append the deterministic Borel observable \(\ma
 \]
 The countable UGS genealogy therefore carries the complete marked-diamond observable, by the countable path construction of the Complete Recursive Closure Theorem and the target-by-target finite-to-countable lifting of the Finite-to-Countable Evolution Theorem. All nonregular, terminal, no-birth, unresolved, defective, or geometrically unavailable states remain in the original complete kernel.
 
-**Theorem 14.8 (M3: Endogenous Finite Causal Diamond in UGS).** For every complete state \(s\) belonging to the UGS-generated regular Lorentzian event-germ carrier and possessing the Internal Observation Lemma interior segment anchor and D16 positive local-patch margin, formulas (14.87)–(14.119) define a finite causal-diamond boundary object wholly contained in its source-local event chart. The object has two null hypersurface patches, two spacelike three-dimensional ball caps, and a common spacelike \(S^2\) corner. All outputs are Borel state functionals and are compatible with complete UGS recursive prefixes, and hence lift along the countable complete-recursion path law. Therefore
+**Theorem 14.8 (M3: Endogenous Finite Causal Diamond in UGS).** For every complete state \(s\) belonging to the UGS-generated regular Lorentzian event-germ carrier and possessing the Internal Observation Lemma interior segment anchor and D16 positive local-patch margin, formulas (14.87)–(14.115) define a finite causal-diamond boundary object wholly contained in its source-local event chart. The object has two null hypersurface patches, two spacelike three-dimensional ball caps, and a common spacelike \(S^2\) corner. All outputs are Borel state functionals and are compatible with complete UGS recursive prefixes, and hence lift along the countable complete-recursion path law. Therefore
 \[
 \boxed{
 M3\text{ holds on the declared UGS-generated regular Lorentzian event-germ carrier.}
 }
 \]
 
-**Proof.** M2 supplies the source-local Lorentzian metric with \(r_s>0\); the Internal Observation Lemma/D16 supply the affine segment, event chart, and positive local-patch margin on the same state. Equation (14.88) gives a positive Borel time width, and (14.95) proves that the entire closed diamond lies in the same chart. Equations (14.98)–(14.102) prove pointwise that it equals \(J^+(p_s)\cap J^-(q_s)\). Equations (14.104)–(14.114) verify the null patches, spacelike caps, corner, and area one by one. Borel measurability and recursive commutation follow from the fixed rational selector and (14.116)–(14.119). All nonregular destinations remain as their original typed records. \(\square\)
+**Proof.** M2 supplies the source-local Lorentzian metric with \(r_s>0\); the Internal Observation Lemma/D16 supply the affine segment, event chart, and positive local-patch margin on the same state. Equation (14.88) gives a positive Borel time width, and (14.95) proves that the entire closed diamond lies in the same chart. Equations (14.98)–(14.102) prove pointwise that it equals \(J^+(p_s)\cap J^-(q_s)\). Equations (14.104)–(14.115) verify the null patches, spacelike caps, corner, and area one by one. Borel measurability and recursive commutation follow from the fixed rational selector and (14.116)–(14.119). All nonregular destinations remain as their original typed records. \(\square\)
 
 The preceding three sections can now be combined into one theorem whose starting point is the endogenous cycle of the original UGS structure.
 
@@ -1977,7 +1977,7 @@ Therefore the M1, M2, and M3 geometric interfaces are not embeddings of an exter
 \overset{\mathfrak T}{\longrightarrow}(e,B^{IJ})
 \overset{\mathfrak D}{\longrightarrow}
 (\mathcal D,\mathcal H^\pm,\Sigma^\pm,S).
-}
+}\tag{14.121}
 \]
 
 **Proof.** Item 1 follows from (14.20)–(14.24) and (14.52)–(14.61); item 2 follows from (14.74)–(14.83) and (14.85)–(14.115); item 3 follows from the Borel constructions; item 4 follows from (14.62)–(14.72), (14.116)–(14.119), and the complete-row projection/countable-path theorems of complete recursive closure. Every image uses the same complete state as its input or derived coordinate; no new primitive source or independent geometry is introduced. \(\square\)
