@@ -6429,3 +6429,503 @@ d\mu_\Psi(E)
 =\|\Psi\|^2,
 \]
 again verifying that Lorentzian evolution is unitary.
+
+### 20.4.2 Lower Spectral Bound in M12
+
+The M12 finite-causal-diamond/complete-reception theorem gives a same-carrier closed quadratic-form identity on the declared physical Hilbert carrier. Let \(\mathfrak q_{\rm Stone,\Sigma}\) be the existing closed quadratic form of the M11 Stone generator \(\widehat H_\Sigma\), and let \(\mathfrak e_\Sigma\) be the closed nonnegative source-energy quadratic form obtained from the M9/M8 embedding and D37 conditional-energy readout. On the same common form domain \(\mathcal Q_\Sigma\),
+\[
+\boxed{
+\mathfrak e_\Sigma(\Phi,\Psi)
+=\mathfrak q_{\rm Stone,\Sigma}(\Phi,\Psi)
+-E_0\langle\Phi,\Psi\rangle,
+\qquad
+\mathfrak e_\Sigma[\Psi]\geq0,
+\quad \Phi,\Psi\in\mathcal Q_\Sigma.
+}
+\tag{20.51}
+\]
+Here \(E_0=c_R\) is the original fixed finite-energy normalization constant. This identity holds on the same physical Hilbert space, same Stone generator, and same closed-form domain. M11 supplies the self-adjoint generator; M12 reuses the same-carrier closed-form identity and nonnegativity of source energy.
+
+Consequently,
+\[
+\mathfrak q_{\rm Stone,\Sigma}[\Psi]
+\geq E_0\|\Psi\|^2
+\]
+on the complete form domain. By the representation theorem for closed semibounded quadratic forms,
+\[
+\widehat H_\Sigma\geq E_0I.
+\]
+
+### 20.4.3 Finite Energy Windows and Finite Spectral Projections
+
+For \(\Lambda>E_0\), define
+\[
+P_\Lambda=P_H([E_0,\Lambda]).
+\]
+This is the orthogonal spectral projection onto a finite energy window. Only when the admissibility conditions of the separate finite spectral-multiplicity theorem are satisfied on the same finite-causal-diamond physical Hilbert carrier may one conclude
+\[
+\boxed{\operatorname{rank}P_\Lambda=N_\Lambda<\infty.}
+\]
+This finite-rank conclusion is an independent input from the finite-causal-diamond spectral-multiplicity theorem. It does not follow from the Stone spectral theorem, the spectral lower bound, or local finiteness of the original trace. If only original LQ-5 is used, the paper asserts only finiteness of the original trace on bounded spectral windows and does not rewrite it as finite rank.
+
+The finiteness is not automatic from the spectral theorem for an arbitrary self-adjoint operator. It uses the common conclusion of the M3/M4 finite causal diamond/finite focusing carrier, M5 cap/corner boundary data, M6 charge/orbit quantization, and M9/M10 finite-diamond Hilbert realization.
+
+Thus the finite-energy subspace
+\[
+\mathcal H_{\Sigma,\Lambda}
+=P_\Lambda\mathcal H_\Sigma
+\]
+has dimension \(N_\Lambda\), and
+\[
+H_\Lambda=H|_{\mathcal H_{\Sigma,\Lambda}}
+\]
+is a finite-dimensional self-adjoint operator with finitely many spectral values counted with multiplicity.
+
+If one considers a more general infinite-dimensional Hilbert space outside the admissible finite-diamond carrier, (20.54) cannot be extended unconditionally. The projection-valued spectral measure (20.46) and lower bound (20.52) still hold, but a compact energy interval need not have a finite-rank spectral projection.
+
+### 20.5.1 Shifted Positive Semigroup
+
+By (20.52),
+\[
+H-E_0I\geq0.
+\]
+For a Euclidean/appropriate-time parameter \(\beta\geq0\), define
+\[
+C_\beta
+=e^{-\beta(H-E_0I)/\hbar}
+=\int_{[E_0,\infty)}
+e^{-\beta(E-E_0)/\hbar}\,dP_H(E).
+\]
+Since
+\[
+0\leq e^{-\beta(E-E_0)/\hbar}\leq1,
+\]
+we have
+\[
+0\leq C_\beta\leq I,
+\qquad \|C_\beta\|\leq1,
+\]
+and
+\[
+C_{\beta_1}C_{\beta_2}
+=C_{\beta_1+\beta_2},
+\qquad C_0=I.
+\]
+Thus \(C_\beta\) is a positive self-adjoint contraction semigroup. It is not the Lorentzian time group \(U(t)\) and does not replace its unitarity; it is a positive contraction derived by spectral functional calculus from the lower bound of the same self-adjoint \(H\).
+
+### 20.5.2 Finite-Rank Contraction
+
+On the M12 finite spectral window define
+\[
+\boxed{
+C_{\beta,\Lambda}
+=P_\Lambda e^{-\beta(H-E_0I)/\hbar}P_\Lambda.
+}
+\]
+Since \(P_\Lambda\) commutes with spectral functions of \(H\),
+\[
+C_{\beta,\Lambda}
+=\int_{[E_0,\Lambda]}
+e^{-\beta(E-E_0)/\hbar}\,dP_H(E).
+\]
+Therefore
+\[
+0\leq C_{\beta,\Lambda}\leq P_\Lambda,
+\qquad
+\|C_{\beta,\Lambda}\|\leq1,
+\qquad
+\operatorname{rank}C_{\beta,\Lambda}
+\leq N_\Lambda.
+\]
+It is a finite-rank positive contraction. In a finite-dimensional truncation representation it can further be written as a finite matrix, with
+\[
+\operatorname{Tr}C_{\beta,\Lambda}
+=\sum_{E_j\in[E_0,\Lambda]}
+e^{-\beta(E_j-E_0)/\hbar}
+\leq N_\Lambda.
+\]
+This gives a direct estimate for the finite contraction and finite spectral-window trace.
+
+### 20.5.3 Strong-Limit Recovery by Finite Projections
+
+Let \(\Lambda_k\uparrow\infty\). By monotonicity of the spectral measure,
+\[
+P_{\Lambda_k}\xrightarrow{s}I
+\]
+strongly on the full Hilbert space. Thus for every \(\Psi\in\mathcal H_\Sigma\),
+\[
+\lim_{k\to\infty}
+\|P_{\Lambda_k}\Psi-\Psi\|=0.
+\]
+For each fixed \(\beta\geq0\),
+\[
+C_{\beta,\Lambda_k}\xrightarrow{s}C_\beta.
+\]
+Likewise, for Lorentzian unitaries,
+\[
+P_{\Lambda_k}U(t)P_{\Lambda_k}
+\xrightarrow{s}U(t).
+\]
+Therefore finite-dimensional spectral truncations give strongly convergent approximations to the complete Hilbert evolution. They do not change the definition of infinite-dimensional states and do not require direct deletion of high-energy or typed-residual source mass.
+
+**Theorem 20.7 (Endogenous UGS M12: Spectral Lower Bound, Finite Spectral Projections, and Finite Contractions).** Assume M11 has supplied a self-adjoint Stone generator \(\widehat H_\Sigma\), and that the M12 finite-diamond lower-bound theorem proves (20.51) on the same physical Hilbert carrier while the finite spectral-multiplicity theorem proves (20.54). Then:
+
+1. \(P_\Sigma\) exists and satisfies (20.47)–(20.49).
+2. The spectrum of \(\widehat H_\Sigma\) has finite lower bound \(E_0\), satisfying (20.52).
+3. Every admissible finite energy-window spectral projection \(P_\Lambda\) has finite rank \(N_\Lambda\).
+4. The shifted semigroup \(C_\beta\) is a positive contraction.
+5. \(C_{\beta,\Lambda}\) is a finite-rank positive contraction satisfying (20.63)–(20.64).
+6. As \(\Lambda\to\infty\), finite projections/contractions recover the complete evolution in the strong-operator topology.
+
+**Proof.** (1) follows from the spectral theorem for the Stone generator. The M12 quadratic-form estimate (20.51) and self-adjointness of \(\widehat H_\Sigma\) imply the lower bound (20.52). Finite-diamond spectral finiteness gives (20.54)–(20.56). Applying
+\[
+f_\beta(E)=e^{-\beta(E-E_0)/\hbar}
+\mathbf1_{[E_0,\infty)}(E)
+\]
+to \(P_\Sigma\) gives the positive contraction semigroup (20.58)–(20.60); restricting to \(P_\Lambda\) gives (20.61)–(20.64). Finally, monotone spectral projections converging to the identity give (20.65)–(20.68). \(\square\)
+
+### 20.6 Complete-State Recalculation and Prefix Naturality of M11/M12
+
+M11/M12 are deterministic geometric/Hilbert augmentations of the complete state. For a genuine successor update
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),
+\]
+the correct step is still to re-evaluate from the complete successor state:
+\[
+\mathfrak C_{11,12}(X_{n+1})
+=\mathfrak C_{11,12}
+(\mathbb G_n(X_n,\xi_{n+1})).
+\]
+This reconstructs the successor's M3/M5 cylinders, M6 Hamiltonian reception, M9/M10 Hilbert data, and M11/M12 spectral assignments. The parent cylinder, corner, generator, or spectrum is not frozen and directly transferred to the child.
+
+At any finite depth of the complete path law of the Complete Recursive Closure Theorem, M11/M12 observables are Borel/closed-operator data on the corresponding complete-state path (an unbounded generator is represented through its resolvent or spectral projections). For bounded spectral functions \(f(H)\), their finite-level pathwise realizations preserve the original prefix restrictions. Countable-depth lifting uses the finite-to-countable recursive theorem / Complete Recursive Closure Theorem / UGS Finite-to-Countable Evolution Theorem together with compatible Hilbert embeddings from M8/M9/M10. For unbounded \(H\), use spectral truncations \(HP_\Lambda\) and strong-resolvent/closed-form convergence; do not take an uncontrolled termwise limit of unbounded operators.
+
+**Theorem 20.8 (Source-Local Naturality of M11/M12 with Complete Recursive Closure).** If every admissible successor recomputes the fixed-cut cylinder, Hilbert fiber, and Stone/spectral data using the same M3/M5/M6/M9/M10 constructors, and the successor-state map is compatible with source-prefix projection, then bounded cylinder observables, the unitary group, and bounded spectral functions commute with prefix restriction of the Complete Recursive Closure Theorem. Finite-energy projections give a compatible countable-depth lift. All original source, owner, history, kernel, denominator, RN provenance, and typed-residual mass remain unchanged.
+
+**Proof.** For bounded geometric/Hilbert observables, the conclusion follows directly from commutation of deterministic Borel/functional-calculus augmentation with prefix pushforward of the Complete Recursive Closure Theorem. For \(U(t)\) and \(f(H)\), use bounded functional calculus. For the generator \(H\), first use finite spectral truncations \(HP_\Lambda\), then transfer the limit by closed-form/resolvent control. Since updates always recompute from the complete successor state, parent geometry or source denominators are not frozen and typed destinations are not deleted. Prefix compatibility and source genealogy are therefore preserved. \(\square\)
+
+### 20.7 Geometric Inputs to M11/M12 and Their Dependence on M4/M5
+
+The geometric input to M11/M12 can be traced back to M4/M5; a finite Hilbert space is not postulated from nowhere:
+
+- M3 generates from one UGS state the finite causal diamond, null hypersurface patches, caps, and corner.
+- M4 generates optical geometry and Raychaudhuri/shear-focusing control of area evolution and admissible finite clock intervals of the null congruence.
+- M5 fixes the null characteristic data, spacelike caps, corner, and orientation as a boundary complex for Hamiltonian/cylinder gluing.
+- M6 turns this boundary complex into a reduced phase space, corner momentum map, Hamiltonian reception, and Kirillov–Kostant–Souriau/orbit data.
+- M9/M10 construct Hilbert representations and region factorization from the same cut inner product.
+- M11 generates a strongly continuous physical-time group and Stone generator from fixed-cap cylinders.
+- M12 establishes the spectral measure and finite energy windows of that generator, using finite-diamond spectral multiplicity to obtain finite-rank sectors.
+
+Thus the finite-causal-diamond Hilbert carrier, discrete area spectrum, and entropy calculation in §5 of Stanford gravity paper v1 have a continuous dependency chain in the UGS mathematical structure identified here, from null geometry to spectral projections. Any specific area eigenvalue, degeneracy, or entropy formula must use the corresponding M5 corner period, M6 KKS integrality, and the Stanford paper's specific state-counting formula.
+
+### 20.8.1 Correspondence with §3.4: Reduced Hamiltonian and Physical-Time Generator
+
+Stanford gravity paper v1 §3.4 obtains a reduced Hamiltonian from first-order phase space and boundary charges. UGS M6 supplies the same boundary phase space and edge/corner reception; the M11 fixed-cut cylinder theorem identifies that Hamiltonian exactly as the Stone generator of the continuous physical-time group. This makes explicit the distinction between generation depth and physical time.
+
+### 20.8.2 Correspondence with §§4.1–4.4: Hilbert Evolution, Spectral Representation, and Gluing
+
+M8 established cut-amplitude gluing, normalized phase cocycle, and absolute convergence. M9/M10 established the positive GNS Hilbert space and monoidal/relative tensor structure. M11 organizes these Hilbert correspondences into a continuous unitary group, and M12 uses the spectral theorem and positive contraction semigroup to provide its energy decomposition and finite spectral windows.
+
+### 20.8.3 Correspondence with §5: Finite-Causal-Diamond Hilbert Space and Discrete Area Spectrum
+
+The finite diamond, shear focusing, caps, and corner of M3/M4/M5 are the source of geometric finiteness. The M6 KKS momentum map/period gives integrality of the boundary orbit. M9/M10 give the corresponding Hilbert sector. M12 encodes it as a finite-rank spectral projection. Thus the finite Hilbert dimension, area spectrum, and subsequent entropy counting in Stanford §5 are to be established on the same source-local causal-diamond carrier generated directly from the UGS mother source.
+
+This chapter has followed the UGS structure through the same original recursion, successively from geometry and optics to boundary variation, Hilbert space, and spectral structure:
+
+- M1–M3: Lorentzian metric, coframe, and causal diamond;
+- M4–M5: optical geometry, shear focusing, characteristic data, caps/corners;
+- M6: first-order phase space, edge modes, corner charges, and gluing;
+- M7: Gibbs source action, Hilbert source tensor, and Newton response;
+- M8: diffeomorphism/cut/gluing naturality, phase cocycle, and amplitude gluing;
+- M9–M10: Gaussian positivity, GNS Hilbert representation, tensor/monoidal factorization;
+- M11–M12: continuous unitary group, Stone generator, spectral measure, and finite contractions.
+
+Two type disciplines are emphasized at the end of this chapter: the discrete \(n\) labels UGS recursion depth, while physical \(t\) comes from the M3/M5 cylinder and M6 Hamiltonian; and the original UGS scalar path measure, Hilbert projection-valued spectral measure, and Euclidean contraction semigroup are three different objects. They cannot be merged into a single “total measure” or one evolution kernel.
+
+**Theorem 20.9 (M11 Original Physical-Time Evolution and Stone Generator).** On the original declared fixed-cut physical-time domain, time translation forms a strongly continuous unitary one-parameter group
+\[
+U_\Sigma(t+s)=U_\Sigma(t)U_\Sigma(s),
+\qquad U_\Sigma(0)=I,
+\qquad U_\Sigma(t)^*=U_\Sigma(-t).
+\]
+By Stone's theorem there is a unique self-adjoint generator \(\widehat H_\Sigma\) such that
+\[
+U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.
+\]
+Its physical Hamiltonian back-substitution retains the complete moving-embedding and boundary terms, including the geometric motion term
+\[
+-\Theta_t(\partial_t\iota_t)
+\]
+and the independent scalar-potential derivative \(\partial_t\chi_t\). Thus M11 closes on its original physical-time domain; stronger Borel scalarization or broader phase-lift routes are not necessary conditions of original M11.
+
+**Theorem 20.10 (Original M12 LQ-5 Three-Stage Closure and the Same Spectral Measure).** Fix the original cut \(\Sigma\), physical Hilbert space \(\mathcal H_\Sigma\), M11 Stone generator \(\widehat H_\Sigma\), and original Lorentzian trace \(\tau_L\). All three stages are completed on the same carrier.
+
+**Stage I — Finite lower spectral support.** The same-physical-Hilbert-space closed-form identity is
+\[
+\mathfrak e_\Sigma
+=\mathfrak q_{\rm Stone,\Sigma}
+-c_\Sigma\langle\cdot,\cdot\rangle,
+\qquad
+\widehat H_\Sigma\geq c_\Sigma I,
+\qquad c_\Sigma>-\infty.
+\tag{20.73}
+\]
+
+**Stage II — Finiteness of all originally admissible compatible pairings.** On the original admissible pairing domain,
+\[
+\forall(F,G)\in\mathfrak D_{\rm admitted},
+\qquad
+|\zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))|<\infty.
+\]
+
+**Stage III — UGS-native admissible Hilbert algebra and trace readout of the same Stone projection-valued spectral measure.** Fix the original admissible cut *-algebra \(\mathcal A_{0,\Sigma}^{\rm adm}\), and define
+\[
+\tau_{0,\Sigma}(a)
+=\zeta_L(\operatorname{cl}_\Sigma a).
+\]
+M9 supplies original positivity, trace/cut-reassociation identities, and adjoint/gluing compatibility. Stage II gives
+\[
+\tau_{0,\Sigma}(a^*a)<\infty
+\]
+on the original admissible finite-pairing core. The original bounded-multiplier action of M8 makes left and right multiplication bounded on the \(L^2(\tau_{0,\Sigma})\) completion. The original compact-energy truncation net of M11,
+\[
+e_m=\chi_m(\widehat H_\Sigma),
+\qquad
+0\leq\chi_m\leq1,
+\qquad
+\chi_m(E)\uparrow1
+\quad(E\geq c_\Sigma),
+\]
+forms local units on every finite admissible word. Hence the original admissible algebra forms a Hilbert-algebra core in its own \(L^2\) completion. By the standard Hilbert-algebra theorem, the left von Neumann closure carries a canonical faithful normal semifinite trace \(\overline\tau_{L,\Sigma}\), agreeing with \(\tau_L\) on the original finite-trace core.
+
+M8/M9 cylinder/gluing multiplication compatibility places the same M11 group in this left representation. Thus the same \(\widehat H_\Sigma\) is affiliated with the represented algebra, and for every Borel set \(B\),
+\[
+P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
+\in\mathcal M_\Sigma^L.
+\]
+The positive Radon representation of original admissible compact-energy smearing pairings and uniqueness of representation give
+\[
+\boxed{
+\nu_\Sigma(B)
+=\overline\tau_{L,\Sigma}
+(\mathbf1_B(\widehat H_\Sigma)).
+}
+\]
+By Stage I, \(\overline\tau_{L,\Sigma}
+(e^{-\beta\widehat H_\Sigma/\hbar})\)
+is an extended-value identity; its finiteness requires a separate UGS-native uniform Laplace/heat-trace bound on the same original \(\tau_L\). This stronger finite heat-trace proposition is not a closure condition of original M12/LQ-5 and does not borrow a finiteness assumption from Appendix E.2 of the target paper.
+
+**Controlling bases.** Stage I uses the M12 lower bound on the full physical Hilbert space; Stage II uses finiteness of all original admissible pairings; Stage III uses the M12 UGS-native Hilbert algebra and trace readout of the same Stone projection-valued spectral measure. Upstream inputs are the original bounded-multiplier/same-carrier representation of M8, the original positive \(\tau_L/\overline\tau_{L,\Sigma}\) pairing of M9, and the Stone group on the same fixed cut of M11.
+
+### 20.9 M12: Original Hilbert Algebra, Finite-Trace Ideal, and Semifinite Trace Extension
+
+#### 20.9.1 Original Algebra and \(L^2\) Completion on a Fixed Cut
+
+Fix the original admissible cut \(\Sigma\). Let \(\mathcal A_{0,\Sigma}^{\rm adm}\) be the original admissible cut *-algebra generated by original admissible compact-energy smearing functions, allowed bounded inserted operators, finite compatible products, adjoints, and original cut gluing. Its linear functional is not a newly constructed trace, but the original unnormalized Lorentzian cut evaluation:
+\[
+\tau_{0,\Sigma}(a)
+:=\zeta_L(\operatorname{cl}_\Sigma a).
+\]
+M9 positivity/trace identities and M12 Stage II give, for every \(a\) in the original admissible finite-pairing domain,
+\[
+\tau_{0,\Sigma}(a^*a)<\infty.
+\]
+
+Define the finite-square-integrable ideal and zero-norm ideal
+\[
+\mathfrak n_{2,\Sigma}
+=\{a\in\mathcal A_{0,\Sigma}^{\rm adm}:
+\tau_{0,\Sigma}(a^*a)<\infty\},
+\]
+\[
+\mathfrak n_{0,\Sigma}
+=\{a\in\mathfrak n_{2,\Sigma}:
+\tau_{0,\Sigma}(a^*a)=0\}.
+\]
+On the quotient, define
+\[
+\langle[a],[b]\rangle_2
+=\tau_{0,\Sigma}(a^*b),
+\qquad
+\|[a]\|_2^2=\tau_{0,\Sigma}(a^*a),
+\]
+and take the Hilbert completion
+\[
+\boxed{
+\mathcal H_{2,\Sigma}
+=\overline{
+\mathfrak n_{2,\Sigma}/\mathfrak n_{0,\Sigma}
+}^{\|\cdot\|_2}.
+}
+\]
+This zero-norm quotient is the quantum zero-vector quotient at the Hilbert-representation level; it is not deletion of UGS source states, owners, histories, or typed residuals.
+
+#### 20.9.2 Actual Estimates for Left and Right Multiplication
+
+For \(a\in\mathcal A_{0,\Sigma}^{\rm adm}\), the original M8 bounded-multiplier action gives
+\[
+\|a\|_{\rm mult}<\infty,
+\qquad
+a^*a\leq\|a\|_{\rm mult}^2 1.
+\tag{20.86}
+\]
+For any \(x\in\mathfrak n_{2,\Sigma}\), original positive-trace properties give
+\[
+\begin{aligned}
+\|ax\|_2^2
+&=\tau_{0,\Sigma}(x^*a^*ax)\\
+&\leq\|a\|_{\rm mult}^2
+\tau_{0,\Sigma}(x^*x)
+=\|a\|_{\rm mult}^2\|x\|_2^2.
+\end{aligned}
+\tag{20.87}
+\]
+Hence left multiplication \(L(a)x=ax\) extends uniquely to a bounded operator on \(\mathcal H_{2,\Sigma}\), with
+\[
+\boxed{\|L(a)\|\leq\|a\|_{\rm mult}.}
+\tag{20.88}
+\]
+Right multiplication is bounded by the analogous argument. The estimate uses the original multiplier norm.
+
+The original trace identity gives
+\[
+\|[a]\|_2^2
+=\tau_{0,\Sigma}(a^*a)
+=\tau_{0,\Sigma}(aa^*)
+=\|[a^*]\|_2^2,
+\]
+and
+\[
+\langle ab,c\rangle_2
+=\langle b,a^*c\rangle_2.
+\]
+Thus the admissible algebra in \(\mathcal H_{2,\Sigma}\) satisfies the involution, multiplication-adjoint, and left/right regular-representation conditions of a Hilbert algebra.
+
+#### 20.9.3 Local Units and Density
+
+Take the original M11 energy-cutoff family \((\chi_m)_{m\in\mathbb N}\), satisfying
+\[
+0\leq\chi_m(E)\leq1,
+\qquad
+\chi_m(E)\uparrow1
+\quad(E\geq E_{0,\Sigma}),
+\]
+and define
+\[
+e_m=\chi_m(\widehat H_\Sigma).
+\]
+These \(e_m\) belong to the original admissible compact-energy smearing class. For any fixed finite admissible word \(a\), its left/right energy supports lie in some compact set. For sufficiently large \(m\),
+\[
+e_ma=ae_m=a.
+\]
+Thus \((e_m)\) is a local-unit net of the original admissible algebra, and Stage II gives finite original pairings for every truncation. Local units make the admissible algebra dense in its own \(L^2\) completion.
+
+#### 20.9.4 Left von Neumann Algebra and Faithful Normal Semifinite Trace
+
+Define the left-regular von Neumann algebra
+\[
+\boxed{
+\mathcal M_\Sigma^L
+=L(\mathcal A_{0,\Sigma}^{\rm adm})''
+\subseteq\mathcal B(\mathcal H_{2,\Sigma}).
+}
+\]
+Under the Hilbert-algebra conditions (20.86)–(20.92), the standard Hilbert-algebra theorem gives its canonical faithful normal semifinite trace
+\[
+\boxed{
+\overline\tau_{L,\Sigma}:
+(\mathcal M_\Sigma^L)_+
+\to[0,\infty].
+}
+\]
+On the finite-trace domain of the original left-multiplication core,
+\[
+\overline\tau_{L,\Sigma}
+(L(a)^*L(b))
+=\tau_{0,\Sigma}(a^*b).
+\]
+Thus (20.94) is a normal extension of the same original \(\tau_L\) in the same left representation, not the probability expectation of the Complete Recursive Closure Theorem, a Euclidean trace, or a new normalized state. The faithful normal semifinite trace extension used here comes from the original Hilbert-algebra theorem of M12, proved in the UGS corpus; its full proof is not reproduced in this paper.
+
+Its input is not merely “a positive functional exists,” but the joint structure on the same original cut algebra: the admissible *-algebra and adjoint; positivity and trace identities of the original \(\tau_L\) on the finite-pairing domain; boundedness of left/right multiplication on the \(L^2\) completion; Hilbert-inner-product compatibility of involution and multiplication; the original local-unit net and its density; and the left-regular representation and its von Neumann closure.
+
+The extension acts only on the left-representation von Neumann algebra generated by the original admissible algebra. It does not imply that an arbitrary full operator algebra, arbitrary infinite-dimensional sector, or arbitrary identity operator has finite trace.
+
+#### 20.9.5 The Same Stone Generator, Projection-Valued Measure, and Spectral-Trace Readout
+
+The original cylinder/gluing multiplication compatibility of M8/M9 places the M11 fixed-cut group in the same left representation on the admissible core. M11 has proved strong continuity, so its Stone generator \(\widehat H_\Sigma\) is self-adjoint and affiliated with \(\mathcal M_\Sigma^L\). For every Borel set \(B\),
+\[
+P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)
+\in\mathcal M_\Sigma^L.
+\]
+Define the spectral readout of the same trace:
+\[
+\nu_\Sigma(B)
+:=\overline\tau_{L,\Sigma}(P_\Sigma(B)).
+\]
+By normality and the spectral theorem, \(\nu_\Sigma\) is an extended-valued Borel measure. It agrees with the original M9/M11 Radon pairing
+\[
+Q_\Sigma(g,h)
+=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)
+\]
+on the entire original admissible compact-energy smearing-function domain. By uniqueness of the positive Radon representation,
+\[
+\boxed{
+\nu_\Sigma(B)
+=\overline\tau_{L,\Sigma}
+(\mathbf1_B(\widehat H_\Sigma)).
+}
+\]
+Since \(\overline\tau_{L,\Sigma}\) is faithful,
+\[
+P_\Sigma(B)=0
+\quad\Longleftrightarrow\quad
+\nu_\Sigma(B)=0.
+\]
+The full-physical-Hilbert-space lower bound of Stage I,
+\[
+\widehat H_\Sigma\geq E_{0,\Sigma}I,
+\]
+gives
+\[
+\operatorname{supp}\nu_\Sigma
+\subset[E_{0,\Sigma},\infty).
+\]
+
+#### 20.9.6 Correct Scope of the Heat Trace
+
+For \(\beta\geq0\), the spectral theorem gives the extended-value identity
+\[
+\overline\tau_{L,\Sigma}
+(e^{-\beta\widehat H_\Sigma/\hbar})
+=\int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)
+\in[0,\infty].
+\]
+Finiteness of bounded energy windows from Stage II does not alone imply that (20.101) is finite; a global uniform control function declared by the original spectral–trace condition is also needed.
+
+The finite-rank conclusion from the M12 finite-causal-diamond theorem holds only on its declared finite-causal-diamond admissible carrier and energy windows. Semifinite traces and heat traces are used according to their own original domains and uniform-control estimates. This paper does not identify finite spectral rank, finite trace, and finite untruncated heat trace as one conclusion.
+
+M12 therefore distinguishes three different finiteness statements:
+
+- **Finite spectral rank:**
+  \[
+  \operatorname{rank}P_\Sigma([c_\Sigma,\Lambda])<\infty.
+  \]
+  This is an additional finite spectral-multiplicity result on the finite-causal-diamond carrier; it does not follow automatically from Stone's spectral theorem or local finiteness of a semifinite trace.
+- **Finite spectral-window trace:**
+  \[
+  \overline\tau_{L,\Sigma}
+  (P_\Sigma([a,b]))<\infty.
+  \]
+  This is the finite bounded-spectral-window conclusion of original LQ-5, obtained from the PVM readout of the same original trace and local finiteness. It does not require proving that the projection has finite rank.
+- **Finite untruncated heat trace:**
+  \[
+  \overline\tau_{L,\Sigma}
+  (e^{-\beta\widehat H_\Sigma/\hbar})<\infty.
+  \]
+  This is the stronger assertion that the Laplace integral over the entire unbounded spectrum is finite. It does not follow from finite trace on every bounded spectral window.
+
+Thus the original M12/LQ-5 conclusion is: a lower bound on the full physical Hilbert space, finiteness of original admissible compatible pairings, readout by the same original \(\tau_L\) of the same Stone projection-valued spectral measure, and finite trace on bounded spectral windows. It does not require
+\[
+\overline\tau_{L,\Sigma}(I_{\mathcal H_\Sigma})<\infty,
+\]
+nor finite untruncated Euclidean heat trace on arbitrary unbounded spectral sectors. The uniform truncated heat-trace estimate in (20.22)/(20.102), if used as a stronger heat-trace result, must be explicitly labeled a conditional strengthening route: the published source-energy heat derivation depends on the same-source, same-cut global diagonal readout M9-E0B and the corresponding initial exponential moment. The original M9 R/G/P structural theorem alone does not imply M9-E0B. Therefore this conditional estimate is not a necessary proof step of M12/LQ-5 and cannot be used to claim unconditional finiteness of the untruncated heat trace. The original M12 Stages I–III are unaffected by this stronger heat-trace boundary.
