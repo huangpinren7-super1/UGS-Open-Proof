@@ -4333,7 +4333,7 @@ where \(I^+\) is the inverse or Moore–Penrose inverse on the identifiable quot
 \[
 \boxed{
 A_{\rm N3}:=a(v_{\rm N3})
-=a^TI^+a=\|a\|_{I^+}^2>0.\tag{17.13g}
+=a^TI^+a=\|a\|_{I^+}^2>0.
 }
 \tag{17.99}
 \]
@@ -4910,7 +4910,7 @@ After reduction, \(\Omega_{\rm red}\) is nondegenerate and naturally compatible 
 \frac{\Omega_{\rm red}}{2\pi\hbar}
 \right]
 \in H^2(\mathcal Q_\star,
-\partial_{\rm rel}\mathcal Q_\star;\mathbb Z).\tag{18.8}
+\partial_{\rm rel}\mathcal Q_\star;\mathbb Z).
 }
 \tag{18.52}
 \]
