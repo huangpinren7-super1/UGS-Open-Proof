@@ -1072,7 +1072,7 @@ $$\boxed{D_{\omega}\left( J_{\gamma}B \right) = 0,}$$
 
 定理17.5（UGS 固定源上的完整物理零点）。在固定 $R_\star$ 与已登记 Fredholm/LS 载体上，若值域选择器、Schur 下界和度为一假设成立，则存在 $z_\star$ 使 $\mathscr R_1(z_\star)=0$。其完整残差同时包含 PH/余基标架、独立联络、ADM 与 M6 完整边界接收，各分量均为零。
 
-证明。度为一定理给出 $a_\star$，值域方程由 $x(a_\star)$ 满足，故 $P\mathscr R_1(z_\star)=Q\mathscr R_1(z_\star)=0$。因 $P+Q=I_Y$，完整残差为零。独立联络方程在非退化无挠分支上由已证明的 Cartan 重建恢复。这里的 $\lambda_{\rm src}=1$ 是源作用量项的单位权重，$\kappa_{\rm UGS}$ 仍保留在 PH 系数中。证毕。
+证明。度为一定理给出 $a_\star$，值域方程由 $x(a_\star)$ 满足，故 $P\mathscr R_1(z_\star)=Q\mathscr R_1(z_\star)=0$。因 $P+Q=I_Y$，完整残差为零。独立联络方程在非退化无挠分支上由已证明的 Cartan 重建恢复。这里的 $\lambda_{\rm src}=1$ 是源作用量项的单位权重，$\kappa_{\rm UGS}$ 仍保留在 PH 系数中；因此该物理零点不是将 $\kappa_{\rm UGS}$ 设为 $1$ 的归一化方程之零点，而是同一原始总泛函在其待校准 PH 系数下的零点。N3 在同一根、同一方向上给出 $\kappa_{\rm UGS}=\kappa_\star=-C_{N3}/(2A_{N3})$，再将该值代回 $S_{\rm PH}$ 的系数。证毕。
 
 §17.6.1同一度量测试方向上的源／几何配对 在同一源根、同一物理态$z_{\star}$和同一准入的度量切向上，取 $\Phi_{u} = Ju = D_{s}g^{\star}\lbrack u\rbrack.$ 定义 $\mathcal{G}_{u} = \langle G\left\lbrack g^{\star} \right\rbrack,\Phi_{u}\rangle,\quad\quad\mathcal{T}_{u} = \langle T_{H}^{\star},\Phi_{u}\rangle.$ 由源/希尔伯特恒等式， \$D_u\mathcal A\_{\rm GC} =-\frac12\mathcal T_u. \tag{17.85}\$ 若同根源-耦合的场方程(17.64)成立，则 \$\mathcal G_u =\kappa\_{\rm UGS}\mathcal T_u =-2\kappa\_{\rm UGS}D_u\mathcal A\_{\rm GC}. \tag{17.86}\$ 当 $D_{u}\mathcal{A}_{GC} \neq 0$时， \$\boxed{ \kappa\_{\rm UGS} =-\frac{\mathcal G_u}{2D_u\mathcal A\_{\rm GC}}, \qquad G_N=-\frac{\mathcal G_u}{16\pi D_u\mathcal A\_{\rm GC}}.} \tag{17.87}\$ 是源-到-牛顿系数映射： 同一个(u)先经(J)产生度量测试方向$\Phi_{u}$，源端取原始吉布斯泛函的导数，几何端取同一度量上的爱因斯坦响应，再由共同场方程识别比例。 不能把一个源-记录切向、原始的所有者-速度-标记导数与任意规范-约化的PH/阿尔诺维特–德西特–米斯纳/M6场切向仅凭相同根标签就当作同一个(u)；所需的实际切向映射必须已经在两侧的准入的定义域上定义。 §17.6.2固有时钟表示 在固有时钟方向$u_{clk}$上，已有源/希尔伯特恒等式可写为 \$\mathcal W\_{\rm clk} =D\mathcal A\_{\rm GC}\[u\_{\rm clk}\] =\rho\_{g^\star} T\_{H,\mu\nu}^\star n^\mu n^\nu, \tag{17.88}\$ 故 \$\boxed{ G_N =\frac{\rho\_{g^\star} G\_{\mu\nu}\[g^\star\]n^\mu n^\nu} {8\pi\mathcal W\_{\rm clk}}.} \tag{17.89}\$ 若另有同一根上的所有者质量沃德恒等式恒等式 \$\mathcal W\_{\rm clk} =\rho\_{g^\star}\mathsf M\_{\rm prim}, \tag{17.90}\$ 则才可进一步写成 \$G_N \frac{G\_{\mu\nu}n^\mu n^\nu} {8\pi\mathsf M\_{\rm prim}}. \tag{17.91}\$ 该结论不由所有者-一次计数、惯性质量正性或时钟密度正性自动推出；因此(17.91)只能在其独立沃德恒等式适用时使用。 M7的定义也不要求只能通过固有时钟/所有者-质量路线证明。
 
@@ -1132,7 +1132,7 @@ DRA-01 到原始 N3 负响应。 在同一父子两端的壳上 (C^2) 族上，D
 
 原始LS证明在基点((e_0))使用 $L_{0} = D\mathcal{R}_{0}\left( e_{0} \right).$ 以及弗雷德霍姆分解 \$X\_{\rm gf}=K\oplus X_1,\qquad K=\ker L_0.\$
 
-$Y = RanL_{0} \oplus C,\quad\quad P + Q = I_{Y}.$ 这里(K)是有限维核，(C)是有限维余核补空间；(P,Q)是有界投影。该分解与后续$\lambda = 1$端点残差的(P/Q)回代是同一证明结构。
+$Y = RanL_{0} \oplus C,\quad\quad P + Q = I_{Y}.$ 这里(K)是有限维核，(C)是有限维余核补空间；(P,Q)是有界投影。该分解与后续 $\lambda_{\rm src}=1$ 端点残差的 (P/Q) 回代是同一证明结构。
 
 §17.3.6 闭算子与图范数：可严格采用的巴拿赫定义 若 (L_0:D(L_0)X_0Y_0) 首先作为稠密定义的闭线性算子给出，则其定义域可赋予图范数 $|h|D\left( L_{0} \right): = |h|X_{0} + \left| L_{0}h \right|Y_{0}.$ 当且仅当((L_0))闭时，$\left( D\left( L_{0} \right),| \cdot |D\left( L_{0} \right) \right)$是巴拿赫空间； 此时 (L_0:(D(L_0),\|\|\_{D(L_0)})Y_0) 是有界线性算子。
 
