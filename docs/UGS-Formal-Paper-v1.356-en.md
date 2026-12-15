@@ -2707,8 +2707,7 @@ Since \((c_s,r_s)\) are constant in the affine chart of the same state and \(n\)
 \]
 By the sphere identity \(n\cdot\partial_A n=0\) and the constant-coefficient connection, the null normal-bundle one-form is
 \[
-\zeta_A^\pm=0.
-\tag{15.83}
+\zeta_A^\pm=-\frac12g_s(\ell_{\rm transverse},\nabla_A\ell_{\rm tangent})=0.\tag{15.83}
 \]
 Taking angular derivatives in the opposite null direction gives the transverse null second fundamental form. Its trace on the negative hypersurface patch is \(-2/R_-\), and on the positive patch is \(+2/R_+\); the corresponding tensors are pure trace. Thus
 \[
