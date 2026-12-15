@@ -136,13 +136,13 @@ M1–M3：洛伦兹几何、标架余基与有限因果菱形 6.1 几何芽的�
 
 证明。 正质量源胞与父-仿射线段给出非空实际速度支撑。对该支撑的二次边界作源原生读出，得到 (6.1)；(6.2) 的惯性由 $c_{s} > 0$ 直接确定。 支撑、线段与参数均是完整状态的博雷尔字段，故二次型系数随状态博雷尔。真实图册重叠只改变坐标表示，故按拉回变换；真实子更新则改变状态，应将子代入同一构造器重新计算，而不是冻结父的度量。有限深度逐层构造与前缀投影兼容，再由定理 4.2 提升到可数递归载体。证毕。
 
-### 6.3 M2接口：定向标架余基与简单性分支 在同一洛伦兹载体上，选择与源生成时间定向相容的正交标架，并构造可逆 标架余基 $e^I=e^I{}_mu\,dx^mu$， 使 $g_{\mu\nu}=\eta_{IJ}e^I{}_{\mu}e^J{}_{\nu},\qquad\det(e^I{}_{\mu})\ne0.$ 由 标架余基 定义双形式 $\Sigma^{IJ}=e^I\wedge e^J$ 及相应的 普莱班斯基简单性关系。
+### 6.3 M2接口：定向标架余基与简单性分支 在同一洛伦兹载体上，选择与源生成时间定向相容的正交标架，并构造可逆标架余基 $e^I=e^I{}_\mu\,dx^\mu$，使 $g_{\mu\nu}=\eta_{IJ}e^I{}_\mu e^J{}_\nu,\qquad\det(e^I{}_\mu)\ne0$。由标架余基定义双形式 $\Sigma^{IJ}=e^I\wedge e^J$ 及相应的普莱班斯基简单性关系。
 
 定理 6.2（M2的定向标架余基与固定简单性分支）。 在 M2 原始 洛伦兹-允许的 正则 载体 上，M1 度量具有可逆、定向且时间定向一致的标架余基表示；相应简单性分支在已验证的同源重叠上保持不变，并在真实子上重新由同一构造器确定。
 
 证明。 由 (6.2) 的非退化洛伦兹 二次型，局部格拉姆–施密特/洛伦兹标架构造给出正交标架；固定定向与时间定向后得到 (6.3)。 由于标架余基可逆，$\Sigma^{IJ}$ 满足所选的简单性恒等式。 两个图册在真实共同源重叠上保持同一源、所有者与线段谱系，故标架余基仅作洛伦兹标架变换，分支不变。真实父到子箭头不是图册过渡，故子处重新执行构造器；同一固定分支规则保证输出类型一致。证毕。
 
-### 6.4 M3接口：有限因果菱形 由完整状态中的事件图册、内部仿射线段锚点和正图册片裕度，选择正时间宽度 (T(s))。选择器可取固定有理枚举中第一个满足闭菱形完全落入图册片的正有理数。于是得到 $\mathbf{D}_{\mathbf{s}}\mathbf{=}\mathbf{J}^{\mathbf{+}}\left( \mathbf{p}_{\mathbf{s}} \right)\mathbf{\cap}\mathbf{J}^{\mathbf{-}}\left( \mathbf{q}_{\mathbf{s}} \right)\mathbf{,}$ 的有限闭因果菱形，其边界由两张零片、两张类空端帽与共同角点构成。
+### 6.4 M3接口：有限因果菱形 由完整状态中的事件图册、内部仿射线段锚点和正图册片裕度，选择正时间宽度 $T(s)$。选择器可取固定有理枚举中第一个满足闭菱形完全落入图册片的正有理数。于是得到 $D_s=J^+(p_s)\cap J^-(q_s)$ 的有限闭因果菱形，其边界由两张零片、两张类空端帽与共同角点构成。
 
 定理 6.3（M3 的有限源本地因果菱形）。 在M3原始正则事件-芽载体上，存在博雷尔 间宽度选择器，使完整闭因果菱形落在同一源本地事件图册内；其边界分解与真实子-状态 重新计算兼容，并在原始递归载体上可数提升。
 
@@ -338,7 +338,7 @@ M1 的四维切向空间来自内部观察引理的父态仿射物理的线段�
 
 §14.1.2 局部几何芽：从共同父态源单元中提取 几何芽的作用是把递归历史、首根 排序、禁止集约束和所有者谱系 转成物理位置方向上的局部几何载体。内部观察引理的规范对象是 $\mathsf J_n(\alpha_{\rm src,n},\tau,\Gamma)=\operatorname{Germ}_{x_o(\tau)}\bigl(\mathcal S_n(\alpha_{\rm src,n},\tau,\Gamma)\bigr)$。$ 这里 $\alpha_{src,n}$ 只记录共同父态源数据：本原父态标记、所有者谱系、分支-不变的指针/线段谱系与生成 深度； $\mathcal{S}_{n}$ 是在指定本原物理的-位置坐标上的共同源单元截面。 其约束由父态仿射线段、首根不等式、硬-核心域/禁止集来源链和所有者/线段谱系共同决定。
 
-在已登记的正则有限的半代数的源单元分层上， 内部观察引理的芽提取器是博雷尔的。 内部观察引理 定理 5.2 给出递归更新方块： $\mathsf{J}_{n + 1} \circ \mathsf{A}_{n}\mathsf{U}_{n}^{geom} \circ \left( \mathsf{J}_{n},idzn + 1 \right).$ 因此，真实父到子几何芽的变化是原始 UGS 构造器的派生更新。 若芽提取器所需的源/所有者/线段来源链不完整，或源单元处在并列、擦触、近别名等非正则层，则不能伪造一个光滑芽；该部分应保留在既有类型化几何的残差中。
+在已登记的正则有限半代数源单元分层上，内部观察引理的芽提取器是博雷尔的。内部观察引理定理5.2给出递归更新方块：$\mathsf J_{n+1}\circ\mathsf A_n=\mathsf U_n^{\rm geom}\circ(\mathsf J_n,\operatorname{id}_{z_{n+1}})$。因此，真实父到子几何芽的变化是原始UGS构造器的派生更新。若芽提取器所需的源/所有者/线段来源链不完整，或源单元处在并列、擦触、近别名等非正则层，则不能伪造一个光滑芽；该部分应保留在既有类型化几何的残差中。
 
 §14.1.3 芽与局部片的分工 D16 几何投影自然性定理的结果补全了从芽到可用空间图册的步骤：
 
@@ -350,15 +350,15 @@ $\mathsf{Patch}_n=\mathsf{Sel}_{\rm rat}\circ\mathsf{Cell}_n\circ\mathsf J_n$。
 
 现取源构造数据已登记的源点 $z_\star=(x_\star,v_\star)$，使得 $f_0(x_\star,v_\star)>0$。由 $f_0$ 的连续性，存在开邻域 $U$ 和 $c_0>0$，使 $f_0(x,v)\ge c_0>0$ 对所有 $(x,v)\in U$ 成立。固定一个有理位置小盒 $Q_x$、有理速度中心 $v_c\in\mathbb Q^3$ 与有理半径 $r>0$，使 $\overline Q_x\times\overline B_r(v_c)\subset U$。定义同一个 A0 母核-源中的博雷尔子胞 $\Omega_{\rm cone}=\{N=1,\ x\in Q_x,\ v\in B_r(v_c)\}$。由 (14.31)–(14.34)，$\mathbb G_\epsilon(\Omega_{\rm cone})=\mu\int_{Q_x\times B_r(v_c)}f_0(x,v)\,dx\,dv\ge\mu c_0|Q_x|\frac{4\pi r^3}{3}>0$。
 \mathbb G_\epsilon(\Omega_{\rm cone})=\mu\int_{Q_x\times B_r(v_c)}f_0(x,v)\,dx\,dv\ge\mu c_0|Q_x|\frac{4\pi r^3}{3}>0.
-\end{matrix}$ 在原始巨正则-典范的归一化的源 下， $\mathbb{P}_{\epsilon}\left( \Omega_{cone} \right)\frac{\mathbb{G}_{\epsilon}\left( \Omega_{cone} \right)}{\mathcal{Z}_{\epsilon}(\varnothing)} > 0.$ 式 (14.37) 使用且只使用原始 A0 分割分母。没有对所选锥-单元另作归一化。
+\end{matrix}$ 在原始巨正则-典范归一化源下，$\mathbb P_\epsilon(\Omega_{\rm cone})=\frac{\mathbb G_\epsilon(\Omega_{\rm cone})}{\mathcal Z_\epsilon(\varnothing)}>0$。(14.37) 使用且只使用原始 A0 分割分母。没有对所选锥单元另作归一化。
 
 同时， $\mathbb G_\epsilon=\mathbb G_\epsilon|_{\Omega_{\rm cone}}+\mathbb G_\epsilon|_{\Omega_{\rm cone}^{c}}$。 右侧第二项保留其他所有 (N=1) 标记、所有 $N \neq 1$ 扇区及其全部来源身份和质量。 正质量子胞的选取没有使补集消失，也没有把它重新命名为零质量误差。
 
 §14.2.2 实际速度支撑精确生成圆球方向锥 在固定 $x\in Q_x$ 时，(14.33)–(14.34) 表明速度密度在 $B_r(v_c)$ 内严格为正。因此其支撑恰为 $\operatorname{supp}\mathcal L(v\mid x,\Omega_{\rm cone})=\overline B_r(v_c)$。这是原始 $f_0$ 的实际支撑，不是高斯包络或外部能量上界。
 
-在 (N=1) 的单所有者自由飞行分支上，没有配对碰撞、C-事件或 O-事件。 实际物理线段是 $X(t) = x_{0} + tv,\quad\quad x_{0} \in Q_{x},\quad v \in B_{r}\left( v_{c} \right).$ 每个本原速度标记因而产生真实未来切向方向 ((1,v))。 从这些方向取闭正锥，得到 $\begin{matrix}
-\mathcal{C}_{v_{c},r}^{+} & = \overline{cone}(1,v):v \in B_{r}\left( v_{c} \right)\  & = (\tau,\xi):\tau \geq 0,\ \left| \xi - v_{c}\tau \right| \leq r\tau.
-\end{matrix}$ 证明第二个等号：若 $\tau > 0$，令 $v = \xi/\tau$，则 $\left| \xi - v_{c}\tau \right| \leq r\tau$ 等价于 $v \in {\overline{B}}_{r}\left( v_{c} \right)$； $\tau = 0$ 时闭锥条件只允许 $\xi = 0$。 反过来，任意 $v \in B_{r}\left( v_{c} \right)$ 产生射线 $\tau(1,v)$，取闭包即得到右侧。
+在 $N=1$ 的单所有者自由飞行分支上，没有配对碰撞、C-事件或O-事件。实际物理线段是 $X(t)=x_0+tv,\qquad x_0\in Q_x,\quad v\in B_r(v_c)$。每个本原速度标记因而产生真实未来切向方向 $(1,v)$。从这些方向取闭正锥，得到 $\mathcal C^+=\overline{\{\tau(1,v):\tau\ge0,\ v\in B_r(v_c)\}}=\{(\tau,\xi):\tau\ge0,\ |\xi-v_c\tau|\le r\tau\}$。
+
+证明第二个等号：若 $\tau>0$，令 $v=\xi/\tau$，则 $|\xi-v_c\tau|\le r\tau$ 等价于 $v\in\overline B_r(v_c)$；$\tau=0$ 时闭锥条件只允许 $\xi=0$。反过来，任意 $v\in B_r(v_c)$ 产生射线 $\tau(1,v)$，取闭包即得到右侧。
 
 定义二次型 $q_{v_{c},r}(\tau,\xi) = \left| \xi - v_{c}\tau \right|^{2} - r^{2}\tau^{2}.$ 于是 $\boxed{\mathcal C_{v_c,r}^+=\{(\tau,\xi):q_{v_c,r}(\tau,\xi)\le0,\ \tau\ge0\}.}$ 在物理坐标 (((t,x^1,x^2,x^3))) 中，相应度规为 $\boxed{g_{v_{c},r} = - r^{2}dt^{2} + \sum_{i = 1}^{3}\left( dx^{i} - v_{c}^{i}dt \right)^{2}.}$ 其未来分量 由 $dt \geq 0$ 选取。 可见，洛伦兹锥并非一个假设，而是由原始A0公理的源支持和真实 一-所有者仿射历史生成。
 
@@ -948,7 +948,7 @@ M6原始接口定理的成立并不要求非平坦／辐射扩展，也不声称
 
 17.1.2 完整 $\lambda_{\rm src}=1$ 物理态。设规范固定场空间与残差空间为巴拿赫空间 $X_{gf},Y$，完整源作用量原始权重残差 $\mathscr R_1:X_{\rm gf}\to Y,\qquad Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM} \oplus Y_{\rm M6,complete}. \tag{17.6}$
 
-其中 $Y_{\rm PH,bulk}:=Y_{\rm coframe}\oplus Y_{\rm connection}$，故 PH bulk 块同时记录标架余基方程与独立联络方程。在基点 $e_0$ 的线性化 $L_0$ 为弗雷德霍姆算子，并有有界分解 $X_{\rm gf}=K\oplus X_1,\quad K=\ker L_0,\qquad Y=\operatorname{Ran}L_0\oplus C$。(17.7) 及有界投影 $P,Q$，满足 $P+Q=I_Y$。将非线性残差写成 $\mathcal R_1(e_0+h)=L_0h+g_0+A_0h+\widetilde N(h),\quad\widetilde N(0)=D\widetilde N(0)=0$。在固定闭核球上，值域方程有唯一正则选择器 $x=x(a)$。定义约化映射 $\Psi_1(a)=Q\left[g_0+A_0(a+x(a))+\widetilde N(a+x(a))\right]$。原始度构造给出一致正舒尔下界 $A(a)-C(a)B_1(a)^{-1}C(a)\ge cI_K,\qquad c>0$，以及正端点值域块，从而约化映射在球边界不取零且 $\deg(\Psi_1,B_R,0)=1$。因此存在 $a_\star$ 使 $\Psi_1(a_\star)=0$。
+其中，PH bulk 块同时记录标架余基方程与独立联络方程。在基点 $e_0$ 的线性化 $L_0$ 为弗雷德霍姆算子，并有有界分解 $X_{\rm gf}=K\oplus X_1,\quad K=\ker L_0,\qquad Y=\operatorname{Ran}L_0\oplus C$。(17.7) 及有界投影 $P,Q$，满足 $P+Q=I_Y$。将非线性残差写成 $\mathcal R_1(e_0+h)=L_0h+g_0+A_0h+\widetilde N(h),\quad\widetilde N(0)=D\widetilde N(0)=0$。在固定闭核球上，值域方程有唯一正则选择器 $x=x(a)$。定义约化映射 $\Psi_1(a)=Q\left[g_0+A_0(a+x(a))+\widetilde N(a+x(a))\right]$。原始度构造给出一致正舒尔下界 $A(a)-C(a)B_1(a)^{-1}C(a)\ge cI_K,\qquad c>0$，以及正端点值域块，从而约化映射在球边界不取零且 $\deg(\Psi_1,B_R,0)=1$。因此存在 $a_\star$ 使 $\Psi_1(a_\star)=0$。
 
 令 $z_\star=e_0+a_\star+x(a_\star)$，则 $P\mathcal R_1(z_\star)=0,\qquad Q\mathcal R_1(z_\star)=0$。故 $\mathcal R_1(z_\star)=(P+Q)\mathcal R_1(z_\star)=0$。此处 $Y_{\rm M6,complete}$ 包含完整边缘、移动边界、角点、联合、界面与配对代表元接收；独立联络方程由准入非退化无挠嘉当重建恢复。故(17.12)是完整乘积空间零，不只是约化标量的临界点。
 
@@ -1022,7 +1022,7 @@ $$ K_n(X_n,\mathsf X_{n+1}^{\rm phys}) +K_n(X_n,\mathsf X_{n+1}^{\rm typed})=1. 
 
 §17.2.1十维源可实现的洛伦兹度量图册 在M7所在的正则洛伦兹源载体上，十个源几何坐标为 $\Theta = \left( r,c^{1},c^{2},c^{3},Q_{11},Q_{22},Q_{33},Q_{12},Q_{13},Q_{23} \right),\quad\quad r > 0,\quad Q = Q^{T} > 0.$ 取$H = Q^{- 1}$，UGS的同源度量构造器写为 $g^{\star} = r^{2}\left\lbrack - dt^{2} + (dx - c,dt)^{T}Q^{- 1}(dx - c,dt) \right\rbrack,$
 
-$e^0=r\,dt,\qquad e^i=r(L^{-T})^i{}_j\left(dx^j-c^jdt\right),\qquad L^TL=Q$，其中(17.29)的具体余基标架规范与M2约定相容。体积密度为 $\rho_g=\sqrt{-\det g^\star}=\frac{r^4}{\sqrt{\det Q}$。同源源到度量微分 $J:=D_sg^\star$ 在十维源切向方向族所声明的十维准入切向上为满秩/同构。这里的十维性来自原始源微分的秩定理。
+$e^0=r\,dt,\qquad e^i=r(L^{-T})^i{}_j\left(dx^j-c^jdt\right),\qquad L^TL=Q$，其中(17.29)的具体余基标架规范与M2约定相容。体积密度为 $\rho_g=\sqrt{-\det g^\star}=\frac{r^4}{\sqrt{\det Q}}$。同源源到度量微分 $J:=D_sg^\star$ 在十维源切向方向族所声明的十维准入切向上为满秩/同构。这里的十维性来自原始源微分的秩定理。
 
 §17.2.2原始源协向量的希尔伯特–里斯表示 将(17.21)在此源图册写为 $D\mathcal A_{\rm GC}=a_r\,\delta r+a_c^T\delta c+\operatorname{tr}(A_Q\delta Q),\qquad A_Q=A_Q^T. \tag{17.32}$ 采用M7的源—场响应定理固定的希尔伯特约定 $\delta\mathcal A_{\rm GC} =-\frac12\langle T_H,\delta g\rangle_{g^\star}, \tag{17.33}$ 其中$\langle \cdot , \cdot \rangle$包含原始源-分解的时空配对。 直接微分(17.28)： $\begin{matrix}
 \begin{aligned}\delta g_{ij}&=2r\,\delta r\,H_{ij}-r^2(H\,\delta Q\,H)_{ij},\\\delta g_{0i}&=-2r\,\delta r\,(Hc)_i-r^2(H\,\delta c)_i+r^2(H\,\delta Q\,Hc)_i,\\\delta g_{00}&=-2r\,\delta r\,(1-c^THc)+2r^2c^TH\delta c-r^2c^TH\delta QHc.\end{aligned}
@@ -1401,7 +1401,7 @@ H1（完整费歇尔结构）： 复用已完成的UGS/源费歇尔结构及其�
 因此，本文的M8 定理和结论只在原始M8 声明的共同约化载体与相应极化定义域上陈述；有限维 N3 方向上的严格正读数只用于该方向的响应，不扩张为整个无限维共同商空间的谱隙。
 
 M9–M10：洛伦兹配对正性、GNS与独立不交并因子化 19.1M9：原始洛伦兹配对、反射正性与GNS 令$\mathfrak{P}^{adm}$为原始准入制备，$\mathcal{A}_{\Sigma}^{0}$为原始切割\*-代数，$\tau_{L}$为原始未归一化洛伦兹闭包迹。 源本地切割映射 $J_\Sigma:\mathfrak P^{\rm adm} \to\mathfrak n_\Sigma\subset\mathcal A_\Sigma^0 \tag{19.1a}$ 与既有M8线节交织，且对闭合制备的标量保持原始读出： $\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)=\tau_L(J_\Sigma(\mathcal M_1)^\dagger J_\Sigma(\mathcal M_2)).$ 既有切割-核心域表示满足 $\tau_L(a^\dagger b)=\langle\Psi_\Sigma(a),\Psi_\Sigma(b)\rangle_{\mathcal K_\Sigma}.$ 于是对任意有限准入族$\mathcal{M}_{i}$与复数((c_i))， $\begin{matrix}
-\sum_{i,j}^{}{\overline{c}}_{i}c_{j},\zeta_{L}\left( \mathcal{M}_{i}^{\dagger} \cup_{\Sigma}\mathcal{M}_{j} \right) & = \left| \sum_{j}^{}c_{j}\Psi_{\Sigma}\left( J_{\Sigma}\left( \mathcal{M}_{j} \right) \right) \right|^{2}\  & \geq 0.
+\sum_{i,j}\overline{c_i}c_j\,\zeta_L\left(\mathcal M_i^\dagger\cup_\Sigma\mathcal M_j\right)=\left\|\sum_jc_j\Psi_\Sigma\left(J_\Sigma(\mathcal M_j)\right)\right\|^2\ge0.
 \end{matrix}$ 伴随兼容性给实性，(19.2a)给反射粘合，(19.4)给有限格拉姆正性。 GNS商空间只在量子表示层对零范数向量取商，不改变UGS源记录或残差质量。 定理19.1（M9）。原始源本地切割-生成元对全部原始准入制备的覆盖与(19.2a)–(19.4)的既有切割-核心域恒等式组合，给出原始M9实性、反射粘合与有限格拉姆正性全局闭合。
 
 19.2M10：独立字面不交乘积律与振幅因子化 设$\left( \mathcal{M,N} \right)$为原始M10准入对 $\mathcal{M,N}$：两组件字面不交，源/边界系统独立，无共享动力学变量、无跨相互作用，且处于原始有限闭合的配对定义域。 于是初始律和每一步核满足 $\nu_{A \sqcup B} = \nu_{A} \otimes \nu_{B},\quad\quad K_{A \sqcup B} = K_{A} \otimes K_{B}.$ 对有限圆柱指示函数用托内利定理归纳，得到每个有限深度乘积律；前缀一致性与唯一可数扩张给出 $\mathbb{P}_{\infty}^{A \sqcup B} = \mathbb{P}_{\infty}^{A} \otimes \mathbb{P}_{\infty}^{B}.$ 独立典范边界数据的辛形式为直和，希尔伯特／GNS完备化为 $\mathcal{H}_{A \sqcup B} \cong \mathcal{H}_{A}\widehat{\otimes}\mathcal{H}_{B}.$ 对原始有限闭合的配对/迹定义域，算子赋值为(a_Aa_B)，并由迹乘法性 $\tau_{L}\left( a_{A} \otimes a_{B} \right) = \tau_{L}\left( a_{A} \right)\tau_{L}\left( a_{B} \right)$ 得到 $\zeta_{L}\left( \mathcal{M \sqcup N} \right) = \zeta_{L}\left( \mathcal{M} \right)\zeta_{L}\left( \mathcal{N} \right),\quad\quad\zeta_{L}(\varnothing) = 1.$ 空配边的单位对象是$\mathbb{C}$，不意味着任意无限维希尔伯特恒等式算子的迹等于一。
@@ -1530,7 +1530,7 @@ M10 的原始独立性不由几何上的字面不交单独推出。对准入独�
 
 §19.9.2原始有限的闭合配对域上的迹乘法 在迹-类实现中，若 $A = {\widehat{a}}_{\mathcal{M}} \in \mathcal{L}^{1}\left( \mathcal{H}_{A} \right),\quad\quad B = {\widehat{a}}_{\mathcal{N}} \in \mathcal{L}^{1}\left( \mathcal{H}_{B} \right),$ 则$A \otimes B$是迹-类，且 $\boxed{\operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}(A\otimes B)=\operatorname{Tr}_{\mathcal H_A}(A)\operatorname{Tr}_{\mathcal H_B}(B).}$ 取正交规范基(((e_i)))、(((f_j)))，其张量基给出 $\begin{matrix}
 \operatorname{Tr}(A\otimes B)=\sum_{i,j}\langle e_i,Ae_i\rangle\langle f_j,Bf_j\rangle=\left(\sum_i\langle e_i,Ae_i\rangle\right)\left(\sum_j\langle f_j,Bf_j\rangle\right)=\operatorname{Tr}(A)\operatorname{Tr}(B).
-\end{matrix}$ 绝对收敛由迹-类隶属关系保证，例如 $\sum_{i}^{}\left| \langle e_{i},Ae_{i}\rangle \right| \leq |A|_{1},\quad\quad\sum_{j}^{}\left| \langle f_{j},Bf_{j}\rangle \right| \leq |B|_{1}.$ (19.52)–(19.55)给出标准迹-类/有限的-维数的实现。
+\end{matrix}$ 绝对收敛由迹-类隶属关系保证，例如 $\sum_{i}^{}\left| \langle e_{i},Ae_{i}\rangle \right| \leq \|A\|_{1},\quad\quad\sum_{j}^{}\left| \langle f_{j},Bf_{j}\rangle \right| \leq \|B\|_{1}.$ (19.52)–(19.55)给出标准迹-类/有限的-维数的实现。
 
 在原始 M10 定义域上，标量语义保持为 $\zeta_{L}\left( \mathcal{M} \right) = \tau_{L}\left( {\widehat{a}}_{\mathcal{M}} \right),$ 及其 M9 切割配对表示。 结合(19.51)与原始有限的闭合配对迹恒等式，得到 $\begin{matrix}
 \zeta_L(\mathcal M\sqcup\mathcal N)=\operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}(\widehat a_\mathcal M\otimes\widehat a_\mathcal N)=\operatorname{Tr}_{\mathcal H_A}(\widehat a_\mathcal M)\operatorname{Tr}_{\mathcal H_B}(\widehat a_\mathcal N)=\zeta_L(\mathcal M)\zeta_L(\mathcal N).
@@ -1552,7 +1552,7 @@ M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配�
 
 证明。第1–2项由定理19.3及§19.4得到；第3项由(19.34)–(19.36)；第4项由(19.38)–(19.50)；第5–6项由(19.51)–(19.60)。 两个定理的量词分别保持为M9原始准入的制备类与M10原始独立的有限的闭合配对配对，不互相扩大。 证毕。
 
-§19.11.1 洛伦兹闭合标量与源期望读出 本章的 M9 标量是原始洛伦兹闭合标量 $\zeta_L$，其配对由原始迹 $\tau_L$ 给出： $\zeta_L(\mathcal M)=\tau_L(J_{s,\Sigma}(\mathcal M))=\operatorname{Ev}_{\tau_L}(\Psi_\Sigma(J_{s,\Sigma}(\mathcal M))).$ 若采用源期望表示 $\zeta_{L}\left( \mathcal{M} \right) = \int_{\Omega_{\infty}}^{}a_{\mathcal{M}},d\mathbb{P}_{\infty},$ 则该积分由相应源本地求值映射与原始测度读出；它是同一标量的另一种表示，原始$\tau_{L}$配对与其来源链保持不变。
+§19.11.1 洛伦兹闭合标量与源期望读出 本章的 M9 标量是原始洛伦兹闭合标量 $\zeta_L$，其配对由原始迹 $\tau_L$ 给出： $\zeta_L(\mathcal M)=\tau_L(J_{s,\Sigma}(\mathcal M))=\operatorname{Ev}_{\tau_L}(\Psi_\Sigma(J_{s,\Sigma}(\mathcal M))).$ 若采用源期望表示 $\zeta_{L}\left( \mathcal{M} \right) = \int_{\Omega_{\infty}}^{}a_{\mathcal M}\,d\mathbb P_\infty,$ 则该积分由相应源本地求值映射与原始测度读出；它是同一标量的另一种表示，原始$\tau_{L}$配对与其来源链保持不变。
 
 §19.11.2格拉姆正性与算子迹 有限格拉姆正性给出由准入的制备族生成的正半定半双线性的形式，并完成相应正的切割-希尔伯特/GNS空间。 对算子的迹则按其希尔伯特表示、定义域与迹-类性质处理。 M10的迹乘法性在原始有限的闭合配对定义域中成立； 一般无限维算子的迹由相应的迹-类或有限维实现确定。
 
@@ -1588,7 +1588,7 @@ M11–M12：连续物理时间、斯通生成元与谱—迹收缩 20.1M11：固
 
 阶段II：原始准入兼容配对有限。 在原始准入紧能量涂抹函数、有限线性组合、兼容乘积、伴随与有界插入算子的定义域上 $|\zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))|<\infty,\qquad(F,G)\in\mathfrak D_{\rm adm}.$ 这一步使用原始M9切割配对与M11涂抹函数闭包； 不声称每个裸的圆柱幺正都属于$L^{1}\left( \tau_{L} \right)$，也不把有限配对误写成$\tau_{L}(I) < \infty$。
 
-阶段三：希尔伯特代数、忠实正规半有限迹与同一投影值测度（投影值测度）。 在原始准入切割\*-代数上，使用正性、(20.8)与原始局部-单位/截断族构造希尔伯特代数完备化。 左冯·诺伊曼闭包承载原始$\tau_{L}$的忠实法向半有限的扩张${\overline{\tau}}_{L,\Sigma}$。 同一个M11生成元隶属于该表示代数。令 $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right),\quad\quad\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( P_{\Sigma}(B) \right).$ 则$\nu_{\Sigma}$是同一原始迹对同一斯通投影值测度（投影值测度）的谱读出；由(20.7)， \[\operatorname{supp}\nu_\Sigma\subset[c_\Sigma,\infty).\] 有界能量窗的有限性与准入紧能量涂抹函数的谱配对由阶段II/三的原始迹理想证明给出。
+阶段三：希尔伯特代数、忠实正规半有限迹与同一投影值测度（投影值测度）。 在原始准入切割 $*$-代数上，使用正性、(20.8)与原始局部-单位/截断族构造希尔伯特代数完备化。 左冯·诺伊曼闭包承载原始$\tau_{L}$的忠实法向半有限的扩张${\overline{\tau}}_{L,\Sigma}$。 同一个M11生成元隶属于该表示代数。令 $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right),\quad\quad\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( P_{\Sigma}(B) \right).$ 则$\nu_{\Sigma}$是同一原始迹对同一斯通投影值测度（投影值测度）的谱读出；由(20.7)， \[\operatorname{supp}\nu_\Sigma\subset[c_\Sigma,\infty).\] 有界能量窗的有限性与准入紧能量涂抹函数的谱配对由阶段II/三的原始迹理想证明给出。
 
 ### 20.2.2 原始源能量测度与 斯通谱测度的识别
 
@@ -1680,7 +1680,7 @@ $\boxed{i\hbar\left.\frac{d}{d\tau}U_{\rm cyl}(\tau)\psi\right|_{\tau=0}=H_{\rm 
 
 证明。(20.28)–(20.29)给出局部群律；(20.33)–(20.34)给出幺正的与逆向关系；(20.35)–(20.37)给出强连续性。由有限端帽细分的一致性，定义(20.38)与分割无关，得到全实轴上的群律(20.40)。证毕。
 
-§20.3.1斯通生成元 由定理20.5，$U(t)$ 是强连续一参数幺正群。斯通定理给出唯一自伴算子 $H$，使 $\boxed{U(t)=e^{-itH/\hbar}$。其定义域为 $\mathcal D(H)=\left\{\Psi\in\mathcal H_\Sigma:\lim_{t\to0}\frac{U(t)\Psi-\Psi}{t}\text{ 存在于 }\mathcal H_\Sigma\right\}$。(20.42) 并且 $H\Psi=i\hbar\lim_{t\to0}\frac{U(t)\Psi-\Psi}{t}$。
+§20.3.1斯通生成元 由定理20.5，$U(t)$ 是强连续一参数幺正群。斯通定理给出唯一自伴算子 $H$，使 $\boxed{U(t)=e^{-itH/\hbar}}$。其定义域为 $\mathcal D(H)=\left\{\Psi\in\mathcal H_\Sigma:\lim_{t\to0}\frac{U(t)\Psi-\Psi}{t}\text{ 存在于 }\mathcal H_\Sigma\right\}$。(20.42) 并且 $H\Psi=i\hbar\lim_{t\to0}\frac{U(t)\Psi-\Psi}{t}$。
 
 §20.3.2 M6哈密顿量是斯通生成元的源本地核心域代表元 由(20.32)，对 $\psi\in\mathcal D_{\rm cyl}$，$H\psi=H_{\rm M6}^{\rm red}[\xi]\psi$。(20.44) M11的精确回代与斯通-核心域定理保证 $\mathcal D_{\rm cyl}$ 对 $H$ 是核心域；因此 $\boxed{\overline{H_{\rm M6}^{\rm red}[\xi]\big|_{\mathcal D_{\rm cyl}}}=H}$。(20.45) 这一步区别于仅仅把一个形式哈密顿量放进指数：M6边界哈密顿量在实际UGS内生生成的柱集核心域上给出斯通生成元的限制，而斯通定理的唯一自伴生成元是该限制的闭包。
 
