@@ -1454,8 +1454,8 @@ M9制备的伴随是协边/定向反转与源共轭所定义的量子对合。 �
 
 $\boxed{\mathcal{L}_{M8}\left( \mathcal{M} \right) \cong \Psi_{\Sigma}\left( J_{s,\Sigma}\left( \mathcal{M} \right) \right).}$ 这里右端是既有M9切割-求值向量，$\Psi_{\Sigma}$是既有切割-核心域表示映射。
 
-§19.3.2原始$\tau_{L}$配对交换 对所有原始准入的匹配配对， 定理直接给出原始标量与原始迹的恒等式： $\boxed{\zeta_{L}\left( \mathcal{M}_{1}^{\dagger} \cup_{\Sigma}\mathcal{M}_{2} \right)\tau_L\left(J_{s,\Sigma}(\mathcal M_1)^\dagger J_{s,\Sigma}(\mathcal M_2)\right).}$ M9 切割-核心域表示已经满足 $\boxed{\tau_{L}\left( a^{\dagger}b \right)\langle\Psi_{\Sigma}(a),\Psi_{\Sigma}(b)\rangle_{\mathcal{K}_{\Sigma}}}$ 在其原始切割-核心域配对定义域上成立。因此， $\boxed{\begin{matrix}
-\zeta_{L}\left( \mathcal{M}_{1}^{\dagger} \cup_{\Sigma}\mathcal{M}_{2} \right) & = \tau_{L}!\left( J_{s,\Sigma}\left( \mathcal{M}_{1} \right)^{\dagger}J_{s,\Sigma}\left( \mathcal{M}_{2} \right) \right)\  & = \left\langle \Psi_{\Sigma}\left( J_{s,\Sigma}\left( \mathcal{M}_{1} \right) \right),\Psi_{\Sigma}\left( J_{s,\Sigma}\left( \mathcal{M}_{2} \right) \right) \right\rangle_{\mathcal{K}_{\Sigma}}.
+§19.3.2原始$\tau_{L}$配对交换 对所有原始准入的匹配配对， 定理直接给出原始标量与原始迹的恒等式： $\boxed{\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)=\tau_L(J_{s,\Sigma}(\mathcal M_1)^\dagger J_{s,\Sigma}(\mathcal M_2)).}$ M9 切割-核心域表示已经满足 $\boxed{\tau_L(a^\dagger b)=\langle\Psi_\Sigma(a),\Psi_\Sigma(b)\rangle_{\mathcal K_\Sigma}.}$ 在其原始切割-核心域配对定义域上成立。因此， $\boxed{\begin{matrix}
+\zeta_{L}\left( \mathcal{M}_{1}^{\dagger} \cup_{\Sigma}\mathcal{M}_{2} \right) & = \tau_L\left(J_{s,\Sigma}(\mathcal M_1)^\dagger J_{s,\Sigma}(\mathcal M_2)\right)\  & = \left\langle \Psi_{\Sigma}\left( J_{s,\Sigma}\left( \mathcal{M}_{1} \right) \right),\Psi_{\Sigma}\left( J_{s,\Sigma}\left( \mathcal{M}_{2} \right) \right) \right\rangle_{\mathcal{K}_{\Sigma}}.
 \end{matrix}}$
 
 式(19.23)–(19.25)是M9的决定性交换方块。 左侧一直是原始$\zeta_{L}$，中间一直是原始未归一化的洛伦兹迹$\tau_{L}$，右侧是既有切割-希尔伯特内积。
@@ -1472,7 +1472,7 @@ $\boxed{\mathcal{L}_{M8}\left( \mathcal{M} \right) \cong \Psi_{\Sigma}\left( J_{
 
 第四步：实性/伴随。 原始$\tau_{L}$的伴随律满足 $\tau_{L}\left( a^{\dagger} \right) = \overline{\tau_{L}(a)}$ 在原始迹定义域上成立； 源本地映射与伴随/已有切割反酉的相容。 将(19.27)回代到原始标量求值，得到 (_L(M^)=)。 因此M9的R条件、M9的G条件、M9的P条件全都成立。 证毕。
 
-M9 的正性证明使用原始准入制备类上的源本地切割生成元 $J_{s,\Sigma}:\mathfrak P_{M9}^{\rm adm} \longrightarrow\mathfrak n_\Sigma\subset\mathcal A_\Sigma^0$ 及其与 M8 线截面的交织关系。对原始准入匹配对，原始未归一化洛伦兹迹满足 $\zeta_{L}\left( \mathcal{M}_{1}^{\dagger} \cup_{\Sigma}\mathcal{M}_{2} \right)\tau_{L}!\left( J_{s,\Sigma}\left( \mathcal{M}_{1} \right)^{\dagger}J_{s,\Sigma}\left( \mathcal{M}_{2} \right) \right).$ 在原始切割核心域表示上，(_L(a^b))等于相应希尔伯特内积，由此有限 Gram 二次型成为向量范数平方。整个推导保留原始迹与原始准入定义域。
+M9 的正性证明使用原始准入制备类上的源本地切割生成元 $J_{s,\Sigma}:\mathfrak P_{M9}^{\rm adm} \longrightarrow\mathfrak n_\Sigma\subset\mathcal A_\Sigma^0$ 及其与 M8 线截面的交织关系。对原始准入匹配对，原始未归一化洛伦兹迹满足 $\zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)=\tau_L(J_{s,\Sigma}(\mathcal M_1)^\dagger J_{s,\Sigma}(\mathcal M_2)).$ 在原始切割核心域表示上，$\tau_L(a^\dagger b)$等于相应希尔伯特内积，由此有限 Gram 二次型成为向量范数平方。整个推导保留原始迹与原始准入定义域。
 
 §19.4.1原始切割配对诱导的预希尔伯特空间 在原始切割\*-代数的既有有限的-配对核心域上定义 $\mathcal{N}_{\Sigma} = a \in \mathcal{A}_{\Sigma}^{0}:\tau_{L}\left( a^{\dagger}a \right) = 0.$ 由原始正半定配对，商空间上的半双线性的形式 $\langle\lbrack a\rbrack,\lbrack b\rbrack\rangle_{\tau_{L}} = \tau_{L}\left( a^{\dagger}b \right),$ 是良定义的半正定内积；对零范数向量取商后得到预希尔伯特空间，完成得到相应切割-GNS/希尔伯特完备化。 由(19.24)，这个完成与既有M9切割-核心域表示$\mathcal{K}_{\Sigma}$按其既有等距变换相识别。
 
@@ -1494,11 +1494,11 @@ UGS对同一个完整母状态提供两种不同的读出： $\mathsf{B}_{info}\
 
 $\mathfrak{U}_{B} = \left( S_{B},\nu_{B},K_{B},H_{B}^{hist},R_{B}^{typed} \right).$ 每个符号代表同一完整递归闭合定理类型化状态字典的组件限制，而不是将组件压缩成端点概率。 各组件保留自己的源身份、所有者登记表、历史指针、线段/根标记、物理的与类型化残差目的地、延续核及分母/RN来源链。
 
-原始M10独立性/无-共享的-源/无-交叉的-相互作用条款意味着两个分量源系统具有乘积律，且递归更新按组件分别发生。 于是 $\boxed{ \nu_{A\sqcup B}=\nu_A\otimes\nu_B,\qquad K_{A\sqcup B}$x_A,x_B),$ =K_A(x_A,)K_B(x_B,). } $ 这一步的证明来源是原始独立性条件与逐分量的递归的构造器；不能从带标记的余积单独推出(19.34)。
+原始M10独立性/无-共享的-源/无-交叉的-相互作用条款意味着两个分量源系统具有乘积律，且递归更新按组件分别发生。 于是 $\boxed{\nu_{A\sqcup B}=\nu_A\otimes\nu_B,\qquad K_{A\sqcup B}((x_A,x_B),\cdot)=K_A(x_A,\cdot)\otimes K_B(x_B,\cdot).}$ 这一步的证明来源是原始独立性条件与逐分量的递归的构造器；不能从带标记的余积单独推出(19.34)。
 
-M10 的原始独立性不由几何上的字面不交单独推出。对准入独立配对 $\mathcal M,\mathcal N)\in\mathfrak D_{\mathrm{ind}}^{\mathrm{adm,fc}$，原始定义还要求两个源系统与边界系统相互独立、无共享动力学变量、无分量间交互作用，并处于原始有限闭合配对定义域。在这些原始条件下，才有 $\nu_{A \sqcup B} = \nu_{A} \otimes \nu_{B},\quad\quad K_{A \sqcup B}$x_A,x_B),$ =K_A(x_A,)K_B(x_B,).$ 由初始乘积律和逐步乘积核作有限柱集归纳，再由完整路径律的唯一可数扩张得到 $\mathbb{P}_{\infty}^{A \sqcup B} = \mathbb{P}_{\infty}^{A} \otimes \mathbb{P}_{\infty}^{B}.$ 每个组件均保留物理与类型化残差目的地及其原始分母／RN 来源；不能先条件于“两边都产生正则物理后继”再归一化。
+M10 的原始独立性不由几何上的字面不交单独推出。对准入独立配对 $(\mathcal M,\mathcal N)\in\mathfrak D_{\mathrm{ind}}^{\mathrm{adm,fc}}$，原始定义还要求两个源系统与边界系统相互独立、无共享动力学变量、无分量间交互作用，并处于原始有限闭合配对定义域。在这些原始条件下，才有 $\nu_{A\sqcup B}=\nu_A\otimes\nu_B,\qquad K_{A\sqcup B}((x_A,x_B),\cdot)=K_A(x_A,\cdot)\otimes K_B(x_B,\cdot).$ 由初始乘积律和逐步乘积核作有限柱集归纳，再由完整路径律的唯一可数扩张得到 $\mathbb{P}_{\infty}^{A \sqcup B} = \mathbb{P}_{\infty}^{A} \otimes \mathbb{P}_{\infty}^{B}.$ 每个组件均保留物理与类型化残差目的地及其原始分母／RN 来源；不能先条件于“两边都产生正则物理后继”再归一化。
 
-§19.7.2有限柱集归纳 记$(\mathbb P_n^A,\mathbb P_n^B)$为各自完整完整递归闭合定理递归在深度(n)的路径律。由(19.34)的初始乘积律和每一步乘积转移核，任意有限柱集$C_A\timesC_B$满足 $P_{n}^{A \sqcup B}\left( C_{A} \times C_{B} \right) = P_{n}^{A}\left( C_{A} \right)P_{n}^{B}\left( C_{B} \right).$ 证明按生成深度归纳：(n=0)是乘积初始的律； 若深度(n)成立，则对下一步使用乘积核并对非负柱集指标函数应用托内利／富比尼，将两组件的积分分别分解，得到深度(n+1)的等式。
+§19.7.2有限柱集归纳 记$(\mathbb P_n^A,\mathbb P_n^B)$为各自完整完整递归闭合定理递归在深度(n)的路径律。由(19.34)的初始乘积律和每一步乘积转移核，任意有限柱集$C_A\timesC_B$满足 $\mathbb P_n^{A\sqcup B}(C_A\times C_B)=\mathbb P_n^A(C_A)\mathbb P_n^B(C_B).$ 证明按生成深度归纳：(n=0)是乘积初始的律； 若深度(n)成立，则对下一步使用乘积核并对非负柱集指标函数应用托内利／富比尼，将两组件的积分分别分解，得到深度(n+1)的等式。
 
 完整递归闭合定理的前缀-一致的完整路径概率律具有唯一可数的扩张，因此 $\boxed{P_{\infty}^{A \sqcup B} = P_{\infty}^{A} \otimes P_{\infty}^{B}.}$
 
@@ -1509,7 +1509,7 @@ M10 的原始独立性不由几何上的字面不交单独推出。对准入独�
 §19.8.1直和辛结构 令两组件的准入的约化的边界典范的空间为 $\left( \mathcal{P}_{A},\Omega_{A} \right),\quad\quad\left( \mathcal{P}_{B},\Omega_{B} \right).$ 字面上的不交性与无-交叉的-相互作用使独立典范的坐标集合互不重叠，因此 $\boxed{\mathcal{P}_{A \sqcup B} = \mathcal{P}_{A} \times \mathcal{P}_{B},\quad\quad\Omega_{A \sqcup B} = \Omega_{A} \oplus \Omega_{B}.}$ 于是跨组件的泊松括号为零。 每个组件内部已有的M6边缘变量、角点数据、定向的联合匹配与典范的配对分别保留；不交并不会人为增加一个共享边缘标架或交叉的-分量荷约束。
 
 §19.8.2有限模态高斯希尔伯特张量 设组件的准入的典范的模态集合为有限集合((L_A,L_B))，相应配置希尔伯特空间为 $\mathcal{H}_{A,L_{A}} = L^{2}\left( \mathbb{R}^{\left| L_{A} \right|},dq_{A} \right),\quad\quad\mathcal{H}_{B,L_{B}} = L^{2}\left( \mathbb{R}^{\left| L_{B} \right|},dq_{B} \right).$ 对各自归一化高斯参考向量$\Omega_{A},\Omega_{B}$，定义 $\Omega_{AB}\left( q_{A},q_{B} \right) = \Omega_{A}\left( q_{A} \right)\Omega_{B}\left( q_{B} \right).$ 由富比尼与各自归一化， $\begin{matrix}
-\left| \Omega_{AB} \right|^{2} & = \int_{\mathbb{R}^{\left| L_{A} \right|} \times \mathbb{R}^{\left| L_{B} \right|}}^{}\left| \Omega_{A}\left( q_{A} \right) \right|^{2}\left| \Omega_{B}\left( q_{B} \right) \right|^{2},dq_{A},dq_{B}\  & = \left| \Omega_{A} \right|^{2}\left| \Omega_{B} \right|^{2} = 1.
+\|\Omega_{AB}\|^2=\int_{\mathbb R^{|L_A|}\times\mathbb R^{|L_B|}}|\Omega_A(q_A)|^2|\Omega_B(q_B)|^2\,dq_A\,dq_B=\|\Omega_A\|^2\|\Omega_B\|^2=1.
 \end{matrix}$ 对初等张量， $\langle\phi_{A} \otimes \phi_{B},\psi_{A} \otimes \psi_{B}\rangle = \langle\phi_{A},\psi_{A}\rangle_{A}\langle\phi_{B},\psi_{B}\rangle_{B}.$ 代数张量积上的这个正内积完成后给出 $\boxed{\mathcal{H}_{AB} \cong \mathcal{H}_{A}\widehat{\otimes}\mathcal{H}_{B}.}$
 
 §19.8.3无限模态玻色福克因子化 设((K_A,K_B))分别是两个独立典范的单粒子模态空间。 玻色福克函子给出规范幺正的 $\boxed{\Gamma_{s}\left( K_{A} \oplus K_{B} \right) \cong \Gamma_{s}\left( K_{A} \right)\widehat{\otimes}\Gamma_{s}\left( K_{B} \right).}$ 证明可在有限的-粒子占据基上完成：不交并上的一个有限占据配置唯一地分解成A、B两侧的占据配置配对；相应基内积按因子相乘。因此初等的有限的-粒子向量上的映射是等距变换，且具有稠密值域，延拓到完成后的希尔伯特空间即得(19.44)。
@@ -1517,11 +1517,11 @@ M10 的原始独立性不由几何上的字面不交单独推出。对准入独�
 §19.8.4乘积正态与GNS表示／零商空间 令$\mathcal{A}_{A},\mathcal{A}_{B}$为各组件准入的可观测量/切割代数，$\omega_{A},\omega_{B}$为M9在相应组件域所给的正的归一化的状态。
 
 在空间的/极小的张量乘积上定义 $\omega_{AB} = \omega_{A} \otimes \omega_{B}.$ 对初等的张量， $\begin{matrix}
- & \omega_{AB}!\left( \left( a_{A} \otimes a_{B} \right)^{*}\left( a_{A} \otimes a_{B} \right) \right)\  & \quad\quad = \omega_{A}\left( a_{A}^{*}a_{A} \right),\omega_{B}\left( a_{B}^{*}a_{B} \right) \geq 0.
+ &\omega_{AB}\left((a_A\otimes a_B)^*(a_A\otimes a_B)\right)=\omega_A(a_A^*a_A)\,\omega_B(a_B^*a_B)\ge0.
 \end{matrix}$ 更一般地，乘积表示在 $\mathcal{H}_{\omega_{A}}\widehat{\otimes}\mathcal{H}_{\omega_{B}}$ 给出空间的张量代数上的正乘积状态： $\omega_{AB}\left( X^{*}X \right) \geq 0.$ 相应乘积GNS表示为 $\boxed{\mathcal{H}_{\omega_{AB}} \cong \mathcal{H}_{\omega_{A}}\widehat{\otimes}\mathcal{H}_{\omega_{B}},\quad\quad\pi_{AB}\left( a_{A} \otimes a_{B} \right) = \pi_{A}\left( a_{A} \right) \otimes \pi_{B}\left( a_{B} \right).}$
 
-在有限的代数的张量上，同构由 $\sum_{k}^{}a_{k} \otimes b_{k} \mapsto \sum_{k}^{}\left\lbrack a_{k} \right\rbrack\omega_{A} \otimes \left\lbrack b_{k} \right\rbrack\omega_{B}.$ 定义。 其内积保持性来自 $\begin{matrix}
- & \left\langle \sum_{i}^{}\left\lbrack a_{i} \right\rbrack\omega_{A} \otimes \left\lbrack b_{i} \right\rbrack\omega_{B},\sum_{j}^{}\lbrack a'j\rbrack\omega_{A} \otimes \lbrack b'j\rbrack\omega_{B} \right\rangle\  & \quad = \sum_{i,j}^{}\omega_{A}\left( a_{i}^{*}a'_{j} \right),\omega_{B}\left( b_{i}^{b}'j \right)\  & \quad = \omega AB!\left\lbrack \left( \sum_{i}^{}a_{i} \otimes b_{i} \right)^{\left( \sum_{j}^{}a'_{j} \otimes b'_{j} \right)} \right\rbrack.
+在有限的代数的张量上，同构由 $\sum_k a_k\otimes b_k\mapsto\sum_k[a_k]_{\omega_A}\otimes[b_k]_{\omega_B}.$ 定义。 其内积保持性来自 $\begin{matrix}
+ &\left\langle\sum_i[a_i]_{\omega_A}\otimes[b_i]_{\omega_B},\sum_j[a'_j]_{\omega_A}\otimes[b'_j]_{\omega_B}\right\rangle\\&=\sum_{i,j}\omega_A(a_i^*a'_j)\,\omega_B(b_i^*b'_j)\\&=\omega_{AB}\left(\left(\sum_i a_i\otimes b_i\right)^*\left(\sum_j a'_j\otimes b'_j\right)\right).
 \end{matrix}$
 
 因此它在乘积零商空间上是等距，且在初等的张量类的完成后给出(19.48)。 这里的GNS零商空间仍只针对乘积正的形式的量子零范数向量。它不是对$\mathfrak{U}_{A}$或$\mathfrak{U}_{B}$的UGS源载体取商，也不改变任何组件的所有者谱系、历史、原始分母或类型化残差质量。
@@ -1529,16 +1529,16 @@ M10 的原始独立性不由几何上的字面不交单独推出。对准入独�
 §19.9.1两个算子作用于独立张量因子 对原始M10准入的独立的配对，字面上的不交局域性、(19.38)的直接的-求和典范的数据、(19.43)–(19.48)的希尔伯特/GNS张量M8对应自然性共同给出 $\boxed{\widehat a_{\mathcal M\sqcup\mathcal N}=\widehat a_{\mathcal M}\otimes\widehat a_{\mathcal N}.}$ 因此，A分量算子只作用于A希尔伯特因子，B分量算子只作用于B希尔伯特因子，跨组件可观测量相互交换。 这里不声称连通的协边具有不连通的边界也具有(19.51)；连通的填充体可在张量-乘积希尔伯特里制备纠缠的状态，与M10无矛盾。
 
 §19.9.2原始有限的闭合配对域上的迹乘法 在迹-类实现中，若 $A = {\widehat{a}}_{\mathcal{M}} \in \mathcal{L}^{1}\left( \mathcal{H}_{A} \right),\quad\quad B = {\widehat{a}}_{\mathcal{N}} \in \mathcal{L}^{1}\left( \mathcal{H}_{B} \right),$ 则$A \otimes B$是迹-类，且 $\boxed{\operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}(A\otimes B)=\operatorname{Tr}_{\mathcal H_A}(A)\operatorname{Tr}_{\mathcal H_B}(B).}$ 取正交规范基(((e_i)))、(((f_j)))，其张量基给出 $\begin{matrix}
-Tr(A \otimes B) & = \sum_{i,j}^{}\langle e_{i},Ae_{i}\rangle\langle f_{j},Bf_{j}\rangle\  & = \left( \sum_{i}^{}\langle e_{i},Ae_{i}\rangle \right)\left( \sum_{j}^{}\langle f_{j},Bf_{j}\rangle \right)\  & = Tr(A)Tr(B).
+\operatorname{Tr}(A\otimes B)=\sum_{i,j}\langle e_i,Ae_i\rangle\langle f_j,Bf_j\rangle=\left(\sum_i\langle e_i,Ae_i\rangle\right)\left(\sum_j\langle f_j,Bf_j\rangle\right)=\operatorname{Tr}(A)\operatorname{Tr}(B).
 \end{matrix}$ 绝对收敛由迹-类隶属关系保证，例如 $\sum_{i}^{}\left| \langle e_{i},Ae_{i}\rangle \right| \leq |A|_{1},\quad\quad\sum_{j}^{}\left| \langle f_{j},Bf_{j}\rangle \right| \leq |B|_{1}.$ (19.52)–(19.55)给出标准迹-类/有限的-维数的实现。
 
 在原始 M10 定义域上，标量语义保持为 $\zeta_{L}\left( \mathcal{M} \right) = \tau_{L}\left( {\widehat{a}}_{\mathcal{M}} \right),$ 及其 M9 切割配对表示。 结合(19.51)与原始有限的闭合配对迹恒等式，得到 $\begin{matrix}
-\zeta_{L}\left( \mathcal{M \sqcup N} \right) & = Tr\mathcal{H}_{A}\widehat{\otimes}\mathcal{H}_{B}\left( \widehat{a}\mathcal{M \otimes}{\widehat{a}}_{\mathcal{N}} \right)\  & = Tr\mathcal{H}_{A}\left( \widehat{a}\mathcal{M} \right)Tr\mathcal{H}_{B}\left( \widehat{a}\mathcal{N} \right)\  & = \boxed{\zeta_{L}\left( \mathcal{M} \right)\zeta_{L}\left( \mathcal{N} \right).}
+\zeta_L(\mathcal M\sqcup\mathcal N)=\operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}(\widehat a_\mathcal M\otimes\widehat a_\mathcal N)=\operatorname{Tr}_{\mathcal H_A}(\widehat a_\mathcal M)\operatorname{Tr}_{\mathcal H_B}(\widehat a_\mathcal N)=\zeta_L(\mathcal M)\zeta_L(\mathcal N).
 \end{matrix}$
 
 M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配对定义域 上使用。若采用标准迹类实现，且 $A\in\mathcal L^1(\mathcal H_A),\quad B\in\mathcal L^1(\mathcal H_B)$，则 (AB) 属于迹类，并满足 $\operatorname{Tr}_{\mathcal H_A\widehat\otimes\mathcal H_B}(A\otimes B)=\operatorname{Tr}_{\mathcal H_A}(A)\operatorname{Tr}_{\mathcal H_B}(B).$ 但这只是一个标准实现，原始 M10 的结论来自 UGS 原始 迹乘法定理，不在本文证明；不能从源质量有限、Gram 正性或 希尔伯特 张量积的存在，推断任意闭合算子均为 迹类。 空 协边 的 ζ L ( ∅ ) 1 只来自一维 monoidal 张量单位 H ∅ C ，不表示一般无限维 希尔伯特 空间的恒等算子具有迹1或有限迹。
 
-§19.9.3空协边是幺半群单位 空协边是不交并幺半群的范畴的单位对象， 其希尔伯特空间与单位向量为 $\mathcal{H}_{\varnothing}\mathbb{= C,}\quad\quad\mathbf{1}_{\varnothing} = 1_{\mathbb{C}}.$ 采用一维归一化的标量迹： $\boxed{\zeta_L(\varnothing)=\operatorname{Tr}_{\mathbb C}(1_{\mathbb C})=1.}$ 单位律为 $\mathcal M\sqcup\varnothing\cong\mathcal M,\qquad\mathcal H_A\widehat\otimes\mathbb C\cong\mathcal H_A.$ 只是幺半群单位的一维归一化，不是把一般无限维希尔伯特恒等式算子的迹设为1；通常${Tr}_{\mathcal{H}}(I)$并不有限。
+§19.9.3空协边是幺半群单位 空协边是不交并幺半群的范畴的单位对象， 其希尔伯特空间与单位向量为 $\mathcal H_\varnothing=\mathbb C,\qquad\mathbf1_\varnothing=1_{\mathbb C}.$ 采用一维归一化的标量迹： $\boxed{\zeta_L(\varnothing)=\operatorname{Tr}_{\mathbb C}(1_{\mathbb C})=1.}$ 单位律为 $\mathcal M\sqcup\varnothing\cong\mathcal M,\qquad\mathcal H_A\widehat\otimes\mathbb C\cong\mathcal H_A.$ 只是幺半群单位的一维归一化，不是把一般无限维希尔伯特恒等式算子的迹设为1；通常 $\operatorname{Tr}_{\mathcal H}(I)$ 并不有限。
 
 定理19.4（M10原始域不交并振幅因子化） 令$\left( \mathcal{M,N} \right) \in \mathfrak{D}_{ind}^{adm,fc}$。则完整UGS分量源/路径律、独立典范的边界数据、M8准入的对应/张量自然性、M9有限的-配对切割表示与M10原始迹乘法性共同给出 $\boxed{\zeta_{L}\left( \mathcal{M \sqcup N} \right) = \zeta_{L}\left( \mathcal{M} \right)\zeta_{L}\left( \mathcal{N} \right),\quad\quad\zeta_{L}(\varnothing) = 1.}$
 
@@ -1552,7 +1552,7 @@ M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配�
 
 证明。第1–2项由定理19.3及§19.4得到；第3项由(19.34)–(19.36)；第4项由(19.38)–(19.50)；第5–6项由(19.51)–(19.60)。 两个定理的量词分别保持为M9原始准入的制备类与M10原始独立的有限的闭合配对配对，不互相扩大。 证毕。
 
-§19.11.1 洛伦兹闭合标量与源期望读出 本章的 M9 标量是原始洛伦兹闭合标量 (_L)，其配对由原始迹 (_L) 给出： $\zeta_{L}\left( \mathcal{M} \right) = \tau_{L}!\left( J_{s,\Sigma}\left( \mathcal{M} \right) \right) = Ev\tau_{L}!\left( \Psi\Sigma\left( J_{s,\Sigma}\left( \mathcal{M} \right) \right) \right).$ 若采用源期望表示 $\zeta_{L}\left( \mathcal{M} \right) = \int_{\Omega_{\infty}}^{}a_{\mathcal{M}},d\mathbb{P}_{\infty},$ 则该积分由相应源本地求值映射与原始测度读出；它是同一标量的另一种表示，原始$\tau_{L}$配对与其来源链保持不变。
+§19.11.1 洛伦兹闭合标量与源期望读出 本章的 M9 标量是原始洛伦兹闭合标量 (_L)，其配对由原始迹 (_L) 给出： $\zeta_L(\mathcal M)=\tau_L(J_{s,\Sigma}(\mathcal M))=\operatorname{Ev}_{\tau_L}(\Psi_\Sigma(J_{s,\Sigma}(\mathcal M))).$ 若采用源期望表示 $\zeta_{L}\left( \mathcal{M} \right) = \int_{\Omega_{\infty}}^{}a_{\mathcal{M}},d\mathbb{P}_{\infty},$ 则该积分由相应源本地求值映射与原始测度读出；它是同一标量的另一种表示，原始$\tau_{L}$配对与其来源链保持不变。
 
 §19.11.2格拉姆正性与算子迹 有限格拉姆正性给出由准入的制备族生成的正半定半双线性的形式，并完成相应正的切割-希尔伯特/GNS空间。 对算子的迹则按其希尔伯特表示、定义域与迹-类性质处理。 M10的迹乘法性在原始有限的闭合配对定义域中成立； 一般无限维算子的迹由相应的迹-类或有限维实现确定。
 
@@ -1568,7 +1568,7 @@ M10 的迹乘法性只在原始 admitted 独立的 字面不交 有限闭合配�
 
 定理19.6（M9 原始实性、反射粘合与格拉姆正性）。对原始准入制备类，完整UGS源本地切割生成元覆盖、M8线-截面交织与原始未归一化洛伦兹(_L)-配对直接组合，得到：
 
-$\zeta_{L}\left( \mathcal{M} \right) = \tau_{L}!\left( J_{s,\Sigma}\left( \mathcal{M} \right) \right) = Ev\tau_{L}!\left( \Psi\Sigma\left( J_{s,\Sigma}\left( \mathcal{M} \right) \right) \right).$ 在同一原始准入定义域上，M9 的 R 条件（实性／伴随）、G 条件（反射粘合）与 P 条件（有限格拉姆正性）均符合原始定义。 这不是将归一化完整递归闭合定理概率期望等同于(_L)，也不要求M9的原始切割迹配对更强的完整的迹-密度延拓；零制备态不被删除，残差质量不被清零。
+$\zeta_L(\mathcal M)=\tau_L(J_{s,\Sigma}(\mathcal M))=\operatorname{Ev}_{\tau_L}(\Psi_\Sigma(J_{s,\Sigma}(\mathcal M))).$ 在同一原始准入定义域上，M9 的 R 条件（实性／伴随）、G 条件（反射粘合）与 P 条件（有限格拉姆正性）均符合原始定义。 这不是将归一化完整递归闭合定理概率期望等同于(_L)，也不要求M9的原始切割迹配对更强的完整的迹-密度延拓；零制备态不被删除，残差质量不被清零。
 
 定理19.7（M10原始独立不交并振幅因子化）。 对每一对满足原始条件的准入的独立字面不交协边 $\mathcal{M,N}$，即两组件源/边界系统独立且不交、无共享动力学变量、无交叉的-分量相互作用，且处于原始有限的闭合配对定义域，UGS乘积源/路径律、典范的边界数据、希尔伯特/算子张量、M9原始切割配对与迹乘法给出 $\boxed{\zeta_{L}\left( \mathcal{M \sqcup N} \right) = \zeta_{L}\left( \mathcal{M} \right)\zeta_{L}\left( \mathcal{N} \right),\quad\quad\zeta_{L}(\varnothing) = 1.}$ 因此，原始准入独立字面不交并定义域上的振幅因子化成立。
 
