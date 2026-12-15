@@ -4907,7 +4907,7 @@ After reduction, \(\Omega_{\rm red}\) is nondegenerate and naturally compatible 
 \[
 \boxed{
 \left[
-\frac{\Omega_{\rm red}}{2\pi\hbar}
+\frac{\overline\Omega_\star}{2\pi\hbar}
 \right]
 \in H^2(\mathcal Q_\star,
 \partial_{\rm rel}\mathcal Q_\star;\mathbb Z).
@@ -4916,7 +4916,7 @@ After reduction, \(\Omega_{\rm red}\) is nondegenerate and naturally compatible 
 \]
 Then there exists a Hermitian prequantum line bundle \(L\to\mathcal Q_\star\) with connection \(\nabla\) whose curvature convention is
 \[
-F_\nabla=-\frac{i}{\hbar}\Omega_{\rm red}.
+F_\nabla=-\frac{i}{\hbar}\overline\Omega_\star.
 \tag{18.53}
 \]
 For every admissible invertible diffeomorphism/cut/chart/frame groupoid arrow \(a:x\to y\), require a connection-preserving lift
