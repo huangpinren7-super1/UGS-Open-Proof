@@ -1319,7 +1319,7 @@ H5—相对积分性、预量子线与准入箭头提升 在固定根的共同�
 §18.8.2切面坐标／标架变化的两侧抵消 若共同切割的图册/标架改变由幺正的((V_{ji}))实现，则入射的因子与出射的因子分别变为 $\left| \psi\rangle \mapsto V_{ji} \right|\psi\rangle,\quad\quad\langle\phi\left| \mapsto \langle\phi \right|V_{ji}^{- 1}.$ 若有预量子相位，((V_{ji}))包含H5的保连接提升与边界-作用量相位。 对恒等分解， $\sum_{\alpha}^{}V_{ji}\left| e_{\alpha}\rangle\langle e_{\alpha} \right|V_{ji}^{- 1} = V_{ji}I_{\mathcal{H}_{\Sigma}}V_{ji}^{- 1} = I_{\mathcal{H}_{\Sigma}}.$ 因此中间切割的正测度RN因子和相位因子分别按(18.35)、(18.66)组合；两端幺正的/提升的逆变换抵消，振幅不变。
 
 §18.8.3多个切面的误差恢复估计 对有限串联协边$M_{1},\ldots,M_{m}$，令((U_j))是相邻切面间的幺正的演化，((P_j))是已保留中间态的正交投影。 把被省略的态逐面恢复时， 幺正性与$\left| P_{j} \right| \leq 1$给出 $\begin{matrix}
- & \left| \langle\phi\left| (U_{m}\cdots U_{1} - U_{m}P_{m - 1}U_{m - 1}\cdots P_{1}U_{1}) \right|\psi\rangle \right|\  & \quad\quad \leq |\phi|\sum_{j = 1}^{m - 1}\left| \left( I - P_{j} \right)U_{j}P_{j - 1}U_{j - 1}\cdots P_{1}U_{1}\psi \right|,\quad\quad P_{0}{: =}I.
+ & \left| \langle\phi\left| (U_{m}\cdots U_{1} - U_{m}P_{m - 1}U_{m - 1}\cdots P_{1}U_{1}) \right|\psi\rangle \right|\  & \quad\quad \leq |\phi|\sum_{j = 1}^{m - 1}\left| \left( I - P_{j} \right)U_{j}P_{j - 1}U_{j - 1}\cdots P_{1}U_{1}\psi \right|,\quad\quad P_0:=I.
 \end{matrix}$
 
 该不等式由逐次插入投影的望远镜式恒等式得到： $\begin{aligned}&U_m\cdotsU_1-U_mP_{m-1}U_{m-1}\cdotsP_1U_1&=\sum_{j=1}^{m-1}U_m\cdotsU_{j+1}(I-P_j)U_jP_{j-1}U_{j-1}\cdotsP_1U_1.\end{aligned}$ 前面的$U_m\cdotsU_{j+1}$
