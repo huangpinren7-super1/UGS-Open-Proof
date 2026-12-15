@@ -713,7 +713,7 @@ P_{IJ}(e)
 =\frac12\epsilon_{KLIJ}e^K\wedge e^L
 +\gamma^{-1}e_I\wedge e_J,
 \qquad
-L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ}(\omega).
+L_{\rm PH}=\frac1{2\kappa}P_{IJ}\wedge F^{IJ}(\omega).\tag{8.3}
 \]
 The first-order presymplectic potential is
 \[
@@ -725,7 +725,7 @@ and its current is
 \varpi_{\rm PH}(\delta_1,\delta_2)
 =\frac1{2\kappa}
 (\delta_1P_{IJ}\wedge\delta_2\omega^{IJ}
--\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}).
+-\delta_2P_{IJ}\wedge\delta_1\omega^{IJ}).\tag{8.5}
 \]
 The M5 normal/screen decomposition determines the reference boundary-frame bundle. Adding a relative Lorentz frame \(v\) gives the extended potential
 \[
@@ -1579,6 +1579,12 @@ The event chart is
 Here \(c_s\) is the center of the velocity-support ball, whereas \(v_o\) is the velocity of the owner segment in the Internal Observation Lemma. They are distinct quantities and must not be set equal without proof. Their difference is controlled precisely by the chart-margin selector below.
 
 ### 14.4.2 Endogenous Selection of a Positive Time Width from the Source-Cell Margin
+
+The original equation-numbered selector is
+\[
+T=\min\left\{q_j>0:\left[t_0-\frac{q_j}{2},t_0+\frac{q_j}{2}\right]\subset I_o,\quad \frac{q_j}{2\epsilon}(\|c-v_o\|+r)<m\right\}.\tag{14.9}
+\]
+The detailed state-dependent notation below writes this selected width as \(T(s)\).
 
 Fix in advance an enumeration \((q_k)_{k\geq1}\) of positive rational numbers. For every \(s\in\mathsf G_{\rm reg}\), set
 \[
@@ -2934,7 +2940,7 @@ e_s^i=dx^i-c_s^i dt,\qquad
 \]
 This does not mean that the complete first-order covariant tangent space of M6 contains only affine-flat variations. The restricted affine-family tangents of M6A satisfy
 \[
-\delta_{\rm aff}\omega=0.
+\delta_{\rm aff}\omega=0.\tag{18.43}
 \]
 M6E, on the same background, retains the independent first-order variables \(e,\omega\), and its linearized solutions satisfy
 \[
@@ -3423,7 +3429,7 @@ Without pairing, both the bulk potential and the corner presymplectic form would
 M6F defines the paired edge/corner representative by
 \[
 \Theta_{S,Y}^{\rm edge}
-:=\Theta_{S,0}^{\rm edge}-\int_SY.
+:=\Theta_{S,0}^{\rm edge}-\int_SY.\tag{18.42}
 \tag{16.70}
 \]
 Therefore
@@ -4112,7 +4118,7 @@ Write
 \mathscr R_1:X_{\rm gf}\to Y_{\rm field},
 \qquad
 Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
-\oplus Y_{\rm M6,complete}.\tag{17.73}
+\oplus Y_{\rm M6,complete}.\tag{17.6}
 \]
 The last component contains the M6 edge, moving-boundary, corner, gluing, interface, and paired-\(dY\) reception.
 
@@ -4306,7 +4312,7 @@ where \(I^+\) is the inverse or Moore–Penrose inverse on the identifiable quot
 \[
 \boxed{
 A_{\rm N3}:=a(v_{\rm N3})
-=a^TI^+a=\|a\|_{I^+}^2>0.
+=a^TI^+a=\|a\|_{I^+}^2>0.\tag{17.13g}
 }
 \tag{17.99}
 \]
@@ -4359,7 +4365,7 @@ C_{\rm N3}=-B_{\rm N3}<0,
 \]
 The same source/PH first-order variational identity gives
 \[
-C_{\rm N3}=-2\kappa_\star A_{\rm N3}.
+C_{\rm N3}=-2\kappa_\star A_{\rm N3}.\tag{17.13h}
 \]
 Consequently,
 \[
@@ -4457,7 +4463,7 @@ A_{\rm N3}>0,\qquad B_{\rm N3}>0.
 \]
 The final same parent–child on-shell \(C^2\) rectangle, complete M6 reception, and independent negative-sign back-substitution give
 \[
-C_{\rm N3}=-B_{\rm N3}<0.
+C_{\rm N3}=-B_{\rm N3}<0.\tag{17.13e}
 \]
 It follows that
 \[
@@ -4871,7 +4877,7 @@ After reduction, \(\Omega_{\rm red}\) is nondegenerate and naturally compatible 
 \frac{\Omega_{\rm red}}{2\pi\hbar}
 \right]
 \in H^2(\mathcal Q_\star,
-\partial_{\rm rel}\mathcal Q_\star;\mathbb Z).
+\partial_{\rm rel}\mathcal Q_\star;\mathbb Z).\tag{18.8}
 }
 \tag{18.52}
 \]
