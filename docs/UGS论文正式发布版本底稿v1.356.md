@@ -1624,7 +1624,7 @@ $$\begin{matrix}
 
 定理20.4（斯通谱测度与正收缩半群）。一旦M11已在相应希尔伯特载体上产生自伴的(H)，谱定理无条件给出唯一投影值测度 $P_H:\mathcal B(\mathbb R)\to\operatorname{Proj}(\mathcal H),\quad\quad H = \int_{\mathbb{R}}^{}E,dP_{H}(E).$ 但是仅当M12在该同一个载体上另证二次的-形式下界界$H\geE_0I$时，才可定义正收缩 $C_\beta=e^{-\beta(H-E_0I)/\hbar},\qquad0\le C_\beta\le I.$ 只有另有同载体的有限的-能量谱的重数凭证，才能声称$P_{H}($E_0,$)$有限秩。 斯通定理本身不推出下界界、有限的秩或有限的迹。
 
-证明。对自伴(H)，由谱定理有博雷尔泛函演算。若$H\geE_0I$，其谱支撑位于$\lbrack E_{0},\infty$)，故对$\beta \geq 0$，函数$e^{- \beta\left( E - E_{0} \right)/\hslash}$位于(\[0,1\])，由泛函演算得正性与算子范数不超过一。 若相应窗口投影有限秩，限制其谱函数即得有限秩收缩及 $\operatorname{Tr}C_{\beta,\Lambda}=\sum_{E_j\in[E_0,\Lambda]}e^{-\beta(E_j-E_0)/\hbar}\le\operatorname{rank}P_H([E_0,\Lambda]).$ 有限秩前提来自M12的独立的有限的-菱形/谱的定理，而不是谱定理的一般结论。证毕。
+证明。对自伴(H)，由谱定理有博雷尔泛函演算。若$H\geE_0I$，其谱支撑位于$\lbrack E_{0},\infty$)，故对$\beta \geq 0$，函数$e^{- \beta\left( E - E_{0} \right)/\hslash}$位于$[0,1]$，由泛函演算得正性与算子范数不超过一。 若相应窗口投影有限秩，限制其谱函数即得有限秩收缩及 $\operatorname{Tr}C_{\beta,\Lambda}=\sum_{E_j\in[E_0,\Lambda]}e^{-\beta(E_j-E_0)/\hbar}\le\operatorname{rank}P_H([E_0,\Lambda]).$ 有限秩前提来自M12的独立的有限的-菱形/谱的定理，而不是谱定理的一般结论。证毕。
 
 同一对B3制备态的接收结构。原始谱—迹条件的核心对象是在同一个准入的切割希尔伯特配对、同一个正标量测度$\nu_{\Sigma}$与原始迹$\zeta_{L}$上定义的极化的配对。其源本地构造依次包含三个映射：P1将实际B3配对拉回到源图册/有限源—图册载体完整的完整递归闭合定理行；P2在共同的正则-端帽/B3/斯通交集上识别柱集向量场与相位-敏感的配对微分；P3将所有者/类型化标量配对形式经相位-线映射送入M6预量子共同的-截面像。完整配对接收所要求的是这些映像在同一个配对/核心域上的复合恒等式。
 
@@ -1710,7 +1710,7 @@ $\boxed{i\hbar\left.\frac{d}{d\tau}U_{\rm cyl}(\tau)\psi\right|_{\tau=0}=H_{\rm 
 
 若讨论不在该有限的-菱形准入的载体内更一般无限维希尔伯特空间，则(20.54)不能无条件外推；此时仍有投影值谱测度(20.46)与下界界(20.52)，但紧的能量区间的谱投影未必有限秩。
 
-§20.5.1平移后的正的半群 由(20.52)， $H - E_{0}I \geq 0.$ 对欧几里得/适当的-时间参数$\beta \geq 0$，定义 \[ $ 由于$0\lee^{-\beta(E-E_0)/\hbar}\le1$， $0 \leq C_{\beta} \leq I,\quad\quad\left| C_{\beta} \right| \leq 1,$ 并且 $C_{\beta_{1}}C_{\beta_{2}} = C_{\beta_{1} + \beta_{2}},\quad\quad C_{0} = I.$ 所以$C_{\beta}$是正自伴的收缩半群。 它不是洛伦兹时间群(U(t))，也不替代其幺正性；它是由同一个自伴的(H)的下界经谱函数演算导出的正收缩。
+§20.5.1平移后的正的半群 由(20.52)， $H - E_{0}I \geq 0.$ 对欧几里得/适当的-时间参数$\beta \geq 0$，定义 $C_\beta=e^{-\beta(H-E_0I)/\hbar}=\int_{[E_0,\infty)}e^{-\beta(E-E_0)/\hbar}\,dP_H(E)$ 由于$0\le e^{-\beta(E-E_0)/\hbar}\le1$， $0 \leq C_{\beta} \leq I,\quad\quad\left| C_{\beta} \right| \leq 1,$ 并且 $C_{\beta_{1}}C_{\beta_{2}} = C_{\beta_{1} + \beta_{2}},\quad\quad C_{0} = I.$ 所以$C_{\beta}$是正自伴的收缩半群。 它不是洛伦兹时间群(U(t))，也不替代其幺正性；它是由同一个自伴的(H)的下界经谱函数演算导出的正收缩。
 
 §20.5.2有限的-秩收缩 在M12有限的谱的窗上定义 $\boxed{C_{\beta,\Lambda} = P_{\Lambda}e^{- \beta\left( H - E_{0}I \right)/\hslash}P_{\Lambda}.}$ 由于$P_{\Lambda}$与(H)的谱函数交换，
 
@@ -1756,7 +1756,7 @@ M8/M9 的柱集／粘合乘法兼容性使同一个 M11 群属于该左表示；
 
 控制性依据： 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native 希尔伯特代数 与同一 斯通投影值谱测度 读出。上游输入是 M8 原始有界乘子／同载体表示、M9 原始 (\_L/\_L) 正迹配对及 M11 同一固定切面上的斯通群。
 
-§20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 ((L^2)) 完成 固定原始准入切割$\Sigma$。令(A\_{0,}^{})为原始准入切割(\*)-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值： $\tau_{0,\Sigma}(a):=\zeta_L(\operatorname{cl}_\Sigma a).$ M9 的正性／迹恒等式与 M12 阶段 II 给出：对原始准入有限配对域中的每个 (a)， $\tau_{0,\Sigma}(a^*a)<\infty.$
+§20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 $L^2$ 完成 固定原始准入切割 $\Sigma$。令 $\mathcal A_{0,\Sigma}^{\rm adm}$ 为原始准入切割 $*$-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值： $\tau_{0,\Sigma}(a):=\zeta_L(\operatorname{cl}_\Sigma a).$ M9 的正性／迹恒等式与 M12 阶段 II 给出：对原始准入有限配对域中的每个 (a)， $\tau_{0,\Sigma}(a^*a)<\infty.$
 
 定义有限平方可积理想及零范数理想 $\mathfrak n_{2,\Sigma}=\{a\in\mathcal A_{0,\Sigma}^{\rm adm}:\tau_{0,\Sigma}(a^*a)<\infty\},$
 
@@ -1774,13 +1774,13 @@ $\mathfrak n_{0,\Sigma}=\{a\in\mathfrak n_{2,\Sigma}:\tau_{0,\Sigma}(a^*a)=0\}.$
 
 该扩张只作用于由原始 准入代数 生成的左表示 冯·诺依曼代数，不表示任意全算子代数、任意无限维 扇区 或任意 恒等算子 都具有有限迹。
 
-§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat H_\Sigma$自伴，并隶属于$\mathcal M_\Sigma^L$。 对每个博雷尔集(B)， $P_{\Sigma}(B) = \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \in \mathcal{M}_{\Sigma}^{L}.$ 定义同一迹的谱读出 $\nu_\Sigma(B):=\overline\tau_{L,\Sigma}(P_\Sigma(B)).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_{\Sigma}(g,h) = \int\overline{g(E)}h(E),d\nu_{\Sigma}(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_{\Sigma}(B) = 0 \Leftrightarrow \nu_{\Sigma}(B) = 0.$ 阶段I的全物理希尔伯特下界$\widehat{H}\Sigma\geE{0,\Sigma}I$给出 \[\operatorname{supp}\nu_\Sigma\subset[E_{0,\Sigma},\infty).\]
+§20.9.5 同一斯通生成元、投影值测度与谱迹读出 M8/M9的原始圆柱/粘合乘法兼容性使M11的固定切割群在准入核心域上成为同一左表示中的酉群。 M11已证明强连续性，故其斯通生成元$\widehat H_\Sigma$自伴，并隶属于$\mathcal M_\Sigma^L$。 对每个博雷尔集(B)， $P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)\in\mathcal M_\Sigma^L.$ 定义同一迹的谱读出 $\nu_\Sigma(B):=\overline\tau_{L,\Sigma}(P_\Sigma(B)).$ 由正常性与谱定理，$\nu_{\Sigma}$是扩展值博雷尔测度；与原始M9/M11拉东配对 $Q_\Sigma(g,h)=\int\overline{g(E)}h(E)\,d\nu_\Sigma(E)$ 在全部原始准入紧能量涂抹函数域上一致。 由正拉东表示唯一性， $\boxed{\nu_{\Sigma}(B) = {\overline{\tau}}_{L,\Sigma}\left( \mathbf{1}_{B}\left( {\widehat{H}}_{\Sigma} \right) \right).}$ 由于${\overline{\tau}}_{L,\Sigma}$忠实， $P_{\Sigma}(B) = 0 \Leftrightarrow \nu_{\Sigma}(B) = 0.$ 阶段I的全物理希尔伯特下界$\widehat H_\Sigma\ge E_{0,\Sigma}I$给出 \[\operatorname{supp}\nu_\Sigma\subset[E_{0,\Sigma},\infty).\]
 
 §20.9.6 热迹的正确范围 对$\beta \geq 0$，谱定理给出扩展值恒等式 $\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})=\int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)\in[0,\infty].$ 阶段II的紧能量窗有限性并不单独推出(20.101)有限；还需要原始原始谱—迹条件声明的全局一致控制函数。
 
 M12 有限因果菱形定理 给出的有限秩结论只在其声明的 有限因果菱形 准入载体 与能量窗上成立；半有限迹和热迹按各自的原始定义域与一致控制估计使用。本文不把有限谱秩、有限迹和无截断热迹写成同一个结论。
 
-M12：有限谱窗、原始迹读出与热迹边界 这里必须区分三种不同的有限性： 有限谱秩：$\operatorname{rank}P_\Sigma([c_\Sigma,\Lambda])<\infty$。这是有限因果菱形载体上的额外有限谱重数结论，不由 Stone 谱定理或半有限迹的局部有限性自动推出。 有限谱窗迹：$\overline\tau_{L,\Sigma}(P_\Sigma([a,b]))<\infty$。这是原始 LQ-5 的有限有界谱窗结论，由同一原始迹的 PVM 读出与局部有限性得到；它不要求把该投影的秩也证明为有限。 无截断热迹有限： $\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})<\infty.$ 这是对整个无界谱的 Laplace 积分有限性的更强断言，不能由每个有界谱窗有限迹推出。 因此，原始 M12/LQ-5 的结论是：全物理 Hilbert 下谱界、原始 准入兼容配对 有限、同一原始 (\_L) 对同一 斯通投影值谱测度 的读出，以及有界谱窗有限迹。它不要求 $\overline\tau_{L,\Sigma}(I_{\mathcal H_\Sigma})<\infty$，也不要求任意无界谱扇区的无截断 欧几里得热迹 有限。 (20.22)、(20.102) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为条件性强化路线：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。 故不得把该条件性估计作为 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。 原始 M12 的 阶段 I–III 不受这一更强的热迹边界影响。
+M12：有限谱窗、原始迹读出与热迹边界 这里必须区分三种不同的有限性： 有限谱秩：$\operatorname{rank}P_\Sigma([c_\Sigma,\Lambda])<\infty$。这是有限因果菱形载体上的额外有限谱重数结论，不由 Stone 谱定理或半有限迹的局部有限性自动推出。 有限谱窗迹：$\overline\tau_{L,\Sigma}(P_\Sigma([a,b]))<\infty$。这是原始 LQ-5 的有限有界谱窗结论，由同一原始迹的 PVM 读出与局部有限性得到；它不要求把该投影的秩也证明为有限。 无截断热迹有限： $\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})<\infty.$ 这是对整个无界谱的 Laplace 积分有限性的更强断言，不能由每个有界谱窗有限迹推出。 因此，原始 M12/LQ-5 的结论是：全物理 Hilbert 下谱界、原始 准入兼容配对 有限、同一原始 $\tau_L$ 对同一 斯通投影值谱测度 的读出，以及有界谱窗有限迹。它不要求 $\overline\tau_{L,\Sigma}(I_{\mathcal H_\Sigma})<\infty$，也不要求任意无界谱扇区的无截断 欧几里得热迹 有限。 (20.22)、(20.102) 所写的统一截断热迹估计，若作为更强热迹结论使用，必须明确标注为条件性强化路线：公开的 source-energy thermal derivation 依赖同源、同切割的 M9-E0B 全局对角读出及相应初始指数矩；M9 原始 R/G/P 结构定理的成立本身不蕴含 M9-E0B。 故不得把该条件性估计作为 M12/LQ-5 的必要证明步骤，也不得据此声称无条件的无截断热迹有限。 原始 M12 的 阶段 I–III 不受这一更强的热迹边界影响。
 
 # 第五部分M1–M12作为内生形成的接口，对引力量子化论文的贡献
 
