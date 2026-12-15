@@ -142,7 +142,7 @@ M1–M3：洛伦兹几何、标架余基与有限因果菱形 6.1 几何芽的�
 
 证明。 由 (6.2) 的非退化洛伦兹 二次型，局部格拉姆–施密特/洛伦兹标架构造给出正交标架；固定定向与时间定向后得到 (6.3)。 由于标架余基可逆，$\Sigma^{IJ}$ 满足所选的简单性恒等式。 两个图册在真实共同源重叠上保持同一源、所有者与线段谱系，故标架余基仅作洛伦兹标架变换，分支不变。真实父到子箭头不是图册过渡，故子处重新执行构造器；同一固定分支规则保证输出类型一致。证毕。
 
-### 6.4 M3接口：有限因果菱形 由完整状态中的事件图册、内部仿射线段锚点和正图册片裕度，选择正时间宽度 $T(s)$。选择器可取固定有理枚举中第一个满足闭菱形完全落入图册片的正有理数。于是得到 $D_s=J^+(p_s)\cap J^-(q_s)$ 的有限闭因果菱形，其边界由两张零片、两张类空端帽与共同角点构成。
+### 6.4 M3接口：有限因果菱形 由完整状态中的事件图册、内部仿射线段锚点和正图册片裕度，选择正时间宽度 $T(s)$。选择器可取固定有理枚举中第一个满足闭菱形完全落入图册片的正有理数。于是得到 $\overline{\mathcal D}_s=J^+(p_s)\cap J^-(q_s)$ 的有限闭因果菱形，其边界由两张零片、两张类空端帽与共同角点构成。
 
 定理 6.3（M3 的有限源本地因果菱形）。 在M3原始正则事件-芽载体上，存在博雷尔 间宽度选择器，使完整闭因果菱形落在同一源本地事件图册内；其边界分解与真实子-状态 重新计算兼容，并在原始递归载体上可数提升。
 
@@ -266,7 +266,7 @@ LQ-4 的连续性命题具体要求： 对每一对原始 准入制备，使用�
 
 ### 13.3 外部数学定理的引用 UGS的结构可以直接内生生成M1-M12数学接口，本文的证明只在下列情况才引入外部论文作为补充解释： 伊奥内斯库–图尔恰定理：标准博雷尔状态与完整概率核；其用途仅为可数路径扩张。 拉东–尼科迪姆链式法则：真实共同源重叠与互绝对连续；不用于有向父到子核。 埃夫罗斯-博雷尔支撑选择：标准博雷尔测度核与固定可数基；用途仅用于正则几何载体上的支撑选择器。 洛伦兹标架/标架余基代数：度量非退化且惯性符号固定；不替代源几何构造。 拉查杜里/萨克斯：零测地线族正则、仿射参数与相应曲率分量存在；不替代零片的实际生成。 弗雷德霍姆/李雅普诺夫–施密特/度： 巴拿赫空间、闭弗雷德霍姆算子、有界分解、连续约化映射、边界无零点与度已定义；不替代 M7的残差构造。 预量子化：相对整性与指定联络曲率；群胚余循环 另需保连接提升 与结合律。 GNS：原始准入\*-泛函的正性。 斯通：强连续一参数酉群。 闭合的形式表示与谱定理：同一希尔伯特上闭、半有界形式与自伴算子；不自动推出迹-类性质或所有谱窗有限。 希尔伯特代数迹定理：原始准入代数的乘法、伴随、局部单位与有限配对条件；不自动扩张到任意全算子代数。
 
-M1–M3：洛伦兹时空、定向余基与有限因果菱形 14.1 M1接口：正质量源胞、精确方向锥与洛伦兹度量 令原始巨正则未归一化源测度为 $\mathfrak G_\epsilon(d\omega)=\sum_{N\ge0}\frac{\mu^N}{N!}\mathbf 1_{\mathcal D_N^\epsilon}(\omega)\prod_{j=1}^N f_0(x_j,v_j)\,dx_j\,dv_j,\qquad \mu=\epsilon^{-2}.$ 原始分割分母为 $Z_{\epsilon} \in (0,\infty)$。 在 $N=1$ 扇区，硬核核心域条件为空。 取一个真实源点 $z_\star=(x_\star,v_\star)$ 满足 $f_0(x_\star,v_\star)>0$。 由连续性，存在有理位置盒 $Q$、速度中心 $c \in \mathbb{Q}^{3}$、半径 $r>0$ 与 $a_{0} > 0$，使 $f_{0}(x,v) \geq a_{0}\quad\text{on }\overline{Q} \times {\overline{B}}_{r}(c).$ 因此 $\mathfrak{G}_{\epsilon}\left( N = 1,\ x \in Q,\ v \in B_{r}(c) \right) \geq \mu a_{0}|Q|\frac{4\pi r^{3}}{3} > 0.$ 归一化只使用原始 $Z_{\epsilon}$，故该事件在原始源律下仍有严格正质量，其补集测度完整保留。 在此真实单所有者自由飞行分支上， $X(t) = x_{0} + tv,\quad\quad v \in B_{r}(c),$ 所以未来方向锥为 $\mathcal C^+=\{(\tau,\xi):\tau\ge0,\ |\xi-c\tau|\le r\tau\}.$ 定义 $g=-r^2dt^2+\sum_{i=1}^3(dx^i-c^i dt)^2.$ 在坐标基 $(dt,dx^1,dx^2,dx^3)$ 下， 令 $e^0=r\,dt,\qquad e^i=dx^i-c^i dt,\quad i=1,2,3.$ 则 $g = - \left( e^{0} \right)^{2} + \sum_{i}^{}\left( e^{i} \right)^{2}$，且 标架余基 矩阵为上三角块矩阵，行列式为 (r>0)。故 $g$ 非退化，惯性指数为 $(-,+,+,+)$，时间定向由 $e^{0}\left( \partial_{t} \right) = r > 0$ 固定。 因为 $(c,r)$ 在该仿射图册中为常数，列维–奇维塔联络与黎曼张量均为零；此证明只在所声明的仿射平坦源分支上成立。
+M1–M3：洛伦兹时空、定向余基与有限因果菱形 14.1 M1接口：正质量源胞、精确方向锥与洛伦兹度量 令原始巨正则未归一化源测度为 $\mathfrak G_\epsilon(d\omega)=\sum_{N\ge0}\frac{\mu^N}{N!}\mathbf 1_{\mathcal D_N^\epsilon}(\omega)\prod_{j=1}^N f_0(x_j,v_j)\,dx_j\,dv_j,\qquad \mu=\epsilon^{-2}.$ 原始分割分母为 $Z_{\epsilon} \in (0,\infty)$。 在 $N=1$ 扇区，硬核核心域条件为空。 取一个真实源点 $z_\star=(x_\star,v_\star)$ 满足 $f_0(x_\star,v_\star)>0$。 由连续性，存在有理位置盒 $Q$、速度中心 $c \in \mathbb{Q}^{3}$、半径 $r>0$ 与 $a_{0} > 0$，使 $f_{0}(x,v) \geq a_{0}\quad\text{on }\overline{Q} \times {\overline{B}}_{r}(c).$ 因此 $\mathfrak{G}_{\epsilon}\left( N = 1,\ x \in Q,\ v \in B_{r}(c) \right) \geq \mu a_{0}|Q|\frac{4\pi r^{3}}{3} > 0.$ 归一化只使用原始 $Z_{\epsilon}$，故该事件在原始源律下仍有严格正质量，其补集测度完整保留。 在此真实单所有者自由飞行分支上， $X(t) = x_{0} + tv,\quad\quad v \in B_{r}(c),$ 所以未来方向锥为 $\mathcal C^+=\{(\tau,\xi):\tau\ge0,\ |\xi-c\tau|\le r\tau\}.$ 定义 $g=-r^2dt^2+\sum_{i=1}^3(dx^i-c^i dt)^2.$ 在坐标基 $(dt,dx^1,dx^2,dx^3)$ 下， 令 $e^0=r\,dt,\qquad e^i=dx^i-c^i dt,\quad i=1,2,3.$ 则 $g = - \left( e^{0} \right)^{2} + \sum_{i}^{}\left( e^{i} \right)^{2}$，且 标架余基 矩阵为上三角块矩阵，行列式为 $r>0$。故 $g$ 非退化，惯性指数为 $(-,+,+,+)$，时间定向由 $e^{0}\left( \partial_{t} \right) = r > 0$ 固定。 因为 $(c,r)$ 在该仿射图册中为常数，列维–奇维塔联络与黎曼张量均为零；此证明只在所声明的仿射平坦源分支上成立。
 
 对一般准入正则状态，速度推前是完整条件核的博雷尔推前。 支撑多值映射在标准博雷尔的正则 层上为 埃夫罗斯-博雷尔； 固定可数有理闭球基并取首个满足支撑与正裕度条件的球，得到博雷尔的(c(x),r(x))。 于是式 (14.5) 是完整状态上的博雷尔度量读出。
 
@@ -349,8 +349,8 @@ $\mathsf{Patch}_n=\mathsf{Sel}_{\rm rat}\circ\mathsf{Cell}_n\circ\mathsf J_n$。
 §14.2.1 一个非空的A0 公理的源原生起点 A0 的本原母核-源是硬球巨正则-典范的测度。 其未归一化形式为 $\mathbb G_\epsilon(d\omega)=\sum_{N\ge0}\frac{\mu^N}{N!}\mathbf1_{\mathcal D_N^\epsilon}(\omega)\prod_{j=1}^N f_0(x_j,v_j)\,dx_j\,dv_j,\qquad\mu=\epsilon^{-2}$ 其中 $\mathcal D_N^\epsilon=\{(x_1,\ldots,x_N):|x_i-x_j|>\epsilon,\ i\ne j\}$。 原始归一化分母为 $\mathcal{Z}_{\epsilon}(\varnothing) \in (0,\infty).$ 在真实 (N=1) 扇区，硬-核心域条件为空，故 $d\mathbb G_{\epsilon,1}(x,v)=\mu f_0(x,v)\,dx\,dv$。
 
 现取源构造数据已登记的源点 $z_\star=(x_\star,v_\star)$，使得 $f_0(x_\star,v_\star)>0$。由 $f_0$ 的连续性，存在开邻域 $U$ 和 $c_0>0$，使 $f_0(x,v)\ge c_0>0$ 对所有 $(x,v)\in U$ 成立。固定一个有理位置小盒 $Q_x$、有理速度中心 $v_c\in\mathbb Q^3$ 与有理半径 $r>0$，使 $\overline Q_x\times\overline B_r(v_c)\subset U$。定义同一个 A0 母核-源中的博雷尔子胞 $\Omega_{\rm cone}=\{N=1,\ x\in Q_x,\ v\in B_r(v_c)\}$。由 (14.31)–(14.34)，$\mathbb G_\epsilon(\Omega_{\rm cone})=\mu\int_{Q_x\times B_r(v_c)}f_0(x,v)\,dx\,dv\ge\mu c_0|Q_x|\frac{4\pi r^3}{3}>0$。
-\mathbb G_\epsilon(\Omega_{\rm cone})=\mu\int_{Q_x\times B_r(v_c)}f_0(x,v)\,dx\,dv\ge\mu c_0|Q_x|\frac{4\pi r^3}{3}>0.
-\end{matrix}$ 在原始巨正则-典范归一化源下，$\mathbb P_\epsilon(\Omega_{\rm cone})=\frac{\mathbb G_\epsilon(\Omega_{\rm cone})}{\mathcal Z_\epsilon(\varnothing)}>0$。(14.37) 使用且只使用原始 A0 分割分母。没有对所选锥单元另作归一化。
+
+在原始巨正则-典范归一化源下，$\mathbb P_\epsilon(\Omega_{\rm cone})=\frac{\mathbb G_\epsilon(\Omega_{\rm cone})}{\mathcal Z_\epsilon(\varnothing)}>0$。(14.37) 使用且只使用原始 A0 分割分母。没有对所选锥单元另作归一化。
 
 同时， $\mathbb G_\epsilon=\mathbb G_\epsilon|_{\Omega_{\rm cone}}+\mathbb G_\epsilon|_{\Omega_{\rm cone}^{c}}$。 右侧第二项保留其他所有 (N=1) 标记、所有 $N \neq 1$ 扇区及其全部来源身份和质量。 正质量子胞的选取没有使补集消失，也没有把它重新命名为零质量误差。
 
