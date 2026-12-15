@@ -207,7 +207,7 @@ The Radon–Nikodym derivative here includes source weights, coordinate Jacobian
 \]
 then (3.3) is a directed extension, not an invertible chart transition, and cannot be substituted into (3.2) as a cocycle.
 
-For each pair of charts \(c,d\), first fix a genuine common-source overlap \(U_{cd}\), a source-preserving Borel bijection \(\chi_{cd}:U_d\to U_c\), and a common dominating measure for the corresponding measures. Only when \(\mu_c|_{U_{cd}}\) and \((\mu_d\circ\chi_{cd})|_{U_{cd}}\) are mutually absolutely continuous do we define
+For each pair of charts \(c,d\), first fix a genuine common-source overlap \(U_{cd}\), a source-preserving Borel bijection \(\chi_{cd}:U_c\to U_d\), and a common dominating measure for the corresponding measures. Only when \(\mu_c|_{U_{cd}}\) and \((\mu_d\circ\chi_{cd})|_{U_{cd}}\) are mutually absolutely continuous do we define
 \[
 \rho_{cd}
 =\frac{d\mu_c}{d(\mu_d\circ\chi_{cd})}
