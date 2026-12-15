@@ -2469,13 +2469,35 @@ g_{\rm ev}=(r_{\rm vol}^{\rm ev})^2
 (dX-c_{\rm ev}dt)^TQ_{\rm ev}^{-1}
 (dX-c_{\rm ev}dt)\right].\tag{15.66}
 \]
-The native time/coordinate transformation puts this into Bianchi-I form. Let
+Set \(k_0=(6/\pi)^{1/3}\). After the constant Galilean shift removing \(v_*+\lambda q_0e_x\), take transverse coordinates \(Y,Z\) centered at \(u_y=0.1,u_z=0\). Then
 \[
-k_0=(6/\pi)^{1/3},\qquad
-\tau=3\epsilon\delta k_0s_t^{1/3}.
+c_y=\frac{\lambda}{\epsilon s_t}Y,\qquad
+c_z=\frac{\lambda}{\epsilon s_t}Z,\qquad
+\dot s_t=\frac{\lambda}{\epsilon}.
+\]
+Consequently \(\alpha=\lambda/(\epsilon s_t)=\dot s_t/s_t\), and the metric becomes
+\[
+ds^2
+=-\lambda^2\delta^2 k_0^2s_t^{-4/3}dt^2
++\frac{k_0^2}{3}s_t^{-4/3}dX_x^2
++\frac{k_0^2}{3}s_t^{2/3}
+\left[(dY-\alpha Ydt)^2+(dZ-\alpha Zdt)^2\right].
+\]
+The exact coordinate change \(Y=s_t\widetilde Y,\ Z=s_t\widetilde Z\) removes the shift:
+\[
+ds^2
+=-\lambda^2\delta^2 k_0^2s_t^{-4/3}dt^2
++\frac{k_0^2}{3}s_t^{-4/3}dX_x^2
++\frac{k_0^2}{3}s_t^{8/3}
+(d\widetilde Y^2+d\widetilde Z^2).
+\]
+The proper-time coordinate is
+\[
+\tau=3\epsilon\delta k_0s_t^{1/3},\qquad
+ d\tau=r_{\rm vol}^{\rm ev}\,dt,
 \tag{15.67}
 \]
-Then the three scale factors satisfy
+which puts the metric into diagonal Bianchi-I form. Then the three scale factors satisfy
 \[
 a_x(\tau)\propto\tau^{-2},\qquad
 a_y(\tau)=a_z(\tau)\propto\tau^4.
