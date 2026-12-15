@@ -2024,8 +2024,11 @@ The optical and characteristic geometry in this chapter comes from two complemen
 
 On the canonical affine-flat M3 branch, the two truncated null sheets are
 \[
-X_-(t,n)=\left(t,x_c(t)+r_s(t-t_-)n\right),\qquad
-X_+(t,n)=\left(t,x_c(t)+r_s(t_+-t)n\right).\tag{15.1}
+X_-(t,n)=\left(t,x_c(t)+r_s(t-t_-)n\right),
+\quad t_-+\delta_s\leq t\leq t_0,
+\qquad
+X_+(t,n)=\left(t,x_c(t)+r_s(t_+-t)n\right),
+\quad t_0\leq t\leq t_+-\delta_s.\tag{15.1}
 \]
 Their screen metrics are
 \[
