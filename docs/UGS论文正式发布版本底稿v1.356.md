@@ -266,7 +266,7 @@ LQ-4 的连续性命题具体要求： 对每一对原始 准入制备，使用�
 
 ### 13.3 外部数学定理的引用 UGS的结构可以直接内生生成M1-M12数学接口，本文的证明只在下列情况才引入外部论文作为补充解释： 伊奥内斯库–图尔恰定理：标准博雷尔状态与完整概率核；其用途仅为可数路径扩张。 拉东–尼科迪姆链式法则：真实共同源重叠与互绝对连续；不用于有向父到子核。 埃夫罗斯-博雷尔支撑选择：标准博雷尔测度核与固定可数基；用途仅用于正则几何载体上的支撑选择器。 洛伦兹标架/标架余基代数：度量非退化且惯性符号固定；不替代源几何构造。 拉查杜里/萨克斯：零测地线族正则、仿射参数与相应曲率分量存在；不替代零片的实际生成。 弗雷德霍姆/李雅普诺夫–施密特/度： 巴拿赫空间、闭弗雷德霍姆算子、有界分解、连续约化映射、边界无零点与度已定义；不替代 M7的残差构造。 预量子化：相对整性与指定联络曲率；群胚余循环 另需保连接提升 与结合律。 GNS：原始准入\*-泛函的正性。 斯通：强连续一参数酉群。 闭合的形式表示与谱定理：同一希尔伯特上闭、半有界形式与自伴算子；不自动推出迹-类性质或所有谱窗有限。 希尔伯特代数迹定理：原始准入代数的乘法、伴随、局部单位与有限配对条件；不自动扩张到任意全算子代数。
 
-M1–M3：洛伦兹时空、定向余基与有限因果菱形 14.1 M1接口：正质量源胞、精确方向锥与洛伦兹度量 令原始巨正则未归一化源测度为 $\mathfrak{G}_{\epsilon}\sum_{N \geq 0}^{}\frac{\mu^{N}}{N!}\mathbf{1}_{\mathcal{D}_{N}^{\epsilon}}\prod_{j = 1}^{N}f_{0}\left( x_{j},v_{j} \right),dx_{j},dv_{j},\quad\quad\mu = \epsilon^{- 2}.$ 原始分割分母为 $Z_{\epsilon} \in (0,\infty)$。 在 (N=1) 扇区，硬核核心域条件为空。 取一个真实源点 ((x\_,v\_)) 满足 $f_{0}(x_{,}v_{)} > 0$。 由连续性，存在有理位置盒 (Q)、速度中心 $c \in \mathbb{Q}^{3}$、半径 (r>0) 与 $a_{0} > 0$，使 $f_{0}(x,v) \geq a_{0}\quad\text{on }\overline{Q} \times {\overline{B}}_{r}(c).$ 因此 $\mathfrak{G}_{\epsilon}\left( N = 1,\ x \in Q,\ v \in B_{r}(c) \right) \geq \mu a_{0}|Q|\frac{4\pi r^{3}}{3} > 0.$ 归一化只使用原始 $Z_{\epsilon}$，故该事件在原始源律下仍有严格正质量，其补集测度完整保留。 在此真实单所有者自由飞行分支上， $X(t) = x_{0} + tv,\quad\quad v \in B_{r}(c),$ 所以未来方向锥为 $\mathcal{C}^{+}(\tau,\xi):\tau \geq 0,\ |\xi - c\tau| \leq r\tau.$ 定义 $g = - r^{2}dt^{2} + \sum_{i = 1}^{3}\left( dx^{i} - c^{i},dt \right)^{2}.$ 在坐标基 (((dt,dx^1,dx^2,dx^3))) 下， 令 $e^{0} = r,dt,\quad\quad e^{i} = dx^{i} - c^{i},dt,\quad i = 1,2,3.$ 则 $g = - \left( e^{0} \right)^{2} + \sum_{i}^{}\left( e^{i} \right)^{2}$，且 标架余基 矩阵为上三角块矩阵，行列式为 (r>0)。故 (g) 非退化，惯性指数为 ((-,+,+,+))，时间定向由 $e^{0}\left( \partial_{t} \right) = r > 0$ 固定。 因为 (c,r) 在该仿射图册中为常数，列维–奇维塔联络与黎曼张量均为零；此证明只在所声明的仿射平坦源分支上成立。
+M1–M3：洛伦兹时空、定向余基与有限因果菱形 14.1 M1接口：正质量源胞、精确方向锥与洛伦兹度量 令原始巨正则未归一化源测度为 $\mathfrak G_\epsilon(d\omega)=\sum_{N\ge0}\frac{\mu^N}{N!}\mathbf 1_{\mathcal D_N^\epsilon}(\omega)\prod_{j=1}^N f_0(x_j,v_j)\,dx_j\,dv_j,\qquad \mu=\epsilon^{-2}.$ 原始分割分母为 $Z_{\epsilon} \in (0,\infty)$。 在 (N=1) 扇区，硬核核心域条件为空。 取一个真实源点 $z_\star=(x_\star,v_\star)$ 满足 $f_{0}(x_{,}v_{)} > 0$。 由连续性，存在有理位置盒 (Q)、速度中心 $c \in \mathbb{Q}^{3}$、半径 (r>0) 与 $a_{0} > 0$，使 $f_{0}(x,v) \geq a_{0}\quad\text{on }\overline{Q} \times {\overline{B}}_{r}(c).$ 因此 $\mathfrak{G}_{\epsilon}\left( N = 1,\ x \in Q,\ v \in B_{r}(c) \right) \geq \mu a_{0}|Q|\frac{4\pi r^{3}}{3} > 0.$ 归一化只使用原始 $Z_{\epsilon}$，故该事件在原始源律下仍有严格正质量，其补集测度完整保留。 在此真实单所有者自由飞行分支上， $X(t) = x_{0} + tv,\quad\quad v \in B_{r}(c),$ 所以未来方向锥为 $\mathcal C^+=\{(\tau,\xi):\tau\ge0,\ |\xi-c\tau|\le r\tau\}.$ 定义 $g=-r^2dt^2+\sum_{i=1}^3(dx^i-c^i dt)^2.$ 在坐标基 (((dt,dx^1,dx^2,dx^3))) 下， 令 $e^0=r\,dt,\qquad e^i=dx^i-c^i dt,\quad i=1,2,3.$ 则 $g = - \left( e^{0} \right)^{2} + \sum_{i}^{}\left( e^{i} \right)^{2}$，且 标架余基 矩阵为上三角块矩阵，行列式为 (r>0)。故 (g) 非退化，惯性指数为 ((-,+,+,+))，时间定向由 $e^{0}\left( \partial_{t} \right) = r > 0$ 固定。 因为 (c,r) 在该仿射图册中为常数，列维–奇维塔联络与黎曼张量均为零；此证明只在所声明的仿射平坦源分支上成立。
 
 对一般准入正则状态，速度推前是完整条件核的博雷尔推前。 支撑多值映射在标准博雷尔的正则 层上为 埃夫罗斯-博雷尔； 固定可数有理闭球基并取首个满足支撑与正裕度条件的球，得到博雷尔的(c(x),r(x))。 于是式 (14.5) 是完整状态上的博雷尔度量读出。
 
@@ -360,13 +360,13 @@ $\mathsf{Patch}_{n}\mathsf{Sel}_{rat} \circ \mathsf{Cell}_{n} \circ \mathsf{J}_{
 \mathcal{C}_{v_{c},r}^{+} & = \overline{cone}(1,v):v \in B_{r}\left( v_{c} \right)\  & = (\tau,\xi):\tau \geq 0,\ \left| \xi - v_{c}\tau \right| \leq r\tau.
 \end{matrix}$ 证明第二个等号：若 $\tau > 0$，令 $v = \xi/\tau$，则 $\left| \xi - v_{c}\tau \right| \leq r\tau$ 等价于 $v \in {\overline{B}}_{r}\left( v_{c} \right)$； $\tau = 0$ 时闭锥条件只允许 $\xi = 0$。 反过来，任意 $v \in B_{r}\left( v_{c} \right)$ 产生射线 $\tau(1,v)$，取闭包即得到右侧。
 
-定义二次型 $q_{v_{c},r}(\tau,\xi) = \left| \xi - v_{c}\tau \right|^{2} - r^{2}\tau^{2}.$ 于是 $\boxed{\mathcal{C}_{v_{c},r}^{+} = (\tau,\xi):q_{v_{c},r}(\tau,\xi) \leq 0,\ \tau \geq 0.}$ 在物理坐标 (((t,x<sup>1,x</sup>2,x^3))) 中，相应度规为 $\boxed{g_{v_{c},r} = - r^{2}dt^{2} + \sum_{i = 1}^{3}\left( dx^{i} - v_{c}^{i}dt \right)^{2}.}$ 其未来分量 由 $dt \geq 0$ 选取。 可见，洛伦兹锥并非一个假设，而是由原始A0公理的源支持和真实 一-所有者仿射历史生成。
+定义二次型 $q_{v_{c},r}(\tau,\xi) = \left| \xi - v_{c}\tau \right|^{2} - r^{2}\tau^{2}.$ 于是 $\boxed{\mathcal C_{v_c,r}^+=\{(\tau,\xi):q_{v_c,r}(\tau,\xi)\le0,\ \tau\ge0\}.}$ 在物理坐标 (((t,x<sup>1,x</sup>2,x^3))) 中，相应度规为 $\boxed{g_{v_{c},r} = - r^{2}dt^{2} + \sum_{i = 1}^{3}\left( dx^{i} - v_{c}^{i}dt \right)^{2}.}$ 其未来分量 由 $dt \geq 0$ 选取。 可见，洛伦兹锥并非一个假设，而是由原始A0公理的源支持和真实 一-所有者仿射历史生成。
 
 §14.2.3 洛伦兹惯性号差与真空性 令 $e^{0} = r,dt,\quad\quad e^{i} = dx^{i} - v_{c}^{i},dt,\quad i = 1,2,3.$ 则 $g_{v_{c},r} = - \left( e^{0} \right)^{2} + \sum_{i = 1}^{3}\left( e^{i} \right)^{2}.$
 
 在坐标顺序 (((dt,dx^1,dx^2,dx^3))) 下， 余基标架 矩阵 为 $E = \begin{pmatrix}
-r & 0 & 0 & 0\  - v_{c}^{1} & 1 & 0 & 0\  - v_{c}^{2} & 0 & 1 & 0\  - v_{c}^{3} & 0 & 0 & 1
-\end{pmatrix},\quad\quad\det E = r > 0.$ 故 (E) 可逆，二次型的惯性指数与 $\eta = diag( - 1,1,1,1)$ 相同： $sig\left( g_{v_{c},r} \right) = ( - , + , + , + ).$
+r & 0 & 0 & 0\\ -v_c^1 & 1 & 0 & 0\\ -v_c^2 & 0 & 1 & 0\\ -v_c^3 & 0 & 0 & 1
+\end{pmatrix},\quad\quad\det E = r > 0.$ 故 (E) 可逆，二次型的惯性指数与 $\eta=\operatorname{diag}(-1,1,1,1)$ 相同： $\operatorname{sig}(g_{v_c,r})=(-,+,+,+).$
 
 再作常系数坐标变换 $y = x - v_{c}t.$ 则 $g_{v_{c},r} = - r^{2}dt^{2} + |dy|^{2},$ 是常系数洛伦兹度量。
 
@@ -380,19 +380,19 @@ r & 0 & 0 & 0\  - v_{c}^{1} & 1 & 0 & 0\  - v_{c}^{2} & 0 & 1 & 0\  - v_{c}^{3} 
 
 命题 14.5 提供非空性与精确支撑的具体的种子。 M1的载体-全局的结论不是“一个例子自动代表所有状态”， 而是使用全局几何提升引理的逐状态的博雷尔构造器。
 
-令 $\mathsf{S}_{LC}$ 表示满足下列几何可用条件的完整 UGS 状态集合： 内部观察引理正则仿射-线段数据存在，实际后继-速度支撑具有非空内部，且相应的博雷尔支撑选择器可执行。对 $s \in \mathsf{S}_{LC}$，定义 $F(s) = supp\lambda_{s}.$ 由于 $\lambda_{s}$ 是博雷尔核的博雷尔推前， 对任一开集 $U \subset \mathbb{R}^{3}$， $F(s) \cap U \neq \varnothing\quad \Leftrightarrow \quad\lambda_{s}(U) > 0.$ 故 $s \mapsto F(s)$ 为埃夫罗斯-博雷尔支撑多值映射。
+令 $\mathsf{S}_{LC}$ 表示满足下列几何可用条件的完整 UGS 状态集合： 内部观察引理正则仿射-线段数据存在，实际后继-速度支撑具有非空内部，且相应的博雷尔支撑选择器可执行。对 $s \in \mathsf{S}_{LC}$，定义 $F(s)=\operatorname{supp}\lambda_s.$ 由于 $\lambda_{s}$ 是博雷尔核的博雷尔推前， 对任一开集 $U \subset \mathbb{R}^{3}$， $F(s) \cap U \neq \varnothing\quad \Leftrightarrow \quad\lambda_{s}(U) > 0.$ 故 $s \mapsto F(s)$ 为埃夫罗斯-博雷尔支撑多值映射。
 
-固定一个预先给定的有理闭球枚举 ${\overline{B}}_{k} = \overline{B}\left( c_{k},r_{k} \right),\quad\quad c_{k} \in \mathbb{Q}^{3},\quad r_{k} \in \mathbb{Q}_{> 0},$ 并令 $E_{k}^{+} = \overline{B}\left( c_{k},2r_{k} \right).$ 选择最小的 (k=k(s))，使 $E_{k}^{+} \subset intF(s).$ 因为 (F(s)) 有非空内部，有理闭球基保证至少一个候选成立； 对固定紧有理球的内含测试是博雷尔的，所以最小指标选择也是博雷尔 的。 令 $c(s) = c_{k(s)},\quad\quad r(s) = r_{k(s)}.$ 则选中的未归一化源限制在 $\overline{B}\left( c(s),r(s) \right)$ 上有精确支撑： $supp\left( \lambda_{s}|_{B\left( c(s),r(s) \right)} \right) = \overline{B}\left( c(s),r(s) \right).$ 因而定义 $C_{s}^{+} = (\tau,\xi):\tau \geq 0,\left| \xi - c(s)\tau \right| \leq r(s)\tau,$
+固定一个预先给定的有理闭球枚举 ${\overline{B}}_{k} = \overline{B}\left( c_{k},r_{k} \right),\quad\quad c_{k} \in \mathbb{Q}^{3},\quad r_{k} \in \mathbb{Q}_{> 0},$ 并令 $E_{k}^{+} = \overline{B}\left( c_{k},2r_{k} \right).$ 选择最小的 (k=k(s))，使 $E_k^+\subset\operatorname{int}F(s).$ 因为 (F(s)) 有非空内部，有理闭球基保证至少一个候选成立； 对固定紧有理球的内含测试是博雷尔的，所以最小指标选择也是博雷尔 的。 令 $c(s) = c_{k(s)},\quad\quad r(s) = r_{k(s)}.$ 则选中的未归一化源限制在 $\overline{B}\left( c(s),r(s) \right)$ 上有精确支撑： $supp\left( \lambda_{s}|_{B\left( c(s),r(s) \right)} \right) = \overline{B}\left( c(s),r(s) \right).$ 因而定义 $C_s^+=\{(\tau,\xi):\tau\ge0,\ |\xi-c(s)\tau|\le r(s)\tau\},$
 
 $q_{s}(\tau,\xi) = \left| \xi - c(s)\tau \right|^{2} - r(s)^{2}\tau^{2},$ 和几何读出 $\Theta(s) = \left( x_{s},\mathbb{R}^{1,3},C_{s}^{+},\left\lbrack q_{s} \right\rbrack \right).$ 这是一项从完整状态和实际延续核得到的确定性博雷尔读出，不是新的源生成元。
 
 需要明确：若 (F(s)) 比选中的球更大，则 (14.59) 首先是选定的-单元洛伦兹锥； 不由有一个正质量球自动推出 $C_{s}^{+} = C_{s}^{all}$。 在命题A的指定单元上， 实际速度支撑就是该闭球，故两者在那里相同。 M1 只要求在其 UGS内生生成的洛伦兹正则载体上有合法的洛伦兹几何的分支即可成立。
 
-§14.2.5 R1/R3 自然性与可数递归提升 必须区别两种不同箭头。 R1：同一物理状态的 图册 重表达。 若 $\phi_{ij}$ 是有限到可数递归定理意义下的真实的相同的-源 R1 重叠，它保持同一个物理的源 点、本原所有者、仿射线段谱系和完整已解析的类型化记录。 在典范的物理的坐标中， $\varphi_{ij}(t,x) = (t,x),\quad\quad D\varphi_{ij} = I_{4}.$ 于是原始速度核与典范的选择器不变： $\lambda_{\phi_{ij}(s)} = \lambda_{s},\quad c\left( \phi_{ij}(s) \right) = c(s),\quad r\left( \phi_{ij}(s) \right) = r(s).$ 从而 $\varphi_{ij}^{}q_{j} = q_{i},\quad\quad\varphi_{ij}^{}C_{j}^{+} = C_{i}^{+}.$ 若采用已指定的平滑物理标架重新表达，则余基标架转移属于 (SO^+(1,3))。
+§14.2.5 R1/R3 自然性与可数递归提升 必须区别两种不同箭头。 R1：同一物理状态的 图册 重表达。 若 $\phi_{ij}$ 是有限到可数递归定理意义下的真实的相同的-源 R1 重叠，它保持同一个物理的源 点、本原所有者、仿射线段谱系和完整已解析的类型化记录。 在典范的物理的坐标中， $\varphi_{ij}(t,x) = (t,x),\quad\quad D\varphi_{ij} = I_{4}.$ 于是原始速度核与典范的选择器不变： $\lambda_{\phi_{ij}(s)} = \lambda_{s},\quad c\left( \phi_{ij}(s) \right) = c(s),\quad r\left( \phi_{ij}(s) \right) = r(s).$ 从而 $\varphi_{ij}^*q_j=q_i,\qquad\varphi_{ij}^*C_j^+=C_i^+.$ 若采用已指定的平滑物理标架重新表达，则余基标架转移属于 (SO^+(1,3))。
 
-R3：真实父到子生成。 若 $s\mathbb{' = G}(s,z),$ 则子态的速度核和几何对象都在完整 (s’) 上重新计算： $\Theta(s') = \Theta\left( \mathbb{G}(s,z) \right).$ 等价地，定义几何状态更新 $\mathsf{U}_{n}^{cone}\left( \Theta(s),z \right): = \Theta\left( \mathbb{G}(s,z) \right),$ 便有 $\boxed{\Theta\mathbb{\circ G =}\mathsf{U}_{n}^{cone} \circ (\Theta,id).}$ 这表示同一构造器在新完整状态上重算几何，不表示 $q_{s'} = q_{s}$。不同父态/子态状态的 (c,r) 可以不同。
+R3：真实父到子生成。 若 $s'=\mathbb G(s,z),$ 则子态的速度核和几何对象都在完整 (s’) 上重新计算： $\Theta(s') = \Theta\left( \mathbb{G}(s,z) \right).$ 等价地，定义几何状态更新 $\mathsf{U}_{n}^{cone}\left( \Theta(s),z \right): = \Theta\left( \mathbb{G}(s,z) \right),$ 便有 $\boxed{\Theta\circ\mathbb G=\mathsf U_n^{\rm cone}\circ(\Theta,\operatorname{id}).}$ 这表示同一构造器在新完整状态上重算几何，不表示 $q_{s'} = q_{s}$。不同父态/子态状态的 (c,r) 可以不同。
 
-最后，对完整递归闭合定理的有限深度路径律 $P_{n}\left( ds_{0},\ldots,ds_{n} \right) = \mu_{0}\left( ds_{0} \right)\prod_{j = 0}^{n - 1}K\left( s_{j},ds_{j + 1} \right),$ 完整一步核在物理加类型化残差状态空间上满足总质量一， 故 $(pr0:m)*P_{n} = P_{m},\quad\quad m < n.$ 将博雷尔几何读出 $\Theta$ 以及非正则时的几何_不可用的来源链 标记一并附加到每个状态，仍然得到前缀一致的有限维概率律。 由完整递归闭合定理的伊奥内斯库–图尔恰可数的路径律及有限到可数递归定理–完整递归闭合定理/有限到可数演化定理 逐目标地提升，得到完整可数递归上的几何带标记的读出： $\widehat{\Theta}\left( s_{n} \right) = \left\{ \begin{matrix}
+最后，对完整递归闭合定理的有限深度路径律 $P_{n}\left( ds_{0},\ldots,ds_{n} \right) = \mu_{0}\left( ds_{0} \right)\prod_{j = 0}^{n - 1}K\left( s_{j},ds_{j + 1} \right),$ 完整一步核在物理加类型化残差状态空间上满足总质量一， 故 $(\operatorname{pr}_{0:m})_*\mathbb P_n=\mathbb P_m,\qquad m<n.$ 将博雷尔几何读出 $\Theta$ 以及非正则时的几何_不可用的来源链 标记一并附加到每个状态，仍然得到前缀一致的有限维概率律。 由完整递归闭合定理的伊奥内斯库–图尔恰可数的路径律及有限到可数递归定理–完整递归闭合定理/有限到可数演化定理 逐目标地提升，得到完整可数递归上的几何带标记的读出： $\widehat{\Theta}\left( s_{n} \right) = \left\{ \begin{matrix}
 \Theta\left( s_{n} \right), & s_{n} \in \mathsf{S}_{LC},\ \text{几何不可用}\text{ }\text{加原始}\text{ provenance}, & s_{n} \notin \mathsf{S}_{LC}.
 \end{matrix} \right.\ $ (14.71) 对完整路径可数提升； 其洛伦兹度量/锥分量只在正则几何支路上出现。
 
@@ -436,7 +436,7 @@ M3 的构造不再引入新的时空。 它将 M1/M2 已经生成的 ((g_s,e_s))
 
 D16 规范选择的紧的有理的源单元盒 $Q_{s} \Subset C_{s} \subset \mathbb{R}^{3},$ 中心 ((u_s)) 与正内半径 $m_{s} > 0$； 已登记的正交的父态几何标架 ((E_o)) 与相应事件图册。 事件图表为 $\chi_{s}(t,u) = \left( t,x_{o} + tv_{o} + \epsilon E_{o}u \right),\quad\quad E_{o}^{T}E_{o} = I.$ 这里的 ((c_s)) 是速度-支撑球的中心，((v_o)) 是内部观察引理所有者 线段的速度；通常不应无证明地把二者设为相等。两者的差异由下述 图册-裕度选择器精确控制。
 
-§14.4.2 由源单元裕度内生选择正时间宽度 预先固定一个正有理数枚举 $\left( q_{k} \right)k \geq 1$。 对每个 $s\mathsf{\in G}reg$，令 $T(s)=\min\left\{q_k: \begin{array}{l} \[t_0-q_k/2,t_0+q_k/2\]\subset I_o,\\2pt\] \dfrac{q_k}{2\epsilon}\bigl(\|c_s-v_o\|+r_s\bigr)<m_s \end{array} \right\}. \tag{14.87}$ 这样的 $q_{k} > 0$ 必定存在： 因为 ((t_0)) 是 ((I_o)) 的内点、$m_{s} > 0$，且 ((c_s,v_o,r_s)) 均为有限量，所以对充分小的正有理数，两项严格不等式同时成立。 每项测试都是完整状态的博雷尔谓词；在固定可数枚举中取最小可行指标，故 (T(s)) 是博雷尔 函数。
+§14.4.2 由源单元裕度内生选择正时间宽度 预先固定一个正有理数枚举 $\left( q_{k} \right)k \geq 1$。 对每个 $s\mathsf{\in G}reg$，令 $T(s)=\min\left\{q_k:\begin{array}{l}[t_0-q_k/2,t_0+q_k/2]\subset I_o,\\[2pt]\dfrac{q_k}{2\epsilon}(\|c_s-v_o\|+r_s)<m_s\end{array}\right\}. \tag{14.87}$ 这样的 $q_{k} > 0$ 必定存在： 因为 ((t_0)) 是 ((I_o)) 的内点、$m_{s} > 0$，且 ((c_s,v_o,r_s)) 均为有限量，所以对充分小的正有理数，两项严格不等式同时成立。 每项测试都是完整状态的博雷尔谓词；在固定可数枚举中取最小可行指标，故 (T(s)) 是博雷尔 函数。
 
 记 $t_{-} = t_{0} - \frac{T(s)}{2},\quad\quad t_{+} = t_{0} + \frac{T(s)}{2},\quad\quad\delta_{s} = \frac{T(s)}{4}.$ 由 D16 盒 中心定义中间事件 $x_{0} = x_{o} + t_{0}v_{o} + \epsilon E_{o}u_{s},$ 并以 M1未来锥的中心速度 ((c_s)) 定义中心线 $x_{c}(t) = x_{0} + c_{s}\left( t - t_{0} \right).$
 
@@ -448,7 +448,7 @@ D16 规范选择的紧的有理的源单元盒 $Q_{s} \Subset C_{s} \subset \mat
 
 §14.4.4 精确因果菱形公式 定义端点 $p_{s} = \left( t_{-},x_{c}\left( t_{-} \right) \right),\quad\quad q_{s} = \left( t_{+},x_{c}\left( t_{+} \right) \right).$ 它们沿中心线严格类时分离， 因为 $dx_{c} - c_{s}dt = 0,\quad\quad g_{s}\left( {\dot{x}}_{c},{\dot{x}}_{c} \right) = - r_{s}^{2} < 0.$ 作平移坐标 $y = x - c_{s}t - \left( x_{0} - c_{s}t_{0} \right).$ 则 (14.75) 的 M1 度量 变为 $g_{s} = - r_{s}^{2}dt^{2} + |dy|^{2}.$ 从 ((p_s)) 出发的未来因果集满足 $t \geq t_{-},\quad\quad|y| \leq r_{s}\left( t - t_{-} \right),$ 到达 ((q_s)) 的过去的因果集满足 $t \leq t_{+},\quad\quad|y| \leq r_{s}\left( t_{+} - t \right).$ 两者相交便得 $\boxed{ \overline{\mathcal D}s =J^+(p_s)\cap J^-(q_s) =\left\{ \begin{array}{l} t-\le t\le t\_+,\\ \|y\|\le r_s\min(t-t\_-,t\_+-t) \end{array} \right\}.} \tag{14.101}$ 反向包含也成立：对满足 (14.101) 的任意点，常系数坐标 (14.98) 中从 ((p_s)) 到该点、以及从该点到 ((q_s)) 的直线段均为因果的， 故该点确实属于两端因果的集合。 因而 (14.101) 是精确等式。
 
-M3 的有限截断的边界载体是上述完整菱形的时间截断： $\boxed{\overline{\mathcal{D}}s^{,\delta} = \overline{\mathcal{D}}s \cap t - + \delta_{s} \leq t \leq t + - \delta_{s},\quad\quad\delta_{s} = T(s)/4.}$ 完整菱形是父态区域，(14.102) 是用于 M3 边界结构的有限的截断的载体。
+M3 的有限截断的边界载体是上述完整菱形的时间截断： $\boxed{\overline{\mathcal D}^{\,\delta}_s=\overline{\mathcal D}_s\cap\{t_-+\delta_s\le t\le t_+-\delta_s\},\qquad\delta_s=T(s)/4.}$ 完整菱形是父态区域，(14.102) 是用于 M3 边界结构的有限的截断的载体。
 
 §14.4.5 两张零超曲面片、两张类空端帽与共同角点 令 $n \in S^{2}$，记 $L_{s} = \frac{r_{s}T(s)}{2}.$ 两张截断 零超曲面片 分别参数化为 $X_{s}^{-}(t,n) = \left( t,x_{c}(t) + r_{s}\left( t - t_{-} \right)n \right),\quad t_{-} + \delta_{s} \leq t \leq t_{0},$
 
@@ -504,7 +504,7 @@ M1 度量唯一地按显式余基标架 (14.73) 因子分解；余基标架非�
 
 证明链不变且已完整：M1 由 A0 正质量 源本地 速度 单元、内部观察引理 仿射 线段、实际 后继-核 推前 与 全局几何提升引理 的 博雷尔 几何 读出 得到 洛伦兹 方向锥、二次型及可数递归提升；M2 在同一 准入的 载体 上给出可逆定向 余基标架、时间定向与固定 对偶普莱班斯基 简单性分支，并满足已验证的同源 R1 重叠 自然性；M3 由 内部观察引理/D16 的实际 线段、源单元 局部片 裕度 和可数有理时间选择器构造完整包含于同一事件图表的有限因果菱形，随后由完整状态递归与 有限到可数递归定理–完整递归闭合定理/有限到可数演化定理 提升到声明的可数递归载体。
 
-M4–M5：零锥光学、剪切聚焦与特征边界 15.1 M4：光学张量、拉查杜里与焦散排除 对M3 的两张零片，取截断嵌入 $X_{-}(t,n) = \left( t,x_{c}(t) + r\left( t - t_{-} \right)n \right),\quad X_{+}(t,n) = \left( t,x_{c}(t) + r\left( t_{+} - t \right)n \right).$ 屏幕度量分别为 $q^{-}AB = r^{2}(t - t - )^{2}\gamma_{AB},\quad\quad q^{+}AB = r^{2}(t + - t)^{2}\gamma_{AB}.$ 定义 $B_{AB} = \frac{1}{2}\mathcal{L}_{k}q_{AB},\quad\theta = q^{AB}B_{AB},\quad\sigma_{AB} = B_{AB} - \frac{1}{2}\theta q_{AB}.$ 直接微分得 $\theta_{-} = \frac{2}{t - t_{-}},\quad\quad\theta_{+} = - \frac{2}{t_{+} - t},\quad\quad\sigma_{AB}^{\pm} = 0.$ 因此 $\frac{d\theta_{\pm}}{d\lambda} = - \frac{1}{2}\theta_{\pm}^{2},$ 与无扭率、里奇平坦仿射平坦分支的拉查杜里方程一致。 保留的截断区间与端点顶点有正距离，且 (15.2) 的面积密度严格正；角雅可比映射的秩为二，故截断片内无焦散/共轭点。 必须另行区分非零剪切的辐射分支。 若源-条件化的度量具有非零外尔潮汐张量，则萨克斯／雅可比方程 $\frac{dB}{d\lambda}=-B^2-\mathcal R\_{\rm screen} \tag{15.6}$ 的迹-自由部分产生非零 $\sigma_{AB}$。 这一非零 剪切 是独立的非平坦条件化分支。 斯坦福引力论文需要剪切-敏感的时钟时，必须同时指出该分支的源-条件化、曲率正则性、非零外尔特征值与拉回条件。
+M4–M5：零锥光学、剪切聚焦与特征边界 15.1 M4：光学张量、拉查杜里与焦散排除 对M3 的两张零片，取截断嵌入 $X_{-}(t,n) = \left( t,x_{c}(t) + r\left( t - t_{-} \right)n \right),\quad X_{+}(t,n) = \left( t,x_{c}(t) + r\left( t_{+} - t \right)n \right).$ 屏幕度量分别为 $q^-_{AB}=r^2(t-t_-)^2\gamma_{AB},\qquad q^+_{AB}=r^2(t_+-t)^2\gamma_{AB}.$ 定义 $B_{AB} = \frac{1}{2}\mathcal{L}_{k}q_{AB},\quad\theta = q^{AB}B_{AB},\quad\sigma_{AB} = B_{AB} - \frac{1}{2}\theta q_{AB}.$ 直接微分得 $\theta_{-} = \frac{2}{t - t_{-}},\quad\quad\theta_{+} = - \frac{2}{t_{+} - t},\quad\quad\sigma_{AB}^{\pm} = 0.$ 因此 $\frac{d\theta_{\pm}}{d\lambda} = - \frac{1}{2}\theta_{\pm}^{2},$ 与无扭率、里奇平坦仿射平坦分支的拉查杜里方程一致。 保留的截断区间与端点顶点有正距离，且 (15.2) 的面积密度严格正；角雅可比映射的秩为二，故截断片内无焦散/共轭点。 必须另行区分非零剪切的辐射分支。 若源-条件化的度量具有非零外尔潮汐张量，则萨克斯／雅可比方程 $\frac{dB}{d\lambda}=-B^2-\mathcal R\_{\rm screen} \tag{15.6}$ 的迹-自由部分产生非零 $\sigma_{AB}$。 这一非零 剪切 是独立的非平坦条件化分支。 斯坦福引力论文需要剪切-敏感的时钟时，必须同时指出该分支的源-条件化、曲率正则性、非零外尔特征值与拉回条件。
 
 定理 15.1（M4）。 在 M4 原始截断正则零片载体上，(15.1)–(15.5) 给出博雷尔光学 元组、拉查杜里恒等式与焦散排除；在额外具备 (15.6) 非零外尔输入的辐射子载体上，才能得非零锥光学剪切。
 
@@ -544,7 +544,7 @@ M6变分子引理对有限源—图册载体((d_2))的流-事件位置纤维直�
 
 对该窄的帕尔姆选定的子胞，精确速度盒与洛伊纳椭球给出 $Q\_{\rm ev} =3\lambda^2\delta^2 \operatorname{diag}(1,s_t^{-2},s_t^{-2}),\qquad r\_{\rm vol}^{\rm ev} =\lambda\delta(6/\pi)^{1/3}s_t^{-2/3}.$ 将两者代入原源本地度量构造器，并使用其自身时间变量，
 
-得到局部比安基一型尺度因子 $a_{x}(\tau) \propto \tau^{- 2},\quad\quad a_{y}(\tau) = a_{z}(\tau) \propto \tau^{4}.$ 在该选定条件分量上，直接曲率计算给出 $R = \frac{60}{\tau^{2}},\quad\quad C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma} = \frac{432}{\tau^{4}}.$ 且相应零方向与屏幕基的外尔潮汐矩阵是 $\left[C(E_A,k,E_B,k)\right]\_{AB} =\frac1{\tau^2} \begin{pmatrix}-9&0\0&9\end{pmatrix}.$ 雅可比方程$D\mathcal{'' = - R}D$、顶点条件(D(0)=0,D’(0)=I)给出 $D(\eta)=\eta I-\frac{\eta^3}{6}\mathcal R_0+O(\eta^4),\qquad \sigma^A{}\_B =\frac{\eta}{\tau_0^2} \begin{pmatrix}3&0\0&-3\end{pmatrix} +O(\eta^2)\ne0.$
+得到局部比安基一型尺度因子 $a_{x}(\tau) \propto \tau^{- 2},\quad\quad a_{y}(\tau) = a_{z}(\tau) \propto \tau^{4}.$ 在该选定条件分量上，直接曲率计算给出 $R = \frac{60}{\tau^{2}},\quad\quad C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma} = \frac{432}{\tau^{4}}.$ 且相应零方向与屏幕基的外尔潮汐矩阵是 $\left[C(E_A,k,E_B,k)\right]\_{AB} =\frac1{\tau^2} \begin{pmatrix}-9&0\0&9\end{pmatrix}.$ 雅可比方程$D''(\eta)=-\mathcal R(\eta)D(\eta)$、顶点条件(D(0)=0,D’(0)=I)给出 $D(\eta)=\eta I-\frac{\eta^3}{6}\mathcal R_0+O(\eta^4),\qquad \sigma^A{}\_B =\frac{\eta}{\tau_0^2} \begin{pmatrix}3&0\0&-3\end{pmatrix} +O(\eta^2)\ne0.$
 
 该论证显示，非零光学的剪切是由四维外尔潮汐张量产生。
 
@@ -646,11 +646,11 @@ M7的源—场响应定理的固定新生-位置纤维，以${\bar{\mathcal{l}}}
 
 $u(t) = {\bar{\mathcal{l}}}_{2} + s_{t}\left( q_{2} - v_{99}^{+} \right) + s_{99}\left( v_{99}^{+} - v_{99}^{-} \right),$ 而未来根向量为 $r_{2} = u(t) + \left( s_{2} - s_{t} \right)\left( q_{2} - v_{99}^{+} \right),\quad\quad\left| r_{2} \right| = 1.$ 除非$s_{t} = s_{2}$，否则$u(t)\ne\rer_2$。 将根时间当作流图册时间会改变所用的物理投影； M6变分子引理已将这两种时间分开。
 
-其事件位置条件速度支持在一个显式开图册局部片上是一个仿射盒： $\mathcal V^{\rm sub}{t,u} =v\*+\lambda\left( \[q_0-\delta,q_0+\delta\] \times\[q_y^c-\delta/s_t,q_y^c+\delta/s_t\] \times\[q_z^c-\delta/s_t,q_z^c+\delta/s_t\] \right), \tag{15.62}$ 其中$\delta = 10^{- 50}$，$q_{y}^{c} = \left( u_{y} - 0.1 \right)/s_{t}$，$q_{z}^{c} = u_{z}/s_{t}$。 其事件位置条件密度由原始插入密度经精确余面积/雅可比因子推送： $w\_{h,t,u}^{\rm ev}(q) \frac{w_h(\ell_2(q),q,s_2(q))} {\Delta(q),\partial\_{s_2}q_x(q)} \mathbf1\_{\mathcal V^{\rm sub}\_{t,u}}(q), \qquad \Delta=s_2-s_t>0. \tag{15.63}$ 这里((w_h))保留原始((f_0))、硬-核心域、D星指标函数和(R{2\|1})； 父级帕尔姆归一化子仍为$\lambda_{E}(h)$。 事件位置测度分解的余面积因子不是新的帕尔姆归一化子。
+其事件位置条件速度支持在一个显式开图册局部片上是一个仿射盒： $\mathcal V^{\rm sub}_{t,u}=v_*+\lambda\left([q_0-\delta,q_0+\delta]\times[q_y^c-\delta/s_t,q_y^c+\delta/s_t]\times[q_z^c-\delta/s_t,q_z^c+\delta/s_t]\right), \tag{15.62}$ 其中$\delta = 10^{- 50}$，$q_{y}^{c} = \left( u_{y} - 0.1 \right)/s_{t}$，$q_{z}^{c} = u_{z}/s_{t}$。 其事件位置条件密度由原始插入密度经精确余面积/雅可比因子推送： $w_{h,t,u}^{\rm ev}(q)=\frac{w_h(\ell_2(q),q,s_2(q))}{\Delta(q)\,\partial_{s_2}q_x(q)}\mathbf1_{\mathcal V^{\rm sub}_{t,u}}(q), \qquad \Delta=s_2-s_t>0. \tag{15.63}$ 这里((w_h))保留原始((f_0))、硬-核心域、D星指标函数和(R{2\|1})； 父级帕尔姆归一化子仍为$\lambda_{E}(h)$。 事件位置测度分解的余面积因子不是新的帕尔姆归一化子。
 
-盒的精确外部的洛伊纳椭球为 $Q\_{\rm ev}(t,u) =3\lambda^2\delta^2 \operatorname{diag}(1,s_t^{-2},s_t^{-2}), \tag{15.64}$ 八个角均为接触点，外洛伊纳乘子均为(3/8)。 相应支撑-体积尺度是 $r\_{\rm vol}^{\rm ev}(t,u) =\lambda\delta(6/\pi)^{1/3}s_t^{-2/3}. \tag{15.65}$ 将(15.64)–(15.65)及事件位置中心$c_{ev}$代入同一类源-生成的度量构造器， $g\_{\rm ev} =(r\_{\rm vol}^{\rm ev})^2 \left[-dt^2+ (dX-c\_{\rm ev}dt)^TQ\_{\rm ev}^{-1} (dX-c\_{\rm ev}dt)\right]. \tag{15.66}$ 再用其原生时间/坐标变换，得到比安基一型形式。 令 $k_{0} = (6/\pi)^{1/3},\quad\quad\tau = 3\epsilon\delta k_{0}s_{t}^{1/3}.$ 则三向尺度因子满足 $a_{x}(\tau) \propto \tau^{- 2},\quad\quad a_{y}(\tau) = a_{z}(\tau) \propto \tau^{4}.$ 这并非人为指定的，每个系数均由(15.62)–(15.65)的源-条件化的中心、形状和支撑-体积尺度导出。
+盒的精确外部的洛伊纳椭球为 $Q_{\rm ev}(t,u)=3\lambda^2\delta^2\operatorname{diag}(1,s_t^{-2},s_t^{-2}), \tag{15.64}$ 八个角均为接触点，外洛伊纳乘子均为(3/8)。 相应支撑-体积尺度是 $r_{\rm vol}^{\rm ev}(t,u)=\lambda\delta(6/\pi)^{1/3}s_t^{-2/3}. \tag{15.65}$ 将(15.64)–(15.65)及事件位置中心$c_{ev}$代入同一类源-生成的度量构造器， $g\_{\rm ev} =(r\_{\rm vol}^{\rm ev})^2 \left[-dt^2+ (dX-c\_{\rm ev}dt)^TQ\_{\rm ev}^{-1} (dX-c\_{\rm ev}dt)\right]. \tag{15.66}$ 再用其原生时间/坐标变换，得到比安基一型形式。 令 $k_{0} = (6/\pi)^{1/3},\quad\quad\tau = 3\epsilon\delta k_{0}s_{t}^{1/3}.$ 则三向尺度因子满足 $a_{x}(\tau) \propto \tau^{- 2},\quad\quad a_{y}(\tau) = a_{z}(\tau) \propto \tau^{4}.$ 这并非人为指定的，每个系数均由(15.62)–(15.65)的源-条件化的中心、形状和支撑-体积尺度导出。
 
-§15.3.4外尔潮汐张量导出非零光学的剪切 M6变分子引理对(15.66)的四维曲率作显式计算： $R^{(4)}\_{\rm ev}=\frac{60}{\tau^2}>0, \tag{15.69}$
+§15.3.4外尔潮汐张量导出非零光学的剪切 M6变分子引理对(15.66)的四维曲率作显式计算： $R^{(4)}_{\rm ev}=\frac{60}{\tau^2}>0, \tag{15.69}$
 
 $R_{\mu\nu}R^{\mu\nu} = \frac{1800}{\tau^{4}},\quad\quad R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma} = \frac{2832}{\tau^{4}},\quad\quad C_{\mu\nu\rho\sigma}C^{\mu\nu\rho\sigma} = \frac{432}{\tau^{4}}.$ 取局部正交标架中的零方向 $k = e_{\widehat{0}} + e_{\widehat{y}},\quad\quad E_{1} = e_{\widehat{x}},\quad E_{2} = e_{\widehat{z}}.$ 则屏幕潮汐矩阵为 $\boxed{ \[C(E_A,k,E_B,k)\]\_{A,B} =\frac1{\tau^2} \begin{pmatrix}-9&0\0&9\end{pmatrix}\ne0.} \tag{15.72}$ 对由正则顶点发出的扭转-自由的零线族，雅可比矩阵满足 $D''(\eta)\mathcal{= - R}(\eta)D(\eta),\quad\quad D(0) = 0,\quad D'(0) = I_{2}.$ 其顶点展开为 $D(\eta) = \eta I_{2} - \frac{\eta^{3}}{6}\mathcal{R}_{0} + O\left( \eta^{4} \right),$
 
@@ -764,7 +764,7 @@ UGS不会把已失去正则嵌入的线段装入同一正则图册，而是按�
 
 M4接收之前章节已经生成的同一度规、余基标架、事件图表与截断零超曲面片线段；M5接收M2/M3/M4的同源几何和精确零/端帽/角点复形。
 
-M6：一阶变分、边缘模与约化边界相空间 16.1 M6：帕拉蒂尼–霍尔斯特变分、边缘扩张与约化二形式 固定伊米尔齐参数 ()，并将未缩放双形式定义为 $P_{IJ}(e) = \frac{1}{2}\epsilon_{KLIJ}e^{K} \land e^{L} + \gamma^{- 1}e_{I} \land e_{J} = \left(*_\eta+\gamma^{-1}I\right)\Sigma_{IJ}.$ 全文作用量约定统一为 $L\_{\rm PH}=\frac1{2\kappa}P\_{IJ}\wedge F^{IJ}(\omega). \tag{16.1}$ 独立变分 $e,\omega$ 给出 $\delta L\_{\rm PH}=E_e\cdot\delta e+E\_\omega\cdot\delta\omega +d\theta\_{\rm PH}(\delta),\qquad \theta\_{\rm PH}(\delta)=\frac1{2\kappa}P\_{IJ}\wedge\delta\omega^{IJ}. \tag{16.2}$ 相应流为 $\varpi\_{\rm PH}(\delta_1,\delta_2) =\frac1{2\kappa}\left( \delta_1P\_{IJ}\wedge\delta_2\omega^{IJ} -\delta_2P\_{IJ}\wedge\delta_1\omega^{IJ} \right). \tag{16.3}$ 在壳上线性化解上 (d\_{}=0)，故对由两张同调超曲面与侧边界组成的区域，斯托克斯定理给出 $\int\_{\Sigma_2}\varpi\_{\rm PH} -\int\_{\Sigma_1}\varpi\_{\rm PH} +\int\_{\mathcal B}\varpi\_{\rm PH}=0. \tag{16.4}$ 这是完整一阶切向流；仅在仿射族中 () 的受限拉回可以为零，不能据此令完整流为零。M5 的法向／屏幕分解确定参考边界标架丛。相对洛伦兹标架 (v) 是扩展相空间坐标而非新随机源。扩展势为 $\Theta\_\Sigma^{\rm ext} =\frac1{2\kappa}\int\_\Sigma P\_{IJ}\wedge\delta\omega^{IJ} +\frac1{2\kappa}\int\_{\partial\Sigma} P\_{IJ}(\delta v,v^{-1})^{IJ}. \tag{16.5}$ 对场独立洛伦兹参数 ()，角点荷 $Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}P_{IJ}\lambda^{IJ}$ 由扩展势的收缩得到，故在声明的积分性域上可积；毛雷尔–嘉当恒等式给出洛伦兹代数。在共同界面两侧诱导定向相反时，
+M6：一阶变分、边缘模与约化边界相空间 16.1 M6：帕拉蒂尼–霍尔斯特变分、边缘扩张与约化二形式 固定伊米尔齐参数 ()，并将未缩放双形式定义为 $P_{IJ}(e)=\frac12\epsilon_{KLIJ}e^K\wedge e^L+\gamma^{-1}e_I\wedge e_J=(*_\eta+\gamma^{-1}I)\Sigma_{IJ}.$ 全文作用量约定统一为 $L\_{\rm PH}=\frac1{2\kappa}P\_{IJ}\wedge F^{IJ}(\omega). \tag{16.1}$ 独立变分 $e,\omega$ 给出 $\delta L\_{\rm PH}=E_e\cdot\delta e+E\_\omega\cdot\delta\omega +d\theta\_{\rm PH}(\delta),\qquad \theta\_{\rm PH}(\delta)=\frac1{2\kappa}P\_{IJ}\wedge\delta\omega^{IJ}. \tag{16.2}$ 相应流为 $\varpi\_{\rm PH}(\delta_1,\delta_2) =\frac1{2\kappa}\left( \delta_1P\_{IJ}\wedge\delta_2\omega^{IJ} -\delta_2P\_{IJ}\wedge\delta_1\omega^{IJ} \right). \tag{16.3}$ 在壳上线性化解上 $d\varpi_{\rm PH}=0$，故对由两张同调超曲面与侧边界组成的区域，斯托克斯定理给出 $\int\_{\Sigma_2}\varpi\_{\rm PH} -\int\_{\Sigma_1}\varpi\_{\rm PH} +\int\_{\mathcal B}\varpi\_{\rm PH}=0. \tag{16.4}$ 这是完整一阶切向流；仅在仿射族中 () 的受限拉回可以为零，不能据此令完整流为零。M5 的法向／屏幕分解确定参考边界标架丛。相对洛伦兹标架 (v) 是扩展相空间坐标而非新随机源。扩展势为 $\Theta\_\Sigma^{\rm ext} =\frac1{2\kappa}\int\_\Sigma P\_{IJ}\wedge\delta\omega^{IJ} +\frac1{2\kappa}\int\_{\partial\Sigma} P\_{IJ}(\delta v,v^{-1})^{IJ}. \tag{16.5}$ 对场独立洛伦兹参数 ()，角点荷 $Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}P_{IJ}\lambda^{IJ}$ 由扩展势的收缩得到，故在声明的积分性域上可积；毛雷尔–嘉当恒等式给出洛伦兹代数。在共同界面两侧诱导定向相反时，
 
 $$Q_{S_{L}}\lbrack\lambda\rbrack + Q_{S_{R}}\lbrack\lambda\rbrack = 0,$$
 
@@ -814,7 +814,7 @@ M6现在要回答： 已由UGS生成的四标架、零边界、端帽和角点�
 
 $X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed}, \Gamma_n,P_n,I_n,K_n,D_n). \tag{16.8}$ 内部观察((O_n))决定源-条件化的入射，而$\Gamma_{n}$记录本原所有者与谱系。单一步骤是 $X_{n + 1} = \mathbb{G}_{n}\left( X_{n},\xi_{n + 1} \right),\quad\quad\xi_{n + 1} \sim \Lambda\left( \mathcal{O}_{n}\left( X_{n} \right),d\xi \right),$
 
-$$K_{n}\left( X_{n},B \right) = \int\mathbf{1}_{\mathbb{G}_{n}\left( X_{n},\xi \right) \in B},\Lambda\left( \mathcal{O}_{n}\left( X_{n} \right),d\xi \right).$$
+$K_n(X_n,B)=\int\mathbf1_B(\mathbb G_n(X_n,\xi))\,\Lambda(\mathcal O_n(X_n),d\xi).$
 
 M6不引入新的随机源、独立连接核或独立边界-事件生成元。 它只负责把已经存在的完整状态映像为一组带类型的几何—变分可观测量。
 
@@ -824,9 +824,9 @@ M6不引入新的随机源、独立连接核或独立边界-事件生成元。 �
 
 §16.2.1联络不是来自外部的赋值 M2余基标架的各分量在声明仿射图册上是常系数一形式： $de_{s}^{0} = 0,\quad\quad de_{s}^{i} = 0.$ 无挠的嘉当方程为 $T_{s}^{I} = de_{s}^{I} + \omega_{s}^{I}_{J} \land e_{s}^{J} = 0.$ 由于((e_s))非退化，度量-相容的无挠的联络唯一。 由(16.15)–(16.16)得 $\boxed{\omega_{s}^{IJ} = 0.}$ 故 $F_{s}^{IJ} = d\omega_{s}^{IJ} + \omega_{s}^{I}_{K} \land \omega_{s}^{KJ} = 0,\quad\quad T_{s}^{I} = 0.$ 这是由UGS已生成的M2四标架经嘉当方程 唯一决定的列维–奇维塔自旋联络。
 
-对同一仿射-族切向， $\delta\_{\rm aff}e^0=(\delta r),dt, \qquad \delta\_{\rm aff}e^i=-(\delta c^i),dt, \tag{16.19}$ 其中$\delta r,\delta c^{i}$在图册上不依赖时空坐标。 因此$d\left( \delta_{aff}e^{I} \right) = 0$。对(16.16)作变分， 并使用$\omega_{s} = 0$，有 $d(\delta\_{\rm aff}e^I) +\delta\_{\rm aff}\omega^I{}J\wedge e_s^J=0. \tag{16.20}$ 非退化余基标架的唯一解是 $\boxed{\delta{\rm aff}\omega_s^{IJ}=0.} \tag{16.21}$ 此结论在该限制仿射切向族的整个图册上成立。
+对同一仿射-族切向， $\delta_{\rm aff}e^0=(\delta r)\,dt,\qquad\delta_{\rm aff}e^i=-(\delta c^i)\,dt, \tag{16.19}$ 其中$\delta r,\delta c^{i}$在图册上不依赖时空坐标。 因此$d\left( \delta_{aff}e^{I} \right) = 0$。对(16.16)作变分， 并使用$\omega_{s} = 0$，有 $d(\delta\_{\rm aff}e^I) +\delta\_{\rm aff}\omega^I{}J\wedge e_s^J=0. \tag{16.20}$ 非退化余基标架的唯一解是 $\boxed{\delta{\rm aff}\omega_s^{IJ}=0.} \tag{16.21}$ 此结论在该限制仿射切向族的整个图册上成立。
 
-§16.2.2帕拉蒂尼–霍尔斯特动量、势与受限的预辛拉回 定义 $P_{IJ}(e) = \frac{1}{2}\epsilon_{KLIJ}e^{K} \land e^{L} + \frac{1}{\gamma}e_{I} \land e_{J},$ 并采用本章固定的帕拉蒂尼–霍尔斯特拉格朗日量 $L\_{\rm PH}=\frac1{2\kappa}P\_{IJ}\wedge F^{IJ}. \tag{16.23}$ 标准体区势为 $\boldsymbol\theta\_{\rm PH}(\delta) =\frac1{2\kappa}P\_{IJ}\wedge\delta\omega^{IJ}. \tag{16.24}$ 由(16.21)得 $\boldsymbol\theta\_{\rm PH}\|{\mathcal V{\rm aff}}=0. \tag{16.25}$ 其场-空间外部的导数为 $\boldsymbol\varpi\_{\rm PH}(\delta_1,\delta_2) =\frac1{2\kappa} \left( \delta_1P\_{IJ}\wedge\delta_2\omega^{IJ} -\delta_2P\_{IJ}\wedge\delta_1\omega^{IJ} \right). \tag{16.26}$ 在(16.19)所声明的固定的-标架仿射族上， $\boxed{ \boldsymbol\varpi\_{\rm PH}\|{\mathcal V{\rm aff}}=0.} \tag{16.27}$ 帕拉蒂尼与霍尔斯特两部分分别满足该限制。
+§16.2.2帕拉蒂尼–霍尔斯特动量、势与受限的预辛拉回 定义 $P_{IJ}(e)=\frac12\epsilon_{KLIJ}e^K\wedge e^L+\frac1\gamma e_I\wedge e_J,$ 并采用本章固定的帕拉蒂尼–霍尔斯特拉格朗日量 $L\_{\rm PH}=\frac1{2\kappa}P\_{IJ}\wedge F^{IJ}. \tag{16.23}$ 标准体区势为 $\boldsymbol\theta\_{\rm PH}(\delta) =\frac1{2\kappa}P\_{IJ}\wedge\delta\omega^{IJ}. \tag{16.24}$ 由(16.21)得 $\boldsymbol\theta\_{\rm PH}\|{\mathcal V{\rm aff}}=0. \tag{16.25}$ 其场-空间外部的导数为 $\boldsymbol\varpi\_{\rm PH}(\delta_1,\delta_2) =\frac1{2\kappa} \left( \delta_1P\_{IJ}\wedge\delta_2\omega^{IJ} -\delta_2P\_{IJ}\wedge\delta_1\omega^{IJ} \right). \tag{16.26}$ 在(16.19)所声明的固定的-标架仿射族上， $\boxed{ \boldsymbol\varpi\_{\rm PH}\|{\mathcal V{\rm aff}}=0.} \tag{16.27}$ 帕拉蒂尼与霍尔斯特两部分分别满足该限制。
 
 §16.2.3受限的零流与完整的一阶流并不矛盾 M6A的(16.27)只说明协变的预辛形式在一个特定、较小的仿射-族切向子空间上的拉回为零。 它不意味着完整引力相空间的辛流为零。
 
@@ -1024,15 +1024,15 @@ $$ K_n(X_n,\mathsf X\_{n+1}^{\rm phys}) +K_n(X_n,\mathsf X\_{n+1}^{\rm typed})=1
 
 $e^{0} = r,dt,\quad\quad e^{i} = r,L^{- T}^{i}_{j}\left( dx^{j} - c^{j}dt \right),\quad\quad L^{T}L = Q,$ 其中(17.29)的具体余基标架规范与M2约定相容。 体积密度为 $\rho_{g} = \sqrt{- detg^{\star}} = \frac{r^{4}}{\sqrt{\det Q}}.$ 同源源到度量微分 $J: = D_{s}g^{\star}$ 在十维源切向方向族所声明的十维准入的切向上为满秩/同构。 这里的十维性来自原始源微分的秩定理。
 
-§17.2.2原始源协向量的希尔伯特–里斯表示 将(17.21)在此源图册写为 $D\mathcal A\_{\rm GC} =a_r,\delta r+a_c^T\delta c +\operatorname{tr}(A_Q\delta Q), \qquad A_Q=A_Q^T. \tag{17.32}$ 采用M7的源—场响应定理固定的希尔伯特约定 $\delta\mathcal A\_{\rm GC} =-\frac12\langle T_H,\delta g\rangle\_{g^\star}, \tag{17.33}$ 其中$\langle \cdot , \cdot \rangle$包含原始源-分解的时空配对。 直接微分(17.28)： $\begin{matrix}
-\delta g_{ij} & = 2r\delta r,H_{ij} - r^{2}(H\delta QH)ij,\ \delta g0i & = - 2r\delta r(Hc)_{i} - r^{2}(H\delta c)_{i} + r^{2}(H\delta QHc)i,\ \delta g00 & = - 2r\delta r\left( 1 - c^{T}Hc \right) + 2r^{2}c^{T}H\delta c - r^{2}c^{T}H\delta QHc.
-\end{matrix}$ 比较(17.32)与(17.33)的系数，得到 $a_{c} = \rho_{g}r^{2}\left( HT_{H}^{0 \cdot} - T_{H}^{00}Hc \right),$
+§17.2.2原始源协向量的希尔伯特–里斯表示 将(17.21)在此源图册写为 $D\mathcal A_{\rm GC}=a_r\,\delta r+a_c^T\delta c+\operatorname{tr}(A_Q\delta Q),\qquad A_Q=A_Q^T. \tag{17.32}$ 采用M7的源—场响应定理固定的希尔伯特约定 $\delta\mathcal A\_{\rm GC} =-\frac12\langle T_H,\delta g\rangle\_{g^\star}, \tag{17.33}$ 其中$\langle \cdot , \cdot \rangle$包含原始源-分解的时空配对。 直接微分(17.28)： $\begin{matrix}
+\begin{aligned}\delta g_{ij}&=2r\,\delta r\,H_{ij}-r^2(H\,\delta Q\,H)_{ij},\\\delta g_{0i}&=-2r\,\delta r\,(Hc)_i-r^2(H\,\delta c)_i+r^2(H\,\delta Q\,Hc)_i,\\\delta g_{00}&=-2r\,\delta r\,(1-c^THc)+2r^2c^TH\delta c-r^2c^TH\delta QHc.\end{aligned}
+\end{matrix}$ 比较(17.32)与(17.33)的系数，得到 $a_c=\rho_g r^2(HT_H^{0\cdot}-T_H^{00}Hc),$
 
-$$ A_Q =\frac{\rho_gr^2}{2} \left[ HT_H^{\rm sp}H -(HT_H^{0\cdot})(Hc)^T -(Hc)(HT_H^{0\cdot})^T +T_H^{00}(Hc)(Hc)^T \right], \tag{17.36} $$
+$A_Q=\frac{\rho_g r^2}{2}\left[HT_H^{\rm sp}H-(HT_H^{0\cdot})(Hc)^T-(Hc)(HT_H^{0\cdot})^T+T_H^{00}(Hc)(Hc)^T\right].\tag{17.36}$
 
-$a_{r} = \rho_{g}r\left\lbrack T_{H}^{00} - \frac{2tr\left( QA_{Q} \right)}{\rho_{g}r^{2}} \right\rbrack.$ 反解得 $\boxed{T_{H}^{00} = \frac{a_{r}}{\rho_{g}r} + \frac{2tr\left( QA_{Q} \right)}{\rho_{g}r^{2}},}$
+$a_r=\rho_g r\left[T_H^{00}-\frac{2\operatorname{tr}(QA_Q)}{\rho_g r^2}\right].$ 反解得 $\boxed{T_H^{00}=\frac{a_r}{\rho_g r}+\frac{2\operatorname{tr}(QA_Q)}{\rho_g r^2}.}$
 
-$$\boxed{T_{H}^{0i} = c^{i}T_{H}^{00} + \frac{\left( Qa_{c} \right)^{i}}{\rho_{g}r^{2}},}$$
+$\boxed{T_H^{0i}=c^iT_H^{00}+\frac{(Qa_c)^i}{\rho_g r^2}.}$
 
 $\boxed{T_{H}^{ij} = Q\left\lbrack \frac{2A_{Q}}{\rho_{g}r^{2}} + \frac{a_{c}}{\rho_{g}r^{2}}(Hc)^{T} + (Hc)\frac{a_{c}^{T}}{\rho_{g}r^{2}} + T_{H}^{00}(Hc)(Hc)^{T} \right\rbrack Q.}$ 故原始吉布斯源协向量在已声明的十维准入的度量切向上有唯一对称希尔伯特代表元。 所有十个(a)-分量仍来自同一个$- logZ\epsilon\left( F_{s} \right)$。
 
