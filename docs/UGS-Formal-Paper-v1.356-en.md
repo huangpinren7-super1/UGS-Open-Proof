@@ -7088,7 +7088,7 @@ The M12 finite-causal-diamond/complete-reception theorem gives a same-carrier cl
 }
 \tag{20.51}
 \]
-Here \(E_0=c_R\) is the original fixed finite-energy normalization constant. This identity holds on the same physical Hilbert space, same Stone generator, and same closed-form domain. M11 supplies the self-adjoint generator; M12 reuses the same-carrier closed-form identity and nonnegativity of source energy.
+Here \(E_0=c_\Sigma\) is the original fixed finite-energy normalization constant. This identity holds on the same physical Hilbert space, same Stone generator, and same closed-form domain. M11 supplies the self-adjoint generator; M12 reuses the same-carrier closed-form identity and nonnegativity of source energy.
 
 Consequently,
 \[
