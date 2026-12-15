@@ -993,9 +993,9 @@ The UGS structure directly generates the mathematical interfaces M1–M12 endoge
 - **Hilbert-algebra trace theorem:** multiplication, involution, local units, and finite-pairing conditions in the original admissible algebra; it does not automatically extend to an arbitrary full operator algebra.
 
 
-### Step 3: The Actual Finite Causal Diamond
-
 ## Chapter 14. Detailed Source-Local Proofs of the Lorentzian Geometry and Finite Causal Diamond
+
+### Step 3: The Actual Finite Causal Diamond
 
 The Internal Observation Lemma gives \(L_o(t)=x_o+tv_o\), while D16 gives the source-cell box center \(u_s\) and positive interior margin \(m_s\). Note that \(v_o\) and the center \(c_s\) of the M1 support ball are two distinct constructed quantities; they are not assumed equal. Define
 \[
@@ -4810,9 +4810,9 @@ This is a zero of the complete product space, not merely a reduced critical poin
 
 This paper uses the result only on the original M7 admissible root and original analytic carrier. It does not extend it to an unconditional existence theorem on arbitrary Banach field spaces, nor does it require re-instantiating an already closed root. Specific Sobolev indices, graph-norm constants, nonlinear second-derivative bounds, and degree-ball boundary margins are supplied by the M7 original proof files to be published or by separately introduced external-paper content.
 
-### 18.4 The Five Original M8 Hypotheses in Detail
-
 # Chapter 18. Diffeomorphism, Cut-and-Glue Naturality, and Amplitude Phases: M8
+
+### 18.4 The Five Original M8 Hypotheses in Detail
 
 The naturality of the complete recursive path law and the M6 geometric matching are the source-side and boundary-side foundations of amplitude invariance. To lift them to a Lorentzian amplitude with a Hilbert inner product and complex phase, the five common interface conditions of the original M8 Theorem 8.1 are also required.
 
@@ -7566,9 +7566,9 @@ is a positive contraction. These objects provide the spectral/trace inputs for t
 
 # Part V. Contributions of M1–M12 as Endogenously Formed Interfaces to the Gravity-Quantization Paper
 
-## The Stanford Gravity Paper and Its Input Structure
-
 ## Chapter 21. Synthesis: UGS Interfaces and the Target Gravity-Quantization Paper
+
+## The Stanford Gravity Paper and Its Input Structure
 
 This paper takes V. Chandrasekaran, *Algebraic Quantization of Gravity from the Null Cone*, preprint platform:2611.34924v1, as the target downstream paper. The Stanford gravity paper connects several distinct mathematical layers: null-cone reduced phase space, boundary symplectic structure and Hamiltonian with edge modes, observable algebras and Hilbert representations, Lorentzian path-integral gluing and absolute convergence, finite-causal-diamond Hilbert spaces and area spectra, entropy, and semiclassical Einstein equations.
 
@@ -7972,67 +7972,6 @@ The comparison version listed in Reference [1] is V. Chandrasekaran, *Algebraic 
 
 Comparisons between interfaces in this paper and those in the external paper use explicitly labeled versions. The external paper provides downstream interfaces and context only; it is not a proof premise for any internal UGS theorem in this paper. Version history is recorded at preprint platform:2611.34924.
 
-## References
-
-[1] V. Chandrasekaran, *Algebraic Quantization of Gravity from the Null Cone*, preprint platform:2611.34924v1, 2026.
-
-[2] M. Pazy, *Regularity of the Evolution Equations with Non-Autonomous Perturbations in Banach Spaces*, preprint platform:1801.03361v3, 2018.
-
-[3] Y.-H. Lin, *Lyapunov–Schmidt Reduction*, lecture notes.
-
-[4] J. Bell, *Weak Symplectic Forms and Differential Calculus in Banach Spaces*, 2015.
-
-[5] M. Mantoiu and R. Purice, *On Frechet–Hilbert Algebras*, preprint platform:1406.7208v1, 2014.
-
-[6] M. Reed and B. Simon, *Methods of Modern Mathematical Physics I: Functional Analysis*, revised and enlarged edition, Academic Press, 1980.
-
-[7] J. Dixmier, *Les C*-algèbres et leurs représentations*, 2nd edition, Gauthier–Villars, 1969.
-
-[8] V. I. Bogachev, *Measure Theory*, Volumes I–II, Springer, 2007.
-
-[9] A. S. Kechris, *Classical Descriptive Set Theory*, Graduate Texts in Mathematics, Vol. 156, Springer, 1995.
-
-[10] O. Kallenberg, *Foundations of Modern Probability*, 3rd edition, Springer, 2021.
-
-[11] K. R. Parthasarathy, *Probability Measures on Metric Spaces*, Academic Press, 1967.
-
-[12] C. T. Ionescu Tulcea, “Mesures dans les espaces produits,” *Annales de l’Institut Henri Poincaré*, Section B, Vol. 7 (1949), pp. 208–211.
-
-[13] A. K. Raychaudhuri, “Relativistic Cosmology. I,” *Physical Review* 98 (1955), pp. 1123–1126.
-
-[14] R. K. Sachs, “Gravitational Waves in General Relativity. VI: The Outgoing Radiation Condition,” *Proceedings of the Royal Society A* 264 (1961), pp. 309–338.
-
-[15] J. Lee and R. M. Wald, “Local Symmetries and Constraints,” *Journal of Mathematical Physics* 31 (1990), pp. 725–743.
-
-[16] V. Iyer and R. M. Wald, “Some Properties of Noether Charge and a Proposal for Dynamical Black Hole Entropy,” *Physical Review D* 50 (1994), pp. 846–864.
-
-[17] W. Donnelly and L. Freidel, “Local Subsystems in Gauge Theory and Gravity,” *Journal of High Energy Physics* 09 (2016), 102.
-
-[18] M. H. Stone, “On One-Parameter Unitary Groups in Hilbert Space,” *Annals of Mathematics* 33 (1932), pp. 643–648.
-
-[19] J. Dixmier, *Les C*-algèbres et leurs représentations*, Gauthier–Villars, 1964.
-
-[20] N. M. J. Woodhouse, *Geometric Quantization*, 2nd edition, Oxford University Press, 1992.
-
-## Conclusion
-
-Through the M1–M12 interfaces established in this paper, the complete source–history–geometry recursion of UGS forms, on its respective original admissible carriers, an upstream construction chain from classical geometry and boundary phase space to amplitude naturality, positive Hilbert representation, continuous physical time, and spectral–trace structure.
-
-The mathematical structure of UGS is not merely probabilistic recursion, nor a pre-given spacetime-geometric background. It is a generative structure that incorporates primitive sources, complete states, owner genealogy, active history, typed residuals, continuation kernels, original measures, and Radon–Nikodym provenance chains into one recursive object. Its geometric and information readouts share the same source state but retain different output types; its discrete recursive depth and the generation of continuous physical time also arise from different mathematical constructions. This does not mean that every UGS state has regular Lorentzian geometry, nor that arbitrary nonflat backgrounds, arbitrary infinite-dimensional sectors, or arbitrary downstream physical results automatically satisfy their respective conditions.
-
-The Stanford gravity paper provides specific downstream physical derivation routes. When its finite-clock, Gaussian, shear-focusing, black-hole, or semiclassical conditions separately hold, the upstream UGS interfaces given here can serve as the corresponding inputs. The downstream proofs are still completed by the Stanford paper's own derivations and assumptions. This is a one-way proof route from upstream to downstream and is not used in reverse as a premise for original UGS theorems.
-
-Across the global structure identified in this paper, M1–M7 convert the complete UGS structure into classical geometry and boundary phase-space inputs; M8–M12 convert the same mother structure into amplitude naturality, positive Hilbert representation, independent factorization, continuous-time evolution, and spectral contraction. This yields an upstream construction chain from endogenous source history to the gravity–quantum input architecture. The Stanford gravity paper provides the mathematical route to downstream results, while UGS provides an independent, traceable, source-history-preserving self-observing recursive mathematical structure as the generative origin of the mathematical inputs used there.
-
-Looking across the UGS proof paper as a whole, we may have found a purely infinite recursive mathematical structure that, through its own evolution and under certain constraints, can generate the physical universe in which we live. We will continue to investigate and substantiate this in subsequent publications of the complete UGS corpus.
-
-**Ace Huang@Azure Stars**
-
-2026-12-12
-
-<https://github.com/huangpinren7-super1/UGS-Open-Proof/tree/main>
-
-
 ## A.7 Original Equation-Number Preservation Crosswalk
 
 The following original numbered relations are reproduced here to preserve the source equation labels where the detailed English exposition uses expanded numbering in the technical-proof chapters.
@@ -8185,3 +8124,63 @@ J_{ji}(y)
 \]
 
 These equations are retained as original-number cross-references; the detailed derivations remain in the corresponding translated chapters. This crosswalk preserves source numbering without silently renumbering the underlying mathematical statements.
+
+## References
+
+[1] V. Chandrasekaran, *Algebraic Quantization of Gravity from the Null Cone*, preprint platform:2611.34924v1, 2026.
+
+[2] M. Pazy, *Regularity of the Evolution Equations with Non-Autonomous Perturbations in Banach Spaces*, preprint platform:1801.03361v3, 2018.
+
+[3] Y.-H. Lin, *Lyapunov–Schmidt Reduction*, lecture notes.
+
+[4] J. Bell, *Weak Symplectic Forms and Differential Calculus in Banach Spaces*, 2015.
+
+[5] M. Mantoiu and R. Purice, *On Frechet–Hilbert Algebras*, preprint platform:1406.7208v1, 2014.
+
+[6] M. Reed and B. Simon, *Methods of Modern Mathematical Physics I: Functional Analysis*, revised and enlarged edition, Academic Press, 1980.
+
+[7] J. Dixmier, *Les C*-algèbres et leurs représentations*, 2nd edition, Gauthier–Villars, 1969.
+
+[8] V. I. Bogachev, *Measure Theory*, Volumes I–II, Springer, 2007.
+
+[9] A. S. Kechris, *Classical Descriptive Set Theory*, Graduate Texts in Mathematics, Vol. 156, Springer, 1995.
+
+[10] O. Kallenberg, *Foundations of Modern Probability*, 3rd edition, Springer, 2021.
+
+[11] K. R. Parthasarathy, *Probability Measures on Metric Spaces*, Academic Press, 1967.
+
+[12] C. T. Ionescu Tulcea, “Mesures dans les espaces produits,” *Annales de l’Institut Henri Poincaré*, Section B, Vol. 7 (1949), pp. 208–211.
+
+[13] A. K. Raychaudhuri, “Relativistic Cosmology. I,” *Physical Review* 98 (1955), pp. 1123–1126.
+
+[14] R. K. Sachs, “Gravitational Waves in General Relativity. VI: The Outgoing Radiation Condition,” *Proceedings of the Royal Society A* 264 (1961), pp. 309–338.
+
+[15] J. Lee and R. M. Wald, “Local Symmetries and Constraints,” *Journal of Mathematical Physics* 31 (1990), pp. 725–743.
+
+[16] V. Iyer and R. M. Wald, “Some Properties of Noether Charge and a Proposal for Dynamical Black Hole Entropy,” *Physical Review D* 50 (1994), pp. 846–864.
+
+[17] W. Donnelly and L. Freidel, “Local Subsystems in Gauge Theory and Gravity,” *Journal of High Energy Physics* 09 (2016), 102.
+
+[18] M. H. Stone, “On One-Parameter Unitary Groups in Hilbert Space,” *Annals of Mathematics* 33 (1932), pp. 643–648.
+
+[19] J. Dixmier, *Les C*-algèbres et leurs représentations*, Gauthier–Villars, 1964.
+
+[20] N. M. J. Woodhouse, *Geometric Quantization*, 2nd edition, Oxford University Press, 1992.
+
+## Conclusion
+
+Through the M1–M12 interfaces established in this paper, the complete source–history–geometry recursion of UGS forms, on its respective original admissible carriers, an upstream construction chain from classical geometry and boundary phase space to amplitude naturality, positive Hilbert representation, continuous physical time, and spectral–trace structure.
+
+The mathematical structure of UGS is not merely probabilistic recursion, nor a pre-given spacetime-geometric background. It is a generative structure that incorporates primitive sources, complete states, owner genealogy, active history, typed residuals, continuation kernels, original measures, and Radon–Nikodym provenance chains into one recursive object. Its geometric and information readouts share the same source state but retain different output types; its discrete recursive depth and the generation of continuous physical time also arise from different mathematical constructions. This does not mean that every UGS state has regular Lorentzian geometry, nor that arbitrary nonflat backgrounds, arbitrary infinite-dimensional sectors, or arbitrary downstream physical results automatically satisfy their respective conditions.
+
+The Stanford gravity paper provides specific downstream physical derivation routes. When its finite-clock, Gaussian, shear-focusing, black-hole, or semiclassical conditions separately hold, the upstream UGS interfaces given here can serve as the corresponding inputs. The downstream proofs are still completed by the Stanford paper's own derivations and assumptions. This is a one-way proof route from upstream to downstream and is not used in reverse as a premise for original UGS theorems.
+
+Across the global structure identified in this paper, M1–M7 convert the complete UGS structure into classical geometry and boundary phase-space inputs; M8–M12 convert the same mother structure into amplitude naturality, positive Hilbert representation, independent factorization, continuous-time evolution, and spectral contraction. This yields an upstream construction chain from endogenous source history to the gravity–quantum input architecture. The Stanford gravity paper provides the mathematical route to downstream results, while UGS provides an independent, traceable, source-history-preserving self-observing recursive mathematical structure as the generative origin of the mathematical inputs used there.
+
+Looking across the UGS proof paper as a whole, we may have found a purely infinite recursive mathematical structure that, through its own evolution and under certain constraints, can generate the physical universe in which we live. We will continue to investigate and substantiate this in subsequent publications of the complete UGS corpus.
+
+**Ace Huang@Azure Stars**
+
+2026-12-12
+
+<https://github.com/huangpinren7-super1/UGS-Open-Proof/tree/main>
