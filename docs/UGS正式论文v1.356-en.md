@@ -441,3 +441,199 @@ The UGS structure directly generates the mathematical interfaces M1–M12 endoge
 - **Closed-form representation and spectral theorem:** a closed semibounded form and self-adjoint operator on the same Hilbert space; these do not automatically imply trace-class properties or finiteness of every spectral window.
 - **Hilbert-algebra trace theorem:** multiplication, involution, local units, and finite-pairing conditions in the original admissible algebra; it does not automatically extend to an arbitrary full operator algebra.
 
+
+### Step 3: The Actual Finite Causal Diamond
+
+The Internal Observation Lemma gives \(L_o(t)=x_o+tv_o\), while D16 gives the source-cell box center \(u_s\) and positive interior margin \(m_s\). Note that \(v_o\) and the center \(c_s\) of the M1 support ball are two distinct constructed quantities; they are not assumed equal. Define
+\[
+T_s=\min\left\{q_k>0:
+\begin{array}{l}
+[t_0-q_k/2,t_0+q_k/2]\subset I_o,\\[2pt]
+\dfrac{q_k}{2\epsilon}(\|c_s-v_o\|+r_s)<m_s
+\end{array}\right\}.
+\]
+Positivity follows from \(t_0\in\operatorname{int}I_o\), \(m_s>0\), and finiteness of all parameters. Taking the first feasible value in a fixed countable rational enumeration makes \(T_s\) Borel. The margin inequality controls both center drift and cone radius, so the entire closed diamond—not merely its center line—lies in the same event chart. In translated coordinates,
+\[
+g_s=-r_s^2dt^2+|dy|^2,
+\]
+and hence
+\[
+\overline{\mathcal D}_s=J^+(p_s)\cap J^-(q_s)
+=\{(t,y):t_-\le t\le t_+,
+\ \|y\|\le r_s\min(t-t_-,t_+-t)\}.
+\]
+The explicit generators \(k_\pm=(1,c_s\pm r_sn)\) satisfy \(g_s(k_\pm,k_\pm)=0\). On the caps, where \(dt=0\), the induced metric is positive definite. Their intermediate intersection is a sphere \(S^2\) of radius \(L_s=r_sT_s/2\), with area \(4\pi L_s^2>0\).
+
+### Step 4: Naturality and Countable Lifting
+
+R1 preserves the same source, owner, segment, and genuine chart overlap, so geometric quantities transform by the corresponding pullbacks. R3 is an actual state update: the geometry must be computed as
+\[
+\mathfrak D(X_{n+1})
+=\mathfrak D(\mathbb G_n(X_n,\xi)),
+\]
+and the parent and successor geometries are not required to be equal. Appending the deterministic Borel geometric readout to the finite path laws does not change the original complete kernel or its prefix marginals. The projective/countable versions of the Complete Recursive Closure Theorem and the Finite-to-Countable Evolution Theorem therefore give the countable lift on the declared target. At no point are residuals deleted, the physical subkernel renormalized, or the source denominator, owner genealogy, history, kernel, or RN/coarea provenance chain changed. \(\square\)
+
+The construction above makes the M1 source-local Lorentzian cone, the M2 oriented coframe and dual Plebanski field, and the M3 finite causal diamond with its boundary complex into Borel geometric readouts of the complete UGS state. They are derived from the same primitive source, owner genealogy, parent-dependent kernel, and original source measure, and are recomputed from the complete successor state at every genuine continuation. The velocity support of the selected source cell determines a local Lorentzian cone through a canonical rational selector; all other source destinations continue to propagate under the original complete recursion.
+
+### M1: Full-Source Support, Local Geometric Witness, and General R1 Chart Naturality
+
+The positive-mass single-cell argument for M1 has the limited task of establishing the existence of one legitimate Lorentzian witness chart. If \(K_x\) is the velocity support of the complete conditional kernel, the selected positive-mass ball \(B_r(c)\) only guarantees \(B_r(c)\subseteq K_x\) (under the corresponding support convention); it does not imply \(K_x=B_r(c)\). Thus the full-source-support cone is defined from the velocity support \(K_x\) of the complete conditional kernel, for example
+\[
+\mathcal C_x^+
+=\{(\tau,\xi):\tau\geq0,\ \xi/\tau\in K_x\},
+\]
+with its closed-cone extension at \(\tau=0\). Any theorem claiming to read out the full mother-source cone must use the complete \(K_x\) and its declared closure, convex hull, or regular envelope; it cannot replace it by a single ball cell.
+
+### M2: Constructive Coframe Theorem and the Holst Convention Shared with M6
+
+The conclusion of M2 is a constructive coframe theorem, not a uniqueness classification of all possible dynamical solutions or all Plebanski branches. Fix the internal Minkowski metric
+\[
+\eta_{IJ}=\operatorname{diag}(-1,1,1,1),
+\]
+and the oriented internal Levi-Civita convention \(\epsilon^{0123}=+1\), with lowered components determined by \(\eta\). Define
+\[
+\Sigma^{IJ}:=e^I\wedge e^J,
+\qquad
+(*_\eta X)^{IJ}:=\tfrac12\epsilon^{IJ}{}_{KL}X^{KL}.
+\]
+Then \((*_\eta)^2=-I\), and the dual simplicity branch is
+\[
+B^{IJ}:=(*_\eta\Sigma)^{IJ}
+=\tfrac12\epsilon^{IJ}{}_{KL}e^K\wedge e^L.
+\]
+On the invertible, oriented, time-oriented coframe branch, choose
+\[
+P^{IJ}:=B^{IJ}+\gamma^{-1}\Sigma^{IJ}
+=(*_\eta+\gamma^{-1}I)\Sigma^{IJ},
+\qquad \gamma\in\mathbb R\setminus\{0\}.
+\]
+Here \(\eta_{IJ}\) always denotes the internal metric and \(*_\eta\) always denotes the internal Hodge dual; they are not used as the same operator. What is fixed here is the dual-simplicity branch of M2 and the Holst map used by M6. The claim is not that UGS recursion itself automatically selects a unique dynamical solution space among all possible branches.
+
+The proof basis of this chapter consists of the Complete Recursive Closure Theorem / Finite-to-Countable Recursive Theorem, the UGS Finite-to-Countable Evolution Theorem, the Internal Observation Lemma and Recursive Projection Naturality Lemma, the Local Causal-Cone Construction Lemma / Global Geometric Lifting Lemma, the completed A0–A8 axioms, the Coframe Construction Theorem, and the Finite Causal-Diamond Construction and Finite-to-Countable Causal-Diamond Lifting Theorems. The formulas and itemized calculations in §§14.1–14.7 remain the full expanded proof of the present theorem.
+
+The purpose of this chapter is to prove that a Lorentzian spacetime can be generated endogenously from the UGS recursive structure. Accordingly, the common starting point of M1, M2, and M3 must be the same complete UGS state, the same primitive source, the same owner genealogy, the same parent-dependent continuation kernel, and the same recursive constructor. Geometric objects are deterministic readouts from within these source-native objects; they are not externally added states, and there is no “external observer.”
+
+The chapter establishes three mathematical interfaces in sequence:
+
+- **M1:** Generate a four-dimensional Lorentzian causal cone and its quadratic form from future directions in the actual source support, with a countable recursive realization on the declared regular geometric carrier.
+- **M2:** Decompose the Lorentzian quadratic form already generated by M1 into a canonical coframe, prove nondegeneracy, orientation, and time orientation, and construct the fixed dual Plebanski simplicity branch.
+- **M3:** Select a positive time width from the parent-state affine segment and source-cell chart of the same complete state, construct a finite causal diamond, and prove its null sheets, spacelike caps, common corner, Borel measurability, and compatibility with countable-depth recursion.
+
+### 14.0.1 Original UGS State and Notation
+
+We retain the authoritative state dictionary from the Complete Recursive Closure Theorem:
+\[
+X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
+\Gamma_n,P_n,I_n,K_n,D_n).
+\]
+The components retain the definitions given in the preceding UGS foundations.
+
+The one-step UGS feedback is
+\[
+X_n\xrightarrow{\mathcal O_n}V_n
+\xrightarrow{\Lambda(V_n,d\xi)}\xi_{n+1}
+\xrightarrow{\mathbb G_n}X_{n+1}
+\xrightarrow{\mathcal O_{n+1}}V_{n+1},
+\]
+equivalently,
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),
+\qquad
+\xi_{n+1}\sim
+\Lambda(\mathcal O_n(X_n),d\xi),
+\]
+with complete one-step transition kernel
+\[
+K_n(x,B)=\int
+\mathbf1_B(\mathbb G_n(x,\xi))
+\,\Lambda(\mathcal O_n(x),d\xi).
+\]
+The range of (14.16) is the complete destination space consisting of physical and typed-residual outcomes. If these two measurable disjoint parts are denoted by
+\[
+\mathsf X_{n+1}^{\rm phys}
+\quad\text{and}\quad
+\mathsf X_{n+1}^{\rm typed},
+\]
+then
+\[
+K_n(x,\mathsf X_{n+1}^{\rm phys})
++K_n(x,\mathsf X_{n+1}^{\rm typed})=1.
+\]
+
+### 14.0.2 Shared Proof Principles for the Three Interfaces
+
+Starting from (14.13)–(14.16), M1–M3 share four rules:
+
+1. **Same source:** every geometric quantity is derived from the same primitive source and actual successor kernel; no independent random mark is introduced.
+2. **Count each owner once:** the same primitive owner is integrated only once in the source integral; geometric appearances and chart aliases do not create new source owners.
+3. **Measure fidelity:** source restriction, pushforward, and chart representation retain their respective original denominators and RN cocycles; no branch-specific renormalizer is introduced.
+4. **Complete-state recursion:** under a genuine parent-to-child update, geometric objects are recomputed from the complete successor state. Parent and successor geometries are not required to coincide. For an R1 chart re-expression of the same physical state, the corresponding geometric naturality is required and proved.
+
+The four-dimensional tangent space used by M1 comes from the parent-state affine physical segment in the Internal Observation Lemma and the geometric-germ/tangent extraction in the Internal Observation Lemma–Recursive Projection Naturality Lemma.
+
+### 14.1.1 Parent-State Affine Segment and Actual Velocity Readout
+
+On a registered regular source cell, let \(o\) be an active primitive owner. The parent-state affine segment in the Internal Observation Lemma is
+\[
+L_o(t)=a_o+tv_o,\qquad t\in I_o,
+\]
+where \((a_o,v_o,I_o)\) are derived from the source/owner/segment genealogy in the complete state \(X_n\). In particular, \(v_o\) is not an externally prescribed coordinate velocity; it is the physical velocity read out from the same primitive mark by the actual segment converter.
+
+For each successor mark \(z\), denote the source-local velocity readout by
+\[
+v_n(X_n,z)\in\mathbb R^3.
+\]
+Using the genuine parent-state-dependent continuation kernel \(K_n(X_n,dz)\), define the velocity pushforward measure
+\[
+\lambda_{X_n}(A)
+=K_n(X_n,\{z:v_n(X_n,z)\in A\}),
+\qquad A\in\mathcal B(\mathbb R^3).
+\]
+If restricting to a registered Borel source cell \(A_0(X_n)\), use the unnormalized restriction
+\[
+\lambda_{X_n,A_0}
+=(v_n(X_n,\cdot))_*
+\bigl(K_n(X_n,\cdot)|_{A_0(X_n)}\bigr).
+\]
+The future tangent directions read from actual velocity marks and affine segments are
+\[
+\delta_{X_n}(z)=(1,v_n(X_n,z))
+\in\mathbb R\oplus\mathbb R^3.
+\]
+Thus the source-local direction cone is
+\[
+C_{X_n,A_0}^+
+=\overline{\operatorname{cone}}
+\{(1,v):v\in\operatorname{supp}\lambda_{X_n,A_0}\}.
+\]
+Equation (14.24) uses only genuinely admissible successor marks. The direction cone is the result of the complete UGS recursion as read out geometrically.
+
+### 14.1.2 Local Geometric Germ: Extraction from a Common Parent-State Source Cell
+
+The role of the geometric germ is to convert recursive history, first-root ordering, forbidden-set constraints, and owner genealogy into a local geometric carrier in physical position/direction space. The canonical object in the Internal Observation Lemma is
+\[
+\mathsf J_n(\alpha_{\rm src,n},\tau,\Gamma)
+=\operatorname{Germ}_{x_o(\tau)}
+\bigl(\mathcal S_n(\alpha_{\rm src,n},\tau,\Gamma)\bigr).
+\]
+Here \(\alpha_{\rm src,n}\) records only common parent-state source data: the primitive parent-state mark, owner genealogy, branch-invariant pointer/segment genealogy, and generation depth. The set \(\mathcal S_n\) is the common-source-cell section in the specified primitive physical-position coordinates. Its constraints are jointly determined by the parent-state affine segment, first-root inequalities, the hard-core/forbidden-set provenance chain, and owner/segment genealogy.
+
+On the registered regular finite semialgebraic source-cell stratification, the germ extractor of the Internal Observation Lemma is Borel. Theorem 5.2 of that lemma gives the recursive-update square
+\[
+\mathsf J_{n+1}\circ\mathsf A_n
+=\mathsf U_n^{\rm geom}
+\circ(\mathsf J_n,\operatorname{id}_{z_{n+1}}).
+\]
+Thus the change in the geometric germ from parent to genuine successor is a derived update of the original UGS constructor. If the source/owner/segment provenance needed by the germ extractor is incomplete, or the source cell lies on a nonregular stratum involving ties, tangencies, or near-aliases, a smooth germ must not be fabricated; that part remains in the existing typed geometric residual.
+
+### 14.1.3 Division of Labor between Germ and Local Patch
+
+The D16 geometric-projection naturality theorem completes the step from a germ to a usable spatial chart:
+\[
+\mathsf{Patch}_n
+=\mathsf{Sel}_{\rm rat}\circ\mathsf{Cell}_n\circ\mathsf J_n.
+\]
+An abstract germ alone does not determine an actual local patch of fixed scale. The genuine carrier is supplied by the same parent-state source cell/chart, after which a pre-fixed rational compact-box basis selector chooses the first admissible box. For a registered regular source cell with nonempty interior, this choice is unique and Borel and satisfies the required diameter bound.
+
+This is especially important for M3: the diamond must lie entirely inside an actual event chart, not merely inside an abstract tangent fiber.
+
