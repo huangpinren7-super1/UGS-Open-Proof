@@ -2899,7 +2899,7 @@ The Internal Observation Lemma/D16 chart and the M4/M5 optical/characteristic fi
 For any unordered source-local segment pair \(e=(L,L')\), set
 \[
 r_e=a_L-a_{L'},\qquad
-w_e=V_L-V_{L'},
+w_e=V_L-V_{L'}.\tag{15.109}
 \]
 and
 \[
@@ -2920,7 +2920,7 @@ Let \(o(\tau)\) be the anchor owner specified by the ordered owner genealogy, an
 \epsilon^{-1}
 \left(\mathcal S_n(\alpha,\tau,\Gamma)-x_o(\alpha)\right)
 \right].
-}
+}\tag{15.111}
 \]
 The Internal Observation Lemma theorem holds on registered regular finite semialgebraic source contexts: when parent-state affine coefficients, anchor owner, forbidden-set centers, and constraint coefficients are Borel functions on the common source quotient, germ extraction is Borel. If every quotient fiber also fixes the source/owner/segment genealogy above, the germ is invariant on that quotient fiber. If a coarse quotient deletes the parent-state physical mark, owner genealogy, segment pointers, or forbidden-set provenance chain, the existing theorem does not permit the same fiber-invariance claim; that part remains a typed geometric residual.
 
