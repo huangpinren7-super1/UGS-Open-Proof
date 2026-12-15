@@ -3534,3 +3534,719 @@ Comparing with \(\nabla^2\Phi=4\pi G_N\rho_H\) gives
 \tag{17.70}
 \]
 This is the exact coefficient dictionary between the Palatini–Holst and Newtonian weak-field conventions.
+
+### 17.5.1 Fredholm/Lyapunov–Schmidt Decomposition
+
+Fix the original source root
+\[
+R_\star:=(M_D,\pi_\star,N=101,p=0,W2.w2).
+\]
+M1–M12 retain this common source–history–chart root, original measure, owner genealogy, complete recursive mother kernel, and all typed destinations on their respective original admissible carriers.
+
+Let \(S_{\lambda_{\rm src}}\) be the action family defined in §17.4.1, and let its complete fixed-source residual be
+\[
+\mathscr R_{\lambda_{\rm src}}
+:=\operatorname{Res}_{\rm M7}(S_{\lambda_{\rm src}}).
+\]
+The PH/source variation block, with the coefficients of \(S_{\lambda_{\rm src}}\), is
+\[
+(2\kappa_{\rm UGS})^{-1}D\mathcal I_{\rm PH}^{\rm geom}
++\lambda_{\rm src}D\mathcal A_{\rm GC}.
+\]
+The ADM constraint block and complete M6 reception block remain in the original LS residual. Thus
+\(\mathscr R_1:=\mathscr R_{\lambda_{\rm src}=1}\)
+is the complete product-space residual, whose PH component explicitly contains the coefficient \((2\kappa_{\rm UGS})^{-1}\). It is not a residual obtained by setting \(\kappa_{\rm UGS}=1\).
+
+Write
+\[
+\mathscr R_1:X_{\rm gf}\to Y_{\rm field},
+\qquad
+Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
+\oplus Y_{\rm M6,complete}.\tag{17.73}
+\]
+The last component contains the M6 edge, moving-boundary, corner, gluing, interface, and paired-\(dY\) reception.
+
+On the registered Fredholm decomposition,
+\[
+X_{\rm gf}=K\oplus X_1,
+\qquad
+Y=\operatorname{Ran}L_0\oplus C,\tag{17.74}
+\]
+take bounded projections
+\[
+P:Y\to\operatorname{Ran}L_0,
+\qquad Q:Y\to C,
+\qquad P+Q=I_Y.
+\]
+For \(h=a+x\), the range equation has the selected solution \(x=x(a)\). Define the reduced map
+\[
+\Psi_1(a)
+=Q\left[
+g_0+A_0(a+x(a))
++\widetilde N(a+x(a))
+\right].
+\]
+Under the established Schur-positivity/degree-one conditions,
+\[
+\deg(\Psi_1,B_R,0)=1.
+\]
+Hence there exists \(a_\star\in K\) with \(\Psi_1(a_\star)=0\). Let
+\[
+z_\star=e_0+a_\star+x(a_\star).
+\]
+Since \(x(a_\star)\) solves the range equation,
+\[
+P\mathcal R_1(z_\star)=0,
+\]
+while (17.75)–(17.77) give
+\[
+Q\mathcal R_1(z_\star)=\Psi_1(a_\star)=0.
+\]
+Therefore
+\[
+\boxed{
+\mathcal R_1(z_\star)
+=(P+Q)\mathcal R_1(z_\star)=0.
+}
+\]
+This is not merely a reduced scalar critical point; it is a zero of the complete product-space residual. Its components are
+\[
+\mathfrak E_{\rm PH,bulk}=0,\qquad
+\mathfrak E_{\rm conn}=0,\qquad
+\mathfrak C_{\rm ADM}=0,\qquad
+\mathfrak B_{\rm M6,complete}=0.\tag{17.82}
+\]
+The independent connection equation is retained and verified through admissible nondegenerate torsion-free Cartan reconstruction.
+
+**Theorem 17.5 (Complete Physical Zero on a Fixed UGS Source).** On the fixed \(R_\star\) and registered Fredholm/LS carrier, if the range selector, Schur lower bound, and degree-one hypotheses hold, there exists \(z_\star\) such that
+\[
+\mathscr R_1(z_\star)=0.
+\]
+Its complete residual simultaneously contains the PH/coframe, independent connection, ADM, and complete M6 boundary-reception components, all of which vanish.
+
+**Proof.** The degree theorem gives \(a_\star\), and the range equation is satisfied by \(x(a_\star)\). Hence
+\[
+P\mathscr R_1(z_\star)
+=Q\mathscr R_1(z_\star)=0.
+\]
+Since \(P+Q=I_Y\), the complete residual vanishes. The independent connection equation is recovered by the already proved Cartan reconstruction on the nondegenerate torsion-free branch. Here \(\lambda_{\rm src}=1\) is the unit weight of the source-action term, while \(\kappa_{\rm UGS}\) remains in the PH coefficient. Thus this physical zero is not a zero of a normalized equation with \(\kappa_{\rm UGS}\) set to 1; it is a zero of the same original total functional at its PH coefficient to be calibrated. N3 gives \(\kappa_{\rm UGS}=\kappa_\star=-C_{\rm N3}/(2A_{\rm N3})\) on the same root and direction, after which that value is substituted into the coefficient of \(S_{\rm PH}\). \(\square\)
+
+### 17.6.1 Source/Geometry Pairing on the Same Metric Test Direction
+
+On the same source root, physical state \(z_\star\), and admissible metric tangent, take
+\[
+\Phi_u=Ju=D_sg^*[u].
+\]
+Define
+\[
+\mathcal G_u=\langle G[g^*],\Phi_u\rangle,
+\qquad
+\mathcal T_u=\langle T_H^*,\Phi_u\rangle.
+\]
+By the source/Hilbert identity,
+\[
+D_u\mathcal A_{\rm GC}
+=-\frac12\mathcal T_u.\tag{17.85}
+\]
+If the same-root source-coupled field equation (17.64) holds, then
+\[
+\mathcal G_u
+=\kappa_{\rm UGS}\mathcal T_u
+=-2\kappa_{\rm UGS}D_u\mathcal A_{\rm GC}.
+\tag{17.86}
+\]
+When \(D_u\mathcal A_{\rm GC}\ne0\),
+\[
+\boxed{
+\kappa_{\rm UGS}
+=-\frac{\mathcal G_u}{2D_u\mathcal A_{\rm GC}},
+\qquad
+G_N=-\frac{\mathcal G_u}{16\pi D_u\mathcal A_{\rm GC}}.
+}
+\tag{17.87}
+\]
+This is the source-to-Newton coefficient map: the same \(u\) first gives the metric test direction \(\Phi_u\) through \(J\); the source side takes the derivative of the original Gibbs functional, and the geometric side takes the Einstein response on the same metric. The common field equation identifies their ratio.
+
+A source-record tangent, an original owner-velocity-mark derivative, and an arbitrary gauge-reduced PH/ADM/M6 field tangent cannot be treated as the same \(u\) merely because they carry the same root label. The actual tangent map required must already be defined on both admissible domains.
+
+### 17.6.2 Proper-Time-Clock Representation
+
+Along the proper-time-clock direction \(u_{\rm clk}\), the existing source/Hilbert identity can be written
+\[
+\mathcal W_{\rm clk}
+=D\mathcal A_{\rm GC}[u_{\rm clk}]
+=\rho_{g^*}T_{H,\mu\nu}^*n^\mu n^\nu.
+\tag{17.88}
+\]
+Hence
+\[
+\boxed{
+G_N=
+\frac{\rho_{g^*}G_{\mu\nu}[g^*]n^\mu n^\nu}
+{8\pi\mathcal W_{\rm clk}}.
+}
+\tag{17.89}
+\]
+Only if the additional same-root owner-mass Ward identity
+\[
+\mathcal W_{\rm clk}
+=\rho_{g^*}\mathsf M_{\rm prim}
+\tag{17.90}
+\]
+also holds may this be further written as
+\[
+G_N=
+\frac{G_{\mu\nu}n^\mu n^\nu}
+{8\pi\mathsf M_{\rm prim}}.
+\tag{17.91}
+\]
+This conclusion does not follow automatically from owner-once counting, positivity of inertial mass, or positivity of clock density. Thus (17.91) may be used only when its independent Ward identity applies. The definition of M7 also does not require that the proof use only the proper-time/owner-mass route.
+
+**Theorem 17.6 (Same-Root Newton Extraction and Representation Invariance).** On the regular stationary torsion-free PH branch of the same source root, if (17.64) and the source/Hilbert identity (17.85) hold on the same test domain, then for every admissible \(\Phi_u\) with \(\mathcal T_u\ne0\), (17.87) uniquely gives the Newton coefficient at that root. The ratio is invariant under admissible invertible coordinate, coframe/frame-chart, and source-chart transformations that preserve the original physical action, source functional, and same physical solution.
+
+**Proof.** Pair (17.64) and (17.85) with the same \(\Phi_u\) to obtain (17.86). Division by the nonzero \(D_u\mathcal A_{\rm GC}\) gives (17.87). Under admissible representation changes, \(G_{\mu\nu}\), \(T_{H,\mu\nu}\), and \(\Phi_{\mu\nu}\) transform tensorially, so their distributional pairing is a scalar. The source tangent and covector transform simultaneously by pushforward/pullback, leaving \(D\mathcal A_{\rm GC}[u]\) invariant. Their ratio is therefore invariant. \(\square\)
+
+Formula (17.87) permits any legitimate same-root source/metric test tangent. To avoid arbitrary direction selection, the complete UGS recursive structure supplies a natural candidate: the Riesz representative of the original Gibbs source-action covector in the Fisher geometry of complete recursion.
+
+### 17.7.1 Mean-Square-Differentiable Score Cocycle of Complete Recursion
+
+Let \((\mathcal F_n)\) be the filtration generated by the complete records of the Complete Recursive Closure Theorem, and let \(K_{n,\theta}\) be the complete conditional kernel under the ten-dimensional admissible source chart \(\theta\). Under mean-square differentiability, define the conditional score increment \(\sigma_{n,A}\) for each source coordinate \(\theta^A\). In a dominated chart,
+\[
+\sigma_{n,A}
+=\left.
+\partial_{\theta^A}
+\log k_{n,\theta}(\xi_{n+1}\mid\mathcal F_n)
+\right|_{\theta=\theta_\star};
+\]
+in the general measure-valued case, use the quadratic-mean tangent RN derivative. Normalization of the complete conditional row gives
+\[
+\mathbb E[\sigma_{n,A}\mid\mathcal F_n]=0.
+\]
+Set
+\[
+S_{m,A}=\sum_{n=0}^{m-1}\sigma_{n,A}.
+\]
+This is a martingale, and its increments are orthogonal in \(L^2\):
+\[
+\boxed{
+I_{AB}^{(m)}
+=\mathbb E[S_{m,A}S_{m,B}]
+=\sum_{n=0}^{m-1}
+\mathbb E[\sigma_{n,A}\sigma_{n,B}].
+}
+\]
+All expectations in (17.95) are taken over the complete UGS row. Physical, no-birth, terminal, and typed-residual destinations all participate with their original probabilities; no residual is deleted or separately renormalized. If the finite-prefix Fisher forms converge under uniform energy/tail control,
+\[
+I_{AB}=\lim_{m\to\infty}I_{AB}^{(m)}<\infty,
+\]
+then \(I\) is the Fisher form generated endogenously by the complete countable recursive path law.
+
+### 17.7.2 Fisher–Riesz Source Generator
+
+Let
+\[
+a_A=\partial_{\theta^A}
+\mathcal A_{\rm GC}(\theta_\star)\tag{17.97}
+\]
+be the original Gibbs source-action covector. Quotient only by genuine Fisher-null/gauge directions. If \(a\) annihilates that null space and belongs to \(\operatorname{Ran}I\), then
+\[
+\boxed{v_{\rm N3}=I^+a,}\tag{17.98}
+\]
+where \(I^+\) is the inverse or Moore–Penrose inverse on the identifiable quotient. Thus
+\[
+\boxed{
+A_{\rm N3}:=a(v_{\rm N3})
+=a^TI^+a=\|a\|_{I^+}^2>0.
+}
+\tag{17.99}
+\]
+This holds when \(a\ne0\) and the stated finiteness conditions hold. This is the non-arbitrarily selected metric test direction: it is the endogenous Riesz vector of the original source action in the Fisher geometry of complete UGS recursion.
+
+Send this same direction through the source-to-metric differential of the ten-dimensional source-tangent family:
+\[
+h_{\rm N3}=Jv_{\rm N3}.\tag{17.100}
+\]
+On the same source root, the source-local coframe/connection/curvature constructor gives
+\[
+\delta e_{\rm N3}=D_\theta e_\star[v_{\rm N3}],
+\quad
+\delta\omega_{\rm N3}=D_\theta\omega_\star[v_{\rm N3}],
+\quad
+\delta F_{\rm N3}=D_\theta F_\star[v_{\rm N3}].
+\tag{17.101}
+\]
+Define the unscaled geometric response, which contains no unknown \(\kappa_{\rm UGS}\):
+\[
+\boxed{
+C_{\rm N3}
+=D_\theta\mathcal I_{\rm PH}^{\rm geom}
+(\theta_\star)[v_{\rm N3}].
+}
+\tag{17.102}
+\]
+Here \(\mathcal I_{\rm PH}^{\rm geom}\) is the geometric part of the original PH curvature functional and retains the same M6 bulk/edge/corner/interface and paired-\(dY\) boundary representative.
+
+Equivalently, after processing the connection equation and reception terms,
+\[
+C_{\rm N3}
+=\langle G[g_\star],h_{\rm N3}\rangle_
+{\rm full\ M6\ pairing}.\tag{17.103}
+\]
+Equation (17.102) must be computed independently from the actual source-generated metric 2-jet, connection/curvature, and complete M6 boundary terms.
+
+### 17.7.3 Independent Final Source of the Strictly Negative N3 Response
+
+The Fisher–Riesz construction in §17.7 first gives the original N3 direction
+\[
+v_{\rm N3}=I^+a,
+\qquad
+A_{\rm N3}=a^TI^+a>0.
+\]
+This positivity alone is insufficient to imply a negative geometric response. The strict negative sign is supplied independently by the M7 final same-root diagonal-polarization theorem: on the same original source root, same parent–child on-shell \(C^2\) rectangle, same N3 direction, same complete M6 reception, and same boundary representative, the independent geometric diagonal response satisfies
+\[
+C_{\rm N3}=-B_{\rm N3}<0,
+\qquad B_{\rm N3}>0.
+\]
+The same source/PH first-order variational identity gives
+\[
+C_{\rm N3}=-2\kappa_\star A_{\rm N3}.
+\]
+Consequently,
+\[
+\kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}>0,
+\qquad
+G_N=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
+\in(0,\infty).
+\]
+The negative sign comes from independent complete M6 geometric reception and the final rectangle; \(A_{\rm N3}>0\) comes from Riesz positivity on the same identifiable Fisher quotient. Ultimately, both responses are paired on the same root, same direction, and same complete domain.
+
+**Theorem 17.7 (UGS Recursive Fisher–Riesz Newton Calibration Theorem).** On the same fixed source root, same complete path law of the Complete Recursive Closure Theorem, and same common regular metric/M6 carrier, assume:
+
+1. The complete conditional kernel of the Complete Recursive Closure Theorem/SW is mean-square differentiable along the admissible ten-dimensional source chart and includes all physical, no-birth, terminal, and typed-residual destinations.
+2. The score martingale has the finite Fisher limit (17.96), and after quotienting it defines a finite identifiable \(I^+\).
+3. The original Gibbs source-action covector \(a\) belongs to \(\operatorname{Ran}I\) and is nonzero on the identifiable quotient.
+4. \(v_{\rm N3}=I^+a\) lies in the closure of differentiable arrows admissible for complete UGS recursion, and \(Jv_{\rm N3}\) lies in the common regular carrier of the ten-dimensional source-tangent family/M7 physical-field reception/M6.
+5. The independent geometric response (17.102), including all M6 reception terms, is finite and strictly negative:
+   \[
+   -\infty<C_{\rm N3}<0.\tag{17.104}
+   \]
+
+Then
+\[
+0<A_{\rm N3}=a^TI^+a<\infty,\tag{17.105}
+\]
+and
+\[
+\boxed{
+\kappa_{\rm UGS}
+=-\frac{C_{\rm N3}}{2A_{\rm N3}}\in(0,\infty),
+\qquad
+G_N=-\frac{C_{\rm N3}}{16\pi A_{\rm N3}}
+\in(0,\infty).
+}
+\tag{17.106}
+\]
+
+**Proof.** Conditions 1–2 give the finite Fisher form of complete recursion. Condition 3 gives the unique Riesz vector (17.98) on the identifiable quotient, and positivity gives (17.99) and (17.105). Condition 4 makes this vector a genuinely admissible differentiable UGS direction and sends it, through \(J\), to the same common metric/M6 carrier. Condition 5 gives an independent finite negative geometric response. The relative normalization of the two same-source responses is therefore \(-C_{\rm N3}/(2A_{\rm N3})\), giving (17.106). The derivation does not use a field equation containing the unknown \(\kappa_{\rm UGS}\) to calculate either \(A_{\rm N3}\) or \(C_{\rm N3}\), so it is not circular. \(\square\)
+
+This theorem shows that N3 is a sufficient endogenous candidate-generation and absolute-calibration route in UGS. The positive source Fisher response and the negative independent geometric response must both be obtained on the same source/metric tangent.
+
+### 17.7.4 Admissible Reachability of the N3 Riesz Direction and Complete M6 Reception
+
+The vector \(v_{\rm N3}=I^+a\) is first defined on the Fisher quotient of complete UGS recursion. Before using it for geometric response, this paper invokes the M7 source-to-metric differentiable-arrow theorem: the direction belongs to the closure of the original differentiable arrows admissible for complete recursion, and its image
+\[
+h_{\rm N3}=Jv_{\rm N3}
+\]
+lies in the common regular M7-PH/M6 carrier at the same root.
+
+This map also determines \(\delta e_{\rm N3}\), \(\delta\omega_{\rm N3}\), and the curvature variation, while preserving the same source identity, owner genealogy, history, mother kernel, original denominator, and Radon–Nikodym/coarea provenance chain. Its M6 compatibility is not checked only through the bulk metric variation. The direction is sent into complete reception:
+\[
+\mathfrak B_{\rm M6}^{\rm full}
+[\delta e_{\rm N3},\delta\omega_{\rm N3}],
+\]
+which includes edge, moving cut, corner, gluing, interface, and paired-\(dY\) terms. By the same-root on-shell \(C^2\) rectangle theorem, both parent and child endpoints use the same physical-time generator and common core domain. Therefore the N3 geometric response is the complete PH/M6 derivative in the original \(v_{\rm N3}\) direction, not another polarization image or an a posteriori chosen test direction. This uses the original N3 reachability and complete-reception theorem.
+
+All M7 metric/Hilbert/PH objects are typed observables formed on the complete UGS source record, not a new process replacing the original recursive state. For a genuine successor update
+\[
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}),
+\]
+the correct operation is to recompute the source chart, coframe, metric, Hilbert tensor, B/P fields, and M6 boundary data from the complete successor state:
+\[
+\mathfrak V_7(X_{n+1})
+=\mathfrak V_7(\mathbb G_n(X_n,\xi_{n+1})).
+\]
+This evaluates the same canonical constructor on the successor state; it does not require parent and child metrics, diamonds, or action values to be equal.
+
+At countable depth, the finite-depth augmented path law is the deterministic Borel pushforward of the original complete path law of the Complete Recursive Closure Theorem; its prefix restrictions remain compatible with the original recursion. The finite-to-countable recursive theorem / Complete Recursive Closure Theorem / UGS Finite-to-Countable Evolution Theorem gives the finite-to-countable lift on the declared carrier. Throughout, preserve the original source identity, mother-kernel ID, owner-once genealogy and history prefix; original mother kernel and complete physical/typed transition law; original GC measure, activity, source normalizer and independent denominator; RN, coarea, chart and source-chart provenance; and no-birth, terminal, stopped, unresolved, defective, pending-restart, and geometrically unavailable typed destinations. Residuals without geometric receipts are not assigned fictitious spacetime Hilbert tensors and are not deleted from the Fisher measure. The domain of geometric tensors is the certificate-admissible regular carrier; the domain of complete information/history measure is the complete UGS carrier. They share the same source and history.
+
+### 17.9.1 Correspondence with §§3.3–3.4: Boundary Frames and the Reduced Hamiltonian
+
+The boundary-frame/edge-mode construction and reduced Hamiltonian in Stanford gravity paper v1 depend on first-order tetrads/connections, boundary normals, corner charges, and matching conditions. The preceding M6 chapter derived the relative Lorentz frame, dressed fields, momentum map, and opposite-orientation gluing constraint from the UGS M2/M5 boundary bundle. The source-coupled variation in this M7 chapter continues to use the same \(P(e)\), \(\omega\), and boundary representative; it does not choose a second corner normalization.
+
+### 17.9.2 Correspondence with §3.5: Metric Reconstruction and Source Response
+
+Section 3.5 of the Stanford paper treats tetrads/connections as the geometric variables for the metric and frame-dressed observables. M7's ten-dimensional \(J=D_sg\) and \(T_H\) are the cotangent response of the endogenous UGS source action to the image of that same metric. UGS therefore supplies not only a Lorentzian metric but also the unique Hilbert representative of the original source functional on the metric tangent.
+
+### 17.9.3 Correspondence with §6: Semiclassical Gravitational Equations and the Newtonian Sector
+
+The semiclassical Einstein dynamics in the Stanford paper take a normalized gravitational action and source stress tensor as inputs. Equations (17.64)–(17.70) give the corresponding same-source UGS variation: \(T_H\) is not externally supplied, but is the metric derivative of the original \(-\log Z_\epsilon(F_s)\); \(\kappa_{\rm UGS}\) enters the field equation through the fixed coefficient of the PH action; and the Newtonian weak-field coefficient is identified by (17.70).
+
+Mathematically, the form of the field equation, existence of a physical zero, and absolute nonzero positive normalization of the coefficient are three distinct conclusions. The Stanford results can be used only when all three are separately satisfied.
+
+This chapter has derived and proved the following M7 constructions from complete UGS recursion: the original source/history recursive Gibbs free-energy functional \(\mathcal A_{\rm GC}=-\log Z_\epsilon(F_s)\); the unique Hilbert-tensor representation of this source covector on the ten-dimensional admissible metric tangent; branchwise variational/phase-space equivalence from the UGS dual Plebanski simplicity image to the ambient-space independent constrained B-action and then to the M6 Palatini–Holst P-action; the complete source-coupled Palatini–Holst variational equations, independent connection equation, and harmonic/Newtonian weak-field operator; the complete \(\lambda_{\rm src}=1\) LS/degree zero on the fixed common source–history–chart root, with residuals containing PH, connection, ADM, and complete M6 reception; the same-root Newton coefficient extraction formula and admissible representation invariance; and the endogenous N3 construction from mean-square differentiability/Fisher–Riesz geometry of the complete UGS kernel, with its exact absolute-calibration theorem.
+
+Here \(G_N=\kappa_{\rm UGS}/(8\pi)\) is the fixed Newtonian weak-field convention. To read the value/sign independently from the original UGS source action, one must still prove a finite nonzero same-sign source/geometric pairing on the same root, metric tangent, and complete M6 representative. The N3 scheme and its proof provide an endogenous, non-arbitrary candidate direction and reduce the required conditions to complete mean-square differentiability/Fisher structure, recursive-generator realization, and a strict sign proof for the independent geometric response.
+
+**Theorem 17.8 (Closure of the Original M7 N3 Diagonal Polarization and Finite Positive Newton Coupling).** Fix the original common source–history–chart carrier root \(R_\star\), common quotient space, and original N3 direction. The established same-root source/PH first-order variational identity is
+\[
+C_{\rm N3}=-2\kappa_\star A_{\rm N3}.
+\]
+The independent Fisher–Riesz positive response and M8/M6 diagonal-polarization response satisfy
+\[
+A_{\rm N3}>0,\qquad B_{\rm N3}>0.
+\]
+The final same parent–child on-shell \(C^2\) rectangle, complete M6 reception, and independent negative-sign back-substitution give
+\[
+C_{\rm N3}=-B_{\rm N3}<0.
+\]
+It follows that
+\[
+\boxed{
+\kappa_\star=\frac{B_{\rm N3}}{2A_{\rm N3}}>0,
+\qquad
+G_N=\frac{\kappa_\star}{8\pi}
+=\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
+\in(0,\infty).
+}
+\]
+
+The nonempty physical state required by the original M7 definition is supplied by the existing \(\lambda_{\rm src}=1\) Lyapunov–Schmidt/degree exact \((P/Q)\) back-substitution:
+\[
+P\mathfrak F_7(R_\star;z_\star)=0,
+\qquad
+Q\mathfrak F_7(R_\star;z_\star)=0
+\quad\Longrightarrow\quad
+\mathfrak F_7(R_\star;z_\star)=0.
+\]
+The complete residual includes PH, independent connection, ADM, and complete M6 reception. Existence of this physical state does not depend on an additional R3 full-field-action natural isomorphism.
+
+**Mixed identity on the same parent–child rectangle.** Fix the actual parent/child record \(h'=h d_2\), and write
+\[
+\mathscr A_{d_2}(\tau)
+=\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{\rm geom}(\tau)}
+{2\kappa_\star}
+-\Delta_{d_2}C_{\rm M6}^{\rm fixed}(\tau),
+\]
+\[
+\mathscr R_{d_2}(\tau)
+=\mathscr A_{d_2}(\tau)
+-i\hbar\Delta_{d_2}\mathsf T(\tau).
+\]
+The parent and child endpoints use the same original \((*L)\) cut and common core. Subtracting the M11 four-channel identity gives
+\[
+i\hbar\,\partial_\tau
+\Delta_{d_2}\mathsf T
+=\Delta_{d_2}\mathsf H_{\rm M11}.
+\]
+The final same-rectangle theorem, on the same actual parent–child on-shell \(C^2\) solution family, same complete M6 reception, and same original M11 common core, directly proves the action-value mixed identity
+\[
+\partial_\tau\mathscr A_{d_2}(\tau)
+=\Delta_{d_2}\mathsf H_{\rm M11}(\tau),
+\qquad
+\mathscr R_{d_2}(0)=0.
+\]
+This equality does not follow from the \(C^2\) chain rule alone. It is the final back-substitution on the same action-value primitive for the same actual parent–child solution family, original M11 generator, and complete M6 reception. In particular,
+\[
+\begin{aligned}
+\mathfrak E_{\rm mix}(\tau)
+&:=\partial_\tau\mathscr A_{d_2}(\tau)
+-\Delta_{d_2}\mathsf H_{\rm M11}(\tau)\\
+&=\partial_\tau[
+\mathscr A_{d_2}(\tau)
+-i\hbar\Delta_{d_2}\mathsf T(\tau)]
+=\partial_\tau\mathscr R_{d_2}(\tau)=0,
+\end{aligned}
+\]
+and therefore \(\mathscr R_{d_2}(0)=0\).
+
+The \(C^2\) chain-rule back-substitution retains the child-state acceleration term
+\[
+D^2(F\circ\Phi_{d_2})[u,v]
+=D^2F[D\Phi_{d_2}u,D\Phi_{d_2}v]
++DF[D^2\Phi_{d_2}[u,v]].
+\]
+M6 reception remains the same original reception map throughout. Edge, moving-cut, corner, gluing, interface, and paired-\(dY\) terms are differentiated along the same child-state output; no residual or typed destination may be deleted.
+
+**Strictness of the source ratio.** For the actual 618D second insertion,
+\[
+R_{2|1}(h;d_2)
+=\frac{Z_\epsilon(F_{Y_E}\cup Q_{d_2})}
+{Z_\epsilon(F_{Y_E})}
+=\mathbb P_{F_{Y_E}}
+\bigl(N(Q_{d_2}\setminus F_{Y_E})=0\bigr).
+\]
+The admissible \(d_2\) source cell is open, \(f_0\) is strictly positive on it, and \(d_2\) lies strictly outside the pre-existing exclusion ball. Hence the new forbidden region \(Q_{d_2}\setminus F_{Y_E}\) contains a nonempty open neighborhood \(W\). The original residual grand-canonical source law assigns strictly positive mass to the event that at least one residual point occurs in \(W\), so the hole probability above is strictly less than one. The original partition-function ratio lower bound gives \(R_{2|1}>0\). Therefore
+\[
+0<R_{2|1}<1,
+\qquad
+0<-\log R_{2|1}\leq\mu<\infty.
+\]
+
+**From DRA-01 to the original N3 negative response.** On the same parent/child on-shell \(C^2\) family, the PH bulk and independent connection Euler residuals on the right-hand side of the DRA-01 path identity vanish by their respective field equations; complete M6 reception remains on the left. Thus
+\[
+0=
+\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{\rm geom}}
+{2\kappa_\star}
+-\log R_{2|1}
+-\Delta_{d_2}C_{\rm M6}^{\rm fixed},
+\]
+or
+\[
+\frac{\Delta_{d_2}\mathcal I_{\rm PH}^{\rm geom}}
+{2\kappa_\star}
+-\Delta_{d_2}C_{\rm M6}^{\rm fixed}
+=\log R_{2|1}<0.
+\]
+The final same-direction back-substitution identifies this complete reception differential with the original \(C_{\rm N3}\) along \(v_{\rm N3}\), giving
+\[
+C_{\rm N3}
+=D\mathcal I_{\rm PH}^{\rm geom}(z_\star)[v_{\rm N3}]
+=-B_{\rm N3}<0.
+\]
+Together with \(A_{\rm N3}>0\) and
+\(C_{\rm N3}=-2\kappa_\star A_{\rm N3}\), this gives the finite positive coupling in (17.112). The negative sign here comes from independent same-rectangle PH/M6 reception, not from assuming \(\kappa_\star>0\) in advance.
+
+The original derivation consists of the 618D parent–child source-ratio strictness proof, the second-order field-output lift from the complete successor state to PH/ADM/M6, and the M7 N3 final diagonal-polarization theorem.
+
+The next mathematical interface, M8, starts from the same-source source/metric/PH/M6 variational objects fixed in this chapter. It proves diffeomorphism covariance, naturality under cutting and gluing arrows, source/history correspondence, and boundary-phase compatibility. M8 arrows and cocycles act on the complete UGS history carrier; geometric gluing occurs only on actual certificate-admissible overlaps and boundary-incidence domains.
+
+### 17.3.4 M7: Banach Realization, Fredholm Domain, and Lyapunov–Schmidt Estimates
+
+### 17.3.5 Complete Residual and Its Correct Product-Space Type
+
+Fix the original M7 source root and original common admissible carrier. Let
+\(\mathscr V_{\rm gf}^{\rm sm}\)
+be the smooth admissible field variations satisfying the fixed gauge slice, nondegenerate coframe, declared torsion-free branch, and complete M6 boundary-trace conditions. Its elements contain both coframe/metric variations and independent connection variations. On the already proved metric-only, spin-free, nondegenerate torsion-free branch, the connection component may be eliminated by Cartan reconstruction, but its Euler equation must be recovered by that equivalent reconstruction and cannot simply be deleted.
+
+The complete unit-coupling residual is
+\[
+\mathscr R_1(e)
+=\left(
+(\mathfrak E_{\rm PH,bulk}(e),\mathfrak E_{\rm conn}(e)),
+\mathfrak C_{\rm ADM}(e),
+\mathfrak B_{\rm M6,complete}(e)
+\right).
+\]
+The final M6 component always includes edge, moving-boundary, corner, gluing, interface, and paired-\(dY\) reception. Thus the correct target is the product space
+\[
+Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
+\oplus Y_{\rm M6,complete},
+\]
+not a space consisting only of bulk Euler equations.
+
+The original LS proof uses, at the base point \(e_0\),
+\[
+L_0=D\mathcal R_0(e_0),
+\]
+and the Fredholm decomposition
+\[
+X_{\rm gf}=K\oplus X_1,
+\qquad K=\ker L_0,
+\]
+\[
+Y=\operatorname{Ran}L_0\oplus C,
+\qquad P+Q=I_Y.
+\]
+Here \(K\) is the finite-dimensional kernel and \(C\) the finite-dimensional cokernel complement; \((P,Q)\) are bounded projections. This is the same proof structure as the subsequent \(\lambda_{\rm src}=1\) endpoint-residual \((P/Q)\) back-substitution.
+
+### 17.3.6 Closed Operators and Graph Norm: A Rigorous Banach-Space Definition
+
+If \(L_0:D(L_0)\subset X_0\to Y_0\) is first given as a densely defined closed linear operator, its domain can be equipped with the graph norm
+\[
+\|h\|_{D(L_0)}
+:=\|h\|_{X_0}+\|L_0h\|_{Y_0}.
+\]
+The space \((D(L_0),\|\cdot\|_{D(L_0)})\) is Banach if and only if \(L_0\) is closed. In that case
+\[
+L_0:(D(L_0),\|\cdot\|_{D(L_0)})\to Y_0
+\]
+is bounded.
+
+If the original proof instead uses an already completed Banach field space \(X_0\), it must prove that its norm is compatible with the graph norm in (17.116) and specify whether \(D(L_0)\) is exactly that space. This is the standard graph-norm conclusion for closed operators. Pazy's work on evolution equations explicitly states that the domain of a closed operator \(A\), with graph norm \(\|x\|+\|Ax\|\), is Banach.
+
+**Proposition 17.9 (M7 Fredholm Realization).** There exist Banach spaces \(X_{\rm gf},Y\), a densely defined closed operator
+\[
+L_0:D(L_0)\subset X_0\to Y_0,
+\]
+and finite-dimensional subspaces \(K,C\), such that
+\[
+\ker L_0=K,\qquad
+\operatorname{Ran}L_0\text{ is closed},\qquad
+\operatorname{codim}\operatorname{Ran}L_0=\dim C<\infty,
+\]
+and
+\[
+X_{\rm gf}=K\oplus X_1,
+\qquad K=\ker L_0
+\]
+is a topological direct sum. Hence
+\[
+\operatorname{ind}L_0=\dim K-\dim C.
+\]
+If the reduced degree map is a Brouwer degree from \(K\) to \(C\), an orientation identification must also be supplied and \(\dim K=\dim C\) proved; that is, the Fredholm index realized by this degree must be zero.
+
+This section treats the Fredholm/Lyapunov–Schmidt carrier registered in the original M7 proof as an abstract Banach input. The required ingredients are explicitly given by (17.114)–(17.117): a densely defined closed operator, closed range, finite-dimensional kernel and cokernel, the corresponding topological direct-sum decomposition, and the range selector, positive Schur lower bound, and degree-one witness registered by the original proof. If a closed-operator domain is used, its Banach structure is given by the graph norm (17.116). This section does not specify an additional Sobolev realization or introduce new norm-equivalence assumptions; the Fredholm decomposition and degree-theoretic inputs are those of the original M7 carrier.
+
+### 17.3.7 Existing Positivity Constants and Directly Derived Operator Bounds
+
+At the actual \(\lambda_{\rm src}=1\) solution
+\[
+z_\star=e_0+a_\star+x(a_\star),
+\]
+the original Schur/degree back-substitution gives the block decomposition of the same complete PH/ADM/M6 Hessian:
+\[
+\mathbb H_\star=
+\begin{pmatrix}
+A_\star&C_\star^*\\
+C_\star&B_\star
+\end{pmatrix}
+:K\oplus X_1\to K\oplus X_1.
+\]
+In the registered bounded self-adjoint variational realization, there are already established strict positive constants \(\beta,c\) such that
+\[
+B_\star\geq\beta I_{X_1},
+\qquad
+A_\star-C_\star^*B_\star^{-1}C_\star
+\geq cI_K.
+\]
+Therefore
+\[
+\|B_\star^{-1}\|\leq\beta^{-1},
+\qquad
+\|S_\star^{-1}\|\leq c^{-1},
+\]
+where
+\[
+S_\star=A_\star-C_\star^*B_\star^{-1}C_\star.
+\]
+If
+\[
+M_C:=\|C_\star\|_{\mathcal L(K,X_1)}<\infty,
+\]
+then the block factorization
+\[
+\mathbb H_\star=
+\begin{pmatrix}
+I&C_\star^*B_\star^{-1}\\
+0&I
+\end{pmatrix}
+\begin{pmatrix}
+S_\star&0\\
+0&B_\star
+\end{pmatrix}
+\begin{pmatrix}
+I&0\\
+B_\star^{-1}C_\star&I
+\end{pmatrix}
+\tag{17.121}
+\]
+gives the verifiable inverse-operator estimate
+\[
+\boxed{
+\|\mathbb H_\star^{-1}\|
+\leq
+\left(1+\frac{M_C}{\beta}\right)^2
+\max\left\{\frac1c,\frac1\beta\right\}.
+}
+\tag{17.122}
+\]
+This is a symbolic estimate derived directly from the original Schur blocks.
+
+### 17.3.8 Nonlinear Remainder, Range Selector, and Degree Boundary
+
+Under the decomposition \(h=a+x\), write the original endpoint residual as
+\[
+\mathcal R_1(e_0+h)
+=L_0h+g_0+A_0h+\widetilde N(h),
+\qquad
+\widetilde N(0)=D\widetilde N(0)=0.
+\]
+If one further establishes on the closed ball \(\overline B_R\) that
+\[
+\sup_{\|h\|_{X_{\rm gf}}\leq R}
+\|D^2\widetilde N(h)\|\leq M_2<\infty,
+\]
+then the Banach-space Taylor formula gives
+\[
+\|D\widetilde N(h)\|\leq M_2\|h\|,
+\qquad
+\|\widetilde N(h)\|
+\leq\frac{M_2}{2}\|h\|^2.
+\]
+These are standard remainder estimates. The original final proof gives the unique regular range selection and uniform Schur positivity on the degree ball, but does not print in the same record the \(M_2\) in (17.124), its norm, a graph-norm derivative bound for the selector, or a numerical local radius.
+
+Likewise, a degree-one conclusion requires an explicit boundary nonvanishing condition, for example
+\[
+\delta_R:=\inf_{a\in\partial B_R}\|\Psi_1(a)\|_C>0,
+\]
+or an equivalent strict radial boundary inequality, together with an orientation identification between \(K\) and \(C\).
+
+The existing material gives a degree-one witness and radial boundary argument, but does not uniformly print a numerical value of \(\delta_R\) and the norm used.
+
+**Theorem 17.10 (Exact Logical Scope of the M7 LS/Degree Back-Substitution).** Under the Fredholm decomposition (17.115), \(C^1\) regularity of the complete residual, continuity of the range selector, and the boundary nonvanishing and degree-one conditions for the reduced map, there exists \(a_\star\) such that
+\[
+\Psi_1(a_\star)=0.
+\]
+The range equation gives \(P\mathscr R_1(z_\star)=0\), and the reduced equation gives \(Q\mathscr R_1(z_\star)=0\). Therefore \(P+Q=I_Y\) implies that the complete PH/ADM/M6 product residual vanishes.
+
+If the Hessian block estimate is also used, (17.119)–(17.122) give the coercive inverse-operator estimate on the same gauge-fixed realization.
+
+No additional contraction theorem is added to the original definition of M7, and no further instantiation of an already closed M7 root is required. This section only states the LS/degree tools already used as functional-analytic propositions whose hypotheses can be checked one by one by a mathematical reader.
+
+### 17.3.9 Domain and Estimates of the M7 Analytic Realization
+
+The M7 Lyapunov–Schmidt and degree argument takes place on a specific pair of Banach spaces and a closed Fredholm operator. The complete residual space is
+\[
+Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
+\oplus Y_{\rm M6,complete}.
+\]
+The components respectively correspond to the PH bulk equations, independent connection equation, ADM constraints, and complete M6 boundary reception. No component may be projected away. Let
+\[
+L_0:D(L_0)\subset X_0\to Y_0
+\]
+be the gauge-fixed linearization, and let \((P,Q)\) be the bounded projections onto the kernel and range-complement structures. The Fredholm index, graph norm on the domain, projection norms, nonlinear second-derivative bound, and degree-boundary margin must all be specified relative to the chosen Banach completion. This paper denotes the corresponding bounds symbolically by \(\beta,c,M_C,M_2,\delta_R\).
+
+When the corresponding assumptions hold, the positive range block and positive Schur complement give an inverse-operator estimate. The continuous Lyapunov–Schmidt reduction and nonvanishing boundary condition then make the degree-one argument applicable.
+
+### 17.3.10 Invocation of the M7 Fredholm/Degree Theorem for the Complete Physical State
+
+This paper does not repeat the original functional-analytic proof of M7 or introduce an argument from an external original paper. Fix the original source root \(R_\star\) and its admissible gauge-field carrier, and use the separately proved complete LS/degree theorem supplied by M7.
+
+The domain and codomain of this theorem are typed as
+\[
+\mathscr R_1:
+X_{\rm gf}\longrightarrow
+Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
+\oplus Y_{\rm M6,complete}.
+\]
+The last space must not be reduced to a single bulk boundary term: it includes edge, moving-boundary, corner, gluing, interface, and paired-\(dY\) reception. The linearization \(L_0\) has the original Fredholm decomposition on its closed domain,
+\[
+X_{\rm gf}=K\oplus X_1,
+\qquad K=\ker L_0,
+\]
+and \(P,Q\) are bounded projections with \(P+Q=I_Y\). The original M7 theorem also gives the regular range selector, the boundary nonvanishing condition for the reduced map, and the degree-one witness.
+
+The range and reduced equations respectively yield
+\[
+P\mathcal R_1(z_\star)=0,
+\qquad
+Q\mathcal R_1(z_\star)=0.
+\]
+Thus
+\[
+\mathcal R_1(z_\star)
+=(P+Q)\mathcal R_1(z_\star)=0.
+\]
+This is a zero of the complete product space, not merely a reduced critical point in the kernel direction. The independent connection equation, ADM constraint, and complete M6 reception are all components of this zero.
+
+This paper uses the result only on the original M7 admissible root and original analytic carrier. It does not extend it to an unconditional existence theorem on arbitrary Banach field spaces, nor does it require re-instantiating an already closed root. Specific Sobolev indices, graph-norm constants, nonlinear second-derivative bounds, and degree-ball boundary margins are supplied by the M7 original proof files to be published or by separately introduced external-paper content.
