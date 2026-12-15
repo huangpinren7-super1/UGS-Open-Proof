@@ -1319,7 +1319,7 @@ H5—相对积分性、预量子线与准入箭头提升 在固定根的共同�
 §18.8.2切面坐标／标架变化的两侧抵消 若共同切割的图册/标架改变由幺正的((V_{ji}))实现，则入射的因子与出射的因子分别变为 $\left| \psi\rangle \mapsto V_{ji} \right|\psi\rangle,\quad\quad\langle\phi\left| \mapsto \langle\phi \right|V_{ji}^{- 1}.$ 若有预量子相位，((V_{ji}))包含H5的保连接提升与边界-作用量相位。 对恒等分解， $\sum_{\alpha}^{}V_{ji}\left| e_{\alpha}\rangle\langle e_{\alpha} \right|V_{ji}^{- 1} = V_{ji}I_{\mathcal{H}_{\Sigma}}V_{ji}^{- 1} = I_{\mathcal{H}_{\Sigma}}.$ 因此中间切割的正测度RN因子和相位因子分别按(18.35)、(18.66)组合；两端幺正的/提升的逆变换抵消，振幅不变。
 
 §18.8.3多个切面的误差恢复估计 对有限串联协边$M_{1},\ldots,M_{m}$，令((U_j))是相邻切面间的幺正的演化，((P_j))是已保留中间态的正交投影。 把被省略的态逐面恢复时， 幺正性与$\left| P_{j} \right| \leq 1$给出 $\begin{matrix}
- & \left| \langle\phi\left| (U_{m}\cdots U_{1} - U_{m}P_{m - 1}U_{m - 1}\cdots P_{1}U_{1}) \right|\psi\rangle \right|\  & \quad\quad \leq \|\phi\|\sum_{j = 1}^{m - 1}\left| \left( I - P_{j} \right)U_{j}P_{j - 1}U_{j - 1}\cdots P_{1}U_{1}\psi \right|,\quad\quad P_0:=I.
+ & \left| \langle\phi\left| (U_{m}\cdots U_{1} - U_{m}P_{m - 1}U_{m - 1}\cdots P_{1}U_{1}) \right|\psi\rangle \right|\  & \quad\quad \leq \|\phi\|\sum_{j = 1}^{m - 1}\left\| \left( I - P_{j} \right)U_{j}P_{j - 1}U_{j - 1}\cdots P_{1}U_{1}\psi \right\|,\quad\quad P_0:=I.
 \end{matrix}$
 
 该不等式由逐次插入投影的望远镜式恒等式得到： $\begin{aligned}&U_m\cdotsU_1-U_mP_{m-1}U_{m-1}\cdotsP_1U_1&=\sum_{j=1}^{m-1}U_m\cdotsU_{j+1}(I-P_j)U_jP_{j-1}U_{j-1}\cdotsP_1U_1.\end{aligned}$ 前面的$U_m\cdotsU_{j+1}$
@@ -1754,7 +1754,7 @@ M11/M12的几何输入可以回溯到M4/M5，而不是把有限希尔伯特空�
 
 M8/M9 的柱集／粘合乘法兼容性使同一个 M11 群属于该左表示；因此同一个 $\widehat H_\Sigma$ 与该代数关联，且对每个博雷尔集 (B)， $P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma)\in\mathcal M_\Sigma^L.$ 原始准入紧能量涂抹配对的正拉东表示与表示唯一性给出 $\boxed{\nu_\Sigma(B)=\overline\tau_{L,\Sigma}(\mathbf1_B(\widehat H_\Sigma)).}$ 由阶段 I，$\overline\tau_{L,\Sigma}(e^{-\beta\widehat H_\Sigma/\hbar})$ 是扩展值恒等式；其有限性需要另行证明同一原始 $\tau_L$ 上的 UGS 原生一致拉普拉斯／热迹界。该更强有限热迹命题不属于原始 M12/LQ-5 的闭合条件，亦不从目标论文附录 E.2 借入有限性假设。
 
-控制性依据： 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native 希尔伯特代数 与同一 斯通投影值谱测度 读出。上游输入是 M8 原始有界乘子／同载体表示、M9 原始 $\tau_L/\overline\tau_L$ 正迹配对及 M11 同一固定切面上的斯通群。
+控制性依据： 阶段 I 使用 M12 全物理 Hilbert 下谱界；阶段 II 使用 M12 全部原始准入配对有限性；阶段 III 使用 M12 UGS-native 希尔伯特代数 与同一 斯通投影值谱测度 读出。上游输入是 M8 原始有界乘子／同载体表示、M9 原始 $\tau_L/\overline\tau_{L,\Sigma}$ 正迹配对及 M11 同一固定切面上的斯通群。
 
 §20.9 M12：原始希尔伯特代数、有限迹理想与半有限迹扩张 §20.9.1 固定切割的原始代数与 $L^2$ 完成 固定原始准入切割 $\Sigma$。令 $\mathcal A_{0,\Sigma}^{\rm adm}$ 为原始准入切割 $*$-代数，由原始准入紧能量涂抹函数、原始允许的有界插入算子、有限兼容乘积、伴随与原始切割粘合生成。 其线性泛函不是新造的迹，而是原始未归一化洛伦兹切割求值： $\tau_{0,\Sigma}(a):=\zeta_L(\operatorname{cl}_\Sigma a).$ M9 的正性／迹恒等式与 M12 阶段 II 给出：对原始准入有限配对域中的每个 (a)， $\tau_{0,\Sigma}(a^*a)<\infty.$
 
@@ -1766,11 +1766,11 @@ $\mathfrak n_{0,\Sigma}=\{a\in\mathfrak n_{2,\Sigma}:\tau_{0,\Sigma}(a^*a)=0\}.$
 
 原始迹的恒等式给出 $\|[a]\|_2^2=\tau_{0,\Sigma}(a^*a)=\tau_{0,\Sigma}(aa^*)=\|[a^*]\|_2^2,$ 且 $\langle ab,c\rangle_{2} = \langle b,a^{*}c\rangle_{2}.$ 所以准入代数在$\mathcal H_{2,\Sigma}$中满足希尔伯特代数的对合、乘法伴随与左右正则表示条件。
 
-§20.9.3 局部单位与稠密性 取原始 M11 能量截断函数族 (_m)，满足 $0 \leq \chi_{m}(E) \leq 1,\quad\quad\chi_{m}(E) \uparrow 1\quad\left( E \geq E_{0,\Sigma} \right),$ 并定义 $e_{m} = \chi_{m}\left( {\widehat{H}}_{\Sigma} \right).$ 这些((e_m))属于原始准入紧能量涂抹函数类。 对任一固定有限准入字(a)，其左右能量支持位于某个紧集；当(m)足够大时， $e_{m}a = ae_{m} = a.$ 故(((e_m)))是原始准入代数的局部单位网，且阶段II给出每个截断的有限原始配对。 局部单位使准入代数在其自身((L^2))完成中稠密。
+§20.9.3 局部单位与稠密性 取原始 M11 能量截断函数族 $(\chi_m)_{m\in\mathbb N}$，满足 $0\le\chi_m(E)\le1,\qquad\chi_m(E)\uparrow1\quad(E\ge E_{0,\Sigma})$，并定义 $e_m=\chi_m(\widehat H_\Sigma)$。这些 $e_m$ 属于原始准入紧能量涂抹函数类。对任一固定有限准入字 $a$，其左右能量支持位于某个紧集；当 $m$ 足够大时，$e_ma=ae_m=a$。故 $(e_m)$ 是原始准入代数的局部单位网，且阶段II给出每个截断的有限原始配对。局部单位使准入代数在其自身 $L^2$ 完成中稠密。
 
 §20.9.4 左冯·诺伊曼代数与正规忠实半有限迹 定义左正则冯·诺伊曼代数 $\boxed{\mathcal M_\Sigma^L=L(\mathcal A_{0,\Sigma}^{\rm adm})''\subseteq\mathcal B(\mathcal H_{2,\Sigma}).}$ 在(20.86)–(20.92)的希尔伯特代数条件下，标准希尔伯特代数定理给出其典范忠实正规半有限迹 $\boxed{\overline\tau_{L,\Sigma}:(\mathcal M_\Sigma^L)_+\to[0,\infty].}$ 该迹在原始左乘核心的有限迹域内满足 $\overline\tau_{L,\Sigma}(L(a)^*L(b))=\tau_{0,\Sigma}(a^*b).$ 因此(20.94)是同一个原始$\tau_{L}$在同一个左表示中的正规延拓，而不是完整递归闭合定理概率期望、欧几里得迹或新的归一化的状态。 本文所用的忠实正规半有限迹扩张，来自于M12 的原始 希尔伯特代数定理，在UGS全集中证明，不在本文展示。
 
-其输入不是“存在一个正泛函”这一单一条件，而是以下同一原始 切割代数 上的联合结构：准入 ∗ -代数及其伴随；原始 $\tau_L$ 在有限配对域上的正性与迹恒等式；左右乘法在 $L^2$ 完成上的有界性；对合与乘法的 希尔伯特 内积兼容；原始局部单位网及其稠密性；左正则表示及其 冯·诺伊曼 闭包。 由该 希尔伯特代数构造 得到忠实、正规、半有限的扩张迹，并在原始有限迹核心上与 $\tau_L$ 一致。
+其输入不是“存在一个正泛函”这一单一条件，而是以下同一原始 切割代数 上的联合结构：准入 $*$-代数及其伴随；原始 $\tau_L$ 在有限配对域上的正性与迹恒等式；左右乘法在 $L^2$ 完成上的有界性；对合与乘法的 希尔伯特 内积兼容；原始局部单位网及其稠密性；左正则表示及其 冯·诺伊曼 闭包。 由该 希尔伯特代数构造 得到忠实、正规、半有限的扩张迹，并在原始有限迹核心上与 $\tau_L$ 一致。
 
 该扩张只作用于由原始 准入代数 生成的左表示 冯·诺依曼代数，不表示任意全算子代数、任意无限维 扇区 或任意 恒等算子 都具有有限迹。
 
