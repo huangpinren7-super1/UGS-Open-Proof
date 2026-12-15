@@ -1318,7 +1318,7 @@ H5—相对积分性、预量子线与准入箭头提升 在固定根的共同�
 
 §18.8.2切面坐标／标架变化的两侧抵消 若共同切割的图册/标架改变由幺正的$V_{ji}$实现，则入射的因子与出射的因子分别变为 $\left| \psi\rangle \mapsto V_{ji} \right|\psi\rangle,\quad\quad\langle\phi\left| \mapsto \langle\phi \right|V_{ji}^{- 1}.$ 若有预量子相位，$V_{ji}$包含H5的保连接提升与边界-作用量相位。 对恒等分解， $\sum_{\alpha}^{}V_{ji}\left| e_{\alpha}\rangle\langle e_{\alpha} \right|V_{ji}^{- 1} = V_{ji}I_{\mathcal{H}_{\Sigma}}V_{ji}^{- 1} = I_{\mathcal{H}_{\Sigma}}.$ 因此中间切割的正测度RN因子和相位因子分别按(18.35)、(18.66)组合；两端幺正的/提升的逆变换抵消，振幅不变。
 
-§18.8.3多个切面的误差恢复估计 对有限串联协边$M_{1},\ldots,M_{m}$，令$U_j$是相邻切面间的幺正的演化，$P_j$是已保留中间态的正交投影。 把被省略的态逐面恢复时， 幺正性与$\left| P_{j} \right| \leq 1$给出 $\begin{matrix}
+§18.8.3多个切面的误差恢复估计 对有限串联协边$M_{1},\ldots,M_{m}$，令$U_j$是相邻切面间的幺正的演化，$P_j$是已保留中间态的正交投影。 把被省略的态逐面恢复时， 幺正性与$\|P_j\|\leq1$给出 $\begin{matrix}
  & \left| \langle\phi\left| (U_{m}\cdots U_{1} - U_{m}P_{m - 1}U_{m - 1}\cdots P_{1}U_{1}) \right|\psi\rangle \right|\  & \quad\quad \leq \|\phi\|\sum_{j = 1}^{m - 1}\left\| \left( I - P_{j} \right)U_{j}P_{j - 1}U_{j - 1}\cdots P_{1}U_{1}\psi \right\|,\quad\quad P_0:=I.
 \end{matrix}$
 
@@ -1716,9 +1716,9 @@ $\boxed{i\hbar\left.\frac{d}{d\tau}U_{\rm cyl}(\tau)\psi\right|_{\tau=0}=H_{\rm 
 
 $C_{\beta,\Lambda}=\int_{[E_0,\Lambda]}e^{-\beta(E-E_0)/\hbar}\,dP_H(E).$ 因此 $0\le C_{\beta,\Lambda}\le P_\Lambda,\qquad\|C_{\beta,\Lambda}\|\le1,\qquad\operatorname{rank}C_{\beta,\Lambda}\le N_\Lambda.$ 它是有限秩正收缩算子。 若采用有限维截断表示，则可进一步写成有限矩阵，且 $\operatorname{Tr}C_{\beta,\Lambda}=\sum_{E_j\in[E_0,\Lambda]}e^{-\beta(E_j-E_0)/\hbar}\le N_\Lambda.$ 这给出有限的收缩与有限分割迹的直接估计。
 
-§20.5.3有限投影的强极限恢复 令$\Lambda_{k} \uparrow \infty$。 由谱测度单调性， $P_{\Lambda_k}\xrightarrow{s}I$ 在完整希尔伯特空间上强收敛。 于是对任意$\Psi \in \mathcal{H}_{\Sigma}$， $\lim_{k \rightarrow \infty}\left| P_{\Lambda_{k}}\Psi - \Psi \right| = 0.$ 对每个固定$\beta \geq 0$， 有 $C_{\beta,\Lambda_k}\xrightarrow{s}C_\beta.$ 对洛伦兹幺正的，同样有 $P_{\Lambda_k}U(t)P_{\Lambda_k}\xrightarrow{s}U(t).$ 。因此有限维谱的截断是完整希尔伯特演化的强收敛近似，不会改变无限维态的定义，也不需要把高能/类型化残差源质量直接删除。
+§20.5.3有限投影的强极限恢复 令$\Lambda_{k} \uparrow \infty$。 由谱测度单调性， $P_{\Lambda_k}\xrightarrow{s}I$ 在完整希尔伯特空间上强收敛。 于是对任意$\Psi \in \mathcal{H}_{\Sigma}$， $\lim_{k\rightarrow\infty}\left\|P_{\Lambda_k}\Psi-\Psi\right\|=0.$ 对每个固定$\beta \geq 0$， 有 $C_{\beta,\Lambda_k}\xrightarrow{s}C_\beta.$ 对洛伦兹幺正的，同样有 $P_{\Lambda_k}U(t)P_{\Lambda_k}\xrightarrow{s}U(t).$ 。因此有限维谱的截断是完整希尔伯特演化的强收敛近似，不会改变无限维态的定义，也不需要把高能/类型化残差源质量直接删除。
 
-定理20.7（UGS内生M12：谱下界、有限谱投影与有限收缩） 假设M11已给出自伴斯通生成元(H)，并且M12有限的-菱形下界-界定理在同一物理的希尔伯特载体上证明(20.51)，有限的谱的重数定理证明(20.54)。则： $P_H$存在并满足(20.47)–(20.49)； (H)的谱有有限下界$E_0$，满足(20.52)； 每个准入的有限的能量窗的谱的投影$P_{\Lambda}$有有限秩$N_{\Lambda}$； 平移后的半群$C_{\beta}$是正收缩； $C_{\beta,\Lambda}$是有限秩正收缩，满足(20.63)–(20.64)； $\Lambda \rightarrow \infty$时有限投影/收缩在强算子拓扑下恢复完整演化。 证明。(1)由斯通生成元的谱定理给出。M12二次的-形式估计(20.51)与(H)自伴性推出谱下界(20.52)。有限的-菱形谱的有限性给出(20.54)–(20.56)。 将函数$f_\beta(E)=e^{-\beta(E-E_0)/\hbar}\mathbf1_{[E_0,\infty)}(E)作用于$P_H$，得到(20.58)–(20.60)的正收缩半群；限制到$P_{\Lambda}$得(20.61)–(20.64)。最后，单调谱投影趋于恒等式给出(20.65)–(20.68)。 证毕。
+定理20.7（UGS内生M12：谱下界、有限谱投影与有限收缩） 假设M11已给出自伴斯通生成元 $\widehat H_\Sigma$，并且M12有限的-菱形下界-界定理在同一物理的希尔伯特载体上证明(20.51)，有限的谱的重数定理证明(20.54)。则： $P_\Sigma$ 存在并满足(20.47)–(20.49)； $\widehat H_\Sigma$ 的谱有有限下界$E_0$，满足(20.52)； 每个准入的有限的能量窗的谱的投影$P_{\Lambda}$有有限秩$N_{\Lambda}$； 平移后的半群$C_{\beta}$是正收缩； $C_{\beta,\Lambda}$是有限秩正收缩，满足(20.63)–(20.64)； $\Lambda \rightarrow \infty$时有限投影/收缩在强算子拓扑下恢复完整演化。 证明。(1)由斯通生成元的谱定理给出。M12二次的-形式估计(20.51)与 $\widehat H_\Sigma$ 自伴性推出谱下界(20.52)。有限的-菱形谱的有限性给出(20.54)–(20.56)。 将函数 $f_\beta(E)=e^{-\beta(E-E_0)/\hbar}\mathbf1_{[E_0,\infty)}(E)$ 作用于 $P_\Sigma$，得到(20.58)–(20.60)的正收缩半群；限制到$P_{\Lambda}$得(20.61)–(20.64)。最后，单调谱投影趋于恒等式给出(20.65)–(20.68)。 证毕。
 
 M11/M12是完整状态上的确定性几何／希尔伯特增广。对真实子态更新 $X_{n + 1} = \mathbb{G}_{n}\left( X_{n},\xi_{n + 1} \right),$ 正确步骤仍是先从子态完整状态重新求值： $\mathfrak{C}_{11,12}\left( X_{n + 1} \right) = \mathfrak{C}_{11,12}\left( \mathbb{G}_{n}\left( X_{n},\xi_{n + 1} \right) \right).$ 这里重新构造子态的M3/M5柱集、M6哈密顿量接收、M9/M10希尔伯特数据与其M11/M12谱的赋值；不将父态柱集、角点、生成元或谱冻结后直接搬给子态。
 
