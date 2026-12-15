@@ -4144,7 +4144,7 @@ Write
 \mathscr R_1:X_{\rm gf}\to Y_{\rm field},
 \qquad
 Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM}
-\oplus Y_{\rm M6,complete}.\tag{17.6}
+\oplus Y_{\rm M6,complete}.\tag{17.73}
 \]
 The last component contains the M6 edge, moving-boundary, corner, gluing, interface, and paired-\(dY\) reception.
 
