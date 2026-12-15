@@ -370,6 +370,339 @@ t\longmapsto\langle\phi,T_\Sigma(t)\psi\rangle.
 \]
 When this coefficient is continuous, or Borel on a dense invariant core of the same separable target Hilbert space, the fixed-cut unitary group satisfies the strong-continuity condition required for the Stone representation. This coefficient property is the analytic interface between cylinder composition and the generator of continuous physical time.
 
+### 2.4 Observation–Entry–Generation Constructor
+
+Let \((X,V,Z)\) be standard Borel spaces, let
+\[
+\mathcal O:X\to V,\qquad
+\mathbb G:X\times Z\to X
+\]
+be Borel maps, and let \(\Lambda\) be a probability kernel from \(V\) to \(Z\). Define
+\[
+K(x,B)=\int_Z
+\mathbf1_B(\mathbb G(x,z))
+\,\Lambda(\mathcal O(x),dz).
+\]
+
+**Theorem 2.1 (Endogenous Generation-Kernel Theorem).** Under these assumptions, \(K\) is a probability transition kernel on \(X\). For fixed \((\mathcal O,\Lambda,\mathbb G)\), this formula uniquely determines the induced kernel. The uniqueness is conditional on the given triple: it does not assert uniqueness of the decomposition into observation, entry kernel, and generation constructor, nor does it imply that different triples cannot induce the same transition kernel.
+
+**Proof.** For fixed \(x\), the map \(z\mapsto\mathbb G(x,z)\) is measurable, so \(z\mapsto\mathbf1_B(\mathbb G(x,z))\) is measurable. Integration defines a nonnegative finite measure. For a disjoint measurable sequence \((B_j)\), countable additivity follows from monotone additivity of indicators and the monotone convergence theorem:
+\[
+K\left(x,\bigcup_jB_j\right)=\sum_jK(x,B_j).
+\]
+Since \(\mathbb G(x,z)\in X\),
+\[
+K(x,X)=\int_Z\mathbf1_X(\mathbb G(x,z))
+\,\Lambda(\mathcal O(x),dz)=1.
+\]
+Measurability in \(x\) follows from the kernel integration theorem. Thus \(K\) is a probability kernel. \(\square\)
+
+### 2.5 Complete Mother Kernel and Typed Destinations
+
+Write the one-step destination space as a measurable disjoint union:
+\[
+\begin{aligned}
+Y={}&Y_{\rm phys}\dot\cup Y_{\rm no\text{-}birth}
+\dot\cup Y_{\rm terminal}\dot\cup Y_{\rm stopped}\\
+&\dot\cup Y_{\rm defect}\dot\cup Y_{\rm unresolved}
+\dot\cup Y_{\rm residual}.
+\tag{2.3}
+\end{aligned}
+\]
+The complete probability row satisfies \(K(x,Y)=1\), while the mass of the physical branch may be less than one. If
+\[
+p(x)=K(x,Y_{\rm phys}),
+\]
+then the physical subkernel has total mass \(p(x)\). Dividing by \(p(x)\) gives a different probability law conditioned on physical continuation; it is no longer the original complete mother kernel.
+
+**Theorem 2.2 (Complete Destinations and Conservation of Residual Mass).** If the destination decomposition (2.3) is measurable and disjoint, and \(K(x,\cdot)\) is a complete probability row, then
+\[
+1=K(x,Y_{\rm phys})+
+\sum_{\alpha\ne{\rm phys}}K(x,Y_\alpha).
+\tag{2.4}
+\]
+For any initial source law \(\nu_0\), the pushforward submeasures of the destinations sum to the original total measure. Deleting or renormalizing any residual term changes the successor path law.
+
+**Proof.** Equation (2.4) follows directly from countable additivity. Applying countable additivity to the preimages of the destinations in the source space gives the submeasure decomposition. If a term of mass \(r>0\) is deleted, the total mass becomes \(1-r\); if the remaining physical term is renormalized, its conditional distribution differs from the original complete row. Either operation changes the original mother law. \(\square\)
+
+## Chapter 3. Owner Genealogy, History, and Source Measures
+
+### 3.1 Owners and Occurrences
+
+A primitive owner may appear in multiple events, charts, T/P action slots, or records. An occurrence is one appearance; an owner is the original identity that generates those appearances. Let
+\[
+\iota:\mathcal O\to\Gamma
+\]
+be the Borel association from occurrences to the owner registry. This map may be many-to-one. Only genuinely newly inserted owners belong to the newly registered owner set; subsequent appearances of an existing owner are views of existing records, not new primitive-source factors.
+
+**Theorem 3.1 (Owner-Counted-Once Integration).** If the newly registered owner sets \((F_n)\) at different stages are pairwise disjoint, and repeated occurrences are measurably generated from already registered owner records, then
+\[
+\Gamma_{\leq n}
+=\Gamma_0\sqcup F_1\sqcup\cdots\sqcup F_n.
+\]
+The source weight of each primitive owner is counted once, at its first registration.
+
+Theorem 3.1 is the original owner-counted-once bookkeeping theorem of the UGS corpus. Its key hypotheses are pairwise disjoint newly registered owner sets and a measurable occurrence association \(\iota\) mapping repeated occurrences to an already registered primitive owner. The primitive-source weight is therefore counted only at first registration. Repeated appearances in T/P action slots, events, or charts are different views of the same owner and do not generate new primitive-source factors. The theorem does not require deletion of repeated occurrence records and does not permit the number of occurrences to be used as the number of owners.
+
+**Proof.** Proceed by induction on \(n\). The initial registration gives \(\Gamma_{\leq0}=\Gamma_0\). Suppose (3.1) holds at stage \(n\). At the next stage only the newly registered owners \(F_{n+1}\) are added, and this set is disjoint from the existing registry. Every repeated occurrence maps under \(\iota\) to an existing owner and does not change the registry. Thus
+\[
+\Gamma_{\leq n+1}
+=\Gamma_{\leq n}\sqcup F_{n+1}.
+\]
+The induction is complete. Source integration is extended only over newly registered owners, so no owner is counted twice. \(\square\)
+
+### 3.2 History and Residuals
+
+The informational and physical structures follow distinct paths; complete history is not identical to the sequence of already realized physical events. A typed residual may have no current physical successor while retaining primitive-source identity, owner, parent, temporal order, pointers/root/segment data, original denominator, and applicable continuation information. A residual may continue to evolve under the same mother kernel or terminate according to its actual type. Retaining a residual does not mean that every residual must continue indefinitely.
+
+### 3.3 Original Denominators and the Radon–Nikodym Cocycle
+
+Let \(\mu_c,\mu_d\) be measures on two source charts, mutually absolutely continuous on a genuine common-source overlap. Define
+\[
+\rho_{cd}
+=\frac{d\mu_c}{d(\mu_d\circ\chi_{cd})}.
+\]
+On a genuine triple overlap, the Radon–Nikodym chain rule gives
+\[
+\rho_{ce}
+=\rho_{cd}(\rho_{de}\circ\chi_{cd})
+\quad\text{almost everywhere}.
+\]
+The Radon–Nikodym derivative here includes source weights, coordinate Jacobians, and conditional-kernel factors. If a parent-dependent child context is generated by a kernel \(Q_{d|c}\), so that
+\[
+\nu_d=\nu_cQ_{d|c},
+\]
+then (3.3) is a directed extension, not an invertible chart transition, and cannot be substituted into (3.2) as a cocycle.
+
+For each pair of charts \(c,d\), first fix a genuine common-source overlap \(U_{cd}\), a source-preserving Borel bijection \(\chi_{cd}:U_d\to U_c\), and a common dominating measure for the corresponding measures. Only when \(\mu_c|_{U_{cd}}\) and \((\mu_d\circ\chi_{cd})|_{U_{cd}}\) are mutually absolutely continuous do we define
+\[
+\rho_{cd}
+=\frac{d\mu_c}{d(\mu_d\circ\chi_{cd})}
+\quad\text{almost everywhere on }U_{cd}.
+\]
+On a genuine triple overlap \(U_{cde}\), the chain rule gives the multiplicative identity above, with composition directions consistent with the convention for \(\chi_{cd}\). This identity belongs only to invertible chart re-expression of the same mother source. A parent-to-child update given by a conditional kernel is directed; unless invertibility and measure equivalence are separately proved, it does not enter the chart RN cocycle.
+
+**Theorem 3.2 (Source-Chart Descent).** On standard Borel charts with genuine common-source overlaps, source-preserving Borel bijections, and the corresponding mutual absolute-continuity conditions, the chart Radon–Nikodym derivatives satisfy (3.2) and form a multiplicative cocycle on genuine overlaps. Directed parent-to-child kernel extensions retain their separate directed character.
+
+**Proof.** Under a common dominating measure, the Radon–Nikodym chain rule holds on triple overlaps. The source-preserving bijection ensures that the same primitive source point is re-expressed in two charts rather than replaced by a new source. Since \(Q_{d|c}\) is a conditional probability kernel, it pushes the parent law to the child law; absent a separate proof of invertibility and measure equivalence, it is not a chart map. Chart cocycles and directed generation must therefore be kept separate. \(\square\)
+
+### 3.4 Parent-State/Suffix Measure Decomposition and Order Independence
+
+This decomposition completes the interface between chart descent and parent-state conditional kernels. Let \(M\) be an admissible parent variable, \(\beta_0(dM)\) its base measure, \(D(M)>0\) the actual parent-state denominator, and \(\bar\mu^M(d\eta)\) a suffix-source measure kernel measurable in \(M\). Define the parent marginal and conditional suffix law by
+\[
+\kappa^M(d\eta)
+=\frac{\bar\mu^M(d\eta)}{D(M)},
+\qquad
+\beta(dM)=D(M)\beta_0(dM).
+\]
+The same joint source measure can then be written as
+\[
+\Pi(dM,d\eta)
+=\beta(dM)\kappa^M(d\eta)
+=\beta_0(dM)\bar\mu^M(d\eta).
+\]
+The denominator \(D(M)\) in (3.4)–(3.5) is the actual original parent-state denominator. It must be positive on the declared admissible parent domain and have the required measurability.
+
+The kernel \(\bar\mu^M\), the measure \(\beta_0\), the weighted measure \(D\beta_0\), and \(\kappa^M=\bar\mu^M/D(M)\) must all be defined under the same parent-state conditioning convention and satisfy the relevant integrability or \(\sigma\)-finiteness conditions so that \(\Pi\) exists. Order independence comes from applying Tonelli/Fubini and uniqueness of measure disintegration to the same joint measure. It does not permit replacement of \(D(M)\), renormalization of residuals, or exchange of dynamical updates on different parent states.
+
+**Proposition 3.3 (Order-Independent Decomposition of the Same Joint Source Measure).** If the kernels and maps above are Borel measurable and the corresponding integrals are defined, then pushing forward \(\Pi\) after first disintegrating by parent state and then integrating over suffixes gives the same measure as using the joint suffix representation first and then projecting over parent states.
+
+**Proof.** Both orders process the same joint measure \(\Pi\), not two interchangeable parent-state conditional laws. Tonelli/Fubini permits the corresponding integral-order exchange for nonnegative measurable or integrable functions. Uniqueness of measure disintegration on standard Borel spaces identifies the target measures obtained by the two constructions. The pointwise denominator \(D(M)\) in (3.4) remains part of the parent-state conditional law; its pairing with the parent marginal in (3.5) does not authorize replacing it inside the conditional law. Order independence of measure decomposition also does not imply that physical update operators, nonlinear generators, or conditional evolutions on different parent states commute. \(\square\)
+
+## Chapter 4. Finite Paths, Prefix Consistency, and Countable Recursion
+
+Given an initial probability law \(\nu_0\) and complete probability kernels \(K_0,\ldots,K_{n-1}\), define the finite path law
+\[
+\mathbb P_n(dx_0,\ldots,dx_n)
+=\nu_0(dx_0)\prod_{j=0}^{n-1}K_j(x_j,dx_{j+1}).
+\]
+Since each row is normalized on the complete destination space, integrating out the final coordinate recovers the preceding path law.
+
+**Theorem 4.1 (Finite-Path Prefix Consistency).** For every \(n\geq1\), the marginal of \(\mathbb P_n\) on its first \(n\) coordinates is \(\mathbb P_{n-1}\).
+
+**Proof.** Integrate \(x_n\) in (4.1). Since
+\[
+K_{n-1}(x_{n-1},X)=1,
+\]
+the last kernel integrates to one and the remaining product is exactly \(\mathbb P_{n-1}\). Repeated integration gives consistency of every shorter prefix marginal. \(\square\)
+
+**Theorem 4.2 (Countable Recursive Path Extension).** Let each \(X_n\) be a standard Borel space, let \(\nu_0\) be a probability law, and let every \(K_n\) be a complete probability kernel. Then there exists a unique countable-path probability measure \(\mathbb P_\infty\) whose finite-dimensional marginals are (4.1).
+
+**Proof.** Define the probability of each finite-coordinate cylinder using (4.1). Theorem 4.1 ensures that the value is independent of any representation that extends the cylinder to a higher finite depth. The standard Borel condition permits successive use of conditional probability kernels; the Ionescu–Tulcea extension theorem then constructs a unique probability measure on the countable product path space. Its finite-dimensional marginals follow directly from the construction. If a row is only a physical subprobability kernel, the complete-probability hypothesis of the extension theorem fails. One must first restore the complete row by including typed destinations, not silently renormalize the physical subkernel. \(\square\)
+
+### 4.1 UGS Dual Projection: Geometric Boundary and Information Spine
+
+The two boundaries here must not be merged. The certified geometric-closure boundary is the geometric boundary; the future predictive information carried by complete history and residual states is the information spine. Residuals are legitimate components of the UGS recursive state and may continue under the same mother kernel. They cannot be deleted or set to zero merely because they have not entered the geometric-closure boundary.
+
+Define the geometric readout
+\[
+\Pi_{\rm geo}:X_{\rm adm}\to\mathcal G
+\]
+and the information readout
+\[
+\Pi_{\rm info}:X_{\rm adm}\to\mathcal I.
+\]
+The former defines Lorentzian geometry and boundary complexes only on carriers with the required regularity, source-local event charts, and geometric reception conditions. The latter retains history, owners, residuals, kernels, denominators, and predictive information.
+
+**Theorem 4.3 (Separation of the Dual Projections).** \(\Pi_{\rm geo}\) and \(\Pi_{\rm info}\) are different typed readouts of the same complete state. The geometric boundary is a subobject determined by geometric construction and boundary certificates; the information spine retains complete history and residual data. Unless an injectivity or reconstruction theorem is separately supplied, they are not equal and cannot replace one another.
+
+**Proof.** The domain of \(\Pi_{\rm geo}\) requires regular Lorentzian data, an embeddable event chart, and boundary structure. The map \(\Pi_{\rm info}\) measurably reads the history and residual components of the complete state. Geometric readout does not turn geometrically unavailable typed residuals into spacetime points; informational readout does not turn every history item into a geometric boundary. They share an input but have different codomains, so no general equality is asserted. \(\square\)
+
+# Part II. Brief Introduction to the M1–M12 Mathematical Interfaces, Theorems, and Matrix
+
+## Unified Construction Principle for the M-Series Interfaces with the Stanford Gravity Paper
+
+Each M-interface is established by the following procedure: start from the complete UGS state and original mother kernel; define a source-local construction on its declared admissible carrier; prove that the construction is Borel, same-source, and compatible with genuine recursive successors; establish the required geometric, variational, amplitude, or operator identity; map the output to the assumed input of the Stanford gravity paper; and give a brief proof of the corresponding downstream theorem or conclusion.
+
+All M-series interfaces hold globally in their respective original senses. “Globally” means that the statement holds for every admissible object in the original definition of that interface, not for every arbitrary UGS state, every nonregular residual, or every geometric background.
+
+This paper adopts a strictly one-way allocation of proof responsibility: the original UGS source–history–geometry structure and its proved theorems are the upstream inputs for M1–M12; the M1–M12 interfaces form theorems on their respective original admissible carriers; and the Stanford paper may use them when its result-specific conditions hold. Equations, assumptions, and conclusions of the Stanford paper are not premises for proving original UGS theorems and are not used to enlarge the declared domains of M1–M12. External mathematical theorems supply only standard functional-analysis, measure-theory, symplectic-geometry, and operator-theory steps; they do not replace the endogenous source-local constructions of UGS.
+
+### 5.1 Individual M1–M12 Theorems and Proof Locations
+
+The following lists the formal proof locations in Chapters 14–20 and the actual task of each interface. This table is a locator, not a substitute for the corresponding constructions, formulas, and arguments.
+
+- **M1:** Construct a strictly positive-mass source cell from the original grand-canonical source; derive the exact future direction cone from its velocity support; verify the Lorentzian signature, invertibility of the coframe, and affine-flat vacuum property.
+- **M2:** Construct the coframe matrix explicitly; use its determinant to verify invertibility, spatial orientation, and time orientation; construct the bivector and verify invariance of the fixed simplicity branch on genuine same-source overlaps.
+- **M3:** Use positive chart margin to establish a nonempty set of rational time-width candidates; prove measurability of the first admissible rational selector; explicitly determine the causal diamond, null sides, spacelike caps, and positive-area corner.
+- **M4:** Pull back the screen metric and calculate the null second fundamental form, expansion, and shear; verify the Raychaudhuri equation and caustic exclusion on the truncated patch; separate the affine-flat zero-shear branch from the nonzero-shear radiative branch requiring its own curvature input.
+- **M5:** Assemble characteristic data on null patches, caps, and corner; verify null–cap and null–null matching; within the declared affine-flat solution class, recover cone parameters from paired null-generator directions and prove unique reconstruction of the data package.
+- **M6:** Vary the Palatini–Holst action to first order; construct the complete covariant presymplectic current; add the edge-frame extension and corner momentum map; impose opposite-orientation gluing constraints; and prove paired compensation of potential-representative ambiguities.
+- **M7:** On the same original source/physical-state/Palatini–Holst carrier, pair the source action and Fisher structure, complete physical zero, same-root tangent response, and independent geometric response to derive a finite strictly positive Newton coupling.
+- **M8:** Compare the Fisher kernel and M6 gauge kernel on the original common tangent; construct the common quotient, positive Fisher metric, and compatible polarization; then treat the prequantum line bundle, connection-preserving lifts of the original admissible groupoid, and normalized phase cocycle.
+- **M9:** Retain the original unnormalized Lorentzian pairing \(\tau_L\); derive reflection gluing from the cut generator and closure-trace identity; express every finite Gram quadratic form as a squared norm of representation vectors and complete the GNS construction.
+- **M10:** Derive the product source law and complete step kernel from literal disjointness and dynamical independence; first prove the finite-cylinder product and then use unique countable extension to obtain the path-law product; finally derive the Hilbert tensor product and original-amplitude factorization.
+- **M11:** On the same physical Hilbert space at a fixed cut, verify the unitary group law, inverse, and continuity of matrix coefficients on a dense domain; derive strong continuity, the Stone generator, and its core-domain identification with the complete M6 Hamiltonian.
+- **M12:** On the same physical Hilbert space, establish a lower spectral bound; verify finiteness of original admissible pairings; construct the Hilbert algebra and faithful normal semifinite trace; then use the projection-valued measure of the same Stone generator to complete the spectral-trace and heat-bound construction.
+
+### 5.2 Relationships among the Twelve M-Interfaces
+
+The twelve interfaces are related. Their generation order by mathematical object is:
+
+1. **Geometric carrier: M1–M3.** Generate the source-local velocity-support cone, Lorentzian metric and oriented coframe, then construct the finite causal diamond and its null patches, caps, and corner.
+2. **Null-boundary data: M4–M5.** Define optical geometry and focusing data on the M3 null patches, then organize characteristic initial data, caps, and corner matching.
+3. **First-order boundary dynamics: M6.** Lift the geometric data to first-order covariant phase space, edge modes, corner charges, gluing constraints, and Hamiltonian reception.
+4. **Source response and amplitude naturality: M7–M8.** M7 extracts a finite positive Newton coupling on the same source–physical-state–geometry carrier; M8 establishes the common reduced quotient, cut/gluing naturality, and phase cocycle.
+5. **Quantum representation and factorization: M9–M10.** Construct the GNS representation from positivity of the original Lorentzian pairing, then prove factorization on the original domain of independent literally disjoint unions.
+6. **Continuous time and spectral structure: M11–M12.** Obtain a strongly continuous physical-time group and Stone generator on a fixed cut, then complete the spectral-trace construction on the same physical Hilbert space and original trace carrier.
+
+# Part III. Individual Mathematical Constructions and Theorem Statements for M1–M12
+
+## M1–M3: Lorentzian Geometry, Coframe, and Finite Causal Diamond
+
+### 6.1 Source-Local Construction of the Geometric Germ
+
+Let \(s\) be a regular event germ in the complete state. Its parent context supplies an affine segment, the actual successor-velocity support, and a local source cell. The local geometric germ is constructed from these data; the germ-to-chart-patch theorem then determines a chart patch with positive margin. The geometric data are not an externally prescribed Minkowski model: they are extracted from the actual velocity support and event-position image of the same source record.
+
+### 6.2 M1 Interface: Lorentzian Cone and Metric
+
+On the declared positive-mass source cell, the boundary of the actual successor-velocity support can, after a linear coordinate transformation, be written as
+\[
+\mathcal C_s
+=\left\{(v^0,\mathbf v):
+(v^0)^2-c_s^2|\mathbf v|^2=0,\ v^0>0\right\},
+\qquad c_s>0.
+\]
+The corresponding quadratic form is
+\[
+g_s(v,v)=-(v^0)^2+c_s^2|\mathbf v|^2.
+\]
+Its inertia is \((- ,+,+,+)\), so it has Lorentzian signature.
+
+**Theorem 6.1 (M1 Source-Local Lorentzian Construction).** On the Lorentzian geometric carrier endogenously generated by the original M1 definition of UGS, the actual velocity support determines a Borel direction-cone field and corresponding Lorentzian quadratic form. This construction transforms naturally by tensor pullback under genuine same-source chart re-expression and is recomputed from the same state functional on genuine recursive successors.
+
+**Proof.** The positive-mass source cell and parent affine segment give a nonempty actual velocity support. Reading the quadratic boundary of that support gives the cone above; its inertia follows directly from \(c_s>0\). The support, segment, and parameters are Borel fields of the complete state, so the coefficients of the quadratic form are Borel in the state. A genuine chart overlap changes only the coordinate representation and therefore acts by pullback. A genuine successor changes the state, so the same constructor must be applied again to the successor rather than freezing the parent metric. Finite-depth construction is compatible with prefix projection and lifts to the countable recursive carrier by Theorem 4.2. \(\square\)
+
+### 6.3 M2 Interface: Oriented Coframe and Simplicity Branch
+
+On the same Lorentzian carrier, choose an orthonormal frame compatible with the source-generated time orientation and construct an invertible coframe
+\[
+e^I=e^I{}_{\mu}\,dx^{\mu},
+\qquad
+g_{\mu\nu}
+=\eta_{IJ}e^I{}_{\mu}e^J{}_{\nu},
+\qquad
+\det(e^I{}_{\mu})\ne0.
+\]
+Define the bivector-valued two-form
+\[
+\Sigma^{IJ}=e^I\wedge e^J
+\]
+and the corresponding Plebanski simplicity relation.
+
+**Theorem 6.2 (M2 Oriented Coframe and Fixed Simplicity Branch).** On the original M2 Lorentzian-admissible regular carrier, the M1 metric has an invertible coframe representation compatible with orientation and time orientation. The corresponding simplicity branch is invariant on verified same-source overlaps and is determined afresh by the same constructor on genuine successors.
+
+**Proof.** The nondegenerate Lorentzian quadratic form gives a local Gram–Schmidt/Lorentz-frame construction of an orthonormal frame. Fixing orientation and time orientation gives the coframe. Its invertibility yields the selected simplicity identity for \(\Sigma^{IJ}\). Two charts on a genuine common-source overlap preserve the same source, owner, and segment genealogy, so the coframe changes only by a Lorentz-frame transformation and the branch is unchanged. A genuine parent-to-child arrow is not a chart transition; the construction is rerun on the complete successor state, using the same fixed branch rule. \(\square\)
+
+### 6.4 M3 Interface: Finite Causal Diamond
+
+From the event chart, internal affine-segment anchor, and positive chart margin in the complete state, choose a positive time width \(T(s)\). The selector can be the first positive rational in a fixed enumeration for which the closed diamond lies entirely within the chart patch. This gives the finite closed causal diamond
+\[
+\overline{\mathcal D}_s=J^+(p_s)\cap J^-(q_s),
+\]
+whose boundary consists of two null patches, two spacelike caps, and a common corner.
+
+**Theorem 6.3 (M3 Finite Source-Local Causal Diamond).** On the original M3 regular event-germ carrier, there exists a Borel interval-width selector such that the complete closed causal diamond lies in the same source-local event chart. Its boundary decomposition is compatible with recomputation on genuine successor states and admits a countable lift on the original recursive carrier.
+
+**Proof.** Positive chart margin means that some positive time width places the closed diamond inside the chart. Since positive rationals are dense, the fixed rational enumeration contains a first admissible value. The containment condition for each candidate is Borel in the chart data, so the first admissible value is a Borel selector. By construction, both null patches, both caps, and the common corner lie in the same chart. Recompute the margin and width on each successor state rather than freezing parent geometry. Finite-path projection commutes with deterministic Borel augmentation, and Theorem 4.2 gives the countable lift. \(\square\)
+
+## M4–M5: Null-Cone Optics, Focusing, and Characteristic Boundaries
+
+### 7.1 Null Patches and Optical Tensors
+
+Let the two null patches be embedded as
+\[
+X_\pm(\lambda,y^A),
+\]
+where \(\lambda\) is an affine parameter along the null generators and \(y^A\) are screen coordinates. Let
+\[
+k^a=(\partial_\lambda)^a
+\]
+and let \(q_{AB}\) be the screen metric. Define
+\[
+B_{AB}=\frac12\mathcal L_kq_{AB},
+\qquad
+\theta=q^{AB}B_{AB},
+\qquad
+\sigma_{AB}=B_{AB}-\frac12\theta q_{AB}.
+\]
+For a twist-free null geodesic congruence in four dimensions, the Raychaudhuri equation is
+\[
+\frac{d\theta}{d\lambda}
+=-\frac12\theta^2
+-\sigma_{AB}\sigma^{AB}
+-R_{ab}k^ak^b.
+\tag{7.2}
+\]
+This is a standard geometric identity. UGS generates the null patches on which it acts, together with their screen metrics, affine parameters, and regular chart patches.
+
+### 7.2 M4 Interface: Regular Optical Constructor and Caustic Exclusion
+
+On the declared affine-flat regular carrier, optical data on the null patches are Borel-constructed from (7.1). On this branch the shear may vanish, and the area density and segment margin give caustic exclusion. If a specialized branch with nonzero Weyl curvature/shear is used, its own curvature and Jacobi-field data must be used; the affine-flat zero-shear conclusion cannot be treated as a general radiative-focusing result.
+
+**Theorem 7.1 (M4 Null-Cone Optical Construction).** For the two truncated null patches generated by M3, the screen metric, deformation tensor, expansion, and shear are determined as Borel functions of the complete state on the original M4 regular carrier. The declared positive area and interval margin guarantee that no caustic occurs on the selected truncated interval.
+
+**Proof.** M3 gives the two embeddings and their common chart. Differentiating the embeddings with respect to \(\lambda\) and \(y^A\) gives the induced screen metric. Its Lie derivative gives \(B_{AB}\), and taking its trace and trace-free part gives \(\theta\) and \(\sigma_{AB}\). These operations are finite-dimensional differentiation and matrix algebra on regular charts, so they are Borel in the complete state. If the area density remains positive and continuous on the truncated interval, the Jacobi map is nondegenerate and the generated congruence does not collapse to a focal point. Together with the positive segment margin, this gives caustic exclusion. The Raychaudhuri equation (7.2) gives evolution consistency along the generators. \(\square\)
+
+### 7.3 Result-Specific Construction of Nonzero Shear
+
+The finite-clock and shear-focusing results of the Stanford gravity paper require a radiative source branch with actual nonzero shear. This construction generates a local nonflat metric from an event-position fiber conditioned on the complete source, then computes the Weyl tidal tensor; its screen Jacobi equation produces nonzero null optical shear.
+
+One must distinguish (i) optical shear \(\sigma_{AB}\), and (ii) a shear/deformation parameter of the source velocity-fiber boundary. The former enters null Raychaudhuri evolution and area focusing; the latter is only a parameter of source geometry. They are not equivalent merely because they have similar names.
+
+### 7.4 M5 Interface: Characteristic/Cap/Corner Data Package
+
+M5 takes as input the same M2/M3/M4 geometry: two null patches, their null normals and transverse data, two spacelike caps, null–cap matching, and the common null–null corner. Once the normalization is fixed, the corner boost parameter and area two-form provide the geometric input to the M6 momentum map.
+
+**Theorem 7.2 (M5 Completeness of Characteristic, Cap, and Corner Data).** On the original M5 affine-flat characteristic/cap/corner class, null characteristic data, spacelike cap data, corner normalization, and matching conditions form a complete boundary data package. Reconstruction from these data is unique within the declared solution space.
+
+**Proof.** By the M3 boundary decomposition, the null patches and caps lie in the same source chart. M4 gives optical data for the null generators. Specify the characteristic fields and their transverse components on the two null patches; specify compatible induced fields on the caps. At the common corner impose the two-side orientation and boost normalization. The matching conditions ensure that pullbacks agree at null–cap intersections. In the declared affine-flat characteristic class, the standard uniqueness theorem for characteristic initial data gives a unique interior extension; restricting back recovers the original boundary data. Thus the data package is complete. \(\square\)
+
+### 7.5 Scope Boundary of the Results
+
+M4–M5 do not imply that arbitrary nonflat radiative data automatically satisfy the same regularity. A particular nonzero-shear source branch may be used for the clock/focusing results of the Stanford gravity paper, but its conditions must be stated explicitly and are not universal axioms.
+
+
 # Part IV. Complete Technical Proofs of All Mathematical Interfaces M1–M12
 
 ## Chapter 13. Common Analytic Framework, Function Spaces, and External Theorems
