@@ -280,7 +280,7 @@ M1–M3：洛伦兹时空、定向余基与有限因果菱形 14.1 M1接口：�
 
 M2 的固定 普莱班斯基 简单性分支，是在非退化 余基标架、固定内部定向、固定时间定向及 洛伦兹 霍奇星算子 约定下选择的接口分支。其在真实同源 S O + ( 1 , 3 ) 图册重叠下保持不变，是由该群作用与固定对偶约定推出的自然性；它不是声称 UGS 递归本身在所有可能分支之间自动选择唯一的 普莱班斯基 扇区。本文后续所有 B / P 变分等价均按该已声明分支理解。
 
-### 14.3 M3接口：有理时间选择器与精确有限因果菱形 令同一正则状态的所有者-仿射锚点为 (((t_0,x_0,v_o)))，源图册的正 裕度为 (m>0)，图册尺度为 $\mathbf{\epsilon}$，M1锥参数为 ((c,r))。 固定正有理数枚举(((q_j)))， 定义 $T=\min\left\{q_j>0: \left[t_0-\frac{q_j}{2},t_0+\frac{q_j}{2}\right]\subset I_o,\quad \frac{q_j}{2\epsilon}(\|c-v_o\|+r)<m \right\}. \tag{14.9}$ 由于 ((t_0)) 为 ((I_o)) 内点且 (m>0)，充分小的正有理数满足条件，故集合非空。 每个候选测试为博雷尔谓词，取其首个合格指标即得 博雷尔 (T)。
+### 14.3 M3接口：有理时间选择器与精确有限因果菱形 令同一正则状态的所有者-仿射锚点为 (((t_0,x_0,v_o)))，源图册的正 裕度为 (m>0)，图册尺度为 $\epsilon$，M1锥参数为 ((c,r))。 固定正有理数枚举(((q_j)))， 定义 $T=\min\left\{q_j>0: \left[t_0-\frac{q_j}{2},t_0+\frac{q_j}{2}\right]\subset I_o,\quad \frac{q_j}{2\epsilon}(\|c-v_o\|+r)<m \right\}. \tag{14.9}$ 由于 ((t_0)) 为 ((I_o)) 内点且 (m>0)，充分小的正有理数满足条件，故集合非空。 每个候选测试为博雷尔谓词，取其首个合格指标即得 博雷尔 (T)。
 
 令中心线 $x_{c}(t) = x_{0} + c\left( t - t_{0} \right)$，端点$p = \left( t_{-},x_{c}\left( t_{-} \right) \right)$、$q = \left( t_{+},x_{c}\left( t_{+} \right) \right)$，其中 $t_{\pm} = t_{0} \pm T/2$。 由 (14.9)，中心漂移和锥半径之和严格小于图册裕度，故整个闭菱形而不只是中心线位于同一图册。 作 $y = x - ct - const$，度量化为 $g = - r^{2}dt^{2} + |dy|^{2}.$ 于是 $J^+(p)\cap J^-(q) \left\{t_-\leq t\leq t_+,\quad \|y\|\leq r\min(t-t_-,t_+-t)\right\}. \tag{14.11}$ 正向包含由因果速度界得到；反向包含由常系数度量下的直线因果线段得到。
 
@@ -298,7 +298,7 @@ M2 的固定 普莱班斯基 简单性分支，是在非退化 余基标架、�
 
 第二步（博雷尔几何读出）。 对声明的正则载体，$\lambda_{s}$ 是完整博雷尔条件核经源本地速度 映像的推前。 由 $supp\lambda_{s} \cap U \neq \varnothing \Leftrightarrow \lambda_{s}(U) > 0$ 得到埃夫罗斯-博雷尔支撑多值映射。 固定有理闭球基并选取第一个满足内含条件的球，得到 博雷尔 ((c_s,r_s))。 因此 $g_{s} = - r_{s}^{2}dt^{2} + \left| dx - c_{s}dt \right|^{2},\quad e_{s}^{0} = r_{s}dt,\quad e_{s}^{i} = dx^{i} - c_{s}^{i}dt.$ 余基标架矩阵行列式 $r_{s} > 0$，故非退化，且固定 (SO^+(1,3)) 与 $\epsilon^{0123} = + 1$ 约定下方向和对偶普莱班斯基分支唯一确定。
 
-第三步（实际有限菱形）。 内部观察引理给出 $L_{o}(t) = x_{o} + tv_{o}$，D16给出源单元盒中心 ((u_s)) 与正 内半径 ((m_s))。 注意 ((v_o)) 与 M1 支撑球中心 ((c_s)) 是两个不同构造量，不预设相等。 定义 $T_s=\min\left\{q_k>0: \begin{array}{l} \left[t_0-\frac{q_k}{2},t_0+\frac{q_k}{2}\right]\subset I_o,\\[2pt] \dfrac{q_k}{2\epsilon}\bigl(\|c_s-v_o\|+r_s\bigr)<m_s \end{array}\right\}.$ 正性由 $t_{0} \in intI_{o}$、$m_{s} > 0$ 和所有参数有限保证；固定可数有理枚举中的首个可行值使 ((T_s)) 博雷尔。 该裕度不等式同时控制中心漂移与锥半径，故整个闭菱形而非仅中心线落在同一事件图表。 平移坐标中 $g_{s} = - r_{s}^{2}dt^{2} + |dy|^{2},$ 因此 $\overline{\mathcal D}s =J^+(p_s)\cap J^-(q_s) =\left\{ \begin{array}{l} t-\le t\le t_+,\\ \|y\|\le r_s\min(t-t_-,t_+-t) \end{array} \right\}.$ 由显式嵌入 $k_{\pm} = \left( 1,c_{s} \pm r_{s}n \right)$ 验证 $g_{s}\left( k_{\pm},k_{\pm} \right) = 0$； 在 (dt=0) 端帽上诱导度规为正定空间度规； 中间交集为半径 $L_{s} = r_{s}T_{s}/2$ 的 ((S^2))，面积 $4\pi L_{s}^{2} > 0$。
+第三步（实际有限菱形）。内部观察引理给出 $L_o(t)=x_o+tv_o$，D16给出源单元盒中心 $u_s$ 与正内半径 $m_s$。注意 $v_o$ 与 M1 支撑球中心 $c_s$ 是两个不同构造量，不预设相等。定义 $T_s=\min\left\{q_k>0:\begin{array}{l}\left[t_0-\frac{q_k}{2},t_0+\frac{q_k}{2}\right]\subset I_o,\\[2pt]\dfrac{q_k}{2\epsilon}\bigl(\|c_s-v_o\|+r_s\bigr)<m_s\end{array}\right\}$。正性由 $t_0\in\operatorname{int}I_o$、$m_s>0$ 和所有参数有限保证；固定可数有理枚举中的首个可行值使 $T_s$ 博雷尔。该裕度不等式同时控制中心漂移与锥半径，故整个闭菱形而非仅中心线落在同一事件图表。平移坐标中 $g_s=-r_s^2dt^2+|dy|^2$，因此 $\overline{\mathcal D}_s=J^+(p_s)\cap J^-(q_s)=\left\{(t,y):t_-\le t\le t_+,\ \|y\|\le r_s\min(t-t_-,t_+-t)\right\}$。由显式嵌入 $k_\pm=(1,c_s\pm r_sn)$ 验证 $g_s(k_\pm,k_\pm)=0$；在 $dt=0$ 端帽上诱导度规为正定空间度规；中间交集为半径 $L_s=r_sT_s/2$ 的 $S^2$，面积 $4\pi L_s^2>0$。
 
 第四步（自然性与可数提升）。 R1 保持同一源、所有者、线段与实际图册重叠，故几何量按对应拉回变换。 R3 是实际状态更新；必须计算 $\mathfrak{D}\left( X_{n + 1} \right)\mathfrak{= D}\left( \mathbb{G}_{n}\left( X_{n},\xi \right) \right)$，不要求父态/子态几何相同。 对有限的路径律附加确定性 博雷尔几何读出不改变原始完整核或前缀边缘； 完整递归闭合定理的投射的/可数的定理与有限到可数演化定理 因而给出声明目标上的可数提升。全程不删除残差、不重归一化物理子核，也不改变源分母、所有者谱系、历史、核或RN/余面积来源链。证毕。
 
@@ -680,11 +680,11 @@ M7的源—场响应定理对上述“局部条件纤维”与“完整父态包
 
 在这里，我们对于斯坦福论文的非零剪切准确指出了： 我们已经构造了局部非零剪切几何，但是完整母源上的统一非平坦度规/光学场不能由窄条件分量的KKT导数直接替代，因此在使用上要注意计算方法。
 
-§15.3.6非零剪切子载体与完整母源的范围及边界兼容 本节的非零剪切构造应理解为完整 UGS 母核上的一个已登记、源条件化的正则子载体，而不是把该子载体的条件支持等同于完整母核的全部支持。 记完整状态 (X) 上的完整条件核为 (K(X,))，注册的非零剪切条件事件为 (E_{})，并记其条件化载体为 $\mathcal C_{\rm sh}(X)=\operatorname{supp}K(X,\cdot\mid E_{\rm sh}).$ 则 §15.3.3–§15.3.4 的比安基 I 型度量、外尔潮汐矩阵和非零光学剪切结论，首先只在 (C_{}(X)) 及其声明的局部正则事件片上成立。 除非另有完整支撑包络定理，否则不能将条件化子载体 (C_{}(X)) 的 KKT 接触点、支撑椭球或导数，直接替代完整条件核的支撑 (K(X,)) 的闭包或凸包。
+§15.3.6非零剪切子载体与完整母源的范围及边界兼容 本节的非零剪切构造应理解为完整 UGS 母核上的一个已登记、源条件化的正则子载体，而不是把该子载体的条件支持等同于完整母核的全部支持。记完整状态 $X$ 上的完整条件核为 $K(X,\cdot)$，注册的非零剪切条件事件为 $E_{\rm sh}$，并记其条件化载体为 $\mathcal C_{\rm sh}(X)=\operatorname{supp}K(X,\cdot\mid E_{\rm sh})$。则 §15.3.3–§15.3.4 的比安基 I 型度量、外尔潮汐矩阵和非零光学剪切结论，首先只在 $\mathcal C_{\rm sh}(X)$ 及其声明的局部正则事件片上成立。除非另有完整支撑包络定理，否则不能将条件化子载体 $\mathcal C_{\rm sh}(X)$ 的 KKT 接触点、支撑椭球或导数，直接替代完整条件核的支撑 $K(X,\cdot)$ 的闭包或凸包。
 
 该条件化子载体仍属于同一个 UGS 完整母源：其源身份、所有者谱系、父态分母、原始测度、拉东–尼科迪姆／余面积 来源链及全部 类型化残差目的地 均由原始完整核保留；条件化只用于定义该几何分支，不构成对母核的删除、重归一化或替换。
 
-与 M3/M5 边界数据的衔接采用实际嵌入的限制映射。设 (*{}:C*{}(X)C_{}(X)) 为已登记的源本地子载体嵌入，(j_{}) 为其零片、端帽及角点嵌入，则在实际共同定义域上 $j_{\rm sh}^{\*}\bigl(g_{\rm par},e_{\rm par},\mathfrak C_5\bigr) =\bigl(g_{\rm sh},e_{\rm sh},\mathfrak C_{5,\rm sh}\bigr).$ 这里的等式是同一父态、同一源／所有者／首根、同一事件位置条件化及同一边界代表下的拉回恒等式，而不是不同条件核之间的形式同构。
+与 M3/M5 边界数据的衔接采用实际嵌入的限制映射。设 $\iota_{\rm sh}:\mathcal C_{\rm sh}(X)\hookrightarrow\mathcal C(X)$ 为已登记的源本地子载体嵌入，$j_{\rm sh}$ 为其零片、端帽及角点嵌入，则在实际共同定义域上 $j_{\rm sh}^*(g_{\rm par},e_{\rm par},\mathfrak C_5)=(g_{\rm sh},e_{\rm sh},\mathfrak C_{5,\rm sh})$。这里的等式是同一父态、同一源／所有者／首根、同一事件位置条件化及同一边界代表下的拉回恒等式，而不是不同条件核之间的形式同构。
 
 M5 在仿射平坦分支上的唯一结论，仍只按其原始声明的仿射平坦解类解释。 非零剪切的非平坦分支可以复用 M3/M5 的边界构造器和实际 关联，但若要声称该非平坦分支也具有相同的特征数据唯一重建，必须今后另行证明了在该非平坦解类上的重建定理；本节不把仿射平坦唯一性推广。
 
@@ -796,7 +796,7 @@ M6的几何、变分与边界对象在共同的正则仿射一阶载体上组成
 
 M6 仿射平坦背景与 M7 物理根的兼容性 M6 的原始 UGS 背景是 M2 生成的仿射平坦正则 Lorentzian carrier： $e_s^0=r_s\,dt,\qquad e_s^i=dx^i-c_s^i dt,\qquad\omega_s=0,\qquad F_s=0.$ 但这不表示 M6 的完整一阶协变切空间也只有仿射平坦变分。M6A 的受限 affine-family tangent 满足 $\delta_{\rm aff}\omega=0$；M6E 在同一背景上保留独立一阶变量 $e,\omega$，其线性化解满足 $d(\delta e^I)+\delta\omega^I{}_J\wedge e_s^J=0,\qquad\delta F^{IJ}=d(\delta\omega^{IJ}),$ 故一般允许 $\delta\omega\ne0$ 与 $\delta F\ne0$。两者是同一背景上不同大小的切向空间，不相矛盾。
 
-M7 的 (z_) 是固定原始源根上的完整 PH/coframe、独立 connection、ADM 与 M6 receiving 残差的共同物理零点；(v_{}) 是该同根 source-to-field 映射上的注册切向，且 M7 的 N3 读数保留 (e_{})、(*{})、(F*{}) 及完整 M6 bulk/edge/moving-cut/corner/joint/interface/paired-(dY) receiving。故 M6→M7 的正确表述是：同一源根上的完整一阶 receiving 与 on-shell field-space 兼容性。它不应被误写成“M6 已构造任意有限非平坦 UGS 背景及其递归路径律”，也不需要为原始 M6/M7 接口额外添加这一更强要求。
+M7 的 $z_\star$ 是固定原始源根上的完整 PH/coframe、独立 connection、ADM 与 M6 receiving 残差的共同物理零点；$v_{\rm N3}$ 是该同根 source-to-field 映射上的注册切向，且 M7 的 N3 读数保留 $\delta e_{\rm N3}$、$\delta\omega_{\rm N3}$、$\delta F_{\rm N3}$ 及完整 M6 bulk/edge/moving-cut/corner/joint/interface/paired-$dY$ receiving。故 M6→M7 的正确表述是：同一源根上的完整一阶 receiving 与 on-shell field-space 兼容性。它不应被误写成“M6 已构造任意有限非平坦 UGS 背景及其递归路径律”，也不需要为原始 M6/M7 接口额外添加这一更强要求。
 
 这一区分同时解释了为什么 M6A 的 () 受限结果不可以代替 M7 N3 的完整一阶响应；M7 必须使用 M6E 的完整一阶协变 current 与 M6 完整 receiving，而不是把所有 N3 变分压回受限 affine-family tangent。
 
@@ -848,9 +848,9 @@ $\Lambda_{\alpha,s}$及其转移函数是UGS M2/M5几何内生生成的；(v)是
 
 §16.3.3扩展的帕拉蒂尼–霍尔斯特势 对三维超曲面 $\Sigma$ 与二维角点 $S=\partial\Sigma$，M6B选择 $\boxed{\Theta_\Sigma^{\rm ext}=\frac1{2\kappa}\int_\Sigma P_{IJ}\wedge\delta\omega^{IJ}+\frac1{2\kappa}\int_S P_{IJ}(\delta v\,v^{-1})^{IJ}}$。(16.45) 第二项是独立定义在二维角点上的场-空间1-形式；它不是将体区时空3-形式错误地拉回二维面后积分。记 $\chi=\delta v\,v^{-1}$。右毛雷尔–嘉当恒等式给出 $\delta\chi=\frac12[\chi,\chi]$，故边缘预辛贡献为 $\boxed{\Omega_S^{\rm edge}=\frac1{2\kappa}\int_S\left(\delta P_{IJ}\,\chi^{IJ}+\frac12P_{IJ}[\chi,\chi]^{IJ}\right)$。(16.48) 它与体区 $\delta P\wedge\delta\omega$ 项共同构成扩展的预辛形式。此处不要求预辛形式已经非退化。
 
-对场-独立的边界参数 $\lambda:S\to\mathfrak{so}(1,3)$，$ 并保持角点嵌入/定向固定，M6B边缘作用量的动量映射为 $\boxed{Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}P_{IJ}\lambda^{IJ}.}$ 变分得到 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\delta P_{IJ}\lambda^{IJ}.$ 由于$\lambda$在场空间中固定，右侧就是(16.50)的精确场-空间微分，因此荷可积。 若$\lambda$依赖$(e,\omega,v)$，则 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\left( \delta P_{IJ}\lambda^{IJ} + P_{IJ}\delta\lambda^{IJ} \right),$ 不能省略第二项；本节的可积性命题不作场-依赖的参数的额外扩张。
+对场-独立的边界参数 $\lambda:S\to\mathfrak{so}(1,3)$，并保持角点嵌入/定向固定，M6B边缘作用量的动量映射为 $\boxed{Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}P_{IJ}\lambda^{IJ}.}$ 变分得到 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\delta P_{IJ}\lambda^{IJ}.$ 由于$\lambda$在场空间中固定，右侧就是(16.50)的精确场-空间微分，因此荷可积。 若$\lambda$依赖$(e,\omega,v)$，则 $\delta Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\left( \delta P_{IJ}\lambda^{IJ} + P_{IJ}\delta\lambda^{IJ} \right),$ 不能省略第二项；本节的可积性命题不作场-依赖的参数的额外扩张。
 
-洛伦兹作用量在相对的-标架丛上是余切提升的作用量，(P)按伴随表示变换，洛伦兹配对不变。 故 $\delta_{\mu}P = \lbrack\mu,P\rbrack,$ 以及 $\delta_{\mu}Q_{S}\lbrack\lambda\rbrack = - \frac{1}{2\kappa}\int_{S}^{}\langle\lbrack\mu,P\rbrack,\lambda\rangle = Q_{S}\left\lbrack \lbrack\lambda,\mu\rbrack \right\rbrack.$ 于是 $\boxed{Q_{S}\lbrack\lambda\rbrack,Q_{S}\lbrack\mu\rbrack = Q_{S}\left\lbrack \lbrack\lambda,\mu\rbrack \right\rbrack.}$ 在固定M6B势代表元下没有额外中心的项。 荷同时包含帕拉蒂尼与霍尔斯特贡献： $Q_S=Q_S^{\rm P}+Q_S^{\rm H}, \tag{16.56}$
+洛伦兹作用量在相对标架丛上是余切提升的作用量，$P$ 按伴随表示变换，洛伦兹配对不变。故 $\delta_\mu P=[\mu,P]$，以及 $\delta_\mu Q_S[\lambda]=-\frac1{2\kappa}\int_S\langle[\mu,P],\lambda\rangle=Q_S[[\lambda,\mu]]$。于是 $\boxed{\{Q_S[\lambda],Q_S[\mu]\}=Q_S[[\lambda,\mu]]}$。在固定M6B势代表元下没有额外中心项。荷同时包含帕拉蒂尼与霍尔斯特贡献：$Q_S=Q_S^{\rm P}+Q_S^{\rm H}$。(16.56)
 
 $Q_S^{\rm P}[\lambda]=-\frac1{4\kappa}\int_S\epsilon_{KLIJ}e^K\wedge e^L\,\lambda^{IJ}.\tag{16.57}$
 
@@ -942,17 +942,17 @@ M6原始接口定理的成立并不要求非平坦／辐射扩展，也不声称
 
 于是约化切空间 $\mathcal T_{\rm red}=\mathcal T_{\rm PH}^{\rm adm}/\mathcal G_{\rm adm}$ 上的二形式由 $\Omega_{\rm red}([u],[v])=\Omega_{\rm PH}^{\rm ext}(u,v)$ 良定义。若 $\Omega_{\rm red}([u],[v])=0$ 对所有 $[v]$ 成立，则 $u$ 属于原始预辛核，故 $u\in\mathcal G_{\rm adm}$，从而 $[u]=0$。这给出约化形式的弱非退化性。若进一步证明 Riesz 映射 $\Omega_{\rm red}^{\flat}:\mathcal T_{\rm red}\to\mathcal T_{\rm red}^*$ 为有界同构，则才称为强非退化。
 
-17.1M7：完整物理零点与同根有限正牛顿耦合 17.1.1完整源作用量与费歇尔形式 令原始源配分泛函为$Z(\theta)$，源作用量 $\mathcal A_{\rm src}(\theta)=-\log Z(\theta). \tag{17.1}$ 在支配的均方微分性(均方微分（均方微分）)图册中，完整条件核的得分增量为 $\sigma_{n,A} = \partial_{\theta^{A}}\log k_{\theta}\left( z_{n + 1} \mid \mathcal{F}_{n} \right),\quad\quad\mathbb{E}\left\lbrack \sigma_{n,A} \mid \mathcal{F}_{n} \right\rbrack = 0.$ 累计得分$S_{m,A} = \sum_{n < m}^{}\sigma_{n,A}$为鞅，故不同时间增量在((L^2))中正交： $I^{(m)}AB\mathbb{= E}\left\lbrack Sm,AS_{m,B} \right\rbrack = \sum_{n < m}^{}\mathbb{E}\left\lbrack \sigma_{n,A}\sigma_{n,B} \right\rbrack.$ 若有限前缀费歇尔形式有一致有限能量控制并收敛，则$I = \lim_{m}I^{(m)}$是完整路径律的费歇尔形式。 期望对完整概率行取值，物理、无新生、终止与类型化-残差目的地全部参与；不能按残差逐项重新归一化。
+17.1M7：完整物理零点与同根有限正牛顿耦合 17.1.1完整源作用量与费歇尔形式 令原始源配分泛函为 $Z(\theta)$，源作用量 $\mathcal A_{\rm src}(\theta)=-\log Z(\theta)$。(17.1) 在支配的均方微分性图册中，完整条件核的得分增量为 $\sigma_{n,A}=\partial_{\theta^A}\log k_\theta(z_{n+1}\mid\mathcal F_n),\qquad\mathbb E[\sigma_{n,A}\mid\mathcal F_n]=0$。累计得分 $S_{m,A}=\sum_{n<m}\sigma_{n,A}$ 为鞅，故不同时间增量在 $L^2$ 中正交：$I^{(m)}_{AB}=\mathbb E[S_{m,A}S_{m,B}]=\sum_{n<m}\mathbb E[\sigma_{n,A}\sigma_{n,B}]$。若有限前缀费歇尔形式有一致有限能量控制并收敛，则 $I=\lim_m I^{(m)}$ 是完整路径律的费歇尔形式。期望对完整概率行取值，物理、无新生、终止与类型化-残差目的地全部参与；不能按残差逐项重新归一化。
 
 在费歇尔-零/规范商上，若原始作用协向量 $a=d\mathcal A_{\rm src}$ 属于 $\operatorname{Ran}I$，定义 $v_{\rm N3}=I^+a,\qquad A_{\rm N3}=a^TI^+a>0$。(17.4) 正性来自 $I^+$ 在可识别商空间上的正性与 $a\ne0$。将同一方向经源到度量微分 $J$ 送至共同度量/M6切空间，定义不含未知 $\kappa$ 的几何响应 $C_{\rm N3}=D\mathcal I_{\rm PH}^{\rm geom}[v_{\rm N3}]$。(17.5) 其中完整体内、边缘、移动边界、角点、联合、界面与配对边界接收项均保留。
 
 17.1.2 完整 $\lambda_{\rm src}=1$ 物理态。设规范固定场空间与残差空间为巴拿赫空间 $X_{gf},Y$，完整源作用量原始权重残差 $\mathscr R_1:X_{\rm gf}\to Y,\qquad Y=Y_{\rm PH,bulk}\oplus Y_{\rm ADM} \oplus Y_{\rm M6,complete}. \tag{17.6}$
 
-其中 (Y_{}:=Y_{}Y_{})，故 PH bulk 块同时记录标架余基方程与独立联络方程。 在基点((e_0))的线性化((L_0))为弗雷德霍姆算子，并有有界分解 $X_{\rm gf}=K\oplus X_1,\quad K=\ker L_0, \qquad Y=\operatorname{Ran}L_0\oplus C, \tag{17.7}$ 及有界投影(P,Q)，(P+Q=I)。 将非线性残差写成 $\mathcal{R}_{1}\left( e_{0} + h \right) = L_{0}h + g_{0} + A_{0}h + \widetilde{N}(h),\quad\widetilde{N}(0) = D\widetilde{N}(0) = 0.$ 在固定闭核球上，值域方程有唯一正则选择器(x=x(a))。 定义约化映射 $\Psi_{1}(a) = Q\left\lbrack g_{0} + A_{0}\left( a + x(a) \right) + \widetilde{N}\left( a + x(a) \right) \right\rbrack.$ 原始度构造给出一致正舒尔下界 $A(a) - C(a)B_{1}(a)^{- 1}C(a) \geq cI_{K},\quad\quad c > 0,$ 以及正端点值域块，从而约化映射在球边界不取零且 $\deg\left( \Psi_{1},B_{R},0 \right) = 1.$ 因此存在(a_)使$\Psi_{1}(a_{)} = 0$。
+其中 $Y_{\rm PH,bulk}:=Y_{\rm coframe}\oplus Y_{\rm connection}$，故 PH bulk 块同时记录标架余基方程与独立联络方程。在基点 $e_0$ 的线性化 $L_0$ 为弗雷德霍姆算子，并有有界分解 $X_{\rm gf}=K\oplus X_1,\quad K=\ker L_0,\qquad Y=\operatorname{Ran}L_0\oplus C$。(17.7) 及有界投影 $P,Q$，满足 $P+Q=I_Y$。将非线性残差写成 $\mathcal R_1(e_0+h)=L_0h+g_0+A_0h+\widetilde N(h),\quad\widetilde N(0)=D\widetilde N(0)=0$。在固定闭核球上，值域方程有唯一正则选择器 $x=x(a)$。定义约化映射 $\Psi_1(a)=Q\left[g_0+A_0(a+x(a))+\widetilde N(a+x(a))\right]$。原始度构造给出一致正舒尔下界 $A(a)-C(a)B_1(a)^{-1}C(a)\ge cI_K,\qquad c>0$，以及正端点值域块，从而约化映射在球边界不取零且 $\deg(\Psi_1,B_R,0)=1$。因此存在 $a_\star$ 使 $\Psi_1(a_\star)=0$。
 
-令$z_{=}e_{0} + a_{+}x(a_{)}$，则 $P\mathcal{R}_{1}\left( z_{\star} \right) = 0,\quad\quad Q\mathcal{R}_{1}\left( z_{\star} \right) = 0.$ 故 $\mathcal{R}_{1}\left( z_{\star} \right) = (P + Q)\mathcal{R}_{1}\left( z_{\star} \right) = 0.$ 此处(Y_{6,完整的})包含完整边缘、移动的-边界、角点、联合、界面与配对-代表元接收；独立联络方程由准入非退化无挠嘉当重建恢复。 故(17.12)是完整乘积-空间零，不只是约化标量的临界点。
+令 $z_\star=e_0+a_\star+x(a_\star)$，则 $P\mathcal R_1(z_\star)=0,\qquad Q\mathcal R_1(z_\star)=0$。故 $\mathcal R_1(z_\star)=(P+Q)\mathcal R_1(z_\star)=0$。此处 $Y_{\rm M6,complete}$ 包含完整边缘、移动边界、角点、联合、界面与配对代表元接收；独立联络方程由准入非退化无挠嘉当重建恢复。故(17.12)是完整乘积空间零，不只是约化标量的临界点。
 
-本节所用的弗雷德霍姆／Lyapunov–Schmidt 结构严格限于原始 M7 () 度为一见证所登记的规范固定巴拿赫载体及其完整陪域分解；它不是由形式场方程自动推出的普遍性质。本文不另行指定一个适用于所有背景的 Sobolev 指数，也不把该定理外推到其他函数空间。
+本节所用的弗雷德霍姆／Lyapunov–Schmidt 结构严格限于原始 M7 $\lambda_{\rm src}=1$ 度为一见证所登记的规范固定巴拿赫载体及其完整陪域分解；它不是由形式场方程自动推出的普遍性质。本文不另行指定一个适用于所有背景的 Sobolev 指数，也不把该定理外推到其他函数空间。
 
 证明所需的逻辑数据是：闭定义域上的线性化算子及其有界弗雷德霍姆分解、互补投影 (P/Q)、闭核球上的 (C^2) 非线性余项、值域方程的正则选择器、统一正 Schur 下界和边界非零度条件。原始 () 回代定理给出 (PR_1=0) 与 (QR_1=0)，故得到完整乘积陪域零点。 本文在此处使用已登记的 M7 定理，而不声称重新证明任意 Sobolev 完成上的弗雷德霍姆性；其适用域以原始定理的规范固定 Banach 实现为准。
 
@@ -1166,7 +1166,7 @@ $\mathbb H_\star=\begin{pmatrix}A_\star&C_\star^*\\C_\star&B_\star\end{pmatrix}:
 
 这里没有把收缩定理额外加入原始M7的定义，也没有要求再实例化一个已经关闭的M7根。此节只是把已使用的LS/度工具写成数学读者能够逐项核验的函数分析命题。
 
-§17.3.9 M7分析实现的定义域与估计 M7的柳维尔–施密特与度论证在一对具体巴拿赫空间及闭弗雷德霍姆算子上进行。 完整残差空间取为 $Y = Y_{PH,bulk} \oplus Y_{ADM} \oplus Y_{M6,complete}.$ 各分量分别对应 PH 体内方程、独立联络方程、阿尔诺维特–德西特–米斯纳约束与 M6 完整边界接收项，不能投影删除其中任何分量。 令$$L_0:D(L_0)\subset X_0\to Y_0$$为规范固定线性化，令$(P,Q)$为核与值域补空间上的有界投影。 其弗雷德霍姆指标、定义域图范数、投影范数、非线性二阶导数界及度论证所需的边界裕度，均须相对于所选巴拿赫完成明确给出； 本文以$\beta,c,M_{C},M_{2},\delta_{R}$等符号表示相应界。
+§17.3.9 M7分析实现的定义域与估计 M7的柳维尔–施密特与度论证在一对具体巴拿赫空间及闭弗雷德霍姆算子上进行。 完整残差空间取为 $Y = Y_{PH,bulk} \oplus Y_{ADM} \oplus Y_{M6,complete}.$ 各分量分别对应 PH 体内方程、独立联络方程、阿尔诺维特–德西特–米斯纳约束与 M6 完整边界接收项，不能投影删除其中任何分量。 令 $L_0:D(L_0)\subset X_0\to Y_0$ 为规范固定线性化，令$(P,Q)$为核与值域补空间上的有界投影。 其弗雷德霍姆指标、定义域图范数、投影范数、非线性二阶导数界及度论证所需的边界裕度，均须相对于所选巴拿赫完成明确给出； 本文以$\beta,c,M_{C},M_{2},\delta_{R}$等符号表示相应界。
 
 在相应假设成立时，正值域块与正舒尔补给出逆算子估计；连续柳维尔–施密特约化及非零边界条件则使度为一的论证适用。
 
@@ -1386,7 +1386,7 @@ H1（完整费歇尔结构）： 复用已完成的UGS/源费歇尔结构及其�
 
 故在强非退化实现中，M8极化算子并非一个必须另行猜测索伯列夫定义域的无界算子：其自然定义域就是整个费歇尔希尔伯特完备化；未来需要后续研究补充的是(18.87)的连续性常数和(18.90)的强制性/谱-谱隙常数。
 
-18.3.3弱非退化情形：不能省略((P^{-1}))的定义域 若只能证明$\mathsf{A}$有界、斜自伴且单射的，而不能证明其有界可逆，则 $\mathsf{P =}\left( - \mathsf{A}^{2} \right)^{1/2}$ 仍是有界正自伴算子，但(0)可以属于其连续谱。 此时 $D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P$ 一般只是稠密子空间，不能写成整个$\mathcal{H}_{F}$。 极分解给出的复结构须先在自然稠密定义域上定义，再证明其有界延拓；此外((G_K))的范数未必与费歇尔范数等价。
+18.3.3弱非退化情形：不能省略 $(\mathsf P^{-1})$ 的定义域 若只能证明 $\mathsf A$ 有界、斜自伴且单射，而不能证明其有界可逆，则 $\mathsf P=(-\mathsf A^2)^{1/2}$ 仍是有界正自伴算子，但 $0$ 可以属于其连续谱。此时 $D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P$ 一般只是稠密子空间，不能写成整个 $\mathcal H_F$。极分解给出的复结构须先在自然稠密定义域上定义，再证明其有界延拓；此外 $G_K$ 的范数未必与费歇尔范数等价。
 
 因此，若采用无界$\mathsf{P}^{- 1}$记号，必须同时给出(18.96)、闭性/自伴性、零谱控制及极分解延拓条件。 不能仅由$\operatorname{rad}(\overline\Omega_\star)=0$推出一个严格正的全局谱隙。
 
@@ -1622,7 +1622,7 @@ M9原始同源对角迹读出与阶段I的同载体能量恒等式共同识别 $
 
 固定切面物理时间条件的连续性命题具体要求： 对每一对原始准入的制备态，使用原始M9配对考察$t \mapsto \langle\phi,T_{\Sigma}(t)\psi\rangle$。在该系数连续，或在同一可分的目标希尔伯特的稠密的不变的核心域上博雷尔时，固定切面幺正的群即满足斯通表示所需的强连续性条件。 该系数性质是柱集复合与连续物理时间生成元之间的分析接口。
 
-定理20.4（斯通谱测度与正收缩半群）。一旦M11已在相应希尔伯特载体上产生自伴的(H)，谱定理无条件给出唯一投影值测度 $P_H:\mathcal B(\mathbb R)\to\operatorname{Proj}(\mathcal H),\quad\quad H = \int_{\mathbb{R}}^{}E,dP_{H}(E).$ 但是仅当M12在该同一个载体上另证二次的-形式下界界$H\geE_0I$时，才可定义正收缩 $C_\beta=e^{-\beta(H-E_0I)/\hbar},\qquad0\le C_\beta\le I.$ 只有另有同载体的有限的-能量谱的重数凭证，才能声称$P_{H}($E_0,$)$有限秩。 斯通定理本身不推出下界界、有限的秩或有限的迹。
+定理20.4（斯通谱测度与正收缩半群）。一旦M11已在相应希尔伯特载体上产生自伴算子 $H$，谱定理无条件给出唯一投影值测度 $P_H:\mathcal B(\mathbb R)\to\operatorname{Proj}(\mathcal H)$，满足 $H=\int_{\mathbb R}E\,dP_H(E)$。但是仅当M12在该同一个载体上另证二次型下界 $H\ge E_0I$ 时，才可定义正收缩 $C_\beta=e^{-\beta(H-E_0I)/\hbar},\qquad0\le C_\beta\le I$。只有另有同载体的有限能量谱重数凭证，才能声称 $P_H([E_0,\Lambda])$ 有限秩。斯通定理本身不推出下界、有限秩或有限迹。
 
 证明。对自伴(H)，由谱定理有博雷尔泛函演算。若$H\geE_0I$，其谱支撑位于$\lbrack E_{0},\infty$)，故对$\beta \geq 0$，函数$e^{- \beta\left( E - E_{0} \right)/\hslash}$位于$[0,1]$，由泛函演算得正性与算子范数不超过一。 若相应窗口投影有限秩，限制其谱函数即得有限秩收缩及 $\operatorname{Tr}C_{\beta,\Lambda}=\sum_{E_j\in[E_0,\Lambda]}e^{-\beta(E_j-E_0)/\hbar}\le\operatorname{rank}P_H([E_0,\Lambda]).$ 有限秩前提来自M12的独立的有限的-菱形/谱的定理，而不是谱定理的一般结论。证毕。
 
@@ -1744,7 +1744,7 @@ M11/M12的几何输入可以回溯到M4/M5，而不是把有限希尔伯特空�
 
 定理20.9（M11 原始物理时间演化与 斯通生成元）。 在原始声明的固定切面物理时间定义域上，时间平移构成强连续酉一参数群 $U_\Sigma(t+s)=U_\Sigma(t)U_\Sigma(s),\qquad U_\Sigma(0)=I,\qquad U_\Sigma(t)^*=U_\Sigma(-t).$ 由斯通定理，存在唯一自伴生成元 $\widehat H_\Sigma$，使 $U_\Sigma(t)=e^{-it\widehat H_\Sigma/\hbar}.$ 其物理哈密顿量回代保留完整的移动嵌入与边界项，包括几何移动项 $-\Theta_t(\partial_t\iota_t)$ 以及独立的标量势导数 $\partial_t\chi_t$。因此，M11 在其原始声明的物理时间定义域上闭合；更强的 博雷尔标量化或更广泛的相位提升路线不是原始 M11 的必要条件。
 
-定理20.10（M12 原始 LQ-5 三阶段闭合与同一谱测度）。 固定原始切面 ()、物理 希尔伯特空间 (H_^{})、M11 斯通生成元 (H_) 及原始 洛伦兹迹 (_L)。三个阶段均在同一载体上完成。
+定理20.10（M12 原始 LQ-5 三阶段闭合与同一谱测度）。固定原始切面 $\Sigma$、物理希尔伯特空间 $\mathcal H_\Sigma$、M11 斯通生成元 $\widehat H_\Sigma$ 及原始洛伦兹迹 $\tau_L$。三个阶段均在同一载体上完成。
 
 阶段 I——有限下谱支撑。 同一物理 希尔伯特空间上的闭二次型恒等式为 $\mathfrak e_\Sigma=\mathfrak q_{\rm Stone,\Sigma}-c_\Sigma\langle\cdot,\cdot\rangle,\qquad\widehat H_\Sigma\ge c_\Sigma I,\qquad c_\Sigma> -\infty. \tag{20.73}$
 
