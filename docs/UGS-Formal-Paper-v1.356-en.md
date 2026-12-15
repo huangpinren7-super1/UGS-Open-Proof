@@ -371,7 +371,12 @@ and the corresponding Plebanski simplicity relation.
 
 From the event chart, internal affine-segment anchor, and positive chart margin in the complete state, choose a positive time width \(T(s)\). The selector can be the first positive rational in a fixed enumeration for which the closed diamond lies entirely within the chart patch. This gives the finite closed causal diamond
 \[
-\overline{\mathcal D}_s=J^+(p_s)\cap J^-(q_s),
+\overline{\mathcal D}_s=J^+(p_s)\cap J^-(q_s),\qquad
+ t_\pm=t_0\pm\frac{T(s)}2,\qquad
+ \delta_s=\frac{T(s)}4,\qquad
+ \overline{\mathcal D}_s^\delta
+ =\overline{\mathcal D}_s\cap
+ \{t_-+\delta_s\le t\le t_+-\delta_s}.
 \]
 whose boundary consists of two null patches, two spacelike caps, and a common corner.
 
