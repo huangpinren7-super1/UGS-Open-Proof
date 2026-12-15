@@ -2129,13 +2129,13 @@ The two truncated null hypersurface patches generated in the preceding chapter a
 \[
 X_s^-(t,n)=
 \left(t,x_c(t)+r_s(t-t_-)n\right),
-\quad t_-+\delta_s\leq t\leq t_0,
+\quad t_-+\delta_s\leq t\leq t_0.\tag{15.21}
 \]
 and
 \[
 X_s^+(t,n)=
 \left(t,x_c(t)+r_s(t_+-t)n\right),
-\quad t_0\leq t\leq t_+-\delta_s,
+\quad t_0\leq t\leq t_+-\delta_s.\tag{15.22}
 \]
 where \(n\in S^2\). Their future-directed tangent generators are exactly those in (15.16).
 
@@ -2175,28 +2175,28 @@ For the null generator \(\mathcal l=k_\pm\), define
 \[
 B_{AB}=E_B^\mu\nabla_A\mathcal l_\mu,
 \qquad
-\Theta(\mathcal l)=q^{AB}B_{AB},
+\Theta(\mathcal l)=q^{AB}B_{AB}.\tag{15.27}
 \]
 and
 \[
 \sigma_{AB}=B_{AB}
--\frac12\Theta(\mathcal l)q_{AB}.
+-\frac12\Theta(\mathcal l)q_{AB}.\tag{15.28}
 \]
 Since the angular tangent vectors are derivatives of the sphere embedding and the ambient metric in translated coordinates is a constant-coefficient Minkowski-type metric, direct computation of the Lie derivative gives
 \[
 B^-_{AB}=\frac12\mathcal L_{k_-}q^-_{AB}
-=\frac1{t-t_-}q^-_{AB},
+=\frac1{t-t_-}q^-_{AB}.\tag{15.29}
 \]
 and
 \[
 B^+_{AB}=\frac12\mathcal L_{k_+}q^+_{AB}
-=-\frac1{t_+-t}q^+_{AB}.
+=-\frac1{t_+-t}q^+_{AB}.\tag{15.30}
 \]
 Taking the trace on the two-dimensional screen yields
 \[
 \boxed{
 \Theta_- =\frac2{t-t_-}>0,\qquad
-\Theta_+ =-\frac2{t_+-t}<0.
+\Theta_+ =-\frac2{t_+-t}<0.\tag{15.31}
 }
 \]
 Since (15.29)–(15.30) are pure-trace tensors,
@@ -2259,11 +2259,11 @@ M4A therefore does not merely give a formal match of area or expansion: it satis
 
 M3 removes the two endpoint vertices by truncating at
 \[
-\delta_s=T_s/4>0.
+\delta_s=T_s/4>0.\tag{15.40}
 \]
 On the retained generator-parameter intervals,
 \[
-\varrho_\pm(t)\geq r_s\delta_s>0,
+\varrho_\pm(t)\geq r_s\delta_s>0.\tag{15.41}
 \]
 and
 \[
@@ -2280,7 +2280,7 @@ The corresponding screen Gram determinants are
 Thus, on the two retained null hypersurface patches,
 \[
 \det q^\pm\geq
-r_s^4\delta_s^4\det\gamma>0.
+r_s^4\delta_s^4\det\gamma>0.\tag{15.43}
 \]
 The angular Jacobi field remains rank two and the area does not vanish; at fixed \(t\), the sphere map is also injective at positive radius. Hence neither retained hypersurface patch contains a caustic or conjugate point.
 
