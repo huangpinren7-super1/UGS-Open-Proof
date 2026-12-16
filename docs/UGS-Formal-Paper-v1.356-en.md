@@ -1019,11 +1019,11 @@ The UGS structure directly generates the mathematical interfaces M1–M12 endoge
 
 The Internal Observation Lemma gives \(L_o(t)=x_o+tv_o\), while D16 gives the source-cell box center \(u_s\) and positive interior margin \(m_s\). Note that \(v_o\) and the center \(c_s\) of the M1 support ball are two distinct constructed quantities; they are not assumed equal. Define
 \[
-T_s=\min\left\{q_k>0:
+k_s=\min\left\{k\geq1:
 \begin{array}{l}
 [t_0-q_k/2,t_0+q_k/2]\subset I_o,\\[2pt]
 \dfrac{q_k}{2\epsilon}(\|c_s-v_o\|+r_s)<m_s
-\end{array}\right\}.
+\end{array}\right\},\qquad T_s=q_{k_s}.
 \]
 Positivity follows from \(t_0\in\operatorname{int}I_o\), \(m_s>0\), and finiteness of all parameters. Taking the first feasible value in a fixed countable rational enumeration makes \(T_s\) Borel. The margin inequality controls both center drift and cone radius, so the entire closed diamond—not merely its center line—lies in the same event chart. In translated coordinates,
 \[
@@ -1724,18 +1724,18 @@ Here \(c_s\) is the center of the velocity-support ball, whereas \(v_o\) is the 
 
 The original equation-numbered selector is
 \[
-T=\min\left\{q_j>0:\left[t_0-\frac{q_j}{2},t_0+\frac{q_j}{2}\right]\subset I_o,\quad \frac{q_j}{2\epsilon}(\|c-v_o\|+r)<m\right\}.\tag{14.9}
+k_0=\min\left\{k\geq1:\left[t_0-\frac{q_k}{2},t_0+\frac{q_k}{2}\right]\subset I_o,\quad \frac{q_k}{2\epsilon}(\|c-v_o\|+r)<m\right\},\qquad T=q_{k_0}.\tag{14.9}
 \]
 The detailed state-dependent notation below writes this selected width as \(T(s)\).
 
 Fix in advance an enumeration \((q_k)_{k\geq1}\) of positive rational numbers. For every \(s\in\mathsf G_{\rm reg}\), set
 \[
-T(s)=\min\left\{q_k:
+k(s)=\min\left\{k\geq1:
 \begin{array}{l}
 [t_0-q_k/2,t_0+q_k/2]\subset I_o,\\[2pt]
 \dfrac{q_k}{2\epsilon}
 (\|c_s-v_o\|+r_s)<m_s
-\end{array}\right\}. \tag{14.88}
+\end{array}\right\},\qquad T(s)=q_{k(s)}. \tag{14.88}
 \]
 Such a \(q_k>0\) necessarily exists: since \(t_0\) is an interior point of \(I_o\), \(m_s>0\), and \((c_s,v_o,r_s)\) are finite, both strict inequalities hold for all sufficiently small positive rationals. Each test is a Borel predicate of the complete state. Taking the least feasible index in the fixed countable enumeration therefore makes \(T(s)\) a Borel function.
 
