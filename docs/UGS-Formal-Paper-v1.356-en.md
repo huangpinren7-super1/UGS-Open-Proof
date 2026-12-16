@@ -2232,8 +2232,8 @@ Taking the trace on the two-dimensional screen yields
 \[
 \boxed{
 \Theta_- =\frac2{t-t_-}>0,\qquad
-\Theta_+ =-\frac2{t_+-t}<0.\tag{15.31}
-}
+\Theta_+ =-\frac2{t_+-t}<0.
+}\tag{15.31}
 \]
 Since (15.29)–(15.30) are pure-trace tensors,
 \[
@@ -5474,8 +5474,8 @@ be admissible invertible arrows. Choose connection-preserving lifts compatible w
 \boxed{
 \widehat b\,\widehat a
 =c(b,a)\widehat{b\circ a},
-\qquad c(b,a)\in U(1).\tag{18.65}
-}
+\qquad c(b,a)\in U(1).
+}\tag{18.65}
 \]
 By associativity of composition of linear maps,
 \[
@@ -5496,8 +5496,8 @@ Canceling the common final lift gives
 \[
 \boxed{
 c(d,b)c(d\circ b,a)
-=c(b,a)c(d,b\circ a).\tag{18.67}
-}
+=c(b,a)c(d,b\circ a).
+}\tag{18.67}
 \]
 Choose the lift of each identity arrow to be the identity and set
 \[
@@ -5845,8 +5845,8 @@ satisfies
 \boxed{
 \alpha_\star I\leq\mathsf P\leq C_\Omega I,
 \qquad
-\sigma(\mathsf P)\subset[\alpha_\star,C_\Omega].\tag{18.93}
-}
+\sigma(\mathsf P)\subset[\alpha_\star,C_\Omega].
+}\tag{18.93}
 \]
 Therefore
 \[
@@ -6147,8 +6147,8 @@ For the orientation-reversal/source-conjugation adjoint of an originally admissi
 \[
 \boxed{
 \zeta_L(\mathcal M^\dagger)
-=\overline{\zeta_L(\mathcal M)}.\tag{19.17}
-}
+=\overline{\zeta_L(\mathcal M)}.
+}\tag{19.17}
 \]
 
 ### 19.2.2 M9 G Condition: Reflection Gluing
@@ -6158,8 +6158,8 @@ For any admissible pair with matching cut boundary data, require
 \boxed{
 \langle\mathcal M_1|\mathcal M_2\rangle_\Sigma
 =\zeta_L(\mathcal M_1^\dagger
-\cup_\Sigma\mathcal M_2).\tag{19.18}
-}
+\cup_\Sigma\mathcal M_2).
+}\tag{19.18}
 \]
 
 ### 19.2.3 M9 P Condition: Finite Gram Positive Semidefiniteness
@@ -6174,8 +6174,8 @@ G_{ij}
 For every \(c_1,\ldots,c_m\in\mathbb C\), require
 \[
 \boxed{
-\sum_{i,j=1}^m\overline c_i c_jG_{ij}\geq0.\tag{19.20}
-}
+\sum_{i,j=1}^m\overline c_i c_jG_{ij}\geq0.
+}\tag{19.20}
 \]
 This is positive semidefiniteness, not strict positive definiteness. A nonzero preparation vector is allowed to have zero quantum norm; the zero-norm identification occurs only at the Hilbert/GNS representation level.
 
@@ -6648,8 +6648,8 @@ Use the one-dimensional normalized scalar trace:
 \[
 \boxed{
 \zeta_L(\varnothing)
-=\operatorname{Tr}_{\mathbb C}(1_{\mathbb C})=1.\tag{19.58}
-}
+=\operatorname{Tr}_{\mathbb C}(1_{\mathbb C})=1.
+}\tag{19.58}
 \]
 The unit law is
 \[
