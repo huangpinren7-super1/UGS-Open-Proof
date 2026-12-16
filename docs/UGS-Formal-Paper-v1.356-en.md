@@ -4455,7 +4455,7 @@ take bounded projections
 \[
 P:Y\to\operatorname{Ran}L_0,
 \qquad Q:Y\to C,
-\qquad P+Q=I_Y.
+\qquad P+Q=I_Y.\tag{17.75}
 \]
 For \(h=a+x\), the range equation has the selected solution \(x=x(a)\). Define the reduced map
 \[
@@ -4463,11 +4463,11 @@ For \(h=a+x\), the range equation has the selected solution \(x=x(a)\). Define t
 =Q\left[
 g_0+A_0(a+x(a))
 +\widetilde N(a+x(a))
-\right].
+\right].\tag{17.76}
 \]
 Under the established Schur-positivity/degree-one conditions,
 \[
-\deg(\Psi_1,B_R,0)=1.
+\deg(\Psi_1,B_R,0)=1.\tag{17.77}
 \]
 Hence there exists \(a_\star\in K\) with \(\Psi_1(a_\star)=0\). Let
 \[
@@ -4953,11 +4953,11 @@ Here \(K\) is the finite-dimensional kernel and \(C\) the finite-dimensional cok
 If \(L_0:D(L_0)\subset X_0\to Y_0\) is first given as a densely defined closed linear operator, its domain can be equipped with the graph norm
 \[
 \|h\|_{D(L_0)}
-:=\|h\|_{X_0}+\|L_0h\|_{Y_0}.
+:=\|h\|_{X_0}+\|L_0h\|_{Y_0}.\tag{17.116}
 \]
 The space \((D(L_0),\|\cdot\|_{D(L_0)})\) is Banach if and only if \(L_0\) is closed. In that case
 \[
-L_0:(D(L_0),\|\cdot\|_{D(L_0)})\to Y_0
+L_0:(D(L_0),\|\cdot\|_{D(L_0)})\to Y_0.\tag{17.117}
 \]
 is bounded.
 
@@ -4965,13 +4965,13 @@ If the original proof instead uses an already completed Banach field space \(X_0
 
 **Proposition 17.9 (M7 Fredholm Realization).** There exist Banach spaces \(X_{\rm gf},Y\), a densely defined closed operator
 \[
-L_0:D(L_0)\subset X_0\to Y_0,
+L_0:D(L_0)\subset X_0\to Y_0,\tag{17.114}
 \]
 and finite-dimensional subspaces \(K,C\), such that
 \[
 \ker L_0=K,\qquad
 \operatorname{Ran}L_0\text{ is closed},\qquad
-\operatorname{codim}\operatorname{Ran}L_0=\dim C<\infty,
+\operatorname{codim}\operatorname{Ran}L_0=\dim C<\infty,\tag{17.115}
 \]
 and
 \[
@@ -4999,14 +4999,14 @@ the original Schur/degree back-substitution gives the block decomposition of the
 A_\star&C_\star^*\\
 C_\star&B_\star
 \end{pmatrix}
-:K\oplus X_1\to K\oplus X_1.
+:K\oplus X_1\to K\oplus X_1.\tag{17.119}
 \]
 In the registered bounded self-adjoint variational realization, there are already established strict positive constants \(\beta,c\) such that
 \[
 B_\star\geq\beta I_{X_1},
 \qquad
 A_\star-C_\star^*B_\star^{-1}C_\star
-\geq cI_K.
+\geq cI_K.\tag{17.120}
 \]
 Therefore
 \[
@@ -5063,7 +5063,7 @@ Under the decomposition \(h=a+x\), write the original endpoint residual as
 If one further establishes on the closed ball \(\overline B_R\) that
 \[
 \sup_{\|h\|_{X_{\rm gf}}\leq R}
-\|D^2\widetilde N(h)\|\leq M_2<\infty,
+\|D^2\widetilde N(h)\|\leq M_2<\infty.\tag{17.124}
 \]
 then the Banach-space Taylor formula gives
 \[
