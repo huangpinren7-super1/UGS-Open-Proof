@@ -4612,11 +4612,11 @@ I_{AB}^{(m)}
 =\mathbb E[S_{m,A}S_{m,B}]
 =\sum_{n=0}^{m-1}
 \mathbb E[\sigma_{n,A}\sigma_{n,B}].
-}
+}\tag{17.95}
 \]
 All expectations in (17.95) are taken over the complete UGS row. Physical, no-birth, terminal, and typed-residual destinations all participate with their original probabilities; no residual is deleted or separately renormalized. If the finite-prefix Fisher forms converge under uniform energy/tail control,
 \[
-I_{AB}=\lim_{m\to\infty}I_{AB}^{(m)}<\infty,
+I_{AB}=\lim_{m\to\infty}I_{AB}^{(m)}<\infty.\tag{17.96}
 \]
 then \(I\) is the Fisher form generated endogenously by the complete countable recursive path law.
 
