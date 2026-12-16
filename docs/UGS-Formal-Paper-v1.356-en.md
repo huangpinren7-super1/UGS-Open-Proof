@@ -7117,7 +7117,7 @@ P_H:\mathcal B(\mathbb R)
 \]
 such that
 \[
-H=\int_{\mathbb R}E\,dP_H(E).
+H=\int_{\mathbb R}E\,dP_H(E).\tag{20.47}
 \]
 However, only when M12 separately proves a quadratic-form lower bound \(H\geq E_0I\) on that same carrier may one define the positive contraction
 \[
@@ -7131,7 +7131,7 @@ Only with an additional same-carrier finite-energy spectral-multiplicity certifi
 \operatorname{Tr}C_{\beta,\Lambda}
 =\sum_{E_j\in[E_0,\Lambda]}
 e^{-\beta(E_j-E_0)/\hbar}
-\leq\operatorname{rank}P_H([E_0,\Lambda]).
+\leq\operatorname{rank}P_H([E_0,\Lambda]).\tag{20.64}
 \]
 The finite-rank premise comes from the independent finite-diamond/spectral theorem of M12, not from the general spectral theorem. \(\square\)
 
@@ -7445,7 +7445,7 @@ Stone's theorem gives the unique self-adjoint generator \(\widehat H_\Sigma\). L
 \[
 \widehat H_\Sigma\psi
 =H_{\rm M6}^{\rm red}[\xi]\psi,
-\qquad \psi\in\mathcal D_{\rm cyl}.
+\qquad \psi\in\mathcal D_{\rm cyl}.\tag{20.43}
 \]
 This equality is first an operator identity on the common core. Only when the UGS-M11 exact fixed-cut cylinder theorem further proves that \(\mathcal D_{\rm cyl}\) is a core for \(\widehat H_\Sigma\) may one conclude the closure identity
 \[
@@ -7460,7 +7460,7 @@ H_{\rm M6}^{\rm red}[\xi]
 For a self-adjoint operator \(H\), the spectral theorem gives a unique projection-valued measure
 \[
 P_H:\mathcal B(\mathbb R)
-\to\operatorname{Proj}(\mathcal H_\Sigma)
+\to\operatorname{Proj}(\mathcal H_\Sigma).\tag{20.46}
 \]
 such that
 \[
@@ -7471,7 +7471,7 @@ H=\int_{\mathbb R}E\,dP_H(E).
 For any \(\Psi\in\mathcal H_\Sigma\), its scalar spectral measure is
 \[
 \mu_\Psi(\Delta)
-=\langle\Psi,P_H(\Delta)\Psi\rangle.
+=\langle\Psi,P_H(\Delta)\Psi\rangle.\tag{20.48}
 \]
 Here \(P_H(\Delta)\) is an operator projection, while \(\mu_\Psi\) is a positive scalar measure induced by a Hilbert vector. Neither is the original UGS source measure \(\nu_3^Y\). The original source/history measure still determines the Hilbert states and observables; the Stone spectral measure is determined by the self-adjoint physical-time generator.
 
@@ -7479,7 +7479,7 @@ Time evolution has the spectral representation
 \[
 \boxed{
 U(t)=\int_{\mathbb R}e^{-iEt/\hbar}\,dP_H(E).
-}
+}\tag{20.49}
 \]
 For any \(\Psi\),
 \[
@@ -7524,7 +7524,7 @@ P_\Lambda=P_H([E_0,\Lambda]).
 \]
 This is the orthogonal spectral projection onto a finite energy window. Only when the admissibility conditions of the separate finite spectral-multiplicity theorem are satisfied on the same finite-causal-diamond physical Hilbert carrier may one conclude
 \[
-\boxed{\operatorname{rank}P_\Lambda=N_\Lambda<\infty.}
+\boxed{\operatorname{rank}P_\Lambda=N_\Lambda<\infty.}\tag{20.54}
 \]
 This finite-rank conclusion is an independent input from the finite-causal-diamond spectral-multiplicity theorem. It does not follow from the Stone spectral theorem, the spectral lower bound, or local finiteness of the original trace. If only original LQ-5 is used, the paper asserts only finiteness of the original trace on bounded spectral windows and does not rewrite it as finite rank.
 
@@ -7537,7 +7537,7 @@ Thus the finite-energy subspace
 \]
 has dimension \(N_\Lambda\), and
 \[
-H_\Lambda=H|_{\mathcal H_{\Sigma,\Lambda}}
+H_\Lambda=H|_{\mathcal H_{\Sigma,\Lambda}}.\tag{20.56}
 \]
 is a finite-dimensional self-adjoint operator with finitely many spectral values counted with multiplicity.
 
@@ -7547,14 +7547,14 @@ If one considers a more general infinite-dimensional Hilbert space outside the a
 
 By (20.52),
 \[
-H-E_0I\geq0.
+H-E_0I\geq0.\tag{20.52}
 \]
 For a Euclidean/appropriate-time parameter \(\beta\geq0\), define
 \[
 C_\beta
 =e^{-\beta(H-E_0I)/\hbar}
 =\int_{[E_0,\infty)}
-e^{-\beta(E-E_0)/\hbar}\,dP_H(E).
+e^{-\beta(E-E_0)/\hbar}\,dP_H(E).\tag{20.58}
 \]
 Since
 \[
@@ -7563,13 +7563,13 @@ Since
 we have
 \[
 0\leq C_\beta\leq I,
-\qquad \|C_\beta\|\leq1,
+\qquad \|C_\beta\|\leq1.\tag{20.59}
 \]
 and
 \[
 C_{\beta_1}C_{\beta_2}
 =C_{\beta_1+\beta_2},
-\qquad C_0=I.
+\qquad C_0=I.\tag{20.60}
 \]
 Thus \(C_\beta\) is a positive self-adjoint contraction semigroup. It is not the Lorentzian time group \(U(t)\) and does not replace its unitarity; it is a positive contraction derived by spectral functional calculus from the lower bound of the same self-adjoint \(H\).
 
@@ -7580,13 +7580,13 @@ On the M12 finite spectral window define
 \boxed{
 C_{\beta,\Lambda}
 =P_\Lambda e^{-\beta(H-E_0I)/\hbar}P_\Lambda.
-}
+}\tag{20.61}
 \]
 Since \(P_\Lambda\) commutes with spectral functions of \(H\),
 \[
 C_{\beta,\Lambda}
 =\int_{[E_0,\Lambda]}
-e^{-\beta(E-E_0)/\hbar}\,dP_H(E).
+e^{-\beta(E-E_0)/\hbar}\,dP_H(E).\tag{20.62}
 \]
 Therefore
 \[
@@ -7595,7 +7595,7 @@ Therefore
 \|C_{\beta,\Lambda}\|\leq1,
 \qquad
 \operatorname{rank}C_{\beta,\Lambda}
-\leq N_\Lambda.
+\leq N_\Lambda.\tag{20.63}
 \]
 It is a finite-rank positive contraction. In a finite-dimensional truncation representation it can further be written as a finite matrix, with
 \[
@@ -7610,21 +7610,21 @@ This gives a direct estimate for the finite contraction and finite spectral-wind
 
 Let \(\Lambda_k\uparrow\infty\). By monotonicity of the spectral measure,
 \[
-P_{\Lambda_k}\xrightarrow{s}I
+P_{\Lambda_k}\xrightarrow{s}I.\tag{20.65}
 \]
 strongly on the full Hilbert space. Thus for every \(\Psi\in\mathcal H_\Sigma\),
 \[
 \lim_{k\to\infty}
-\|P_{\Lambda_k}\Psi-\Psi\|=0.
+\|P_{\Lambda_k}\Psi-\Psi\|=0.\tag{20.66}
 \]
 For each fixed \(\beta\geq0\),
 \[
-C_{\beta,\Lambda_k}\xrightarrow{s}C_\beta.
+C_{\beta,\Lambda_k}\xrightarrow{s}C_\beta.\tag{20.67}
 \]
 Likewise, for Lorentzian unitaries,
 \[
 P_{\Lambda_k}U(t)P_{\Lambda_k}
-\xrightarrow{s}U(t).
+\xrightarrow{s}U(t).\tag{20.68}
 \]
 Therefore finite-dimensional spectral truncations give strongly convergent approximations to the complete Hilbert evolution. They do not change the definition of infinite-dimensional states and do not require direct deletion of high-energy or typed-residual source mass.
 
