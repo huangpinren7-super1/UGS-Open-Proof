@@ -5299,6 +5299,12 @@ F_n:\mathsf X_n\to\mathsf X_n^f,
 \]
 
 \[
+F_{0:m}(x_0,\ldots,x_m)
+=(F_0x_0,\ldots,F_mx_m):
+\mathsf X_{0:m}\to\mathsf X_{0:m}^f.\tag{18.20}
+\]
+
+\[
 F_{n+1}(\mathbb G_n(x,z))
 =\mathbb G_n^f(F_nx,\zeta_{f,n}(z)).\tag{18.21}
 \]
