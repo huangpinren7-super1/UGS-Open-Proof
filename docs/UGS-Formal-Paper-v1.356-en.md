@@ -4299,7 +4299,7 @@ The original total functional is \(S_{\rm tot}=S_{\lambda_{\rm src}=1}\), namely
 S_{\rm tot}
 =\frac1{2\kappa_{\rm UGS}}\mathcal I_{\rm PH}^{\rm geom}
 +\mathcal A_{\rm GC}+S_{\partial}^{\rm M6}.
-}
+}\tag{17.57}
 \]
 Thus \(\lambda_{\rm src}=1\) means that the source action has its original unit weight; it does not mean \(\kappa_{\rm UGS}=1\). The latter remains the coefficient of the Palatini–Holst term in the variational residual and is determined to be finite and positive by N3 calibration.
 
