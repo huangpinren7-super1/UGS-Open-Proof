@@ -5913,7 +5913,7 @@ and the complete M6 reduced symplectic matrix
 \]
 have been evaluated on the same admissible domain, the executable polarization-matrix expression is
 \[
-A^\star=(G^\star)^{-1}\Omega^\star,
+A^\star=-(G^\star)^{-1}\Omega^\star,
 \qquad
 P^\star=(- (A^\star)^2)^{1/2}.
 \]
