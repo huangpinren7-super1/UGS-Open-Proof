@@ -5234,6 +5234,22 @@ If tangent spaces at different roots are further assembled into a nonlinear smoo
 **Proof.** See the complete derivation in §18.7.4 below.
 
 \[
+\mathsf A=G_F^{-1}\overline\Omega_\star.\tag{18.55}
+\]
+
+\[
+J=\mathsf A(-\mathsf A^2)^{-1/2}.\tag{18.56}
+\]
+
+\[
+J^2=-I.\tag{18.57}
+\]
+
+\[
+G_K(u,v)=\overline\Omega_\star(u,Jv).\tag{18.58}
+\]
+
+\[
 X_{n+1}=\mathbb G_n(X_n,\xi),
 \qquad
 \mathsf X_{n+1}
