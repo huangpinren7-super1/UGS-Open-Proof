@@ -114,7 +114,7 @@ be Borel maps, and let \(\Lambda\) be a probability kernel from \(V\) to \(Z\). 
 \[
 K(x,B)=\int_Z
 \mathbf1_B(\mathbb G(x,z))
-\,\Lambda(\mathcal O(x),dz).
+\,\Lambda(\mathcal O(x),dz).\tag{2.2}
 \]
 
 **Theorem 2.1 (Endogenous Generation-Kernel Theorem).** Under these assumptions, \(K\) is a probability transition kernel on \(X\). For fixed \((\mathcal O,\Lambda,\mathbb G)\), this formula uniquely determines the induced kernel. The uniqueness is conditional on the given triple: it does not assert uniqueness of the decomposition into observation, entry kernel, and generation constructor, nor does it imply that different triples cannot induce the same transition kernel.
