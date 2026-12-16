@@ -5665,7 +5665,7 @@ Define the algebraic quotient
 with Fisher inner product
 \[
 G_F([u],[v])
-=\operatorname{Re}\langle T_Fu,T_Fv\rangle.
+=\operatorname{Re}\langle T_Fu,T_Fv\rangle.\tag{18.85}
 \]
 Strict positivity in H4 makes (18.85) nondegenerate on the quotient.
 
@@ -5676,7 +5676,7 @@ Its natural Hilbert completion is
 :=\overline{\mathcal Q_\star}^{\|\cdot\|_F},
 \qquad
 \|[u]\|_F^2=G_F([u],[u]).
-}
+}\tag{18.86}
 \]
 This is the actual completion of the original Fisher quotient.
 
@@ -5685,51 +5685,51 @@ Let \(\overline\Omega_\star\) be the pullback of the complete M6 reduced two-for
 C_\Omega<\infty,
 \qquad
 |\overline\Omega_\star(u,v)|
-\leq C_\Omega\|u\|_F\|v\|_F.
+\leq C_\Omega\|u\|_F\|v\|_F.\tag{18.87}
 \]
 Riesz representation gives a unique bounded operator
 \(\mathsf A\in\mathcal B(\mathcal H_F)\)
 such that
 \[
-G_F(\mathsf A u,v)=\overline\Omega_\star(u,v).
+G_F(\mathsf A u,v)=\overline\Omega_\star(u,v).\tag{18.88}
 \]
 Antisymmetry of \(\overline\Omega_\star\) gives
 \[
 \mathsf A^*=-\mathsf A,
-\qquad \|\mathsf A\|\leq C_\Omega.
+\qquad \|\mathsf A\|\leq C_\Omega.\tag{18.89}
 \]
 
 #### 18.3.2 Strongly Nondegenerate Case: A Bounded Polarization Operator on the Full Domain
 
 If the reduced form on the original M8 common quotient is a strong symplectic form, so that the Riesz operator \(\mathsf A\) is bounded and invertible, define
 \[
-\alpha_\star:=\|\mathsf A^{-1}\|^{-1}>0.
+\alpha_\star:=\|\mathsf A^{-1}\|^{-1}>0.\tag{18.90}
 \]
 Then
 \[
--\mathsf A^2=\mathsf A^*\mathsf A
+-\mathsf A^2=\mathsf A^*\mathsf A.\tag{18.91}
 \]
 is bounded positive self-adjoint. Its unique bounded positive self-adjoint square root
 \[
-\mathsf P=(-\mathsf A^2)^{1/2}
+\mathsf P=(-\mathsf A^2)^{1/2}.\tag{18.92}
 \]
 satisfies
 \[
 \boxed{
 \alpha_\star I\leq\mathsf P\leq C_\Omega I,
 \qquad
-\sigma(\mathsf P)\subset[\alpha_\star,C_\Omega].
+\sigma(\mathsf P)\subset[\alpha_\star,C_\Omega].\tag{18.93}
 }
 \]
 Therefore
 \[
 D(\mathsf P)=D(\mathsf A)=\mathcal H_F,
 \qquad
-D(\mathsf P^{-1})=\mathcal H_F.
+D(\mathsf P^{-1})=\mathcal H_F.\tag{18.94}
 \]
 The complex structure
 \[
-J=\mathsf A\mathsf P^{-1}
+J=\mathsf A\mathsf P^{-1}.\tag{18.95}
 \]
 is bounded on all of \(\mathcal H_F\) and satisfies
 \[
@@ -5752,7 +5752,7 @@ If one can prove only that \(\mathsf A\) is bounded, skew-adjoint, and injective
 \]
 is still bounded positive self-adjoint, but zero may belong to its continuous spectrum. In that case
 \[
-D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P
+D(\mathsf P^{-1})=\operatorname{Ran}\mathsf P.\tag{18.96}
 \]
 is generally only a dense subspace and cannot be written as all of \(\mathcal H_F\). The complex structure supplied by polar decomposition must first be defined on its natural dense domain, after which a bounded extension must be proved. Moreover, the norm induced by \(G_K\) need not be equivalent to the Fisher norm.
 
@@ -5786,7 +5786,7 @@ P^\star=(- (A^\star)^2)^{1/2}.
 \]
 Its domain is all of \(\mathbb R^{10}\). If \(G^\star>0\) and \(\Omega^\star\) is nondegenerate, then
 \[
-\lambda_{\min}(P^\star)>0.
+\lambda_{\min}(P^\star)>0.\tag{18.97}
 \]
 
 Equation (18.97) establishes a spectral gap only on this finite-dimensional N3 quotient. It does not provide a numerical value of \(\lambda_{\min}\), and it does not automatically prove that the complete M8 common quotient is finite-dimensional or has a uniform global spectral gap. The M7 quantity
