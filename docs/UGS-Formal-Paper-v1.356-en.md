@@ -164,14 +164,14 @@ For any initial source law \(\nu_0\), the pushforward submeasures of the destina
 
 A primitive owner may appear in multiple events, charts, T/P action slots, or records. An occurrence is one appearance; an owner is the original identity that generates those appearances. Let
 \[
-\iota:\mathcal O\to\Gamma.\tag{3.1}
+\iota:\mathcal O\to\Gamma.
 \]
 be the Borel association from occurrences to the owner registry. This map may be many-to-one. Only genuinely newly inserted owners belong to the newly registered owner set; subsequent appearances of an existing owner are views of existing records, not new primitive-source factors.
 
 **Theorem 3.1 (Owner-Counted-Once Integration).** If the newly registered owner sets \((F_n)\) at different stages are pairwise disjoint, and repeated occurrences are measurably generated from already registered owner records, then
 \[
 \Gamma_{\leq n}
-=\Gamma_0\sqcup F_1\sqcup\cdots\sqcup F_n.\tag{3.1a}
+=\Gamma_0\sqcup F_1\sqcup\cdots\sqcup F_n.\tag{3.1}
 \]
 The source weight of each primitive owner is counted once, at its first registration.
 
@@ -180,7 +180,7 @@ Theorem 3.1 is the original owner-counted-once bookkeeping theorem of the UGS co
 **Proof.** Proceed by induction on \(n\). The initial registration gives \(\Gamma_{\leq0}=\Gamma_0\). Suppose (3.1) holds at stage \(n\). At the next stage only the newly registered owners \(F_{n+1}\) are added, and this set is disjoint from the existing registry. Every repeated occurrence maps under \(\iota\) to an existing owner and does not change the registry. Thus
 \[
 \Gamma_{\leq n+1}
-=\Gamma_{\leq n}\sqcup F_{n+1}.\tag{3.1b}
+=\Gamma_{\leq n}\sqcup F_{n+1}.\tag{3.1a}
 \]
 The induction is complete. Source integration is extended only over newly registered owners, so no owner is counted twice. \(\square\)
 
