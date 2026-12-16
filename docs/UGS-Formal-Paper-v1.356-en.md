@@ -7888,7 +7888,7 @@ Define the left-regular von Neumann algebra
 \mathcal M_\Sigma^L
 =L(\mathcal A_{0,\Sigma}^{\rm adm})''
 \subseteq\mathcal B(\mathcal H_{2,\Sigma}).
-}
+}\tag{20.92}
 \]
 Under the Hilbert-algebra conditions (20.86)–(20.92), the standard Hilbert-algebra theorem gives its canonical faithful normal semifinite trace
 \[
@@ -7896,7 +7896,7 @@ Under the Hilbert-algebra conditions (20.86)–(20.92), the standard Hilbert-alg
 \overline\tau_{L,\Sigma}:
 (\mathcal M_\Sigma^L)_+
 \to[0,\infty].
-}
+}\tag{20.94}
 \]
 On the finite-trace domain of the original left-multiplication core,
 \[
@@ -7958,7 +7958,7 @@ For \(\beta\geq0\), the spectral theorem gives the extended-value identity
 \overline\tau_{L,\Sigma}
 (e^{-\beta\widehat H_\Sigma/\hbar})
 =\int e^{-\beta E/\hbar}\,d\nu_\Sigma(E)
-\in[0,\infty].
+\in[0,\infty].\tag{20.101}
 \]
 Finiteness of bounded energy windows from Stage II does not alone imply that (20.101) is finite; a global uniform control function declared by the original spectral–trace condition is also needed.
 
