@@ -8537,7 +8537,7 @@ Comparisons between interfaces in this paper and those in the external paper use
 
 [20] N. M. J. Woodhouse, *Geometric Quantization*, 2nd edition, Oxford University Press, 1992.
 
-## Conclusion
+## 27. Conclusion
 
 Through the M1–M12 interfaces established in this paper, the complete source–history–geometry recursion of UGS forms, on its respective original admissible carriers, an upstream construction chain from classical geometry and boundary phase space to amplitude naturality, positive Hilbert representation, continuous physical time, and spectral–trace structure.
 
