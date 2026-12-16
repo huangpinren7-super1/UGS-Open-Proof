@@ -390,7 +390,7 @@ whose boundary consists of two null patches, two spacelike caps, and a common co
 
 Let the two null patches be embedded as
 \[
-X_\pm(\lambda,y^A),
+X_\pm(\lambda,y^A).\tag{7.1}
 \]
 where \(\lambda\) is an affine parameter along the null generators and \(y^A\) are screen coordinates. Let
 \[
