@@ -7062,7 +7062,7 @@ e^{-\beta\widehat H_\Sigma/\hbar}
 e^{-\beta c_\Sigma/\hbar}
 \Lambda_\Sigma^\tau(\Omega_\infty)
 \leq
-e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.
+e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.\tag{20.22}
 \]
 This route depends on the same-source, same-cut global diagonal readout M9-E0B and the corresponding initial exponential moment. The original M9 R/G/P structural theorem alone does not imply M9-E0B. Thus (20.22) is not a premise of the original M12/LQ-5 proof. Stronger regular-word factorial tails are used only as refinements on their certified RN subdomains and do not replace the complete typed mother-law estimate.
 
@@ -7246,13 +7246,13 @@ For adjacent time intervals, if the intermediate cap's M3/M5 data, M6 edge frame
 =
 \mathcal C_{[\tau_2,\tau_3]}
 \circ
-\mathcal C_{[\tau_1,\tau_2]}.
+\mathcal C_{[\tau_1,\tau_2]}.\tag{20.28}
 \]
 For a fixed cut and translation-invariant cylinder parameter, write this as \(C(\tau)\):
 \[
 C(\tau_2)C(\tau_1)
 =C(\tau_1+\tau_2),
-\qquad C(0)=I.
+\qquad C(0)=I.\tag{20.29}
 \]
 The reverse cap sweep corresponds to the orientation-reversed cylinder \(C(-\tau)\) and is compatible with the actual M6 boundary representative of the forward cylinder. Equations (20.28)–(20.29) describe geometric composition with a genuine common cap; they are not abstract equalities inferred from two numerical time labels.
 
