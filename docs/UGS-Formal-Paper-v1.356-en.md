@@ -4796,7 +4796,7 @@ It follows that
 G_N=\frac{\kappa_\star}{8\pi}
 =\frac{B_{\rm N3}}{16\pi A_{\rm N3}}
 \in(0,\infty).
-}
+}\tag{17.112}
 \]
 
 The nonempty physical state required by the original M7 definition is supplied by the existing \(\lambda_{\rm src}=1\) Lyapunov–Schmidt/degree exact \((P/Q)\) back-substitution:
