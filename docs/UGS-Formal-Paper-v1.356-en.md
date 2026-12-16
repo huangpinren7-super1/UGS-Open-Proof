@@ -1019,6 +1019,7 @@ The UGS structure directly generates the mathematical interfaces M1–M12 endoge
 
 The Internal Observation Lemma gives \(L_o(t)=x_o+tv_o\), while D16 gives the source-cell box center \(u_s\) and positive interior margin \(m_s\). Note that \(v_o\) and the center \(c_s\) of the M1 support ball are two distinct constructed quantities; they are not assumed equal. Define
 \[
+\text{Fix an enumeration }(q_k)_{k\geq1}\text{ of }\mathbb Q_{>0}.\qquad
 k_s=\min\left\{k\geq1:
 \begin{array}{l}
 [t_0-q_k/2,t_0+q_k/2]\subset I_o,\\[2pt]
@@ -5912,6 +5913,10 @@ and the complete M6 reduced symplectic matrix
 \Omega^\star=(\Omega_{AB}^\star)
 \]
 have been evaluated on the same admissible domain, the executable polarization-matrix expression is
+\[
+G^\star_{AB}:=G_F(u_A,u_B),\qquad
+\Omega^\star_{AB}:=\overline\Omega_\star(u_A,u_B).
+\]
 \[
 A^\star=-(G^\star)^{-1}\Omega^\star,
 \qquad
