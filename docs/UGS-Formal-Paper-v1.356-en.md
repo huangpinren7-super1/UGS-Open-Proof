@@ -7054,7 +7054,7 @@ This is a global exponential-tail domination of the same physical Stone spectral
 
 If the following is used as a stronger untruncated heat-trace estimate, it belongs to a conditional source-energy heat-trace route:
 \[
-\overline\tau_{L,\Sigma}
+\sup_{m\geq1}\overline\tau_{L,\Sigma}
 \left(
 \chi_m(\widehat H_\Sigma)^2
 e^{-\beta\widehat H_\Sigma/\hbar}
@@ -7990,6 +7990,20 @@ Thus the original M12/LQ-5 conclusion is: a lower bound on the full physical Hil
 \overline\tau_{L,\Sigma}(I_{\mathcal H_\Sigma})<\infty,
 \]
 nor finite untruncated Euclidean heat trace on arbitrary unbounded spectral sectors. The uniform truncated heat-trace estimate in (20.22)/(20.102), if used as a stronger heat-trace result, must be explicitly labeled a conditional strengthening route: the published source-energy heat derivation depends on the same-source, same-cut global diagonal readout M9-E0B and the corresponding initial exponential moment. The original M9 R/G/P structural theorem alone does not imply M9-E0B. Therefore this conditional estimate is not a necessary proof step of M12/LQ-5 and cannot be used to claim unconditional finiteness of the untruncated heat trace. The original M12 Stages I–III are unaffected by this stronger heat-trace boundary.
+
+
+\[
+\sup_{m\geq1}
+\overline\tau_{L,\Sigma}\left(
+\chi_m(\widehat H_\Sigma)^2
+e^{-\beta\widehat H_\Sigma/\hbar}
+\right)
+\leq
+e^{-\beta c_\Sigma/\hbar}
+\Lambda_\Sigma^\tau(\Omega_\infty)
+\leq
+e^{-\beta c_\Sigma/\hbar+\epsilon^{-2}M_0}.\tag{20.102}
+\]
 
 ## 20.10 Original M12 LQ-5: Same-Carrier Three-Stage Closure and the Same Spectral Measure
 
