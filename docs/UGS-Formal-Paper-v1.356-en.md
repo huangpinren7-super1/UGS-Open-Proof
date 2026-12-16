@@ -4032,22 +4032,22 @@ Set \(H=Q^{-1}\). The UGS same-source metric constructor is
 \[
 g^*=r^2\left[
 -dt^2+(dx-c\,dt)^TQ^{-1}(dx-c\,dt)
-\right],
+\right].\tag{17.28}
 \]
 with coframe
 \[
 e^0=r\,dt,\qquad
 e^i=r(L^{-T})^i{}_j(dx^j-c^jdt),
-\qquad L^TL=Q,
+\qquad L^TL=Q.\tag{17.29}
 \]
 where the specific coframe convention in (17.29) is compatible with M2. The volume density is
 \[
 \rho_g=\sqrt{-\det g^*}
-=\frac{r^4}{\sqrt{\det Q}}.
+=\frac{r^4}{\sqrt{\det Q}}.\tag{17.30}
 \]
 The same-source differential from source to metric,
 \[
-J:=D_sg^*,
+J:=D_sg^*.\tag{17.31}
 \]
 has full rank/isomorphism on the ten-dimensional admissible tangents declared by the ten-dimensional source-tangent direction family. The ten-dimensionality comes from the rank theorem for the original source differential.
 
@@ -4082,11 +4082,11 @@ Direct differentiation of (17.28) gives
 &=-2r\,\delta r\,(1-c^THc)
 +2r^2c^TH\delta c
 -r^2c^TH\delta QHc.
-\end{aligned}
+\end{aligned}\tag{17.34}
 \]
 Comparing coefficients in (17.32) and (17.33) gives
 \[
-a_c=\rho_g r^2(HT_H^{0\cdot}-T_H^{00}Hc),
+a_c=\rho_g r^2(HT_H^{0\cdot}-T_H^{00}Hc).\tag{17.35}
 \]
 \[
 A_Q=\frac{\rho_g r^2}{2}
@@ -4103,7 +4103,7 @@ a_r=\rho_g r
 \left[
 T_H^{00}
 -\frac{2\operatorname{tr}(QA_Q)}{\rho_g r^2}
-\right].
+\right].\tag{17.37}
 \]
 Solving for the components yields
 \[
@@ -4111,13 +4111,13 @@ Solving for the components yields
 T_H^{00}
 =\frac{a_r}{\rho_g r}
 +\frac{2\operatorname{tr}(QA_Q)}{\rho_g r^2}.
-}
+}\tag{17.38}
 \]
 \[
 \boxed{
 T_H^{0i}
 =c^iT_H^{00}+\frac{(Qa_c)^i}{\rho_g r^2}.
-}
+}\tag{17.39}
 \]
 \[
 \boxed{
@@ -4128,7 +4128,7 @@ T_H^{ij}
 +(Hc)\frac{a_c^T}{\rho_g r^2}
 +T_H^{00}(Hc)(Hc)^T
 \right]Q.
-}
+}\tag{17.40}
 \]
 Thus the original Gibbs-source covector has a unique symmetric Hilbert representative on the declared ten-dimensional admissible metric tangent space. All ten \(a\)-components still come from the same \(-\log Z_\epsilon(F_s)\).
 
