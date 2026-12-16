@@ -4147,17 +4147,17 @@ D\mathcal A_{\rm GC}[u]
 
 The coframe construction theorem fixes the dual Plebanski branch
 \[
-B_-:=\Phi_-(e)=*_\eta(e\wedge e).
+B_-:=\Phi_-(e)=*_\eta(e\wedge e).\tag{17.42}
 \]
 The ambient space of independent bivector-valued two-form fibers is
 \[
 \mathcal B=\Lambda^2V\otimes\Lambda^2T^*,
-\qquad \dim\mathcal B=36.
+\qquad \dim\mathcal B=36.\tag{17.43}
 \]
 On the declared regular nondegenerate UGS Lorentzian branch, the Lorentz-saturated image
 \[
 \widehat{\mathcal S}_-
-=\{\Lambda\cdot\Phi_-(e):e\text{ nondegenerate}\}
+=\{\Lambda\cdot\Phi_-(e):e\text{ nondegenerate}\}.\tag{17.44}
 \]
 has dimension 16 and codimension 20. Its full smooth vanishing ideal has a regular conormal representation of rank 20:
 \[
@@ -4180,16 +4180,16 @@ On this regular branch, the Plebanski-to-Palatini–Holst linear map is invertib
 The M6 momentum bivector is
 \[
 P(e)=B(e)+\gamma^{-1}\Sigma(e)
-=(*_\eta+\gamma^{-1}I)\Sigma(e).
+=(*_\eta+\gamma^{-1}I)\Sigma(e).\tag{17.46}
 \]
 On the branch in (17.42), \(B=*_\eta\Sigma\), so
 \[
 P=B-\gamma^{-1}*_\eta B
-=:J_\gamma B,
+=:J_\gamma B.\tag{17.47}
 \]
 where
 \[
-J_\gamma:=I-\gamma^{-1}*_\eta.
+J_\gamma:=I-\gamma^{-1}*_\eta.\tag{17.48}
 \]
 Since \((*_\eta)^2=-I\),
 \[
@@ -4220,10 +4220,10 @@ Here \(S_{\partial}^{\rm M6}\) is exactly the fixed edge/corner/gluing/paired-\(
 
 First vary the ambient-space variables \(B\), \(\omega\), and \(\lambda\) independently:
 \[
-\boxed{\mathcal C_-(B)=0,}
+\boxed{\mathcal C_-(B)=0.}\tag{17.50}
 \]
 \[
-\boxed{D_\omega(J_\gamma B)=0,}
+\boxed{D_\omega(J_\gamma B)=0.}\tag{17.51}
 \]
 and
 \[
