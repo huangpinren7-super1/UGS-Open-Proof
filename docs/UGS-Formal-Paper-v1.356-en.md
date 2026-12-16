@@ -5296,12 +5296,12 @@ The two bracketings of a three-segment composite are identified by the canonical
 
 For an invertible R1 chart map \(F\), let \(\nu,\nu'\) be equivalent reference measures for the source fiber in the two coordinate representations, with \(F_*\nu\sim\nu'\). Define
 \[
-J_F(y)=\frac{d(F_*\nu)}{d\nu'}(y).
+J_F(y)=\frac{d(F_*\nu)}{d\nu'}(y).\tag{18.60}
 \]
 Then
 \[
 (U_F\psi)(y)
-=J_F(y)^{1/2}\psi(F^{-1}y)
+=J_F(y)^{1/2}\psi(F^{-1}y).\tag{18.61}
 \]
 defines an \(L^2\) unitary:
 \[
@@ -5322,7 +5322,7 @@ If \(\nu'=F_*\nu\), then \(J_F=1\), and the formula reduces to the pure pullback
 
 The Lorentz edge-frame action of M6B/M6C contains a rotation subgroup in the stabilizer of the generated timelike normal. Its \(SO(3)\) action can be lifted to the spin-\(j\) representation of \(SU(2)\). The center element \(-1\in SU(2)\) acts in that representation by
 \[
-(-1)^{2j}\in U(1).
+(-1)^{2j}\in U(1).\tag{18.62}
 \]
 Thus the phase multiplier on the rotation-augmented R1 subgroupoid is a normalized projective cocycle: it is trivial for integer \(j\), while a sign factor appears for half-integer \(j\).
 
@@ -5340,20 +5340,20 @@ This rotation-subgroup construction is one concrete source of the M8 phase fiber
 
 Let
 \[
-a:x\to y,\qquad b:y\to z,\qquad d:z\to w
+a:x\to y,\qquad b:y\to z,\qquad d:z\to w.\tag{18.64}
 \]
 be admissible invertible arrows. Choose connection-preserving lifts compatible with composition, \((\widehat a,\widehat b,\widehat d)\), and define
 \[
 \boxed{
 \widehat b\,\widehat a
 =c(b,a)\widehat{b\circ a},
-\qquad c(b,a)\in U(1).
+\qquad c(b,a)\in U(1).\tag{18.65}
 }
 \]
 By associativity of composition of linear maps,
 \[
 \widehat d(\widehat b\widehat a)
-=(\widehat d\widehat b)\widehat a.
+=(\widehat d\widehat b)\widehat a.\tag{18.66}
 \]
 The left side equals
 \[
@@ -5369,7 +5369,7 @@ Canceling the common final lift gives
 \[
 \boxed{
 c(d,b)c(d\circ b,a)
-=c(b,a)c(d,b\circ a).
+=c(b,a)c(d,b\circ a).\tag{18.67}
 }
 \]
 Choose the lift of each identity arrow to be the identity and set
@@ -5385,7 +5385,7 @@ Let \(\mathcal L\) be the Hilbert completion of the prequantum phase line. Assig
 \widehat U(\mathfrak m_2)
 \widehat U(\mathfrak m_1)
 =c(\mathfrak m_2,\mathfrak m_1)
-\widehat U(\mathfrak m_2\circ\mathfrak m_1).
+\widehat U(\mathfrak m_2\circ\mathfrak m_1).\tag{18.68}
 \]
 The amplitude is defined by
 \[
@@ -5405,12 +5405,12 @@ M=M_2\circ_\Sigma M_1,
 \]
 where the two sides match the M5-induced fields on the same actual cut \(\Sigma\), and M6 identifies the common edge/frame and opposite orientations. The time-composition operator satisfies
 \[
-U_M=U_{M_2}U_{M_1}.
+U_M=U_{M_2}U_{M_1}.\tag{18.71}
 \]
 If \(|e_\alpha\rangle\) is a complete orthonormal basis of the common cut Hilbert fiber \(\mathcal H_\Sigma\), then
 \[
 I_{\mathcal H_\Sigma}
-=\sum_\alpha|e_\alpha\rangle\langle e_\alpha|
+=\sum_\alpha|e_\alpha\rangle\langle e_\alpha|.\tag{18.72}
 \]
 with strong-operator convergence. Inserting (18.71) gives
 \[
@@ -5419,7 +5419,7 @@ with strong-operator convergence. Inserting (18.71) gives
 =\sum_\alpha
 \langle\phi|U_{M_2}|e_\alpha\rangle
 \langle e_\alpha|U_{M_1}|\psi\rangle.
-}
+}\tag{18.73}
 \]
 The Hilbert space \(\mathcal H_\Sigma\) may be infinite-dimensional. Since unitary evolution preserves norms, Cauchy–Schwarz gives
 \[
@@ -5440,7 +5440,7 @@ The Hilbert space \(\mathcal H_\Sigma\) may be infinite-dimensional. Since unita
 \right)^{1/2}\\
 &\quad=
 \boxed{\|\phi\|\,\|\psi\|}.
-\end{aligned}
+\end{aligned}\tag{18.74}
 \]
 Thus the identity-decomposition sum in (18.72) is absolutely convergent, even when the cut has infinitely many independent intermediate states. This is absolute convergence at the amplitude level.
 
@@ -5462,7 +5462,7 @@ If a prequantum phase is present, \(V_{ji}\) includes the H5 connection-preservi
 V_{ji}|e_\alpha\rangle
 \langle e_\alpha|V_{ji}^{-1}
 =V_{ji}I_{\mathcal H_\Sigma}V_{ji}^{-1}
-=I_{\mathcal H_\Sigma}.
+=I_{\mathcal H_\Sigma}.\tag{18.75}
 \]
 Thus the positive-measure RN factor and phase factor of the intermediate cut combine separately according to (18.35) and (18.66). The inverse unitary/lift transformations on the two ends cancel, leaving the amplitude invariant.
 
@@ -5486,7 +5486,7 @@ U_m\cdots U_1
 \cdots P_1U_1\psi
 \right\|,
 \qquad P_0:=I.
-\end{aligned}
+\end{aligned}\tag{18.76}
 \]
 This inequality follows from the telescoping identity obtained by inserting the projections successively:
 \[
