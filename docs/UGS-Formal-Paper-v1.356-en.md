@@ -6012,7 +6012,8 @@ then gives
 \zeta_L(\mathcal M\sqcup\mathcal N)
 =\zeta_L(\mathcal M)\zeta_L(\mathcal N),
 \qquad
-\zeta_L(\varnothing)=1.\tag{19.9}
+\zeta_L(\varnothing)=1.
+}\tag{19.9}
 }
 \]
 The empty boundary is the monoidal unit object \(\mathbb C\); this does not mean that the trace of an arbitrary infinite-dimensional Hilbert identity operator is one.
