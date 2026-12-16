@@ -549,14 +549,15 @@ Let \(\mathcal A_\Sigma\) be the original admissible cut/preparation algebra, le
 
 M9 requires
 \[
-\zeta_L(a^\dagger)=\overline{\zeta_L(a)},
-\qquad
-\langle a,b\rangle_\Sigma=\zeta_L(a^\dagger b),
+\zeta_L(a^\dagger)=\overline{\zeta_L(a)}.\tag{11.1}
+\]
+\[
+\langle a,b\rangle_\Sigma=\zeta_L(a^\dagger b).\tag{11.2}
 \]
 and, for every finite admissible family \(a_1,\ldots,a_N\) and complex coefficients \(c_i\),
 \[
 \sum_{i,j}\overline{c_i}c_j\,
-\zeta_L(a_i^\dagger a_j)\geq0.
+\zeta_L(a_i^\dagger a_j)\geq0.\tag{11.3}
 \]
 
 **Theorem 11.1 (M9 Positivity and GNS Representation).** If (11.1)–(11.3) hold on the original admissible preparation class, then (11.2) defines a positive-semidefinite sesquilinear form. Quotienting by the zero-norm subspace and completing gives a Hilbert space \(\mathcal H_\Sigma\) and the corresponding GNS representation. This quantum null-space quotient occurs only at the representation level; it does not alter the UGS source carrier, primitive measure, owner history, kernel, denominator, or typed residuals.
