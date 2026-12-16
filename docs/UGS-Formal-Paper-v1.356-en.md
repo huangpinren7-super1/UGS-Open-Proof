@@ -6146,7 +6146,7 @@ For the orientation-reversal/source-conjugation adjoint of an originally admissi
 \[
 \boxed{
 \zeta_L(\mathcal M^\dagger)
-=\overline{\zeta_L(\mathcal M)}.
+=\overline{\zeta_L(\mathcal M)}.\tag{19.17}
 }
 \]
 
@@ -6157,7 +6157,7 @@ For any admissible pair with matching cut boundary data, require
 \boxed{
 \langle\mathcal M_1|\mathcal M_2\rangle_\Sigma
 =\zeta_L(\mathcal M_1^\dagger
-\cup_\Sigma\mathcal M_2).
+\cup_\Sigma\mathcal M_2).\tag{19.18}
 }
 \]
 
@@ -6168,12 +6168,12 @@ Given any finite admissible family
 \[
 G_{ij}
 =\zeta_L(\mathcal M_i^\dagger
-\cup_\Sigma\mathcal M_j).
+\cup_\Sigma\mathcal M_j).\tag{19.19}
 \]
 For every \(c_1,\ldots,c_m\in\mathbb C\), require
 \[
 \boxed{
-\sum_{i,j=1}^m\overline c_i c_jG_{ij}\geq0.
+\sum_{i,j=1}^m\overline c_i c_jG_{ij}\geq0.\tag{19.20}
 }
 \]
 This is positive semidefiniteness, not strict positive definiteness. A nonzero preparation vector is allowed to have zero quantum norm; the zero-norm identification occurs only at the Hilbert/GNS representation level.
@@ -6189,7 +6189,7 @@ J_{s,\Sigma}:
 \mathfrak P_{M9}^{\rm adm}
 \longrightarrow
 \mathfrak n_\Sigma\subset\mathcal A_\Sigma^0.
-}
+}\tag{19.21}
 \]
 Here \(\mathfrak n_\Sigma\) is the existing finite-pairing cut-core domain. Coverage of the full original admissible preparation class, adjoint/gluing compatibility, and source/owner/history/mother-kernel/denominator/RN naturality are supplied by the controlling theorem back-substitution. This map is not defined only at one canonical root or on one local numerical cell.
 
@@ -6199,7 +6199,7 @@ The same cut vector intertwines with the existing M8 line section:
 \mathcal L_{M8}(\mathcal M)
 \cong
 \Psi_\Sigma(J_{s,\Sigma}(\mathcal M)).
-}
+}\tag{19.22}
 \]
 The right-hand side is the existing M9 cut-evaluation vector, and \(\Psi_\Sigma\) is the existing cut-core representation map.
 
@@ -6213,7 +6213,7 @@ For every originally admissible matching pair, the theorem directly gives the id
 \tau_L(
 J_{s,\Sigma}(\mathcal M_1)^\dagger
 J_{s,\Sigma}(\mathcal M_2)).
-}
+}\tag{19.23}
 \]
 The M9 cut-core representation already satisfies
 \[
@@ -6221,7 +6221,7 @@ The M9 cut-core representation already satisfies
 \tau_L(a^\dagger b)
 =\langle\Psi_\Sigma(a),\Psi_\Sigma(b)
 \rangle_{\mathcal K_\Sigma}
-}
+}\tag{19.24}
 \]
 on its original cut-core pairing domain. Hence
 \[
@@ -6237,7 +6237,7 @@ J_{s,\Sigma}(\mathcal M_2))\\
 \Psi_\Sigma(J_{s,\Sigma}(\mathcal M_2))
 \right\rangle_{\mathcal K_\Sigma}.
 \end{aligned}
-}
+}\tag{19.25}
 \]
 Equations (19.23)–(19.25) are the decisive M9 intertwining square. The left side remains the original \(\zeta_L\), the middle remains the original unnormalized Lorentzian trace \(\tau_L\), and the right side is the existing cut Hilbert inner product.
 
@@ -6267,7 +6267,7 @@ Equations (19.23)–(19.25) are the decisive M9 intertwining square. The left si
    This is precisely the original reflection-gluing pairing and requires no probability renormalization of the amplitude.
 3. **Finite Gram positivity.** Let
    \[
-   v_j=\Psi_\Sigma(J_{s,\Sigma}(\mathcal M_j)).
+   v_j=\Psi_\Sigma(J_{s,\Sigma}(\mathcal M_j)).\tag{19.26}
    \]
    Then
    \[
@@ -6282,7 +6282,7 @@ Equations (19.23)–(19.25) are the decisive M9 intertwining square. The left si
    This holds for every finite admissible family, so the Gram matrix is positive semidefinite.
 4. **Reality/adjoint.** The adjoint law of the original \(\tau_L\) satisfies
    \[
-   \tau_L(a^\dagger)=\overline{\tau_L(a)}
+   \tau_L(a^\dagger)=\overline{\tau_L(a)}.\tag{19.27}
    \]
    on its original trace domain. The source-local map is compatible with the adjoint/existing cut antiunitary. Substituting (19.27) back into the original scalar evaluation gives the M9 R condition.
 
@@ -6399,7 +6399,7 @@ The original M10 independence/no-shared-source/no-cross-interaction clauses impl
 \qquad
 K_{A\sqcup B}((x_A,x_B),\cdot)
 =K_A(x_A,\cdot)\otimes K_B(x_B,\cdot).
-}
+}\tag{19.34}
 \]
 The proof source for this step is the original independence condition and the componentwise recursive constructor. Equation (19.34) cannot be inferred from a marked coproduct alone.
 
@@ -6415,7 +6415,7 @@ Each component retains physical and typed-residual destinations and its original
 Let \((\mathbb P_n^A,\mathbb P_n^B)\) be the depth-\(n\) path laws of the respective complete recursions of the Complete Recursive Closure Theorem. From the initial product law and product transition kernel in (19.34), every finite cylinder \(C_A\times C_B\) satisfies
 \[
 \mathbb P_n^{A\sqcup B}(C_A\times C_B)
-=\mathbb P_n^A(C_A)\mathbb P_n^B(C_B).
+=\mathbb P_n^A(C_A)\mathbb P_n^B(C_B).\tag{19.35}
 \]
 The proof is by induction on generation depth. At \(n=0\), it is the product initial law. If it holds at depth \(n\), use the product kernel at the next step and apply Tonelli/Fubini to the nonnegative cylinder indicator, separating the two component integrals. This gives the identity at depth \(n+1\).
 
@@ -6424,7 +6424,7 @@ The prefix-consistent complete path laws of the Complete Recursive Closure Theor
 \boxed{
 \mathbb P_\infty^{A\sqcup B}
 =\mathbb P_\infty^A\otimes\mathbb P_\infty^B.
-}
+}\tag{19.36}
 \]
 
 ### 19.7.3 Product Carrier with Residuals Retained
@@ -6439,7 +6439,7 @@ Let the admissible reduced canonical boundary spaces of the two components be
 \[
 (\mathcal P_A,\Omega_A),
 \qquad
-(\mathcal P_B,\Omega_B).
+(\mathcal P_B,\Omega_B).\tag{19.37}
 \]
 Literal disjointness and absence of cross-interaction imply that the independent canonical coordinate sets do not overlap. Therefore
 \[
@@ -6448,7 +6448,7 @@ Literal disjointness and absence of cross-interaction imply that the independent
 =\mathcal P_A\times\mathcal P_B,
 \qquad
 \Omega_{A\sqcup B}=\Omega_A\oplus\Omega_B.
-}
+}\tag{19.38}
 \]
 Consequently, cross-component Poisson brackets vanish. Each component's existing M6 edge variables, corner data, oriented gluing constraints, and canonical pairing are retained separately. Disjoint union does not artificially add a shared edge frame or cross-component charge constraint.
 
@@ -6488,7 +6488,7 @@ Completion of this positive inner product on the algebraic tensor product gives
 \boxed{
 \mathcal H_{AB}
 \cong\mathcal H_A\widehat\otimes\mathcal H_B.
-}
+}\tag{19.43}
 \]
 
 ### 19.8.3 Infinite-Mode Bosonic Fock Factorization
@@ -6499,7 +6499,7 @@ Let \((K_A,K_B)\) be the single-particle mode spaces of the two independent cano
 \Gamma_s(K_A\oplus K_B)
 \cong
 \Gamma_s(K_A)\widehat\otimes\Gamma_s(K_B).
-}
+}\tag{19.44}
 \]
 The proof can be completed on finite-particle occupation bases: a finite occupation configuration on the disjoint union uniquely decomposes into a pair of occupation configurations on A and B, and the corresponding basis inner products factor. Thus the map on elementary finite-particle vectors is isometric and has dense range; extension to the Hilbert completions gives (19.44).
 
@@ -6509,18 +6509,18 @@ Let \(\mathcal A_A,\mathcal A_B\) be the admissible observable/cut algebras of t
 
 Define on the spatial/minimal tensor product
 \[
-\omega_{AB}=\omega_A\otimes\omega_B.
+\omega_{AB}=\omega_A\otimes\omega_B.\tag{19.45}
 \]
 For elementary tensors,
 \[
 \omega_{AB}((a_A\otimes a_B)^*
 (a_A\otimes a_B))
 =\omega_A(a_A^*a_A)\,
-\omega_B(a_B^*a_B)\geq0.
+\omega_B(a_B^*a_B)\geq0.\tag{19.46}
 \]
 More generally, the product representation gives a positive product state on the spatial tensor algebra:
 \[
-\omega_{AB}(X^*X)\geq0.
+\omega_{AB}(X^*X)\geq0.\tag{19.47}
 \]
 The corresponding product GNS representation is
 \[
@@ -6532,14 +6532,14 @@ The corresponding product GNS representation is
 \qquad
 \pi_{AB}(a_A\otimes a_B)
 =\pi_A(a_A)\otimes\pi_B(a_B).
-}
+}\tag{19.48}
 \]
 
 On finite algebraic tensors, the isomorphism is defined by
 \[
 \sum_k a_k\otimes b_k
 \longmapsto
-\sum_k[a_k]_{\omega_A}\otimes[b_k]_{\omega_B}.
+\sum_k[a_k]_{\omega_A}\otimes[b_k]_{\omega_B}.\tag{19.49}
 \]
 Its inner-product preservation follows from
 \[
@@ -6557,7 +6557,7 @@ Its inner-product preservation follows from
 \left(\sum_i a_i\otimes b_i\right)^*
 \left(\sum_j a'_j\otimes b'_j\right)
 \right].
-\end{aligned}
+\end{aligned}\tag{19.50}
 \]
 It is therefore isometric on the product zero-norm quotient, and completion of elementary tensor classes gives (19.48). This GNS zero-norm quotient still applies only to quantum zero-norm vectors of the product positive form. It does not quotient the UGS source carriers \(\mathfrak U_A\) or \(\mathfrak U_B\), and does not change either component's owner genealogy, history, original denominator, or typed-residual mass.
 
@@ -6569,7 +6569,7 @@ For an originally M10-admissible independent pair, literal disjoint locality, th
 \widehat a_{\mathcal M\sqcup\mathcal N}
 =\widehat a_{\mathcal M}\otimes
 \widehat a_{\mathcal N}.
-}
+}\tag{19.51}
 \]
 Thus an A-component operator acts only on the A Hilbert factor, and a B-component operator acts only on the B factor; cross-component observables commute. This does not assert (19.51) for a connected cobordism whose boundary is disconnected. A connected filling may prepare an entangled state in a tensor-product Hilbert space, which is consistent with M10.
 
@@ -6579,7 +6579,7 @@ In a trace-class realization, if
 \[
 A=\widehat a_{\mathcal M}\in\mathcal L^1(\mathcal H_A),
 \qquad
-B=\widehat a_{\mathcal N}\in\mathcal L^1(\mathcal H_B),
+B=\widehat a_{\mathcal N}\in\mathcal L^1(\mathcal H_B).\tag{19.52}
 \]
 then \(A\otimes B\) is trace-class and
 \[
@@ -6589,7 +6589,7 @@ then \(A\otimes B\) is trace-class and
 =
 \operatorname{Tr}_{\mathcal H_A}(A)
 \operatorname{Tr}_{\mathcal H_B}(B).
-}
+}\tag{19.53}
 \]
 For orthonormal bases \((e_i)\), \((f_j)\), the tensor basis gives
 \[
@@ -6602,7 +6602,7 @@ For orthonormal bases \((e_i)\), \((f_j)\), the tensor basis gives
 \left(\sum_i\langle e_i,Ae_i\rangle\right)
 \left(\sum_j\langle f_j,Bf_j\rangle\right)\\
 &=\operatorname{Tr}(A)\operatorname{Tr}(B).
-\end{aligned}
+\end{aligned}\tag{19.54}
 \]
 Absolute convergence follows from trace-class membership, for example
 \[
@@ -6610,14 +6610,14 @@ Absolute convergence follows from trace-class membership, for example
 \leq\|A\|_1,
 \qquad
 \sum_j|\langle f_j,Bf_j\rangle|
-\leq\|B\|_1.
+\leq\|B\|_1.\tag{19.55}
 \]
 Equations (19.52)–(19.55) give the standard trace-class/finite-dimensional realization.
 
 On the original M10 domain, scalar semantics remain
 \[
 \zeta_L(\mathcal M)
-=\tau_L(\widehat a_{\mathcal M}),
+=\tau_L(\widehat a_{\mathcal M}),\tag{19.56}
 \]
 together with its M9 cut-pairing representation. Combining (19.51) with the original finite-closure pairing trace identity gives
 \[
@@ -6641,13 +6641,13 @@ The empty cobordism is the unit object of the disjoint-union monoidal category. 
 \[
 \mathcal H_\varnothing=\mathbb C,
 \qquad
-\mathbf1_\varnothing=1_{\mathbb C}.
+\mathbf1_\varnothing=1_{\mathbb C}.\tag{19.57}
 \]
 Use the one-dimensional normalized scalar trace:
 \[
 \boxed{
 \zeta_L(\varnothing)
-=\operatorname{Tr}_{\mathbb C}(1_{\mathbb C})=1.
+=\operatorname{Tr}_{\mathbb C}(1_{\mathbb C})=1.\tag{19.58}
 }
 \]
 The unit law is
