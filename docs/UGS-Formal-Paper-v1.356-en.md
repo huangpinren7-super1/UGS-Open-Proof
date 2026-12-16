@@ -593,7 +593,7 @@ The phase space of the same independent boundary system is a direct sum, and the
 \zeta_L(\mathcal M\sqcup\mathcal N)
 =\zeta_L(\mathcal M)\zeta_L(\mathcal N),
 \qquad
-\zeta_L(\varnothing)=1.
+\zeta_L(\varnothing)=1.\tag{19.9}
 \]
 
 **Proof.** Independence of the source systems and the componentwise continuation kernels gives the product law on finite cylinders. Prefix consistency and the unique countable extension yield the path-space identity above. The direct-sum structure of the canonical boundary data and M9 positivity give the product Hilbert/GNS representation
@@ -5956,12 +5956,12 @@ intertwines with the existing M8 line/cut structure and preserves the original r
 \zeta_L(\mathcal M_1^\dagger\cup_\Sigma\mathcal M_2)
 =\tau_L(
 J_\Sigma(\mathcal M_1)^\dagger
-J_\Sigma(\mathcal M_2)).
+J_\Sigma(\mathcal M_2)).\tag{19.2a}
 \]
 The existing cut-core representation satisfies
 \[
 \tau_L(a^\dagger b)
-=\langle\Psi_\Sigma(a),\Psi_\Sigma(b)\rangle_{\mathcal K_\Sigma}.
+=\langle\Psi_\Sigma(a),\Psi_\Sigma(b)\rangle_{\mathcal K_\Sigma}.\tag{19.3}
 \]
 Therefore, for any finite admissible family \(\mathcal M_i\) and complex coefficients \(c_i\),
 \[
@@ -5973,7 +5973,7 @@ Therefore, for any finite admissible family \(\mathcal M_i\) and complex coeffic
 \sum_jc_j
 \Psi_\Sigma(J_\Sigma(\mathcal M_j))
 \right\|^2\geq0.
-\end{aligned}
+\end{aligned}\tag{19.4}
 \]
 Adjoint compatibility gives reality, (19.2a) gives reflection gluing, and (19.4) gives finite Gram positivity. The GNS quotient is taken only at the quantum representation level on zero-norm vectors; it does not change UGS source records or residual mass.
 
@@ -5987,23 +5987,23 @@ Then the initial laws and every step kernel satisfy
 \[
 \nu_{A\sqcup B}=\nu_A\otimes\nu_B,
 \qquad
-K_{A\sqcup B}=K_A\otimes K_B.
+K_{A\sqcup B}=K_A\otimes K_B.\tag{19.5}
 \]
 Applying Tonelli's theorem inductively to finite-cylinder indicators gives the product law at every finite depth. Prefix consistency and unique countable extension give
 \[
 \mathbb P_\infty^{A\sqcup B}
-=\mathbb P_\infty^A\otimes\mathbb P_\infty^B.
+=\mathbb P_\infty^A\otimes\mathbb P_\infty^B.\tag{19.6}
 \]
 The symplectic form of independent canonical boundary data is a direct sum, and the Hilbert/GNS completion is
 \[
 \mathcal H_{A\sqcup B}
 \cong
-\mathcal H_A\widehat\otimes\mathcal H_B.
+\mathcal H_A\widehat\otimes\mathcal H_B.\tag{19.7}
 \]
 On the original finite-closure pairing/trace domain, the operator assignment is \((a_A,a_B)\mapsto a_A\otimes a_B\). Trace multiplicativity
 \[
 \tau_L(a_A\otimes a_B)
-=\tau_L(a_A)\tau_L(a_B)
+=\tau_L(a_A)\tau_L(a_B).\tag{19.8}
 \]
 then gives
 \[
