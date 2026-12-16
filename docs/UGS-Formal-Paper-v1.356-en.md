@@ -1089,7 +1089,7 @@ P^{IJ}:=B^{IJ}+\gamma^{-1}\Sigma^{IJ}
 \]
 Here \(\eta_{IJ}\) always denotes the internal metric and \(*_\eta\) always denotes the internal Hodge dual; they are not used as the same operator. What is fixed here is the dual-simplicity branch of M2 and the Holst map used by M6. The claim is not that UGS recursion itself automatically selects a unique dynamical solution space among all possible branches.
 
-The proof basis of this chapter consists of the Complete Recursive Closure Theorem / Finite-to-Countable Recursive Theorem, the UGS Finite-to-Countable Evolution Theorem, the Internal Observation Lemma and Recursive Projection Naturality Lemma, the Local Causal-Cone Construction Lemma / Global Geometric Lifting Lemma, the completed A0–A8 axioms, the Coframe Construction Theorem, and the Finite Causal-Diamond Construction and Finite-to-Countable Causal-Diamond Lifting Theorems. The formulas and itemized calculations in §§19.1–14.7 remain the full expanded proof of the present theorem.
+The proof basis of this chapter consists of the Complete Recursive Closure Theorem / Finite-to-Countable Recursive Theorem, the UGS Finite-to-Countable Evolution Theorem, the Internal Observation Lemma and Recursive Projection Naturality Lemma, the Local Causal-Cone Construction Lemma / Global Geometric Lifting Lemma, the completed A0–A8 axioms, the Coframe Construction Theorem, and the Finite Causal-Diamond Construction and Finite-to-Countable Causal-Diamond Lifting Theorems. The formulas and itemized calculations in §§19.1–19.24 remain the full expanded proof of the present theorem.
 
 The purpose of this chapter is to prove that a Lorentzian spacetime can be generated endogenously from the UGS recursive structure. Accordingly, the common starting point of M1, M2, and M3 must be the same complete UGS state, the same primitive source, the same owner genealogy, the same parent-dependent continuation kernel, and the same recursive constructor. Geometric objects are deterministic readouts from within these source-native objects; they are not externally added states, and there is no “external observer.”
 
@@ -2659,7 +2659,7 @@ The nonzero-shear construction in this section is to be understood as a register
 \mathcal C_{\rm sh}(X)
 =\operatorname{supp}K(X,\cdot\mid E_{\rm sh}).
 \]
-Then the Bianchi-I metric, Weyl tidal matrix, and nonzero optical-shear conclusions of §§20.9–15.3.4 first hold only on \(\mathcal C_{\rm sh}(X)\) and its declared local regular event patch. Unless a separate full-support-envelope theorem is supplied, the KKT contact points, support ellipsoid, or derivatives of the conditional subcarrier \(\mathcal C_{\rm sh}(X)\) cannot directly replace the closure or convex hull of the support of the complete conditional kernel \(K(X,\cdot)\).
+Then the Bianchi-I metric, Weyl tidal matrix, and nonzero optical-shear conclusions of §§20.9–20.10 first hold only on \(\mathcal C_{\rm sh}(X)\) and its declared local regular event patch. Unless a separate full-support-envelope theorem is supplied, the KKT contact points, support ellipsoid, or derivatives of the conditional subcarrier \(\mathcal C_{\rm sh}(X)\) cannot directly replace the closure or convex hull of the support of the complete conditional kernel \(K(X,\cdot)\).
 
 This conditional subcarrier remains part of the same complete UGS mother source. Its source identity, owner genealogy, parent-state denominator, original measure, Radon–Nikodym/coarea provenance chain, and all typed residual destinations are retained by the original complete kernel. Conditioning is used only to define this geometric branch; it does not delete, renormalize, or replace the mother kernel.
 
@@ -3238,7 +3238,7 @@ This distinction also explains why the restricted result of M6A cannot replace t
 
 The specific data received by the next chapter are \(e,\omega,P,F\) on the same source root; the source-compatible Hilbert pairing; the M6 bulk/edge/corner/gluing/paired-\(dY\) representatives; and the common admissible metric/first-order tangent. M7 then differentiates the original Gibbs source action with respect to the same metric, constructs \(T_H\), and compares source and geometric responses on that same M6 reception domain.
 
-The proof basis of this chapter is the coframe construction theorem, M5A, and M6A–M6F; §§21.1–16.11 below expand all definitions and formulas. The Lorentzian metric, coframe, and finite causal diamond have been generated from the complete UGS state, and the optical data, characteristic data, caps, and corner are generated on the same M3 boundary complex.
+The proof basis of this chapter is the coframe construction theorem, M5A, and M6A–M6F; §§21.1–21.23 below expand all definitions and formulas. The Lorentzian metric, coframe, and finite causal diamond have been generated from the complete UGS state, and the optical data, characteristic data, caps, and corner are generated on the same M3 boundary complex.
 
 M6 now answers the following question: how do the four-frame, null boundary, caps, and corner already generated by UGS uniquely determine a source-local connection, and how are the first-order covariant phase space, boundary-frame extension, Lorentz momentum map, gluing matching, and fixed-representative gluing law established on it?
 
@@ -3905,7 +3905,7 @@ The original M6 interface theorem does not require a nonflat/radiative extension
 
 # Chapter 22. Complete Physical State, Absolute Response, and a Finite Positive Newton Coupling: M7
 
-The proof basis of this chapter consists of the discrete recursive action principle, the Complete Recursive Closure Theorem / Finite-to-Countable Evolution Theorem, the ten-dimensional source-tangent direction family, the M7 source–field response theorem/E/F, the M7 constrained B-action, the M7 \(\lambda_{\rm src}=1\) Lyapunov–Schmidt/degree zero, the M7 source/Hilbert response, and the constrained B-action and N3 Fisher–Riesz generation theorems. §§22.1–17.10 retain the formula details.
+The proof basis of this chapter consists of the discrete recursive action principle, the Complete Recursive Closure Theorem / Finite-to-Countable Evolution Theorem, the ten-dimensional source-tangent direction family, the M7 source–field response theorem/E/F, the M7 constrained B-action, the M7 \(\lambda_{\rm src}=1\) Lyapunov–Schmidt/degree zero, the M7 source/Hilbert response, and the constrained B-action and N3 Fisher–Riesz generation theorems. §§22.1–22.29 retain the formula details.
 
 The complete UGS state recursion has now been advanced layer by layer to the gravitational-geometry and boundary-variation levels.
 
