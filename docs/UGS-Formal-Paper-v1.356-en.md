@@ -5146,7 +5146,7 @@ This paper uses the result only on the original M7 admissible root and original 
 
 ### 18.4 The Five Original M8 Hypotheses in Detail
 
-The naturality of the complete recursive path law and the M6 geometric matching are the source-side and boundary-side foundations of amplitude invariance. To lift them to a Lorentzian amplitude with a Hilbert inner product and complex phase, the five common interface conditions of the original M8 Theorem 8.5 are also required.
+The naturality of the complete recursive path law and the M6 geometric matching are the source-side and boundary-side foundations of amplitude invariance. To lift them to a Lorentzian amplitude with a Hilbert inner product and complex phase, the five common interface conditions of the original M8 Theorem 10.2 are also required.
 
 **H1 — Finiteness of global tensor observables and a common-domain Fisher structure.** The original tensor/Hilbert observables must be finite on their admissible physical carrier and satisfy the measurability/integrability conditions needed to be Hilbert observables. If the second variation is used as a Fisher identity, the full source Fisher form and that second variation must agree on the same common reduced tangent:
 \[
@@ -8487,7 +8487,7 @@ A. K. Raychaudhuri, “Relativistic Cosmology. I,” *Physical Review* 98 (1955)
 
 **Fredholm/Lyapunov–Schmidt reduction and degree theory.**
 
-The relevant functional-analysis references listed in this paper supply the general methods. The specific M7 reduced map \(\Psi_1\), Fredholm decomposition, positive Schur lower bound, range selector, and degree-one witness are internal M7 theorem inputs. The general methods apply only when the linearized operator has the required closed domain and Fredholm decomposition, the nonlinear map has the corresponding \(C^1/C^2\) regularity, the reduced map does not vanish on the boundary, and the degree is well-defined. This paper does not claim that an external abstract theorem automatically supplies the specific M7 Banach realization or its operator properties; applicability is limited to the admissible carrier registered in Theorem 17.1.
+The relevant functional-analysis references listed in this paper supply the general methods. The specific M7 reduced map \(\Psi_1\), Fredholm decomposition, positive Schur lower bound, range selector, and degree-one witness are internal M7 theorem inputs. The general methods apply only when the linearized operator has the required closed domain and Fredholm decomposition, the nonlinear map has the corresponding \(C^1/C^2\) regularity, the reduced map does not vanish on the boundary, and the degree is well-defined. This paper does not claim that an external abstract theorem automatically supplies the specific M7 Banach realization or its operator properties; applicability is limited to the admissible carrier registered in Theorem 17.8.
 
 **Version note for the external gravity paper.**
 
