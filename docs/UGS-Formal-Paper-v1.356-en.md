@@ -5250,17 +5250,23 @@ G_K(u,v)=\overline\Omega_\star(u,Jv).\tag{18.58}
 \]
 
 \[
-X_{n+1}=\mathbb G_n(X_n,\xi),
-\qquad
-\mathsf X_{n+1}
-=\mathsf X_{n+1}^{\rm phys}
-\sqcup\mathsf X_{n+1}^{\rm typed}.
+X_{n+1}=\mathbb G_n(X_n,\xi_{n+1}).
 \tag{18.11}
 \]
 \[
 X_n=(S_n,O_n,H_n^{\rm act},R_n^{\rm typed},
 \Gamma_n,P_n,I_n,K_n,D_n).
 \tag{18.12}
+\]
+
+\[
+\xi_{n+1}\sim\Lambda(\mathcal O_n(X_n),d\xi).\tag{18.13}
+\]
+
+\[
+K_n(X_n,B)
+=\int\mathbf1_B(\mathbb G_n(X_n,\xi))
+\,\Lambda(\mathcal O_n(X_n),d\xi).\tag{18.14}
 \]
 \[
 \mathsf X_{n+1}
@@ -5284,6 +5290,74 @@ K_n(X_n,\mathsf X_{n+1}^{\rm phys})
 \tag{18.18}
 \]
 \[
+
+\[
+F_n:\mathsf X_n\to\mathsf X_n^f,
+\qquad
+\zeta_{f,n}:\Xi_n\to\Xi_n^f.\tag{18.19}
+\]
+
+\[
+F_{n+1}(\mathbb G_n(x,z))
+=\mathbb G_n^f(F_nx,\zeta_{f,n}(z)).\tag{18.21}
+\]
+
+\[
+(\zeta_{f,n})_*Q_n(x,\cdot)
+=Q_n^f(F_nx,\cdot).\tag{18.22}
+\]
+
+\[
+\mathfrak S_{n+1}^f(F_{n+1}x')
+=F_{\mathfrak S}\mathfrak S_{n+1}(x').\tag{18.23}
+\]
+
+\[
+\mathfrak D_n^f(F_nx)=\mathfrak D_n(x).\tag{18.24}
+\]
+
+\[
+\mathcal O_n^f(F_nx)=\mathcal O_n(x).\tag{18.25}
+\]
+
+\[
+(F_{0:m})_*\mathbb P_{0:m}
+=\mathbb P_{0:m}^{\,f}.\tag{18.26}
+\]
+
+\[
+\int\mathcal O^f\,d\mathbb P_{0:m}^{\,f}
+=\int\mathcal O\,d\mathbb P_{0:m}.\tag{18.27}
+\]
+
+\[
+K_{k:n}(x_k,\cdot)
+=K_kK_{k+1}\cdots K_{n-1}(x_k,\cdot),
+\qquad k<n.\tag{18.29}
+\]
+
+\[
+\mathbb E[\Phi(X_n)\mid X_k]
+=\int K_{k:n}(X_k,dx_n)\Phi(x_n).\tag{18.30}
+\]
+
+\[
+K_{k:n}=K_{k:j}K_{j:n},
+\qquad k<j<n.\tag{18.31}
+\]
+
+\[
+\int\mathbb P(dh_{\leq k})
+K_{k:n}(h_k,dh_{>k})
+=
+\int\mathbb P(dh_{\leq j})
+K_{j:n}(h_j,dh_{>j}).\tag{18.32}
+\]
+
+\[
+(K_3K_2)K_1=K_3(K_2K_1).\tag{18.33}
+\]
+
 J_{ji}(y)
 =\frac{d(\nu_j|_{U_{ji}})}
 {d((\chi_{ij})_*(\nu_i|_{U_{ij}}))}(y).
