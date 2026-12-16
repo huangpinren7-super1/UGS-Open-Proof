@@ -5274,6 +5274,42 @@ J_{ji}(y)
 \tag{18.34}
 \]
 
+\[
+J_{ki}=J_{kj}\circ\chi_{ij}\,J_{ji}.\tag{18.35}
+\]
+
+\[
+\text{positive RN cocycle}\in\mathbb R_{>0},
+\qquad
+\text{phase cocycle}\in U(1).\tag{18.36}
+\]
+
+\[
+q^{(1)}|_S=q^{(2)}|_S.\tag{18.37}
+\]
+
+\[
+\operatorname{or}(S_1)=-\operatorname{or}(S_2).\tag{18.38}
+\]
+
+\[
+Q_{S_1}[\lambda]+Q_{S_2}[\lambda]=0.\tag{18.39}
+\]
+
+\[
+\mathcal J_S[\lambda]
+=Q_{S_1}[\lambda]+Q_{S_2}[\lambda]=0.\tag{18.40}
+\]
+
+\[
+\theta_i=\theta_0+dY_i.\tag{18.41}
+\]
+
+\[
+\Theta_{S,i}^{\rm edge}
+=\Theta_{S,0}^{\rm edge}-\int_S Y_i.\tag{18.42}
+\]
+
 ### 18.7.1 Correspondence of the Complete Kernel in the Complete Recursive Closure Theorem
 
 For a cut complete-history segment
@@ -5288,7 +5324,7 @@ Composition of two adjacent segments is conditional measure decomposition:
 \simeq
 \mathcal E_{\mathfrak m_1}
 \otimes_{\mathcal A_y}
-\mathcal E_{\mathfrak m_2}.
+\mathcal E_{\mathfrak m_2}.\tag{18.59}
 \]
 The two bracketings of a three-segment composite are identified by the canonical associator from the same complete joint kernel and therefore satisfy the pentagon identity. Intermediate history, typed residuals, owner genealogy, and source denominators are retained. Endpoint marginal laws are not unitary and must not be confused with the complete correspondence.
 
