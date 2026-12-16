@@ -5235,7 +5235,7 @@ If tangent spaces at different roots are further assembled into a nonlinear smoo
 **Proof.** See the complete derivation in §18.7.4 below.
 
 \[
-\mathsf A=G_F^{-1}\overline\Omega_\star.\tag{18.55}
+G_F(\mathsf A u,v)=\overline\Omega_\star(u,v).\tag{18.55}
 \]
 
 \[
