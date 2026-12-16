@@ -6791,11 +6791,11 @@ Let \(\mathcal D_0\) be the dense linear domain of admissible finite-norm prepar
 \[
 U(t+s)=U(t)U(s),\qquad
 U(0)=I,\qquad
-U(t)^*=U(-t).
+U(t)^*=U(-t).\tag{20.1}
 \]
 On \(\mathcal D_0\), the original cap-sweep/cylinder pairing is continuous, so the matrix coefficient
 \[
-t\longmapsto\langle\phi,U(t)\psi\rangle
+t\longmapsto\langle\phi,U(t)\psi\rangle.\tag{20.2}
 \]
 is continuous. By unitarity and density, this weak continuity extends to the full Hilbert space. Then
 \[
@@ -6823,7 +6823,7 @@ U(t)=e^{-it\widehat H_\Sigma/\hbar},
 \qquad
 \widehat H_\Sigma\psi
 =i\hbar\lim_{t\to0}
-\frac{U(t)\psi-\psi}{t}.
+\frac{U(t)\psi-\psi}{t}.\tag{20.4}
 \]
 On the common invariant differentiable core, the generator is identified with the complete M6 reduced Hamiltonian.
 
@@ -6921,7 +6921,7 @@ An isometric embedding preserves inner products but does not prove that the sour
 \left|
 \zeta_L(\operatorname{cl}_\Sigma(F^\dagger G))
 \right|<\infty,
-\qquad (F,G)\in\mathfrak D_{\rm adm}.
+\qquad (F,G)\in\mathfrak D_{\rm adm}.\tag{20.8}
 \]
 This step uses the original M9 cut pairing and M11 smearing-function closure. It does not assert that every bare cylinder unitary belongs to \(L^1(\tau_L)\), and it does not misstate finite pairings as \(\tau_L(I)<\infty\).
 
@@ -6935,7 +6935,7 @@ P_\Sigma(B)=\mathbf1_B(\widehat H_\Sigma),
 Then \(\nu_\Sigma\) is the spectral readout of the same original trace on the same Stone projection-valued measure. By (20.7),
 \[
 \operatorname{supp}\nu_\Sigma
-\subset[c_\Sigma,\infty).
+\subset[c_\Sigma,\infty).\tag{20.7}
 \]
 Finiteness of bounded energy windows and spectral pairings of admissible compact-energy smearing functions follow from the original trace-ideal proof in Stages II/III.
 
