@@ -282,4 +282,73 @@ def ugsM9OriginalRGPStatementOfReflectionGram
     nullQuotientIsOnlyAtHilbertRepresentationLevel :=
       nullQuotientIsOnlyAtHilbertRepresentationLevel }
 
+
+/-- Derive the original M9 R/G/P statement from the already-constructed
+source-native cut-pairing representation.  The finite Gram witness is stated
+on the existing cut-core Hilbert vectors; the trace isometry transports each
+entry back to the original unnormalized tau_L pairing.  Thus the R/G/P
+pairing is not introduced as an independent scalar kernel. -/
+def ugsM9OriginalRGPStatementOfCutPairingRepresentation
+    (SourceToken : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    (Cut Preparation CutAlgebra FinitePairingCutCore HilbertVector
+      FiniteAdmittedFamily CoefficientVector Receipt : Type*)
+    (domain : UGSM9OriginalPreparationDomain
+      SourceToken source Cut Preparation CutAlgebra)
+    (JSCut : Preparation → FinitePairingCutCore)
+    (coreToAlgebra : FinitePairingCutCore → CutAlgebra)
+    (algebraMultiply : CutAlgebra → CutAlgebra → CutAlgebra)
+    (algebraDagger : CutAlgebra → CutAlgebra)
+    (tauL : CutAlgebra → ℂ)
+    (zetaL : Preparation → ℂ)
+    (PsiCut : FinitePairingCutCore → HilbertVector)
+    (cutInnerProduct : HilbertVector → HilbertVector → ℂ)
+    (representation : UGSM9OriginalCutPairingRepresentation
+      SourceToken source Cut Preparation CutAlgebra FinitePairingCutCore
+      HilbertVector ℂ Receipt domain JSCut coreToAlgebra algebraMultiply
+      algebraDagger tauL zetaL PsiCut cutInnerProduct)
+    (realityGram : UGSM9OriginalRealityReflectionGram
+      SourceToken source Cut Preparation CutAlgebra ℂ FiniteAdmittedFamily
+      CoefficientVector Receipt domain zetaL star)
+    (gramWitness :
+      ∀ n : ℕ, ∀ family : Fin n → Preparation,
+        (∀ i, domain.admitted (family i)) →
+        ∃ gram : Fin n → Fin n → ℂ,
+          (∀ i j, gram i j =
+            cutInnerProduct (PsiCut (JSCut (family i)))
+              (PsiCut (JSCut (family j)))) ∧
+          (∀ i j, gram i j = star (gram j i)) ∧
+          (∀ coefficients : Fin n → ℂ,
+            (ugsM9FiniteGramQuadraticForm gram coefficients).im = 0 ∧
+            0 ≤ (ugsM9FiniteGramQuadraticForm gram coefficients).re))
+    (nonzeroNullPreparationsArePermitted
+      noStrictPositiveDefinitenessRequirement
+      nullQuotientIsOnlyAtHilbertRepresentationLevel : Prop) :
+    UGSM9OriginalRGPStatement SourceToken source Cut Preparation CutAlgebra
+      domain zetaL :=
+  { originalDaggerReality := realityGram.originalRealityDagger
+    originalCutPairing := fun left right =>
+      representation.originalTauLPairing (JSCut left) (JSCut right)
+    reflectionGluingPairing := by
+      intro left right hLeft hRight
+      exact representation.originalScalarToTraceExchange left right hLeft hRight
+    finiteGramFamily := by
+      intro n family hAdmitted
+      obtain ⟨gram, hGram, hHermitian, hPositive⟩ :=
+        gramWitness n family hAdmitted
+      refine ⟨gram, ?_, hHermitian, hPositive⟩
+      intro i j
+      calc
+        gram i j =
+            cutInnerProduct (PsiCut (JSCut (family i)))
+              (PsiCut (JSCut (family j))) := hGram i j
+        _ = representation.originalTauLPairing
+            (JSCut (family i)) (JSCut (family j)) :=
+          (representation.existingCutCoreTraceIsometry
+            (JSCut (family i)) (JSCut (family j))).symm
+    nonzeroNullPreparationsArePermitted := nonzeroNullPreparationsArePermitted
+    noStrictPositiveDefinitenessRequirement := noStrictPositiveDefinitenessRequirement
+    nullQuotientIsOnlyAtHilbertRepresentationLevel :=
+      nullQuotientIsOnlyAtHilbertRepresentationLevel }
+
 end UGSLean.M9
