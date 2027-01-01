@@ -290,6 +290,104 @@ def sw7D37CountableTypedResidualView
     (n : ℕ) : (ℕ → NativeD37State) → ResidualView n :=
   receiving.finiteTypedResidualView n ∘ output.countableExtension.countablePrefixProjection n
 
+
+/-- The countable history readout is Borel because it is the composition
+of the finite Borel history map and the canonical measurable D37 prefix. -/
+theorem sw7D37CountableHistoryViewMeasurable
+    {NativeD37State ObservationValue SourceMark CompleteDestination : Type*}
+    {PSC1SourceConditioning PSC2RecursiveInvariance
+      PSC3AdmittedFamilyGeneration PSC4CompleteDestinationRow
+      PSC5OwnerMeasureIntegrity PSC6BorelProjectiveRegularity : Type*}
+    [MeasurableSpace NativeD37State] [MeasurableSpace ObservationValue]
+    [MeasurableSpace SourceMark] [MeasurableSpace CompleteDestination]
+    {admission : D37SourceNativeAdmission NativeD37State ObservationValue
+      SourceMark CompleteDestination PSC1SourceConditioning
+      PSC2RecursiveInvariance PSC3AdmittedFamilyGeneration
+      PSC4CompleteDestinationRow PSC5OwnerMeasureIntegrity
+      PSC6BorelProjectiveRegularity}
+    {closure : D37SourceNativePathClosure NativeD37State ObservationValue
+      SourceMark CompleteDestination PSC1SourceConditioning
+      PSC2RecursiveInvariance PSC3AdmittedFamilyGeneration
+      PSC4CompleteDestinationRow PSC5OwnerMeasureIntegrity
+      PSC6BorelProjectiveRegularity admission}
+    {hInitial : closure.initialStateMeasure Set.univ = 1}
+    {output : UGSI_D37Theorem31A6Output closure}
+    {SourceToken : Type*} {source : SourceIdentity SourceToken}
+    {HistoryView AtlasView ResidualView : ℕ → Type*}
+    [∀ n, MeasurableSpace (HistoryView n)]
+    [∀ n, MeasurableSpace (AtlasView n)]
+    [∀ n, MeasurableSpace (ResidualView n)]
+    (receiving : SW7D37A6HistoryAtlasReceiving closure hInitial output
+      SourceToken source HistoryView AtlasView ResidualView)
+    (n : ℕ) :
+    Measurable (sw7D37CountableHistoryView receiving n) :=
+  (receiving.finiteHistoryViewMeasurable n).comp
+    (output.countableExtension.countablePrefixProjectionMeasurable n)
+
+/-- The countable atlas readout is Borel on the same D37 path carrier. -/
+theorem sw7D37CountableAtlasViewMeasurable
+    {NativeD37State ObservationValue SourceMark CompleteDestination : Type*}
+    {PSC1SourceConditioning PSC2RecursiveInvariance
+      PSC3AdmittedFamilyGeneration PSC4CompleteDestinationRow
+      PSC5OwnerMeasureIntegrity PSC6BorelProjectiveRegularity : Type*}
+    [MeasurableSpace NativeD37State] [MeasurableSpace ObservationValue]
+    [MeasurableSpace SourceMark] [MeasurableSpace CompleteDestination]
+    {admission : D37SourceNativeAdmission NativeD37State ObservationValue
+      SourceMark CompleteDestination PSC1SourceConditioning
+      PSC2RecursiveInvariance PSC3AdmittedFamilyGeneration
+      PSC4CompleteDestinationRow PSC5OwnerMeasureIntegrity
+      PSC6BorelProjectiveRegularity}
+    {closure : D37SourceNativePathClosure NativeD37State ObservationValue
+      SourceMark CompleteDestination PSC1SourceConditioning
+      PSC2RecursiveInvariance PSC3AdmittedFamilyGeneration
+      PSC4CompleteDestinationRow PSC5OwnerMeasureIntegrity
+      PSC6BorelProjectiveRegularity admission}
+    {hInitial : closure.initialStateMeasure Set.univ = 1}
+    {output : UGSI_D37Theorem31A6Output closure}
+    {SourceToken : Type*} {source : SourceIdentity SourceToken}
+    {HistoryView AtlasView ResidualView : ℕ → Type*}
+    [∀ n, MeasurableSpace (HistoryView n)]
+    [∀ n, MeasurableSpace (AtlasView n)]
+    [∀ n, MeasurableSpace (ResidualView n)]
+    (receiving : SW7D37A6HistoryAtlasReceiving closure hInitial output
+      SourceToken source HistoryView AtlasView ResidualView)
+    (n : ℕ) :
+    Measurable (sw7D37CountableAtlasView receiving n) :=
+  (receiving.finiteAtlasViewMeasurable n).comp
+    (output.countableExtension.countablePrefixProjectionMeasurable n)
+
+/-- The countable typed-residual readout is Borel on the same complete path. -/
+theorem sw7D37CountableTypedResidualViewMeasurable
+    {NativeD37State ObservationValue SourceMark CompleteDestination : Type*}
+    {PSC1SourceConditioning PSC2RecursiveInvariance
+      PSC3AdmittedFamilyGeneration PSC4CompleteDestinationRow
+      PSC5OwnerMeasureIntegrity PSC6BorelProjectiveRegularity : Type*}
+    [MeasurableSpace NativeD37State] [MeasurableSpace ObservationValue]
+    [MeasurableSpace SourceMark] [MeasurableSpace CompleteDestination]
+    {admission : D37SourceNativeAdmission NativeD37State ObservationValue
+      SourceMark CompleteDestination PSC1SourceConditioning
+      PSC2RecursiveInvariance PSC3AdmittedFamilyGeneration
+      PSC4CompleteDestinationRow PSC5OwnerMeasureIntegrity
+      PSC6BorelProjectiveRegularity}
+    {closure : D37SourceNativePathClosure NativeD37State ObservationValue
+      SourceMark CompleteDestination PSC1SourceConditioning
+      PSC2RecursiveInvariance PSC3AdmittedFamilyGeneration
+      PSC4CompleteDestinationRow PSC5OwnerMeasureIntegrity
+      PSC6BorelProjectiveRegularity admission}
+    {hInitial : closure.initialStateMeasure Set.univ = 1}
+    {output : UGSI_D37Theorem31A6Output closure}
+    {SourceToken : Type*} {source : SourceIdentity SourceToken}
+    {HistoryView AtlasView ResidualView : ℕ → Type*}
+    [∀ n, MeasurableSpace (HistoryView n)]
+    [∀ n, MeasurableSpace (AtlasView n)]
+    [∀ n, MeasurableSpace (ResidualView n)]
+    (receiving : SW7D37A6HistoryAtlasReceiving closure hInitial output
+      SourceToken source HistoryView AtlasView ResidualView)
+    (n : ℕ) :
+    Measurable (sw7D37CountableTypedResidualView receiving n) :=
+  (receiving.finiteTypedResidualViewMeasurable n).comp
+    (output.countableExtension.countablePrefixProjectionMeasurable n)
+
 /-- Every countable path retains the one source identity fixed by all its
 finite D37 prefixes. -/
 theorem sw7D37CountablePathSourceIdentityIsFixed
