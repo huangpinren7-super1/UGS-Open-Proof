@@ -154,3 +154,19 @@ The following order minimizes circularity and avoids rebuilding already existing
 - Combined with the 97 individually mapped tags in Chapters 24–25, Chapters 19–25 now have 560 individual formula audit rows.
 - Next: inspect the real M1–M12 receiving signatures and build Theorem 26.1 only by composing those concrete objects with explicit same-source/root/cut/Hilbert/Stone equalities. Do not use arbitrary `Type`/`Prop` conclusion slots or add hypotheses beyond the paper.
 - No Lean toolchain was configured and no build was run.
+
+
+## 16. Theorem 26.1 same-source synthesis audit — 2027-01-02
+
+Theorem 26.1 has been re-read at its original statement and proof (v1.356 lines 8136–8149). Its five conclusions and stated dependencies are unchanged. The following real receiving objects were verified in the current Lean sources:
+
+- **M1–M5:** `UGSM1M5SameSourceReceivingChain` in `M5.lean` contains the actual M1, M2, M3, M4, and M5 receiving objects, constructs the chapter witnesses from those indexed inputs, and exposes one statewise source identity.
+- **M6:** `UGSM6SameSourceM1M5Receiving` in `M6.lean` binds the statewise M1/M2/M5 projection to one `UGSM6OriginalConstruction`; `UGSM6Chapter8OriginalTheoremWitness` records that the M6A–M6F/recursive-naturality object is that indexed construction.
+- **M7:** `UGSM7SameM6ConstructionReceiving` records equality of the actual M6 and M7 boundary-phase-space readouts; `UGSM7OriginalN3DiagonalPolarClosure` and `ugsM7N3FisherRieszNewtonCalibrationOfDiagonalPolarClosure` retain the same-root N3 response and Newton convention.
+- **M8–M9:** `UGSM8OriginalTheorem81TypedStatement` is indexed by one source and cut; `UGSM9OriginalConstruction` carries that source/cut and includes `UGSM9M8LineSectionIntertwining` on the same cut. The M9 finite Gram positivity witness remains an explicit original witness input, not a proved consequence of the M8 statement.
+- **M10:** `UGSM10SameMotherResidualPreservingProductPathLaw` and `UGSM10SameMotherFiniteCylinderExtension` retain one mother source identity, both component kernels, all four physical/residual sectors, and the countable-path cylinder masses. The product-GNS factorization record is separate from M9's existing cut-core Hilbert completion; no current declaration identifies these as one shared Hilbert object or supplies the tensor-factorization intertwiner from the M9 cut representation.
+- **M11–M12:** `UGSM11M12SameStoneEvolutionReceiving` explicitly equates the M11 Hilbert/Stone generator with M12 Stage I and identifies the Stage I/III PVM; `UGSM12SameStoneSpectralWindowChain` binds windows and strong recovery to that same Stone/PVM.
+
+**Theorem 26.1 synthesis declaration remains unimplemented.** In particular, it would be incorrect to manufacture a single M8–M10 Hilbert receiving by adding an arbitrary equality/`Prop` field or by treating M9's cut-core completion as definitionally identical to M10's product GNS Hilbert. The source paper requires M10's literal-disjoint tensor-product construction, not an invented same-Hilbert identification. The same-source and same-root chains that already exist above are not reopened. The next legitimate implementation step is to derive the M9-to-M10 tensor-product receiving from the actual M9 cut representation and M10 product construction, using only the paper's original literal-disjoint assumptions; until that exact construction is available, do not register a completed Theorem 26.1 object.
+
+No Lean build or compilation was run.
