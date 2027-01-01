@@ -1,0 +1,75 @@
+import UGSLean.Basic.Recursion
+import UGSLean.Smoke
+import UGSLean.Source
+import UGSLean.A0
+import UGSLean.A1
+import UGSLean.A2
+import UGSLean.A3
+import UGSLean.A4
+import UGSLean.A5
+import UGSLean.A6
+import UGSLean.A7
+import UGSLean.A8
+import UGSLean.SW1
+import UGSLean.SW2
+import UGSLean.SW3
+import UGSLean.SW4
+import UGSLean.SW5
+import UGSLean.SW6
+import UGSLean.Owner
+import UGSLean.History
+import UGSLean.Generation
+import UGSLean.PhysicalQuantities
+import UGSLean.UGSCore
+import UGSLean.DRA03H
+import UGSLean.IncidenceGeneration
+import UGSLean.SourceRelations
+import UGSLean.GlobalHistoryMeasure
+import UGSLean.GlobalMHA
+import UGSLean.GlobalMHAD37
+import UGSLean.UnifiedSourceMeasure
+import UGSLean.MInterfaces
+import UGSLean.M1
+import UGSLean.M2
+import UGSLean.M3
+import UGSLean.M4
+import UGSLean.M5
+import UGSLean.M6
+import UGSLean.M7
+import UGSLean.M8
+import UGSLean.M9
+import UGSLean.M10
+import UGSLean.M11
+import UGSLean.M12
+import UGSLean.M12Receiving
+import UGSLean.PhotonMomentum
+import UGSLean.PhotonPolarization
+import UGSLean.PhotonReceiving
+import UGSLean.PhotonMaxwellScreen
+import UGSLean.PhotonHilbertQuotient
+import UGSLean.PhotonERReceiving
+import UGSLean.PhotonRepresentation
+import UGSLean.Destination
+import UGSLean.D37Admission
+import UGSLean.D37SourceClosure
+import UGSLean.D37ConcretePSC
+import UGSLean.D37StageKernel
+import UGSLean.D37
+import UGSLean.D37Closure
+import UGSLean.D37Observation
+import UGSLean.D37StageHistory
+import UGSLean.D37PSC
+import UGSLean.D38
+import UGSLean.SW7
+import UGSLean.UGSI
+import UGSLean.UGSID37PSCReceiving
+import UGSLean.UGSID37Receiving
+import UGSLean.UGSID37SourceNativeReceiving
+import UGSLean.AnTTPort
+
+/-!
+# UGSLean
+Lean 4 formalization of UGS, ported module-by-module from the completed
+AnTT source tree. The authoritative mathematical statements are the UGS
+papers in the 088-branch CCE test/Books corpus.
+-/
