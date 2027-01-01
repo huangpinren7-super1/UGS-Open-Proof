@@ -130,3 +130,11 @@ The following order minimizes circularity and avoids rebuilding already existing
 - **M9 cut pairing:** added `ugsM9OriginalRGPStatementOfCutPairingRepresentation`. The original cut pairing is now the same tau_L trace pairing on `JSCut`; reflection gluing uses the existing scalar-to-trace exchange; the finite Gram entries are transported from the existing cut-core Hilbert vectors through the original trace isometry. The finite Gram positivity witness remains explicit; this does not claim to derive positivity from an unprovided source trace theorem.
 - **M10 same-mother cylinder law:** refined the existing `UGSM10SameMotherResidualPreservingProductPathLaw` rather than creating a second set of component/joint kernels. `UGSM10SameMotherConditionalProductKernel` now receives that existing product-law record and adds the one mother measure, fixed source identity, and pointwise rectangle law. `UGSM10SameMotherFiniteCylinderExtension` integrates the existing joint kernel against that mother measure, derives the integrated factorization, and ties countable-path cylinder masses and source identity to the same carrier.
 - This increment was written directly to GitHub main. It is a source-level formalization increment; no Lean build or compiled verification is claimed.
+
+
+## 13. v1.356 theorem/equation inventory
+
+- Added `Lean/PAPER-v1.356-THEOREM-EQUATION-CROSSWALK.md` against the pinned v1.356 Markdown blob `50e3a782cada16dc11f0320ade0236ee21381978`.
+- The scan found 85 theorem/proposition/corollary headings and 594 tagged equations. Every tagged chapter sequence is contiguous and has no duplicate tag number.
+- The crosswalk routes the theorem families chapterwise to their current Lean modules and distinguishes repeated theorem presentations from independent results.
+- The inventory identifies Theorem 26.1 as the remaining unregistered synthesis declaration. The 594-tag count is complete, but the per-formula-to-declaration mapping has not yet been completed; that remains a separate chapterwise audit, not an assumed coverage claim.
