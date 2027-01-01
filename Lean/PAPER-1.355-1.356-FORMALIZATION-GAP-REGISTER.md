@@ -47,10 +47,9 @@ No Lean compilation has been run. The repository currently has no `Lean/lakefile
 
 ## 4. Implementation order
 
-The following order minimizes circularity and avoids rebuilding already existing mathematics:
+The following order minimizes circularity and avoids rebuilding already existing mathematics. Compilation setup is not a prerequisite: implementation proceeds directly against the current Lean syntax and module conventions, without waiting for a pinned toolchain.
 
-- **Stage 0 — Reproducible build:** identify the original Lean/Mathlib version, add the project files, compile the unmodified 68-file snapshot, and record every error before editing theorem code.
-- **Stage 1 — Foundational theorem outputs:** construct Theorems 2.1–2.2 and 3.1–3.2 and 4.1–4.3 from the current source/kernel/path modules; in particular, construct the D37 theorem statement rather than accepting it as an input.
+- **Stage 1 — Foundational theorem outputs:** construct Theorems 2.1–2.2 and 3.1–3.2 and 4.1–4.3 from the current source/kernel/path modules. The A6 finite-stage/countable-path component of Theorem 3.1 is now implemented in `UGSID37Theorem31Construction.lean`; continue by deriving the remaining statement fields rather than accepting the complete theorem statement as an input.
 - **Stage 2 — A0–A8 and SW receiving:** discharge typed A2/A4/A5/A6/A7/A8 and SW theorem outputs from the existing A0/A1/owner/history/source-atlas/D37 data; keep original domains and status boundaries.
 - **Stage 3 — M1–M7 back-substitution:** connect existing concrete constructions to the paper's exact theorem statements, using existing same-source M6 and same-root M7 receiving rather than re-proving already-closed source theorems.
 - **Stage 4 — M8–M10:** derive H1–H5 and the amplitude cocycle/naturality; then prove original-domain Lorentzian pairing/GNS and literal-disjoint factorization.
