@@ -1,0 +1,196 @@
+{
+  "schema": "ugs001d6-native-channel-and-patch-constructor-recovery/1.0",
+  "task": "UGS-001D6",
+  "date": "2026-11-27",
+  "source_context": {
+    "mother_source_id": "sha256:40aaf8e4c7a1a2f34668caf7101e5a3bbc63bb4910e549fa480d476def1e51f",
+    "M_base": "M_D",
+    "partition": "pi_*",
+    "N": 101,
+    "p": 0,
+    "word": "W2.w2",
+    "measure": "nu3^Y=nu2^Y Q3|1,2^Y",
+    "denominator": "D3(Y)=D_W2^(3)(Y)"
+  },
+  "principle": "Recover the deterministic structural generation rules; pointwise IDs and receipts are validation witnesses, not substitutes for the rule.",
+  "recovered_rules": {
+    "cce271_channel_contract": {
+      "status": "PASS_ABSTRACT_SCHEMA",
+      "rule": "channel i=(active-parent-ID, successor-slot-ID)",
+      "properties": [
+        "finite labelled channels",
+        "candidate patch A_i(s) Borel with diam(A_i)<epsilon",
+        "common residual source and common Z_epsilon(F)",
+        "old owner quotient before frontier expansion",
+        "unresolved aliases remain typed residuals"
+      ],
+      "limitation": "CCE-271 ledger contains no D4 W2 native channel instantiation."
+    },
+    "active_parent_identity": {
+      "status": "PASS_RULE_ON_REGISTERED_CCE260_FRONTIERS",
+      "producer": "FINAL-020 build_FINAL020_All_Active_Parent_Source_Native_Registry.py",
+      "rule": "frontier_id = source_cell_id + '/pre:' + event_id; parent_id = frontier_id + '/physical-root:' + canonical physical component root",
+      "identity_fields": [
+        "mother_source_id",
+        "source_cell_id/history_id",
+        "pre-event snapshot hash",
+        "event_id",
+        "physical_component_root"
+      ],
+      "scope": "Four archived CCE-260 pointwise histories; 19 pre-event frontiers; 25 active-parent records. Not all W-family parents.",
+      "limitations": [
+        "This rule produces registered pre-event parent identities such as W2.w2/pre:eD/physical-root:a0 and ...:c.",
+        "It does not directly produce D4 e12_T/e12_P active-parent IDs because those events are not the pre-event records in FINAL-020.",
+        "No inference from matching d2 owner token alone to a full active-parent ID."
+      ]
+    },
+    "successor_slot_identity": {
+      "status": "PASS_SCHEMA_EXAMPLE_ONLY",
+      "producer": "CCE-272 source-native frontier input/materializer",
+      "example": {
+        "channel_id": "frontier.channel.0",
+        "parent_id": "W2.w2/pre:eD/physical-root:a0",
+        "successor_slot_id": "CCE272.slot.a0.0"
+      },
+      "rule": "slot ID is an explicit typed input paired with a source-native active-parent ID; CCE-272 checks/uses it in the frontier hash seed but does not infer it from endpoint coincidence.",
+      "limitations": [
+        "No original D4 slot ID for e23_T or e23_P is recorded in CCE-271/CCE-230/FINAL-087 artifacts inspected.",
+        "CCE-273 chronology slots T:C/P:C are action-slot labels, not proof of a canonical CCE-271 successor-slot-ID token.",
+        "Do not synthesize a token from event names, geometry IDs, or pointer strings."
+      ]
+    },
+    "patch_constructor": {
+      "status": "PASS_GENERAL_PARENT_AFFINE_RULE; D4_ORIGINAL_RECEIPT_OPEN",
+      "producer": "CCE-272 verify_CCE272_Source_Native_Frontier.py",
+      "rule": "A_i(s)=x_parent_i(s)+epsilon*(c_i+[-h_i,+h_i]); exact rational Borel affine parent map.",
+      "frontier_hash_seed": "{mother_source_id, source_snapshot_sha256, ordered channel_ids, patch_rule='parent-affine-box-v1', ordered per-channel center/halfwidth offsets}",
+      "D4_specialization": {
+        "common_parent": "x_d2^0(s)",
+        "offset": [
+          1,
+          "1/10",
+          0
+        ],
+        "halfwidth": [
+          "1/10000",
+          "1/10000",
+          "1/10000"
+        ],
+        "formula": "A_i(s)=x_d2^0(s)+epsilon*((1,1/10,0)+[-1e-4,1e-4]^3)",
+        "status": "MATHEMATICALLY_COMPATIBLE_SPECIALIZATION_NOT_ORIGINAL_RECEIPT"
+      },
+      "limitations": [
+        "CCE-272's actual two patches are explicitly NEW candidate patches, not original W2 DHM selector domains.",
+        "FINAL-020 likewise labels its candidate patches NEW_EXPLICIT_CANDIDATE_PATCH_NOT_ORIGINAL_DHM_SELECTOR.",
+        "Neither supplies the original constructor invocation/receipt for D4's A3."
+      ]
+    }
+  },
+  "source_evidence": [
+    {
+      "artifact": "CCE-271_Finite_Frontier_Owner_Incidence_Ledger_2026-11-08.json",
+      "blob_sha": "41e3443eadfcb00e7de30d93a456226990e349c4",
+      "supports": "abstract channel pair, Borel patch contract, common denominator, owner quotient, residual semantics; full materialization explicitly NOT_RUN"
+    },
+    {
+      "artifact": "CCE-272_Source_Native_Frontier_Input_2026-11-09.json",
+      "blob_sha": "ca852e7bcef020f3b861069e8a3e430a3513cfb1",
+      "supports": "concrete source-native parent IDs, explicit successor_slot_id fields, parent-relative patch inputs, provenance snapshot"
+    },
+    {
+      "artifact": "verify_CCE272_Source_Native_Frontier.py",
+      "blob_sha": "44833af2213f1628fbf20c69bf8b5ca27af73ec9",
+      "supports": "exact constructor/materializer and frontier hash rule; verifies given IDs rather than generating successor slots"
+    },
+    {
+      "artifact": "FINAL-020_All_Active_Parent_Source_Native_Registry_2026-11-10.json",
+      "blob_sha": "8efb6a88ad03831a1ece68f27d513c229447a340",
+      "supports": "19 pre-event frontiers and 25 source-native active-parent records, including W2.w2 pre:eD/eP/eQ/eT/eA/eCD"
+    },
+    {
+      "artifact": "build_FINAL020_All_Active_Parent_Source_Native_Registry.py",
+      "blob_sha": "6493a8781130a8a30f06cb76bd05927ff072d15d",
+      "supports": "deterministic frontier_id and parent_id address-generation rule"
+    },
+    {
+      "artifact": "CCE-273_Finite_Incidence_Mark_Tuple_Machine_Summary_2026-11-09.json",
+      "blob_sha": "42b90dfd00ea82800434871fc247563a62650dc7",
+      "supports": "q11 one source mark flows through multiple T/P action occurrences; action slots recorded as T:C/P:C, not D4 CCE271 slot IDs"
+    },
+    {
+      "artifact": "CCE-230_W2_Third_Birth_Centre_Results.json",
+      "blob_sha": "c32b51806490dbcc410e11abc279712a3fb25f9f",
+      "supports": "d3 source occurrences OCC.T.d2|d3.after-e12_T-C and OCC.P.d2|d3.after-e12_P-C; shared primitive mark; no CCE271 channel IDs"
+    },
+    {
+      "artifact": "FINAL-087_W2_XB01_Paired_TP_Restart_Frontier_Registry_2026-11-27.json",
+      "blob_sha": "b47fcf1cc5f363fa96cf87916efd06f1f4830bcf",
+      "supports": "D4 exact e12/e23 event geometry and pointer genealogy, shared d3 owner, explicit residuals for source-variable/occurrence identity"
+    }
+  ],
+  "D4_target_crosswalk": {
+    "channels": [
+      {
+        "semantic": "T",
+        "parent_event": "e12_T",
+        "parent_geometry_id": "occ:f8849d7f4b9969a66481bf2c",
+        "successor_event": "e23_T",
+        "successor_geometry_id": "occ:bd5d775bd1f93b40aedf52e4",
+        "d3_occurrence": "OCC.T.d2|d3.after-e12_T-C",
+        "native_active_parent_id": "OPEN",
+        "native_successor_slot_id": "OPEN"
+      },
+      {
+        "semantic": "P",
+        "parent_event": "e12_P",
+        "parent_geometry_id": "occ:1981b30e4ec31fd6a9c8fd08",
+        "successor_event": "e23_P",
+        "successor_geometry_id": "occ:9c2fb251f920e27b7222d0c1",
+        "d3_occurrence": "OCC.P.d2|d3.after-e12_P-C",
+        "native_active_parent_id": "OPEN",
+        "native_successor_slot_id": "OPEN"
+      }
+    ],
+    "shared_primitive_owner": [
+      "REL@43c2f52483a83027278d",
+      "BIRTH.V@3a2322b67b711aea1fd8"
+    ],
+    "common_patch": {
+      "formula": "A3(s)=x_d2^0(s)+epsilon*((1,1/10,0)+[-1e-4,1e-4]^3)",
+      "original_constructor_receipt": "OPEN",
+      "common_parent_state_binding_receipt": "OPEN"
+    },
+    "key_distinction": "Shared d2 primitive owner and shared d3 mark do not by themselves identify the full active-parent state handles or successor-slot IDs; branch-specific geometry/event identities remain distinct."
+  },
+  "verdict": {
+    "abstract_CCE271_channel_rule": "PASS",
+    "active_parent_ID_generation_rule": "PASS_ON_FINAL020_REGISTERED_PRE_EVENT_DOMAIN",
+    "D4_e12_TP_native_active_parent_crosswalk": "OPEN",
+    "successor_slot_ID_generation_rule_for_D4": "OPEN",
+    "general_parent_affine_patch_constructor": "PASS_CCE272_SCHEMA",
+    "D4_A3_original_constructor_receipt": "OPEN",
+    "D4_A3_common_parent_binding_receipt": "OPEN",
+    "full_source_native_kernel": "OPEN"
+  },
+  "next_exact_recovery": {
+    "required_original_producer": "The source-native producer/serialized parent-state record that generated the e12_T/e12_P successor frontier, not a post hoc join of FINAL-020 pre-eD handles.",
+    "required_fields": [
+      "immutable parent-state ID and source snapshot hash for each branch",
+      "active-parent handle ID and canonical parent-component lineage",
+      "successor-slot ID with sheet/action/segment lineage",
+      "patch constructor name/version/commit and exact input payload hash",
+      "ordered channel-to-patch output map proving both outputs use the same canonical x_d2^0 parent state and same offset/halfwidth rule",
+      "output patch receipt hash"
+    ],
+    "acceptance": "Replaying the declared constructor from the original input must reproduce channel IDs, slot IDs, common A3(s) binding, and output receipt byte-for-byte; otherwise keep OPEN.",
+    "non_goal": "No exhaustive per-point reconstruction; no D5 payload, hash, geometry, or owner census reruns."
+  },
+  "nonclaims": [
+    "CCE-272 selected pre-eD frontier is not the D4 e12_T/e12_P frontier.",
+    "T:C/P:C action labels are not promoted to native successor-slot IDs.",
+    "No native IDs or constructor receipts fabricated.",
+    "No global W-family parent exhaustion or full kernel PASS claimed.",
+    "No Actions/runner invoked.",
+    "No HCWS theory files modified."
+  ]
+}

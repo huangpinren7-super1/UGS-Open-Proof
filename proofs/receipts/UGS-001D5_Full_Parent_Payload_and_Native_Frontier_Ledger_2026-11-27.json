@@ -1,0 +1,2099 @@
+{
+  "schema": "ugs001d5-full-parent-payload-native-frontier-ledger/1.0",
+  "task": "UGS-001D5",
+  "date": "2026-11-27",
+  "branch": "research/cce-088-first-connector-bridge",
+  "mother_source": {
+    "mother_source_id": "sha256:40aaf8e4c7a1a2f34668caf7101e5a3bbc63bb4910e549fa480d476def1e51f",
+    "M_base": "M_D",
+    "partition": "pi_*",
+    "N": 101,
+    "p": 0,
+    "word": "W2.w2",
+    "observation_s": "63/50",
+    "measure": "nu3^Y=nu2^Y Q3|1,2^Y",
+    "denominator": "D3(Y)=D_W2^(3)(Y)"
+  },
+  "coordinate_convention": "All xyz coordinates are dimensionless x/epsilon in the CCE-161 post-common-prefix/post-e0 chart; physical centers are epsilon*xyz.",
+  "Y_D": {
+    "status": "PASS_RECONSTRUCTED_SOURCE_NATIVE_FORMULA_AND_FULL_FINITE_LABEL_LIST",
+    "count": 103,
+    "labels": [
+      {
+        "label": "a0",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a1",
+        "xyz": [
+          -2,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a2",
+        "xyz": [
+          -4,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a3",
+        "xyz": [
+          -6,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a4",
+        "xyz": [
+          -8,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a5",
+        "xyz": [
+          -10,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a6",
+        "xyz": [
+          -12,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a7",
+        "xyz": [
+          -14,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a8",
+        "xyz": [
+          -16,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a9",
+        "xyz": [
+          -18,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a10",
+        "xyz": [
+          -20,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a11",
+        "xyz": [
+          -22,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a12",
+        "xyz": [
+          -24,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a13",
+        "xyz": [
+          -26,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a14",
+        "xyz": [
+          -28,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a15",
+        "xyz": [
+          -30,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a16",
+        "xyz": [
+          -32,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a17",
+        "xyz": [
+          -34,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a18",
+        "xyz": [
+          -36,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a19",
+        "xyz": [
+          -38,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a20",
+        "xyz": [
+          -40,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a21",
+        "xyz": [
+          -42,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a22",
+        "xyz": [
+          -44,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a23",
+        "xyz": [
+          -46,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a24",
+        "xyz": [
+          -48,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a25",
+        "xyz": [
+          -50,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a26",
+        "xyz": [
+          -52,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a27",
+        "xyz": [
+          -54,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a28",
+        "xyz": [
+          -56,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a29",
+        "xyz": [
+          -58,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a30",
+        "xyz": [
+          -60,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a31",
+        "xyz": [
+          -62,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a32",
+        "xyz": [
+          -64,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a33",
+        "xyz": [
+          -66,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a34",
+        "xyz": [
+          -68,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a35",
+        "xyz": [
+          -70,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a36",
+        "xyz": [
+          -72,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a37",
+        "xyz": [
+          -74,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a38",
+        "xyz": [
+          -76,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a39",
+        "xyz": [
+          -78,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a40",
+        "xyz": [
+          -80,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a41",
+        "xyz": [
+          -82,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a42",
+        "xyz": [
+          -84,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a43",
+        "xyz": [
+          -86,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a44",
+        "xyz": [
+          -88,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a45",
+        "xyz": [
+          -90,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a46",
+        "xyz": [
+          -92,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a47",
+        "xyz": [
+          -94,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a48",
+        "xyz": [
+          -96,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a49",
+        "xyz": [
+          -98,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a50",
+        "xyz": [
+          -100,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a51",
+        "xyz": [
+          -102,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a52",
+        "xyz": [
+          -104,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a53",
+        "xyz": [
+          -106,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a54",
+        "xyz": [
+          -108,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a55",
+        "xyz": [
+          -110,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a56",
+        "xyz": [
+          -112,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a57",
+        "xyz": [
+          -114,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a58",
+        "xyz": [
+          -116,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a59",
+        "xyz": [
+          -118,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a60",
+        "xyz": [
+          -120,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a61",
+        "xyz": [
+          -122,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a62",
+        "xyz": [
+          -124,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a63",
+        "xyz": [
+          -126,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a64",
+        "xyz": [
+          -128,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a65",
+        "xyz": [
+          -130,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a66",
+        "xyz": [
+          -132,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a67",
+        "xyz": [
+          -134,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a68",
+        "xyz": [
+          -136,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a69",
+        "xyz": [
+          -138,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a70",
+        "xyz": [
+          -140,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a71",
+        "xyz": [
+          -142,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a72",
+        "xyz": [
+          -144,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a73",
+        "xyz": [
+          -146,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a74",
+        "xyz": [
+          -148,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a75",
+        "xyz": [
+          -150,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a76",
+        "xyz": [
+          -152,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a77",
+        "xyz": [
+          -154,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a78",
+        "xyz": [
+          -156,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a79",
+        "xyz": [
+          -158,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a80",
+        "xyz": [
+          -160,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a81",
+        "xyz": [
+          -162,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a82",
+        "xyz": [
+          -164,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a83",
+        "xyz": [
+          -166,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a84",
+        "xyz": [
+          -168,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a85",
+        "xyz": [
+          -170,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a86",
+        "xyz": [
+          -172,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a87",
+        "xyz": [
+          -174,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a88",
+        "xyz": [
+          -176,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a89",
+        "xyz": [
+          -178,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a90",
+        "xyz": [
+          -180,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a91",
+        "xyz": [
+          -182,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a92",
+        "xyz": [
+          -184,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a93",
+        "xyz": [
+          -186,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a94",
+        "xyz": [
+          -188,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a95",
+        "xyz": [
+          -190,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a96",
+        "xyz": [
+          -192,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a97",
+        "xyz": [
+          -194,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a98",
+        "xyz": [
+          -196,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a99",
+        "xyz": [
+          -198,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a100",
+        "xyz": [
+          -200,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "b",
+        "xyz": [
+          1,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "c",
+        "xyz": [
+          0,
+          1.4,
+          0
+        ],
+        "role": "M-base"
+      }
+    ],
+    "construction": {
+      "a0": [
+        0,
+        0,
+        0
+      ],
+      "a_j": "(-2j,0,0), j=1,...,100",
+      "b": [
+        1,
+        0,
+        0
+      ],
+      "c": [
+        0,
+        1.4,
+        0
+      ]
+    },
+    "basis": [
+      "CCE-173 manifest: 104 labels = a0,...,a100,b,c,d; 103 physical M owners; d is the first birth owner, not an extra M-base owner",
+      "CCE-161 W2 ledger: stationary family a_j intercept=(-2j,0,0), j=1,...,100; T/P a0 and b affine intercepts; c initial intercept=(0,7/5,0)",
+      "CCE-173/CCE-161 same mother_source_id; CCE-214 relabels first birth d as d1"
+    ],
+    "note": "The 103 M-base labels are a0,...,a100,b,c. d1 and d2 are separately exposed birth owners in F2, not counted among Y_D."
+  },
+  "F2": {
+    "status": "PASS_MATERIALIZED_AS_EXPLICIT_FINITE_UNION_OF_HARD_CORE_BALLS",
+    "base_owner_count": 103,
+    "prior_birth_owner_count": 2,
+    "total_old_owner_centers": 105,
+    "prior_birth_centers": [
+      {
+        "label": "d1",
+        "xyz": [
+          1.7,
+          0.8,
+          0
+        ],
+        "role": "prior-birth-owner"
+      },
+      {
+        "label": "d2",
+        "xyz": [
+          2.7,
+          0.9,
+          0
+        ],
+        "role": "prior-birth-owner"
+      }
+    ],
+    "formula": "F2(Y_D,theta1,theta2)= (union_{j=0}^{100} B(epsilon*a_j,epsilon)) union B(epsilon*b,epsilon) union B(epsilon*c,epsilon) union B(epsilon*d1,epsilon) union B(epsilon*d2,epsilon)",
+    "all_centers": [
+      {
+        "label": "a0",
+        "xyz": [
+          0,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a1",
+        "xyz": [
+          -2,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a2",
+        "xyz": [
+          -4,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a3",
+        "xyz": [
+          -6,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a4",
+        "xyz": [
+          -8,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a5",
+        "xyz": [
+          -10,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a6",
+        "xyz": [
+          -12,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a7",
+        "xyz": [
+          -14,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a8",
+        "xyz": [
+          -16,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a9",
+        "xyz": [
+          -18,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a10",
+        "xyz": [
+          -20,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a11",
+        "xyz": [
+          -22,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a12",
+        "xyz": [
+          -24,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a13",
+        "xyz": [
+          -26,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a14",
+        "xyz": [
+          -28,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a15",
+        "xyz": [
+          -30,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a16",
+        "xyz": [
+          -32,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a17",
+        "xyz": [
+          -34,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a18",
+        "xyz": [
+          -36,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a19",
+        "xyz": [
+          -38,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a20",
+        "xyz": [
+          -40,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a21",
+        "xyz": [
+          -42,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a22",
+        "xyz": [
+          -44,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a23",
+        "xyz": [
+          -46,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a24",
+        "xyz": [
+          -48,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a25",
+        "xyz": [
+          -50,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a26",
+        "xyz": [
+          -52,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a27",
+        "xyz": [
+          -54,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a28",
+        "xyz": [
+          -56,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a29",
+        "xyz": [
+          -58,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a30",
+        "xyz": [
+          -60,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a31",
+        "xyz": [
+          -62,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a32",
+        "xyz": [
+          -64,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a33",
+        "xyz": [
+          -66,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a34",
+        "xyz": [
+          -68,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a35",
+        "xyz": [
+          -70,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a36",
+        "xyz": [
+          -72,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a37",
+        "xyz": [
+          -74,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a38",
+        "xyz": [
+          -76,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a39",
+        "xyz": [
+          -78,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a40",
+        "xyz": [
+          -80,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a41",
+        "xyz": [
+          -82,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a42",
+        "xyz": [
+          -84,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a43",
+        "xyz": [
+          -86,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a44",
+        "xyz": [
+          -88,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a45",
+        "xyz": [
+          -90,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a46",
+        "xyz": [
+          -92,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a47",
+        "xyz": [
+          -94,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a48",
+        "xyz": [
+          -96,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a49",
+        "xyz": [
+          -98,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a50",
+        "xyz": [
+          -100,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a51",
+        "xyz": [
+          -102,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a52",
+        "xyz": [
+          -104,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a53",
+        "xyz": [
+          -106,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a54",
+        "xyz": [
+          -108,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a55",
+        "xyz": [
+          -110,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a56",
+        "xyz": [
+          -112,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a57",
+        "xyz": [
+          -114,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a58",
+        "xyz": [
+          -116,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a59",
+        "xyz": [
+          -118,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a60",
+        "xyz": [
+          -120,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a61",
+        "xyz": [
+          -122,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a62",
+        "xyz": [
+          -124,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a63",
+        "xyz": [
+          -126,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a64",
+        "xyz": [
+          -128,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a65",
+        "xyz": [
+          -130,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a66",
+        "xyz": [
+          -132,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a67",
+        "xyz": [
+          -134,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a68",
+        "xyz": [
+          -136,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a69",
+        "xyz": [
+          -138,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a70",
+        "xyz": [
+          -140,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a71",
+        "xyz": [
+          -142,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a72",
+        "xyz": [
+          -144,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a73",
+        "xyz": [
+          -146,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a74",
+        "xyz": [
+          -148,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a75",
+        "xyz": [
+          -150,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a76",
+        "xyz": [
+          -152,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a77",
+        "xyz": [
+          -154,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a78",
+        "xyz": [
+          -156,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a79",
+        "xyz": [
+          -158,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a80",
+        "xyz": [
+          -160,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a81",
+        "xyz": [
+          -162,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a82",
+        "xyz": [
+          -164,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a83",
+        "xyz": [
+          -166,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a84",
+        "xyz": [
+          -168,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a85",
+        "xyz": [
+          -170,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a86",
+        "xyz": [
+          -172,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a87",
+        "xyz": [
+          -174,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a88",
+        "xyz": [
+          -176,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a89",
+        "xyz": [
+          -178,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a90",
+        "xyz": [
+          -180,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a91",
+        "xyz": [
+          -182,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a92",
+        "xyz": [
+          -184,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a93",
+        "xyz": [
+          -186,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a94",
+        "xyz": [
+          -188,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a95",
+        "xyz": [
+          -190,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a96",
+        "xyz": [
+          -192,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a97",
+        "xyz": [
+          -194,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a98",
+        "xyz": [
+          -196,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a99",
+        "xyz": [
+          -198,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "a100",
+        "xyz": [
+          -200,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "b",
+        "xyz": [
+          1,
+          0,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "c",
+        "xyz": [
+          0,
+          1.4,
+          0
+        ],
+        "role": "M-base"
+      },
+      {
+        "label": "d1",
+        "xyz": [
+          1.7,
+          0.8,
+          0
+        ],
+        "role": "prior-birth-owner"
+      },
+      {
+        "label": "d2",
+        "xyz": [
+          2.7,
+          0.9,
+          0
+        ],
+        "role": "prior-birth-owner"
+      }
+    ],
+    "interpretation": "The forbidden set is the union of radius-epsilon balls around every exposed M-base center and the two already revealed birth centers. This is the parent-conditioned hard-core set; it does not include the fresh d3 mark."
+  },
+  "frontier": {
+    "channels": [
+      {
+        "semantic_key": "iT",
+        "sheet": "T",
+        "parent_event": "e12_T:T:C",
+        "parent_geometry_id": "occ:f8849d7f4b9969a66481bf2c",
+        "parent_outgoing_d2_pointer": "C:occ:f8849d7f4b9969a66481bf2c:d2",
+        "successor_event": "e23_T:T:C",
+        "successor_geometry_id": "occ:bd5d775bd1f93b40aedf52e4",
+        "successor_incoming_d2_pointer": "C:occ:f8849d7f4b9969a66481bf2c:d2",
+        "successor_incoming_d3_pointer": "physical-line:d3:birth-mark",
+        "status": "PASS_D4_W2_SEMANTIC_BRIDGE_KEY; CCE271_NATIVE_ID_OPEN"
+      },
+      {
+        "semantic_key": "iP",
+        "sheet": "P",
+        "parent_event": "e12_P:P:C",
+        "parent_geometry_id": "occ:1981b30e4ec31fd6a9c8fd08",
+        "parent_outgoing_d2_pointer": "C:occ:1981b30e4ec31fd6a9c8fd08:d2",
+        "successor_event": "e23_P:P:C",
+        "successor_geometry_id": "occ:9c2fb251f920e27b7222d0c1",
+        "successor_incoming_d2_pointer": "C:occ:1981b30e4ec31fd6a9c8fd08:d2",
+        "successor_incoming_d3_pointer": "physical-line:d3:birth-mark",
+        "status": "PASS_D4_W2_SEMANTIC_BRIDGE_KEY; CCE271_NATIVE_ID_OPEN"
+      }
+    ],
+    "native_crosswalk_status": "OPEN_NATIVE_ACTIVE_PARENT_ID_AND_SUCCESSOR_SLOT_ID_NOT_PRESENT_IN_CCE271_ORIGINAL_LEDGER",
+    "patch_constructor": {
+      "semantic_patch": "A_iT(s)=A_iP(s)=A3(s)=x_d2^0(s)+epsilon*((1,1/10,0)+[-1e-4,1e-4]^3)",
+      "center_over_epsilon": [
+        3.7,
+        1,
+        0
+      ],
+      "halfwidth_over_epsilon": 0.0001,
+      "diameter_squared_over_epsilon_squared": "3/25000000",
+      "source_bridge": "CCE-230 d3 parent center + D4 shared T/P source mark + CCE-271 L_epsilon generic patch contract",
+      "original_CCE271_constructor_receipt": "OPEN_NOT_SERIALIZED",
+      "warning": "CCE-230 U3 is a six-dimensional primitive (ell3,v3) source box; it is not itself the CCE-271 spatial candidate patch A_i."
+    }
+  },
+  "old_owner_census": {
+    "status": "PASS_COMPLETE_REGISTERED_W2_FRONTIER_GEOMETRIC_CENSUS",
+    "census_count": 105,
+    "old_owner_center_membership": {
+      "M_base_owners": 103,
+      "prior_birth_owners": 2
+    },
+    "A3_membership": [],
+    "distances_to_A3_in_units_of_epsilon": {
+      "a0": 3.832630952752952,
+      "a1": 5.786938743411754,
+      "b": 2.8791075040713574,
+      "c": 3.721448645353043,
+      "d1": 2.0098656721283636,
+      "d2": 1.004878112011601
+    },
+    "remote_family_bound": {
+      "labels": "a_j, j=2,...,100",
+      "center": "(-2j,0,0)",
+      "minimum_distance_at_j_2": "sqrt((7.6999)^2+(0.9999)^2)>7.76",
+      "monotonicity": "distance strictly increases with j"
+    },
+    "conclusion": "All 105 registered old-owner centers lie outside A3; J_old(A3)=empty. The 103 M-base owners are exactly a0,...,a100,b,c by CCE-173 physical_owner_ledger count and CCE-161 stationary-family registry; d1,d2 are the two prior birth owners."
+  },
+  "owner_partition": {
+    "status": "PASS_COMPLETE_GEOMETRIC_INCIDENCE_FOR_TWO_SEMANTIC_TP_CHANNELS",
+    "old_blocks": [],
+    "fresh_channels": [
+      "iT",
+      "iP"
+    ],
+    "possible_fresh_partial_partition_atoms": [
+      "empty",
+      [
+        "iT",
+        "iP"
+      ]
+    ],
+    "excluded_atoms": [
+      "iT-only",
+      "iP-only"
+    ],
+    "reason": "A_iT=A_iP=A3, so a point is either in both patches or neither; diam(A3)<epsilon permits at most one fresh owner. If occupied, the single d3 primitive owner feeds both branch occurrences.",
+    "fresh_owner": "REL@43c2f52483a83027278d + BIRTH.V@3a2322b67b711aea1fd8",
+    "primitive_integration_count": 1,
+    "branch_occurrences": [
+      "e23_T:T:C",
+      "e23_P:P:C"
+    ],
+    "no_probability_claim": true
+  },
+  "residual_and_denominator": {
+    "same_measure": "nu3^Y=nu2^Y Q3|1,2^Y",
+    "same_denominator": "D3(Y)=D_W2^(3)(Y)",
+    "patch_empty_mass": "Z_epsilon(F2 union A3)/Z_epsilon(F2)",
+    "outside_patch_and_unresolved_destinations": "retained in complementary source/residual; no zeroing or renormalization",
+    "numerical_f0_or_Z_integration": "NOT_RUN"
+  },
+  "evidence": [
+    {
+      "artifact": "CCE-173_W2_Full_Graph_Source_Registry_manifest.json",
+      "sha": "5282cbe712d68ecaddcd8c18324f6c6217918b65",
+      "supports": "N=101, label count 104, physical_owner_ledger owner_count 103, fixed W2 U scope"
+    },
+    {
+      "artifact": "CCE-161_Regular_I_Word_Source_Ledger_and_w2_A1_Audit.json",
+      "sha": "ce2106445258123426dcd36647b927f4e31859cc",
+      "supports": "a_j stationary intercepts, a0/b/c post-e0 affine chart and complete finite label geometry"
+    },
+    {
+      "artifact": "CCE-218_CCE173_to_CCE214_Source_Pointer_Renaming_Crosswalk.json",
+      "sha": "aefe15fb1536d4e1bf4916f7a7473b402070b636",
+      "supports": "d to d1 identity and d2 canonical owner lineage"
+    },
+    {
+      "artifact": "CCE-230_W2_Third_Birth_Centre_Results.json",
+      "sha": "c32b51806490dbcc410e11abc279712a3fb25f9f",
+      "supports": "third-generation parent chain and primitive d3 mark"
+    },
+    {
+      "artifact": "CCE-271_Finite_Frontier_Owner_Incidence_Ledger.json",
+      "sha": "41e3443eadfcb00e7de30d93a456226990e349c4",
+      "supports": "generic two-channel joint incidence theorem and common denominator; explicit no native materialization"
+    },
+    {
+      "artifact": "FINAL-087_W2_XB01_Paired_TP_Restart_Frontier_Registry.json",
+      "sha": "b47fcf1cc5f363fa96cf87916efd06f1f4830bcf",
+      "supports": "exact W2 T/P parent/successor pointer graph and shared d3 owner"
+    }
+  ],
+  "verdict": {
+    "Y_D_and_F2": "PASS_RECONSTRUCTED_AND_MATERIALIZED",
+    "native_CCE271_ID_crosswalk": "OPEN",
+    "original_patch_constructor_receipt": "OPEN",
+    "full_old_owner_A3_census": "PASS",
+    "W2_registered_frontier_old_fresh_incidence": "PASS_GEOMETRICALLY_ON_SEMANTIC_TP_BRIDGE",
+    "full_source_native_kernel_upgrade": "OPEN_PENDING_NATIVE_CHANNEL_AND_PATCH_RECEIPTS"
+  },
+  "nonclaims": [
+    "No CCE-271 native IDs invented",
+    "No original patch-constructor receipt fabricated",
+    "No numeric partition-function or f0 integral claimed",
+    "No full all-parent W-family kernel or all-sector exhaustion claimed",
+    "No residual mass zeroed or renormalized",
+    "No runner or GitHub Actions invoked",
+    "No HCWS theory files modified"
+  ]
+}

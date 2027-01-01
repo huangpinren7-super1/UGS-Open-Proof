@@ -1,0 +1,211 @@
+{
+  "schema": "ugs001d7-paired-parent-state-constructor-recovery/1.0",
+  "task": "UGS-001D7",
+  "date": "2026-11-27",
+  "branch": "research/cce-088-first-connector-bridge",
+  "target": {
+    "mother_source_id": "sha256:40aaf8e4c7a1a2f34668caf7101e5a3bbc63bb4910e549fa480d476def1e51f",
+    "M_base": "M_D",
+    "partition": "pi_*",
+    "N": 101,
+    "p": 0,
+    "word": "W2.w2",
+    "measure": "nu3^Y=nu2^Y Q3|1,2^Y",
+    "denominator": "D3(Y)=D_W2^(3)(Y)"
+  },
+  "frozen_inputs": {
+    "D5_payload": "INHERITED_NO_RERUN",
+    "old_owner_census_105": "INHERITED_NO_RERUN",
+    "d3_canonical_hashes": "INHERITED_NO_RERUN",
+    "D4_geometry": "INHERITED_NO_RERUN"
+  },
+  "verdict": "PARTIAL_STRUCTURAL_RULE_RECOVERED_ORIGINAL_PAIRED_PARENT_PRODUCER_RECEIPT_OPEN",
+  "recovered_authority": {
+    "XB03K": {
+      "artifact": "CCE-264-RI01-XB03K_Full_Source_W_Family_Tagged_History_Generator_2026-11-27.md",
+      "blob_sha": "3499471fd35184e2b57d0ab790ddfb8f699834a9",
+      "supports": "Borel tagged source-state generator/residual totalization under common nu3^Y and D3(Y); does not supply D4 serialized invocation"
+    },
+    "CCE294": {
+      "artifact": "CCE-294_Parameterized_SourceNative_Branch_Registry.json",
+      "blob_sha": "2c22d9215ca4088495fce8d19eff93eefaff8fe1",
+      "supports": "typed occurrence key grammar including source/owner/event/sheet/action/ordered labels/incoming pointer+segment/root branch"
+    },
+    "XB03D": {
+      "artifact": "CCE-264-RI01-XB03D_Three_Generation_SourceTree_Pointer_Join_and_Paired_MI_Quotient_Registry_2026-11-26.json",
+      "blob_sha": "02c3209b63949f5b3a54e6a5b0e5d6ca1e749fde",
+      "supports": "exact structured kappa12/kappa23 T/P occurrence keys and d2 pointer equality; no native CCE271 successor-slot IDs or byte-level parent-state receipt"
+    },
+    "CCE271": {
+      "artifact": "CCE-271_Finite_Frontier_Owner_Incidence_Ledger_2026-11-08.json",
+      "blob_sha": "41e3443eadfcb00e7de30d93a456226990e349c4",
+      "supports": "abstract channel=(active-parent-ID,successor-slot-ID), Borel patch/common denominator/owner quotient contract"
+    },
+    "CCE272": {
+      "artifact": "CCE-272_Source_Native_Frontier_Input_2026-11-09.json",
+      "blob_sha": "ca852e7bcef020f3b861069e8a3e430a3513cfb1",
+      "supports": "explicit successor-slot input and exact-rational parent-affine patch schema; different pre-eD cell, not D4 invocation"
+    },
+    "FINAL087": {
+      "artifact": "FINAL-087_W2_XB01_Paired_TP_Restart_Frontier_Registry_2026-11-27.json",
+      "blob_sha": "b47fcf1cc5f363fa96cf87916efd06f1f4830bcf",
+      "supports": "D4 branch event/geometry/pointer genealogy and shared d3 owner"
+    },
+    "FINAL089B": {
+      "artifact": "FINAL-089B_W2_XB01_SourceNative_14_Event_Rows_and_Ehat_Transfer_Gate_Registry_2026-11-27.json",
+      "blob_sha": "39359bca9850d2b678bbf4b9f328193db511dc5f",
+      "supports": "14 event rows with branch/action/geometry/lineage; explicit remaining occurrence/source-variable/suffix residuals"
+    },
+    "CCE230": {
+      "artifact": "CCE-230_W2_Third_Birth_Centre_Results.json",
+      "blob_sha": "c32b51806490dbcc410e11abc279712a3fb25f9f",
+      "supports": "actual Q3 insertion dependence on x_d2^0(s), common d3 primitive mark T/P occurrences; not a patch receipt"
+    },
+    "FINAL020": {
+      "artifact": "FINAL-020_All_Active_Parent_Source_Native_Registry_2026-11-10.json",
+      "blob_sha": "8efb6a88ad03831a1ece68f27d513c229447a340",
+      "supports": "deterministic pre-event active-parent IDs on registered CCE260 domain only; excludes post-e12 D4 parent states"
+    },
+    "CCE280": {
+      "artifact": "CCE-280_Successor_Parent_Extractor_and_Next_Frontier.py",
+      "blob_sha": "83291b7186b1454e3df7ab05ac2e88f752303378",
+      "supports": "finite q12 two-owner successor-parent extractor on a different source family"
+    },
+    "modern_P1": {
+      "artifact": "modern_w2_noop_producer.py",
+      "blob_sha": "d205abf9d2471eff234f78a3364a31c2ec86f934",
+      "supports": "versioned modern W2 parent serialization; explicitly non-historical modern identity"
+    },
+    "XB03I": {
+      "artifact": "CCE-264-RI01-XB03I_W2_Paired_Source_Term_Producer_2026-11-27.md",
+      "blob_sha": "4ff16374340bf38d5d9011ef6cc58577583527eb",
+      "supports": "source-term pairing intake, not event frontier constructor"
+    }
+  },
+  "branch_pointer_rules": {
+    "kappa12T": {
+      "sheet": "T",
+      "action": "C",
+      "ordered_labels": [
+        "d1",
+        "d2"
+      ],
+      "incoming": [
+        "T:d1-after-eD-C",
+        "T:d2-birth-line"
+      ],
+      "owner_d2": [
+        "REL@59e89db43037b752c77c",
+        "BIRTH.V@37f861e8f2ba57288739"
+      ]
+    },
+    "kappa23T": {
+      "sheet": "T",
+      "action": "C",
+      "ordered_labels": [
+        "d2",
+        "d3"
+      ],
+      "incoming": [
+        "C(kappa12T,d2)",
+        "T:d3-birth-line"
+      ],
+      "owner_d3": [
+        "REL@43c2f52483a83027278d",
+        "BIRTH.V@3a2322b67b711aea1fd8"
+      ]
+    },
+    "kappa12P": {
+      "sheet": "P",
+      "action": "C",
+      "ordered_labels": [
+        "d1",
+        "d2"
+      ],
+      "incoming": [
+        "P:d1-after-eCD-C",
+        "P:d2-birth-line"
+      ],
+      "owner_d2": [
+        "REL@59e89db43037b752c77c",
+        "BIRTH.V@37f861e8f2ba57288739"
+      ]
+    },
+    "kappa23P": {
+      "sheet": "P",
+      "action": "C",
+      "ordered_labels": [
+        "d2",
+        "d3"
+      ],
+      "incoming": [
+        "C(kappa12P,d2)",
+        "P:d3-birth-line"
+      ],
+      "owner_d3": [
+        "REL@43c2f52483a83027278d",
+        "BIRTH.V@3a2322b67b711aea1fd8"
+      ]
+    }
+  },
+  "required_fields": [
+    {
+      "field": "immutable_TP_parent_state_ids_and_snapshot_hashes",
+      "status": "OPEN",
+      "evidence": "D4 event/geometry IDs exist, complete parent-state object IDs/snapshot hashes absent"
+    },
+    {
+      "field": "active_parent_handle_and_component_lineage",
+      "status": "PARTIAL_OPEN",
+      "evidence": "CCE294 occurrence grammar and XB03D pointer/component lineage exist; native D4 active-parent handle IDs absent"
+    },
+    {
+      "field": "successor_slot_ids_with_sheet_action_segment_pointer_lineage",
+      "status": "PARTIAL_OPEN",
+      "evidence": "lineage present; explicit CCE271 slot IDs absent"
+    },
+    {
+      "field": "constructor_name_version_commit_and_input_payload_hash",
+      "status": "OPEN",
+      "evidence": "adjacent producer versions exist but none is authenticated as original D4 invocation"
+    },
+    {
+      "field": "ordered_channel_to_patch_output_map",
+      "status": "OPEN",
+      "evidence": "no original D4 channel-to-patch map"
+    },
+    {
+      "field": "common_x_d2_parent_binding_receipt",
+      "status": "PARTIAL_OPEN",
+      "evidence": "Q3 depends on x_d2^0 and D4 patch is compatible; no constructor-level shared binding receipt"
+    },
+    {
+      "field": "original_output_patch_receipt_hash",
+      "status": "OPEN",
+      "evidence": "no original D4 patch output receipt/hash"
+    }
+  ],
+  "reusable_proposition": {
+    "status": "CONDITIONAL_STRUCTURAL_PROPOSITION_ONLY",
+    "hypotheses": [
+      "Borel source-state domain",
+      "deterministic active-parent map",
+      "deterministic sheet/action/pointer transducer",
+      "explicit successor-slot records",
+      "Borel parent-affine patch map",
+      "same canonical parent-anchor map under T/P projections"
+    ],
+    "conclusion": "paired T/P channel-to-patch map is Borel; if both branches bind the same x_d2^0(s), offset and half-width then their source-dependent patch maps agree",
+    "not_claimed": "original D4 producer satisfies all hypotheses"
+  },
+  "nonclaims": [
+    "D5 payload/census/hash/geometry not rerun",
+    "no IDs minted",
+    "no D4 slot IDs inferred from action labels or pointer equality",
+    "no modern producer promoted to historical provenance",
+    "no Actions/runner",
+    "no HCWS theory files modified",
+    "no global W-family exhaustion or full kernel closure"
+  ],
+  "next_exact_intake": "Original producer repository/path/commit/blob and exact executable+dependencies; canonical T/P parent-state input bytes+hashes; active-parent handles; explicit successor-slot IDs; ordered channel-to-patch map; shared x_d2^0(s) binding; output bytes+receipt/hash; independent deterministic replay."
+}

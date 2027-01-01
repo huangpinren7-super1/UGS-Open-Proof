@@ -1,0 +1,141 @@
+{
+  "schema": "ugs-d2-source-context-join-ledger/1.0",
+  "date": "2026-11-27",
+  "branch": "research/cce-088-first-connector-bridge",
+  "canonical_anchor": {
+    "source_context_id": "W2.w2/M_D/pi_*/N=101/p=0/s=63/50",
+    "mother_source_id": "sha256:40aaf8e4c7a1a2f34668caf7101e5a3bbc63bb4910e549fa480d476def1e51f",
+    "source_measure_id": "nu3^Y=nu2^Y Q3|1,2^Y",
+    "outer_denominator_id": "D3(Y)=D_W2^(3)(Y)",
+    "parent_state_id": "(Y,theta1,theta2)",
+    "third_kernel_id": "Q3|1,2^Y"
+  },
+  "modules": {
+    "XB03J": {
+      "join": "EXACT_ANCHOR",
+      "measure": "nu3^Y",
+      "denominator": "D3(Y)",
+      "source_partition": "Theta18|XA3|XB|XC1|XC2"
+    },
+    "XB03K": {
+      "join": "EXACT_SAME_SOURCE_TOTALIZATION",
+      "measure": "nu3^Y",
+      "denominator": "D3(Y)",
+      "output": "Borel history-or-typed-residual"
+    },
+    "XB03L": {
+      "join": "REGISTERED_B_SECTOR_REFINEMENT",
+      "measure": "nu3^Y restricted to registered B cells",
+      "denominator": "D3(Y)",
+      "open": [
+        "all-M-skeleton exhaustion",
+        "whole-B restart genealogy"
+      ]
+    },
+    "XB03M": {
+      "join": "SAME_MEASURE_RESIDUAL_CONTINUATION",
+      "measure": "nu3^Y restrictions",
+      "denominator": "D3(Y)",
+      "open": [
+        "detached product disintegration",
+        "isolated exhaustive tube cover",
+        "endpoint L-infinity",
+        "whole-B restart genealogy"
+      ]
+    },
+    "CCE267": {
+      "join": "EXACT_D3_OWNER_BRANCH_RN_SUBMODULE",
+      "owner": {
+        "offset": "REL@43c2f52483a83027278d",
+        "velocity": "BIRTH.V@3a2322b67b711aea1fd8",
+        "primitive_integrations": 1,
+        "branches": [
+          "e23_T",
+          "e23_P"
+        ]
+      },
+      "denominator": "D_W2^(3)(Y)=D3(Y)",
+      "open": [
+        "general all-n source identity with fixed W2 D3",
+        "birth-only projectivity unless h is parent-a.s. constant",
+        "infinite-depth projective law",
+        "cost summability"
+      ]
+    },
+    "CCE268": {
+      "join": "SAME_MODEL_CONTEXT_CONDITIONAL_KERNEL_INTERFACE",
+      "source_scope": {
+        "mother": "M_D/pi_*",
+        "geometry": "W2 rooted-tail",
+        "N": 101,
+        "channel": "one prescribed successor channel per generation"
+      },
+      "generation_2_parent_measure": "m1^Y",
+      "generation_2_denominator": "bar_D(Y); D_W2^(2)=integral m1^Y h2",
+      "conditional_denominator": "Z_epsilon(F_n)",
+      "proved": "exact birth/no-birth row and parent projection after complement",
+      "open": [
+        "raw parent payload join to XB03J (Y,theta1,theta2)",
+        "n=3 realization as Q3|1,2^Y",
+        "F2/A3/parent-position/owner mark provenance"
+      ]
+    },
+    "CCE271": {
+      "join": "SAME_MODEL_CONTEXT_FINITE_FRONTIER_KERNEL_INTERFACE",
+      "source_scope": {
+        "mother": "M_D/pi_*",
+        "geometry": "W2 rooted-tail",
+        "N": 101,
+        "finite_label_observation_slab": true
+      },
+      "conditional_denominator": "Z_epsilon(F_s)",
+      "proved": [
+        "common-denominator partial-set-partition row",
+        "old-owner quotient before frontier expansion",
+        "fresh-owner once-per-incidence-block"
+      ],
+      "open": [
+        "Borel parent map iota:(Y,theta1,theta2)->s",
+        "F_s=F2(Y,theta1,theta2)",
+        "channel/patch IDs to XB03J third parent",
+        "fresh marks and old owner tokens to theta3/theta1:2"
+      ]
+    },
+    "CCE077": {
+      "join": "SCOPED_SIDECAR_ONLY",
+      "source": "fixed M-skeleton Y_077=(Xi,Theta_M), fixed pi_*, local offset and residual velocity",
+      "kernel": "K_birth^conn",
+      "open": [
+        "source-preserving embedding into W2 mother source ID",
+        "(ell,v_d) to W2 primitive mark",
+        "kernel restriction/RN identity with Q3|1,2^Y",
+        "XB03K source-cell preimage receipts"
+      ]
+    }
+  },
+  "denominator_rules": {
+    "outer": "D3(Y) is the sole W2 three-generation normalizer",
+    "conditional": "Z_epsilon(F_s) and Z_epsilon(F_n) remain parent-conditional partition-function denominators",
+    "prohibition": "Do not identify conditional Z or generation-2 D_W2^(2) with D3(Y) absent a proved parent-kernel disintegration."
+  },
+  "proven_assembly": {
+    "theorem": "UGS-D2-A",
+    "statement": "Any countable disjoint Borel refinement of the XB03J full-source partition by XB03K/L/M registered cells preserves nu3^Y and the same D3(Y) for all bounded Borel observables.",
+    "conditional_join_criterion": "UGS-D2-B",
+    "required": [
+      "Borel parent map",
+      "same mother/source identity",
+      "same conditional partition ratio as Q3|1,2^Y",
+      "same primitive theta3 marks and old-owner registry",
+      "Borel joint output map",
+      "explicit residual completion",
+      "complete row-stochastic kernel"
+    ]
+  },
+  "next_gate": "UGS-001D3 — Third-Parent Kernel Receipt Recovery",
+  "execution": {
+    "github_actions": false,
+    "runner": false,
+    "hcws_files_modified": false
+  }
+}

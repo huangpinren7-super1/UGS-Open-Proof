@@ -1,0 +1,73 @@
+UGS-OPEN-PROOF
+ATTRIBUTION AND SOURCE-RETENTION TERMS
+Version 1.0 — 2026-12-12
+
+Copyright and original-work attribution:
+Ace Huang@Azure Stars 2026
+
+Canonical source archive:
+https://github.com/huangpinren7-super1/UGS-Open-Proof
+
+1. Definitions
+
+"Covered Material" means a file or other work in this repository that is identified as covered by these terms, excluding material expressly marked as third-party material or subject to a different license.
+
+"User" means any person or organization exercising a permission under these terms.
+
+"Source Record" means the originating proof record, derivation, receipt, script, crosswalk, or formalization, together with its available record identifier, source path, source version, and source commit.
+
+2. Permission grant
+
+Subject to these terms, the copyright holder grants the User a worldwide, non-exclusive, royalty-free permission to access, read, cite, reproduce, copy, distribute, translate, adapt, modify, annotate, independently review, computationally check, and formalize Covered Material, including in proof assistants such as Lean, and to publish or redistribute original or modified versions.
+
+This grant applies to copyrightable expression in Covered Material. It does not claim ownership of mathematical facts, mathematical truths, abstract ideas, methods, algorithms, or results that are not protected by copyright.
+
+3. Mandatory attribution and source retention
+
+Every redistribution of Covered Material, or of a modified version that contains or is derived from its copyrightable expression, must:
+
+(a) retain the following exact attribution line in a reasonably prominent location:
+    Original work attribution: Ace Huang@Azure Stars 2026
+
+(b) include the canonical source archive URL:
+    https://github.com/huangpinren7-super1/UGS-Open-Proof
+
+(c) identify the relevant Source Record and, where available, its version, release tag, and/or source commit;
+
+(d) clearly describe material modifications, translations, annotations, or adaptations, and must not present modified material as an unmodified original;
+
+(e) retain existing copyright, attribution, provenance, and license notices accompanying the Covered Material; and
+
+(f) preserve available source/dependency information necessary to understand the provenance and stated scope of the material.
+
+A citation in a scholarly work should include the exact record identifier and a stable version or commit reference where available. A citation alone does not replace the attribution obligations for redistribution.
+
+4. No alteration of proof status by reuse
+
+Users may independently challenge, check, correct, or extend a proof. They must not misrepresent the status, scope, assumptions, or provenance of the source record. In particular, a local or scoped verification must not be represented as a global verification unless a separate, adequately documented argument establishes that stronger claim.
+
+5. Third-party material
+
+This license does not grant rights in third-party material. Such material remains subject to its own license and notices. Users are responsible for checking third-party rights before reuse. Materials explicitly marked with a different license are governed by that license for the relevant material.
+
+6. No warranty
+
+Covered Material is provided "as is", without warranties or conditions of any kind, express or implied, to the maximum extent permitted by applicable law. The copyright holder makes no guarantee that the material is error-free, complete, suitable for a particular purpose, or accepted by any journal, institution, or formal verification system.
+
+7. Limitation
+
+To the maximum extent permitted by applicable law, the copyright holder shall not be liable for claims or damages arising from use of the Covered Material.
+
+8. Termination for non-compliance
+
+The permissions granted under these terms terminate for a User who materially violates these terms. They may be reinstated if the violation is cured to the extent reasonably possible, subject to applicable law.
+
+9. Relationship to platform terms and applicable law
+
+These terms govern the permissions granted by the copyright holder in Covered Material. They do not override applicable platform terms, statutory exceptions, third-party rights, or mandatory law. Public hosting and platform-level fork or access functions may be subject to the hosting platform's terms.
+
+10. Contact and interpretation
+
+Questions about provenance, attribution, or permission should be raised through the repository's public issue or discussion facilities, if enabled, or by contacting the repository owner through GitHub.
+
+This is a custom attribution and source-retention license, not a standard OSI-approved or Creative Commons license. Its legal effect may vary by jurisdiction. Before relying on it for commercial, institutional, or large-scale redistribution, obtain advice from qualified counsel in the relevant jurisdiction.
