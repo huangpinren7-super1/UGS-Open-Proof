@@ -1,4 +1,5 @@
 import UGSLean.MInterfaces
+import UGSLean.M11
 import UGSLean.Source
 
 /-!
@@ -447,5 +448,92 @@ structure UGSM12OriginalLQ5TheoremStatement
   noUntruncatedHeatTraceFinitenessClaim : Prop
   finiteWindowStatementIsRestrictedToDeclaredCarrier : Prop
 
+
+/-- M11-to-M12 same-source/same-cut receiving: the continuous physical-time
+Stone evolution, the Stage-I lower-spectrum object and the Stage-III PVM
+all use one Hilbert space and one Stone generator. -/
+structure UGSM11M12SameStoneEvolutionReceiving
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (PhysicalHilbert PhysicalTime UnitaryOperator StoneGenerator
+      M6CapHamiltonian M7PhysicalZero M11Receipt : Type*)
+    (ProjectionValuedMeasure HilbertSpectralMeasure AdmittedCutStarAlgebra
+      L2CutCompletion LeftVonNeumannClosure LorentzianTrace TraceReceipt
+      AdmittedCompatiblePairing : Type*)
+    (m11 : UGSLean.M11.UGSM11OriginalConstruction PhysicalHilbert
+      PhysicalTime UnitaryOperator StoneGenerator M6CapHamiltonian
+      M7PhysicalZero M11Receipt)
+    (m12 : UGSM12OriginalLQ5Construction source Cut cut PhysicalHilbert
+      StoneGenerator ProjectionValuedMeasure HilbertSpectralMeasure
+      AdmittedCutStarAlgebra L2CutCompletion LeftVonNeumannClosure
+      LorentzianTrace TraceReceipt AdmittedCompatiblePairing)
+    (stonePVMOf : StoneGenerator → ProjectionValuedMeasure) where
+  M11AndM12UseSamePhysicalHilbert :
+    m11.originalStoneEvolution.hilbertSpace = m12.stageI.physicalHilbert
+  M11StoneGeneratorIsM12StageIReadout :
+    m11.originalStoneEvolution.StoneGenerator = m12.stageI.stoneGenerator
+  M12StagesUseSameStoneGenerator :
+    m12.stageI.stoneGenerator = m12.stageIII.stoneGenerator
+  M11StoneGeneratorDefinesTheSameStageIPVM :
+    m12.stageI.spectralPVM = stonePVMOf m11.originalStoneEvolution.StoneGenerator
+  StageIAndStageIIISamePVMIsRetained :
+    m12.stageIAndStageIIISameStonePVM
+  continuousPhysicalTimeIsNotD37GenerationIndex : M11Receipt
+  noIndependentTimeGeneratorIsIntroduced : M11Receipt
+
+/-- Same-Stone spectral-window chain for the positive contraction semigroup,
+finite energy windows and strong cutoff recovery. Every window is indexed
+by the same M12 three-stage source/cut/Hilbert/Stone/PVM construction. -/
+structure UGSM12SameStoneSpectralWindowChain
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (PhysicalHilbert : Type uH) (StoneGenerator : Type uG)
+    (ProjectionValuedMeasure : Type uP) (HilbertSpectralMeasure : Type uN)
+    (AdmittedCutStarAlgebra : Type uA) (L2CutCompletion : Type uL)
+    (LeftVonNeumannClosure : Type uV) (LorentzianTrace : Type uT)
+    (TraceReceipt : Type uR) (AdmittedCompatiblePairing : Type uPair)
+    (PositiveContractionOperator WindowProjection ContractionOperator : Type*)
+    (construction : UGSM12OriginalLQ5Construction source Cut cut PhysicalHilbert
+      StoneGenerator ProjectionValuedMeasure HilbertSpectralMeasure
+      AdmittedCutStarAlgebra L2CutCompletion LeftVonNeumannClosure
+      LorentzianTrace TraceReceipt AdmittedCompatiblePairing)
+    (semigroup : UGSM12ShiftedPositiveContractionSemigroup PhysicalHilbert
+      StoneGenerator PositiveContractionOperator)
+    (window : ℕ → UGSM12FiniteEnergyWindowSpectralProjection PhysicalHilbert
+      StoneGenerator ProjectionValuedMeasure WindowProjection)
+    (recovery : UGSM12StrongSpectralCutoffRecovery PhysicalHilbert
+      StoneGenerator ProjectionValuedMeasure WindowProjection
+      ContractionOperator) where
+  semigroupUsesStageIStoneGenerator :
+    semigroup.stoneGenerator = construction.stageI.stoneGenerator
+  everyWindowUsesStageIStoneGenerator :
+    ∀ n, (window n).stoneGenerator = construction.stageI.stoneGenerator
+  recoveryUsesStageIStoneGenerator :
+    recovery.stoneGenerator = construction.stageI.stoneGenerator
+  everyWindowUsesStageIIISamePVM :
+    ∀ n, (window n).spectralPVM = construction.stageIII.spectralPVM
+  recoveryUsesStageIIISamePVM :
+    recovery.spectralPVM = construction.stageIII.spectralPVM
+  everyWindowUsesStageILowerBound :
+    ∀ n, (window n).lowerEnergyBound = construction.stageI.lowerEnergyBound
+  recoveryCutoffMatchesWindowUpperBound :
+    ∀ n, recovery.cutoffSequence n = (window n).upperEnergyCutoff
+  recoveryProjectionIsTheSameFiniteWindow :
+    ∀ n, recovery.finiteSpectralProjection n =
+      (window n).spectralWindowProjection
+  everyWindowIsThePVMWindow :
+    ∀ n, (window n).projectionIsPVMWindow
+  everyWindowHasFiniteDimensionalRange :
+    ∀ n, (window n).finiteDimensionalRange
+  everyWindowRankRespectsFiniteDiamondMultiplicity :
+    ∀ n, (window n).rankBoundByFiniteDiamondMultiplicity
+  cutoffProjectionsIncreaseStronglyToIdentity :
+    recovery.projectionsIncreaseToIdentityStrongly
+  truncatedContractionsConvergeToFullSemigroup :
+    recovery.contractionsConvergeStronglyToFullSemigroup
+  truncatedLorentzianEvolutionConvergesStrongly :
+    recovery.truncatedLorentzianEvolutionConvergesStrongly
+  allCutoffsUseTheSameStoneGenerator :
+    recovery.allCutoffsUseSameStoneGenerator
 
 end UGSLean.M12
