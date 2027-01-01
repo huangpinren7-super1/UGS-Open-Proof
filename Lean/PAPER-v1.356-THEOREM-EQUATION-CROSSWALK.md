@@ -86,3 +86,9 @@ No Lean build was run for this inventory or for the source-level updates.
 - Added `Lean/PAPER-v1.356-FORMULA-DECLARATION-MAP-24-25.md`, which lists each of the 97 formula tags (24.1)–(24.41) and (25.1)–(25.56) individually, with its source line, exact Lean declaration family, and mapping-status qualification.
 - This completes the per-tag inventory for the M9–M12 chapters. It does not overstate a declaration-family link as a proof term: M9 Gram positivity and M10 countable-extension cylinder masses remain explicit witness inputs; M12 heat-trace strengthening remains conditional and outside original LQ-5.
 - Chapters 19–23 still require the same per-tag declaration-level audit. The global 594-tag count is an inventory, not yet a 594-entry proof-coverage claim.
+
+## 6. Per-formula coverage completed for Chapters 24–25
+
+- `Lean/PAPER-v1.356-FORMULA-DECLARATION-MAP-24-25.md` now enumerates all 97 individual tags in Chapters 24–25, each with the exact source line and the relevant existing declaration family.
+- This closes the formula inventory/mapping pass for M9–M12. It is intentionally a declaration-family crosswalk rather than a proof-verification report; explicit witness inputs and conditional analytic estimates remain identified as such.
+- The remaining formula-level pass is Chapters 19–23 (463 tags). No claim is made that those 463 are individually mapped by the chapter routing in §2.
