@@ -145,3 +145,12 @@ The following order minimizes circularity and avoids rebuilding already existing
 - Added `Lean/PAPER-v1.356-FORMULA-DECLARATION-MAP-24-25.md`, with 97 individual formula tags (24.1–24.41 and 25.1–25.56), source line numbers, and existing M9–M12 declaration-family references.
 - The mapping distinguishes declaration references from proved analytic identities and retains the M9 Gram-witness, M10 countable-extension, and M12 conditional heat-trace boundaries.
 - Remaining: individually map the 463 tags in Chapters 19–23, then construct the carrier-specific Theorem 26.1 synthesis from the exact M1–M12 receiving objects. The existing chapter routing is not counted as completion of either task.
+
+
+## 15. Formula-level declaration mapping — Chapters 19–23 (2027-01-02)
+
+- Added `Lean/PAPER-v1.356-FORMULA-DECLARATION-MAP-19-23.md`: 463 individually indexed formula tags, source line, nearest subsection, relevant M1–M8 module, actual declaration locators, and explicit coverage boundary.
+- The map is a source-to-declaration audit, not a blanket formalization claim. A carrier/receiving declaration is not counted as a proof of every displayed formula in its subsection. Direct equation-level status is reserved for the exact statements of named Lean theorems.
+- Combined with the 97 individually mapped tags in Chapters 24–25, Chapters 19–25 now have 560 individual formula audit rows.
+- Next: inspect the real M1–M12 receiving signatures and build Theorem 26.1 only by composing those concrete objects with explicit same-source/root/cut/Hilbert/Stone equalities. Do not use arbitrary `Type`/`Prop` conclusion slots or add hypotheses beyond the paper.
+- No Lean toolchain was configured and no build was run.
