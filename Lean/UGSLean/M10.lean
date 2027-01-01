@@ -223,4 +223,96 @@ structure UGSM10CanonicalBoundaryAndGNSFactorization
   gaussianFockAndGNSIntertwinersAreSeparatelyDeclared : Prop
 
 
+/-- Physical versus typed-residual classification of a component's complete
+destination. The product classification retains all four Cartesian cases. -/
+inductive UGSM10PhysicalResidualClass
+  | physicalSuccessor
+  | typedResidual
+  deriving DecidableEq, Repr
+
+/-- Typed Cartesian classification of a product path. This makes the
+physical/physical, physical/residual, residual/physical and residual/residual
+sectors explicit instead of collapsing the product to a physical-only event. -/
+structure UGSM10ResidualPreservingProductClassification
+    (LeftPath RightPath : Type*) where
+  leftDestinationClass : LeftPath → UGSM10PhysicalResidualClass
+  rightDestinationClass : RightPath → UGSM10PhysicalResidualClass
+  jointDestinationClass :
+    LeftPath × RightPath →
+      UGSM10PhysicalResidualClass × UGSM10PhysicalResidualClass
+  jointClassificationIsCartesian :
+    ∀ pair, jointDestinationClass pair =
+      (leftDestinationClass pair.1, rightDestinationClass pair.2)
+
+/-- Constructor for the exact Cartesian classification induced by the two
+component destination readouts. -/
+def ugsM10CartesianResidualProductClassification
+    (LeftPath RightPath : Type*)
+    (leftDestinationClass : LeftPath → UGSM10PhysicalResidualClass)
+    (rightDestinationClass : RightPath → UGSM10PhysicalResidualClass) :
+    UGSM10ResidualPreservingProductClassification LeftPath RightPath :=
+  { leftDestinationClass := leftDestinationClass
+    rightDestinationClass := rightDestinationClass
+    jointDestinationClass := fun pair =>
+      (leftDestinationClass pair.1, rightDestinationClass pair.2)
+    jointClassificationIsCartesian := by
+      intro pair
+      rfl }
+
+theorem ugsM10_product_keeps_physical_physical_sector
+    {LeftPath RightPath : Type*}
+    (classification : UGSM10ResidualPreservingProductClassification
+      LeftPath RightPath)
+    (left : LeftPath) (right : RightPath)
+    (hLeft : classification.leftDestinationClass left =
+      UGSM10PhysicalResidualClass.physicalSuccessor)
+    (hRight : classification.rightDestinationClass right =
+      UGSM10PhysicalResidualClass.physicalSuccessor) :
+    classification.jointDestinationClass (left, right) =
+      (UGSM10PhysicalResidualClass.physicalSuccessor,
+        UGSM10PhysicalResidualClass.physicalSuccessor) := by
+  rw [classification.jointClassificationIsCartesian, hLeft, hRight]
+
+theorem ugsM10_product_keeps_physical_residual_sector
+    {LeftPath RightPath : Type*}
+    (classification : UGSM10ResidualPreservingProductClassification
+      LeftPath RightPath)
+    (left : LeftPath) (right : RightPath)
+    (hLeft : classification.leftDestinationClass left =
+      UGSM10PhysicalResidualClass.physicalSuccessor)
+    (hRight : classification.rightDestinationClass right =
+      UGSM10PhysicalResidualClass.typedResidual) :
+    classification.jointDestinationClass (left, right) =
+      (UGSM10PhysicalResidualClass.physicalSuccessor,
+        UGSM10PhysicalResidualClass.typedResidual) := by
+  rw [classification.jointClassificationIsCartesian, hLeft, hRight]
+
+theorem ugsM10_product_keeps_residual_physical_sector
+    {LeftPath RightPath : Type*}
+    (classification : UGSM10ResidualPreservingProductClassification
+      LeftPath RightPath)
+    (left : LeftPath) (right : RightPath)
+    (hLeft : classification.leftDestinationClass left =
+      UGSM10PhysicalResidualClass.typedResidual)
+    (hRight : classification.rightDestinationClass right =
+      UGSM10PhysicalResidualClass.physicalSuccessor) :
+    classification.jointDestinationClass (left, right) =
+      (UGSM10PhysicalResidualClass.typedResidual,
+        UGSM10PhysicalResidualClass.physicalSuccessor) := by
+  rw [classification.jointClassificationIsCartesian, hLeft, hRight]
+
+theorem ugsM10_product_keeps_residual_residual_sector
+    {LeftPath RightPath : Type*}
+    (classification : UGSM10ResidualPreservingProductClassification
+      LeftPath RightPath)
+    (left : LeftPath) (right : RightPath)
+    (hLeft : classification.leftDestinationClass left =
+      UGSM10PhysicalResidualClass.typedResidual)
+    (hRight : classification.rightDestinationClass right =
+      UGSM10PhysicalResidualClass.typedResidual) :
+    classification.jointDestinationClass (left, right) =
+      (UGSM10PhysicalResidualClass.typedResidual,
+        UGSM10PhysicalResidualClass.typedResidual) := by
+  rw [classification.jointClassificationIsCartesian, hLeft, hRight]
+
 end UGSLean.M10
