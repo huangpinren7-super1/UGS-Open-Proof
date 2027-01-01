@@ -108,7 +108,7 @@ The following order minimizes circularity and avoids rebuilding already existing
 
 - M9: added `ugsM9OriginalRGPStatementOfReflectionGram`. It instantiates the original dagger-reality, reflection-gluing pairing and finite complex Gram-matrix statement from the existing reflection record plus an explicit exact Gram witness. The Gram entries are tied to `zetaL (reflectionGluing left right)`; the statement continues to permit nonzero null preparations.
 - M10: added the physical/residual destination classification and a Cartesian product constructor. Four separate theorem declarations preserve PP, P-residual, residual-P and residual-residual sectors; none is discarded by physical-only conditioning.
-- The M9 Gram witness and M10 same-mother component-kernel/cylinder-extension intertwiners are still explicit input interfaces where the current source files do not yet provide the corresponding concrete object. No false derivation is claimed.
+- The M9 finite Gram positivity witness remains an explicit input. For M10, the same-mother joint conditional kernel and its exact countable-path cylinder masses remain explicit inputs; the rectangle-integral factorization itself is now derived in `M10.lean`.
 
 
 ## 11. Implementation progress — M11/M12 same-Stone spectral chain
