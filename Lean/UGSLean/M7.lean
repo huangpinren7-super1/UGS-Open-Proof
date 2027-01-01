@@ -599,6 +599,83 @@ structure UGSM7OriginalN3DiagonalPolarClosure
   independentGeometryResponseNotReplacedBySourcePartitionIncrement : Prop
   sameM6CompleteBoundaryRepresentative : Prop
 
+/-- Build the M7 numerical calibration from the same-root N3 diagonal-polar
+closure. The Fisher and Riesz forms are the original supplied forms; their
+evaluations at the one selected N3 tangent are required to be exactly the
+two scalar pairings in the closure. Newton's constant is read from the
+closure's convention, not introduced as a second parameter. -/
+def ugsM7N3FisherRieszNewtonCalibrationOfDiagonalPolarClosure
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (SourceTangent Receipt SourceRoot CommonQuotient N3Direction : Type*)
+    (closure : UGSM7OriginalN3DiagonalPolarClosure
+      SourceRoot CommonQuotient N3Direction)
+    (n3TangentOf : N3Direction → SourceTangent)
+    (FisherForm RieszResponse : SourceTangent → SourceTangent → ℝ)
+    (fisherFormAtN3 :
+      FisherForm (n3TangentOf closure.n3Direction)
+        (n3TangentOf closure.n3Direction) = closure.sourceGeometryPairingA)
+    (rieszResponseAtN3 :
+      RieszResponse (n3TangentOf closure.n3Direction)
+        (n3TangentOf closure.n3Direction) = closure.fisherRieszPairingB)
+    (originalN3FisherRieszReceipt sourceMeasureDenominatorAndRNReceipt : Receipt) :
+    UGSM7_N3FisherRieszNewtonCalibration SourceToken source SourceTangent Receipt :=
+  { FisherForm := FisherForm
+    RieszResponse := RieszResponse
+    NewtonConstant := closure.newtonConstant
+    NewtonConstantFinite := ne_of_gt closure.newtonFiniteAndStrictlyPositive
+    NewtonConstantStrictlyPositive := closure.newtonFiniteAndStrictlyPositive
+    responseIsOriginalN3FisherRieszResponse := originalN3FisherRieszReceipt
+    sourceMeasureDenominatorAndRNProvenancePreserved :=
+      sourceMeasureDenominatorAndRNReceipt }
+
+/-- The calibrated Newton parameter is exactly the same-root convention
+readout from the diagonal-polar closure. -/
+theorem ugsM7N3Calibration_NewtonConstant_eq_sameRootConvention
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (SourceTangent Receipt SourceRoot CommonQuotient N3Direction : Type*)
+    (closure : UGSM7OriginalN3DiagonalPolarClosure
+      SourceRoot CommonQuotient N3Direction)
+    (n3TangentOf : N3Direction → SourceTangent)
+    (FisherForm RieszResponse : SourceTangent → SourceTangent → ℝ)
+    (fisherFormAtN3 :
+      FisherForm (n3TangentOf closure.n3Direction)
+        (n3TangentOf closure.n3Direction) = closure.sourceGeometryPairingA)
+    (rieszResponseAtN3 :
+      RieszResponse (n3TangentOf closure.n3Direction)
+        (n3TangentOf closure.n3Direction) = closure.fisherRieszPairingB)
+    (originalN3FisherRieszReceipt sourceMeasureDenominatorAndRNReceipt : Receipt) :
+    (ugsM7N3FisherRieszNewtonCalibrationOfDiagonalPolarClosure
+      SourceToken source SourceTangent Receipt SourceRoot CommonQuotient N3Direction
+      closure n3TangentOf FisherForm RieszResponse fisherFormAtN3
+      rieszResponseAtN3 originalN3FisherRieszReceipt
+      sourceMeasureDenominatorAndRNReceipt).NewtonConstant =
+      closure.kappaUGS / (8 * Real.pi) := by
+  change closure.newtonConstant = closure.kappaUGS / (8 * Real.pi)
+  exact closure.newtonConvention
+
+/-- Strict positivity is inherited from the original N3 diagonal-polar
+closure, rather than assumed as an independent Newton-constant input. -/
+theorem ugsM7N3Calibration_NewtonConstant_positive
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (SourceTangent Receipt SourceRoot CommonQuotient N3Direction : Type*)
+    (closure : UGSM7OriginalN3DiagonalPolarClosure
+      SourceRoot CommonQuotient N3Direction)
+    (n3TangentOf : N3Direction → SourceTangent)
+    (FisherForm RieszResponse : SourceTangent → SourceTangent → ℝ)
+    (fisherFormAtN3 :
+      FisherForm (n3TangentOf closure.n3Direction)
+        (n3TangentOf closure.n3Direction) = closure.sourceGeometryPairingA)
+    (rieszResponseAtN3 :
+      RieszResponse (n3TangentOf closure.n3Direction)
+        (n3TangentOf closure.n3Direction) = closure.fisherRieszPairingB)
+    (originalN3FisherRieszReceipt sourceMeasureDenominatorAndRNReceipt : Receipt) :
+    0 < (ugsM7N3FisherRieszNewtonCalibrationOfDiagonalPolarClosure
+      SourceToken source SourceTangent Receipt SourceRoot CommonQuotient N3Direction
+      closure n3TangentOf FisherForm RieszResponse fisherFormAtN3
+      rieszResponseAtN3 originalN3FisherRieszReceipt
+      sourceMeasureDenominatorAndRNReceipt).NewtonConstant :=
+  closure.newtonFiniteAndStrictlyPositive
+
 /-- Source-native M7 variational chain from the original Gibbs action. -/
 structure UGSM7OriginalSourceVariationalChain
     (SourceRoot SourceState SourceTangent MetricTangent
