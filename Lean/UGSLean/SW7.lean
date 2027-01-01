@@ -163,12 +163,24 @@ structure SW7D37A6HistoryAtlasReceiving
     (n : ℕ) → D37FinitePrefix NativeD37State n → AtlasView n
   finiteTypedResidualView :
     (n : ℕ) → D37FinitePrefix NativeD37State n → ResidualView n
+  finiteHistoryViewMeasurable :
+    ∀ n, Measurable (finiteHistoryView n)
+  finiteAtlasViewMeasurable :
+    ∀ n, Measurable (finiteAtlasView n)
+  finiteTypedResidualViewMeasurable :
+    ∀ n, Measurable (finiteTypedResidualView n)
   historyPrefixProjection :
     (m n : ℕ) → m ≤ n → HistoryView n → HistoryView m
   atlasPrefixProjection :
     (m n : ℕ) → m ≤ n → AtlasView n → AtlasView m
   residualPrefixProjection :
     (m n : ℕ) → m ≤ n → ResidualView n → ResidualView m
+  historyPrefixProjectionMeasurable :
+    ∀ m n (h : m ≤ n), Measurable (historyPrefixProjection m n h)
+  atlasPrefixProjectionMeasurable :
+    ∀ m n (h : m ≤ n), Measurable (atlasPrefixProjection m n h)
+  residualPrefixProjectionMeasurable :
+    ∀ m n (h : m ≤ n), Measurable (residualPrefixProjection m n h)
   historyViewCommutesWithD37Prefix :
     ∀ m n (h : m ≤ n),
       historyPrefixProjection m n h ∘ finiteHistoryView n =
