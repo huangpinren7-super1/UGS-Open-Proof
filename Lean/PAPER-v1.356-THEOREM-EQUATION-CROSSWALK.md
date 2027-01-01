@@ -1,0 +1,82 @@
+# UGS Preprint v1.356 — theorem and equation crosswalk
+
+**Reference:** `docs/UGS-Preprint-v1.356-en.md`  
+**Reference blob:** `50e3a782cada16dc11f0320ade0236ee21381978`  
+**Reference length:** 8,557 lines  
+**Lean target:** `Lean/UGSLean/`  
+**Scope:** theorem/proposition heading inventory and chapter-to-module routing. This is a source-coverage map, not a claim that every mapped statement is a proved Lean theorem.
+
+## 1. Inventory result
+
+The v1.356 source contains **85 theorem/proposition/corollary headings** and **594 explicitly tagged equations**. The equation tags are contiguous within each tagged chapter range; no missing tag number or duplicate tag was found in this scan.
+
+| Chapter | Tagged equations | Count |
+|---|---:|---:|
+| 2 | (2.1)–(2.4) | 4 |
+| 3 | (3.1)–(3.7) | 7 |
+| 4 | (4.1) | 1 |
+| 7 | (7.1)–(7.2) | 2 |
+| 9 | (9.1)–(9.2) | 2 |
+| 11 | (11.1)–(11.4) | 4 |
+| 12 | (12.1)–(12.8) | 8 |
+| 13 | (13.1)–(13.5) | 5 |
+| 18 | (18.1) | 1 |
+| 19 | (19.1)–(19.108) | 108 |
+| 20 | (20.1)–(20.117) | 117 |
+| 21 | (21.1)–(21.77) | 77 |
+| 22 | (22.1)–(22.84) | 84 |
+| 23 | (23.1)–(23.77) | 77 |
+| 24 | (24.1)–(24.41) | 41 |
+| 25 | (25.1)–(25.56) | 56 |
+| **Total** |  | **594** |
+
+Chapters without explicit `\\tag{...}` equation labels are not assigned artificial equation numbers here.
+
+## 2. Theorem/proposition routing
+
+The repeated theorem presentations in Chapters 6–17 and the detailed technical chapters are routed to the same authoritative Lean modules; they are not counted as independent theorem instances merely because the paper restates them.
+
+| Paper theorem/proposition IDs | Paper subject | Lean routing |
+|---|---|---|
+| 2.1–2.2 | Endogenous complete-state kernel; complete physical/residual destination row | `UGSCore.lean`, `D37Closure.lean`, `D37SourceClosure.lean`, `D37StageKernel.lean` |
+| 3.1 | Owner-counted-once integration | `A3.lean`, `Owner.lean`, `UGSID37PSCReceiving.lean` |
+| 3.2 | Source-chart descent and RN cocycles | `SourceRelations.lean`, `UnifiedSourceMeasure.lean`, `SW2.lean` |
+| Proposition 3.3 | Order-independent decomposition of the same joint source measure | `GlobalHistoryMeasure.lean`, `SW4.lean` |
+| 4.1–4.3 | Finite-prefix consistency; countable recursive path extension; dual projections | `A6.lean`, `D37Closure.lean`, `D37StageKernel.lean`, `D37StageHistory.lean`, `UGSID37Theorem31Construction.lean`, `SW7.lean` |
+| 6.1–6.3 | M1 Lorentzian geometry; M2 coframe/branch; M3 causal diamond | `M1.lean`–`M3.lean` |
+| 7.1–7.2 | M4 optics; M5 characteristic/cap/corner data | `M4.lean`, `M5.lean` |
+| 8.1–8.4 | M6 connection, Lorentz edge, interface matching, reduced phase-space closure | `M6.lean` |
+| 9.1; 14.1 | M7 finite positive Newton coupling | `M7.lean`, `DRA03H.lean`, `PhysicalQuantities.lean` |
+| 10.1; 15.1 | M8 amplitude naturality from H1–H5 | `M8.lean` |
+| 11.1; 16.1 | M9 reflection positivity and GNS | `M9.lean` |
+| 11.2; 16.2 | M10 original-domain disjoint-union factorization | `M10.lean` |
+| 12.1; 12.4; 17.1 | M11 physical-time group and Stone generator | `M11.lean` |
+| 12.2; 17.2 | M12 spectral pairing and finiteness | `M12.lean` |
+| 12.3 | M11/M12 continuous-time and spectral-contraction bridge | `M11.lean`, `M12.lean` |
+| 13.1–13.4 | Restatement of M6 components | `M6.lean` |
+| 19.1 | A0 positive-mass source-local Lorentzian existence | `A0.lean`, `M1.lean` |
+| 19.2–19.7 | Detailed M1–M3 interfaces and their composite/global closure | `M1.lean`, `M2.lean`, `M3.lean` |
+| 20.1–20.3 | Detailed M4/M5 construction and global optical/characteristic closure | `M4.lean`, `M5.lean` |
+| 21.1–21.7 | Detailed M6 variation, edge/corner, gluing, naturality and global closure | `M6.lean` |
+| 22.1–22.9 | Detailed M7 source action, physical zero, N3 response, Newton calibration, Fredholm/LS scope | `M7.lean`, `DRA03H.lean`, `PhysicalQuantities.lean` |
+| 23.1–23.4 | Detailed M8 Kähler/prequantum and amplitude-naturality closure | `M8.lean` |
+| 24.1–24.7 | Detailed M9 R/G/P and M10 independent monoidal factorization | `M9.lean`, `M10.lean` |
+| 25.1–25.12 | Detailed M11 Stone evolution and M12 LQ-5 spectral-trace closure | `M11.lean`, `M12.lean` |
+| 26.1 | Endogenous UGS realization of the complete target input architecture | **No dedicated M26 synthesis declaration is currently registered.** |
+
+## 3. Updates included in the current Lean snapshot
+
+- A8/SW5: canonical quotient, exact SW5 destination-preimage partition, common restricted source measure, and global mass closure are connected in `SW5.lean`. The A0 finite-mother bound can be derived from `a0RootFinitePositiveOfFactorialMajorant`; the selected SW5 pushforward identity and positive mass of the declared parent fibre remain explicit source-specific inputs.
+- SW7: `SW7D37A6HistoryAtlasReceiving` reads history, atlas, and typed-residual views from the actual D37/A6 countable extension and preserves finite-prefix commutation and Borel measurability.
+- M9: the R/G/P statement can be constructed from the existing cut-pairing representation; its finite Gram witness is transported through the existing cut-core trace isometry. Positivity remains an explicit witness input.
+- M10: the existing same-mother residual-preserving product-path record is refined by a common mother measure, fixed source identity, rectangle law, and finite-cylinder readout. The actual joint conditional kernel and exact countable extension cylinder masses remain explicit inputs.
+- M11/M12: the same-Stone carrier and spectral-window chain are registered in `M12.lean`.
+
+## 4. Boundaries and next formalization pass
+
+1. **Theorem 26.1:** add a dedicated same-source synthesis statement that takes the existing M1–M12 receiving objects on their original carriers and expresses the five numbered conclusions of Theorem 26.1. Do not turn the statement into a new theorem premise or add a second source root.
+2. **Formula-by-formula mapping:** the 594 tag inventory is complete, but this file does not yet assign every individual formula tag to a unique Lean declaration. The detailed formula mapping must be done chapterwise, especially (19.1)–(25.56), without inferring proof coverage from a declaration name.
+3. **Declaration versus proof status:** where a Lean structure contains an implication, receipt, or explicit witness input, retain that distinction. A mapped theorem heading does not imply that the corresponding proof term has been derived.
+4. **Scope preservation:** keep the original carrier, quantifiers, hypotheses, source measure, owner-once accounting, typed residuals, and local denominators. In particular, do not conflate the normalized countable-path probability law with the original unnormalized Lorentzian trace or source measure.
+
+No Lean build was run for this inventory or for the source-level updates.
