@@ -170,7 +170,7 @@ theorem ugsiD37Theorem31A6Output_initialLawIsA0Pushforward
     (closure : D37SourceNativePathClosure NativeD37State ObservationValue
       SourceMark CompleteDestination PSC1SourceConditioning
       PSC2RecursiveInvariance PSC3AdmittedFamilyGeneration
-      PSC4OwnerMeasureIntegrity PSC5OwnerMeasureIntegrity
+      PSC4CompleteDestinationRow PSC5OwnerMeasureIntegrity
       PSC6BorelProjectiveRegularity admission) :
     closure.initialStateMeasure =
       Measure.map closure.stateView closure.admission.originalA0MotherMeasure :=
