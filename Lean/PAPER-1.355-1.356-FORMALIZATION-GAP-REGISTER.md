@@ -138,3 +138,10 @@ The following order minimizes circularity and avoids rebuilding already existing
 - The scan found 85 theorem/proposition/corollary headings and 594 tagged equations. Every tagged chapter sequence is contiguous and has no duplicate tag number.
 - The crosswalk routes the theorem families chapterwise to their current Lean modules and distinguishes repeated theorem presentations from independent results.
 - The inventory identifies Theorem 26.1 as the remaining unregistered synthesis declaration. The 594-tag count is complete, but the per-formula-to-declaration mapping has not yet been completed; that remains a separate chapterwise audit, not an assumed coverage claim.
+
+
+## 14. Formula-level mapping pass — Chapters 24–25
+
+- Added `Lean/PAPER-v1.356-FORMULA-DECLARATION-MAP-24-25.md`, with 97 individual formula tags (24.1–24.41 and 25.1–25.56), source line numbers, and existing M9–M12 declaration-family references.
+- The mapping distinguishes declaration references from proved analytic identities and retains the M9 Gram-witness, M10 countable-extension, and M12 conditional heat-trace boundaries.
+- Remaining: individually map the 463 tags in Chapters 19–23, then construct the carrier-specific Theorem 26.1 synthesis from the exact M1–M12 receiving objects. The existing chapter routing is not counted as completion of either task.
