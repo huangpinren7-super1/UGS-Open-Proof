@@ -242,4 +242,44 @@ structure UGSM9OriginalRGPStatement
   noStrictPositiveDefinitenessRequirement : Prop
   nullQuotientIsOnlyAtHilbertRepresentationLevel : Prop
 
+/-- Construct the original M9 R/G/P statement from the reflection reality
+record and an explicit finite Gram witness. The Gram entries are tied to
+the original reflection-gluing pairing on the admitted preparation domain;
+nonzero null vectors remain allowed and no strict positive-definiteness
+claim is introduced. -/
+def ugsM9OriginalRGPStatementOfReflectionGram
+    (SourceToken : Type*) (source : SourceIdentity SourceToken)
+    (Cut Preparation CutAlgebra FiniteAdmittedFamily CoefficientVector Receipt : Type*)
+    (domain : UGSM9OriginalPreparationDomain SourceToken source Cut Preparation CutAlgebra)
+    (zetaL : Preparation → ℂ)
+    (realityGram : UGSM9OriginalRealityReflectionGram SourceToken source
+      Cut Preparation CutAlgebra ℂ FiniteAdmittedFamily CoefficientVector Receipt
+      domain zetaL star)
+    (gramWitness :
+      ∀ n : ℕ, ∀ family : Fin n → Preparation,
+        (∀ i, domain.admitted (family i)) →
+        ∃ gram : Fin n → Fin n → ℂ,
+          (∀ i j, gram i j =
+            zetaL (domain.reflectionGluing (family i) (family j))) ∧
+          (∀ i j, gram i j = star (gram j i)) ∧
+          (∀ coefficients : Fin n → ℂ,
+            (ugsM9FiniteGramQuadraticForm gram coefficients).im = 0 ∧
+            0 ≤ (ugsM9FiniteGramQuadraticForm gram coefficients).re))
+    (nonzeroNullPreparationsArePermitted
+      noStrictPositiveDefinitenessRequirement
+      nullQuotientIsOnlyAtHilbertRepresentationLevel : Prop) :
+    UGSM9OriginalRGPStatement SourceToken source Cut Preparation CutAlgebra
+      domain zetaL :=
+  { originalDaggerReality := realityGram.originalRealityDagger
+    originalCutPairing := fun left right =>
+      zetaL (domain.reflectionGluing left right)
+    reflectionGluingPairing := by
+      intro left right hLeft hRight
+      rfl
+    finiteGramFamily := gramWitness
+    nonzeroNullPreparationsArePermitted := nonzeroNullPreparationsArePermitted
+    noStrictPositiveDefinitenessRequirement := noStrictPositiveDefinitenessRequirement
+    nullQuotientIsOnlyAtHilbertRepresentationLevel :=
+      nullQuotientIsOnlyAtHilbertRepresentationLevel }
+
 end UGSLean.M9
