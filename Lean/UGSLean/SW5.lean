@@ -412,7 +412,19 @@ def sw5A8GlobalMassClosureReceivingOfSharedPartition
             ∑' index, partition.cellSourceMeasure index Set.univ :=
           a8Closure.D_allIsCountableCellSum
         _ = ∑' index,
-            sw5AllSourceDomain.destinationSourceMeasure parent index Set.univ := rfl
+            sw5AllSourceDomain.destinationSourceMeasure parent index Set.univ := by
+              apply tsum_congr
+              intro index
+              calc
+                partition.cellSourceMeasure index Set.univ =
+                    (Measure.restrict canonicalSourceMeasure (cell index)) Set.univ := by
+                      rw [partition.cellMeasureIsSameMasterRestriction index]
+                _ = (Measure.restrict canonicalSourceMeasure
+                    (sw5AllSourceDomain.destinationPreimage parent index)) Set.univ := by
+                      rw [hCellIsExactSW5Preimage index]
+                _ = sw5AllSourceDomain.destinationSourceMeasure parent index Set.univ :=
+                  (sw5AllSourceDomain.destinationSourceMeasureIsExactRestriction
+                    parent index).symm
     A8ResidualMassRemainsNonnegative := a8Closure.residualMassIsNonnegative }
 
 end UGSLean.SW5
