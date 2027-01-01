@@ -9,7 +9,8 @@ The literal independent pair, product path law, Hilbert/GNS tensor and
 amplitude factorization remain distinct receiving layers.
 -/
 
-open MeasureTheory
+open MeasureTheory ProbabilityTheory
+open scoped ENNReal
 
 namespace UGSLean.M10
 
