@@ -320,136 +320,135 @@ theorem ugsM10_product_keeps_residual_residual_sector
 /-!
 ## Same-mother conditional product and finite-cylinder interface
 
-The independent literal-disjoint product above is not substituted for the
-source-conditioned construction.  The following record keeps one mother
-measure and two conditional component kernels, and states the joint law on
-rectangles before any countable-path extension.
+This is a refinement of the existing
+UGSM10SameMotherResidualPreservingProductPathLaw, not a second product-kernel
+construction.  It adds the explicit common mother measure, fixed source
+identity, and rectangle/cylinder readouts to the already-declared component
+and joint kernels.
 -/
 
-/-- Conditional product kernel over one and the same mother source. -/
+/-- Same-mother receiving data for the existing M10 residual-preserving
+product path law.  The component and joint kernels are reused verbatim from
+the original M10 path-law record. -/
 structure UGSM10SameMotherConditionalProductKernel
-    (Mother LeftPath RightPath SourceToken : Type*)
-    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    (SourceToken ParentState LeftPath RightPath : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    [MeasurableSpace ParentState] [MeasurableSpace LeftPath]
     [MeasurableSpace RightPath]
-    (motherMeasure : Measure Mother)
-    (sourceIdentity : Mother → SourceToken)
-    (leftConditionalKernel : Kernel Mother LeftPath)
-    (rightConditionalKernel : Kernel Mother RightPath) where
-  jointConditionalKernel : Kernel Mother (LeftPath × RightPath)
-  jointKernelIsProbability : IsMarkovKernel jointConditionalKernel
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (productPathLaw : UGSM10SameMotherResidualPreservingProductPathLaw
+      SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw) where
+  motherSourceMeasure : Measure ParentState
+  motherSourceIdentity : ParentState → UGSLean.Source.SourceIdentity SourceToken
+  motherSourceIdentityIsFixed :
+    ∀ parent, motherSourceIdentity parent = source
   jointKernelHasSameMotherRectangleLaw :
-    ∀ mother leftSet rightSet,
+    ∀ parent leftSet rightSet,
       MeasurableSet leftSet → MeasurableSet rightSet →
-      jointConditionalKernel mother (leftSet ×ˢ rightSet) =
-        leftConditionalKernel mother leftSet *
-          rightConditionalKernel mother rightSet
+      productPathLaw.jointProductKernel parent (leftSet ×ˢ rightSet) =
+        productPathLaw.leftComponentKernel parent leftSet *
+          productPathLaw.rightComponentKernel parent rightSet
 
-/-- The finite-cylinder mass induced by the same-mother conditional product.
-The two factors are integrated against the original common mother measure;
-they are not normalized by separate local parent denominators. -/
+/-- The finite-cylinder mass induced by the existing M10 joint kernel,
+integrated against the one original mother measure. -/
 def ugsM10SameMotherFiniteCylinderMass
-    (Mother LeftPath RightPath SourceToken : Type*)
-    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    (SourceToken ParentState LeftPath RightPath : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    [MeasurableSpace ParentState] [MeasurableSpace LeftPath]
     [MeasurableSpace RightPath]
-    (motherMeasure : Measure Mother)
-    (sourceIdentity : Mother → SourceToken)
-    (leftConditionalKernel : Kernel Mother LeftPath)
-    (rightConditionalKernel : Kernel Mother RightPath)
-    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
-      RightPath SourceToken motherMeasure sourceIdentity
-      leftConditionalKernel rightConditionalKernel)
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (productPathLaw : UGSM10SameMotherResidualPreservingProductPathLaw
+      SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw)
+    (joint : UGSM10SameMotherConditionalProductKernel SourceToken ParentState
+      LeftPath RightPath source leftPathLaw rightPathLaw productPathLaw)
     (leftSet : Set LeftPath) (rightSet : Set RightPath) : ℝ≥0∞ :=
-  ∫⁻ mother,
-    joint.jointConditionalKernel mother (leftSet ×ˢ rightSet)
-    ∂motherMeasure
+  ∫⁻ parent,
+    productPathLaw.jointProductKernel parent (leftSet ×ˢ rightSet)
+    ∂joint.motherSourceMeasure
+
+/-- The integrated finite-cylinder identity follows from the pointwise
+rectangle identity of the already-existing M10 joint conditional kernel. -/
+theorem ugsM10_sameMother_finiteCylinder_integral_eq
+    (SourceToken ParentState LeftPath RightPath : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    [MeasurableSpace ParentState] [MeasurableSpace LeftPath]
+    [MeasurableSpace RightPath]
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (productPathLaw : UGSM10SameMotherResidualPreservingProductPathLaw
+      SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw)
+    (joint : UGSM10SameMotherConditionalProductKernel SourceToken ParentState
+      LeftPath RightPath source leftPathLaw rightPathLaw productPathLaw)
+    (leftSet : Set LeftPath) (rightSet : Set RightPath)
+    (hLeft : MeasurableSet leftSet) (hRight : MeasurableSet rightSet) :
+    (∫⁻ parent,
+      productPathLaw.jointProductKernel parent (leftSet ×ˢ rightSet)
+      ∂joint.motherSourceMeasure) =
+    (∫⁻ parent,
+      productPathLaw.leftComponentKernel parent leftSet *
+        productPathLaw.rightComponentKernel parent rightSet
+      ∂joint.motherSourceMeasure) := by
+  apply lintegral_congr
+  intro parent
+  exact joint.jointKernelHasSameMotherRectangleLaw
+    parent leftSet rightSet hLeft hRight
 
 /-- Same-mother finite-cylinder identity and its countable-path receiving.
-The finite identity is an actual equality of integrated cylinder masses;
-the countable extension remains tied to those same finite cylinders. -/
+The countable extension is still an explicit input, but its cylinder masses
+and source identity are tied to the existing M10 joint kernel and the same
+mother measure. -/
 structure UGSM10SameMotherFiniteCylinderExtension
-    (Mother LeftPath RightPath CountablePairPath SourceToken : Type*)
-    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    (SourceToken ParentState LeftPath RightPath CountablePairPath : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    [MeasurableSpace ParentState] [MeasurableSpace LeftPath]
     [MeasurableSpace RightPath] [MeasurableSpace CountablePairPath]
-    (motherMeasure : Measure Mother)
-    (sourceIdentity : Mother → SourceToken)
-    (leftConditionalKernel : Kernel Mother LeftPath)
-    (rightConditionalKernel : Kernel Mother RightPath)
-    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
-      RightPath SourceToken motherMeasure sourceIdentity
-      leftConditionalKernel rightConditionalKernel)
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (productPathLaw : UGSM10SameMotherResidualPreservingProductPathLaw
+      SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw)
+    (joint : UGSM10SameMotherConditionalProductKernel SourceToken ParentState
+      LeftPath RightPath source leftPathLaw rightPathLaw productPathLaw)
     (finiteCylinderLeft : ℕ → Set LeftPath)
     (finiteCylinderRight : ℕ → Set RightPath) where
   finiteCylinderMass : ℕ → ℝ≥0∞
   finiteCylinderMassIsCommonMotherIntegral :
     ∀ n,
       finiteCylinderMass n =
-        ugsM10SameMotherFiniteCylinderMass Mother LeftPath RightPath
-          SourceToken motherMeasure sourceIdentity leftConditionalKernel
-          rightConditionalKernel joint
+        ugsM10SameMotherFiniteCylinderMass SourceToken ParentState LeftPath
+          RightPath source leftPathLaw rightPathLaw productPathLaw joint
           (finiteCylinderLeft n) (finiteCylinderRight n)
   finiteCylinderMassIsConditionalFactorIntegral :
     ∀ n,
       finiteCylinderMass n =
-        ∫⁻ mother,
-          leftConditionalKernel mother (finiteCylinderLeft n) *
-            rightConditionalKernel mother (finiteCylinderRight n)
-          ∂motherMeasure
+        ∫⁻ parent,
+          productPathLaw.leftComponentKernel parent (finiteCylinderLeft n) *
+            productPathLaw.rightComponentKernel parent (finiteCylinderRight n)
+          ∂joint.motherSourceMeasure
   countablePairPathMeasure : Measure CountablePairPath
   finiteCylinderReadout : ℕ → CountablePairPath → Prop
   countablePathHasExactFiniteCylinderMass :
     ∀ n,
       countablePairPathMeasure (SetOf (finiteCylinderReadout n)) =
         finiteCylinderMass n
-  countablePathMother : CountablePairPath → Mother
-  countablePathSourceIdentity : CountablePairPath → SourceToken
+  countablePathMother : CountablePairPath → ParentState
+  countablePathSourceIdentity :
+    CountablePairPath → UGSLean.Source.SourceIdentity SourceToken
   countablePathSourceIdentityIsMotherIdentity :
     ∀ path,
       countablePathSourceIdentity path =
-        sourceIdentity (countablePathMother path)
+        joint.motherSourceIdentity (countablePathMother path)
 
-
-/-- The integrated finite-cylinder identity follows directly from the
-pointwise rectangle identity of the joint conditional kernel. -/
-theorem ugsM10_sameMother_finiteCylinder_integral_eq
-    (Mother LeftPath RightPath SourceToken : Type*)
-    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
-    [MeasurableSpace RightPath]
-    (motherMeasure : Measure Mother)
-    (sourceIdentity : Mother → SourceToken)
-    (leftConditionalKernel : Kernel Mother LeftPath)
-    (rightConditionalKernel : Kernel Mother RightPath)
-    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
-      RightPath SourceToken motherMeasure sourceIdentity
-      leftConditionalKernel rightConditionalKernel)
-    (leftSet : Set LeftPath) (rightSet : Set RightPath)
-    (hLeft : MeasurableSet leftSet) (hRight : MeasurableSet rightSet) :
-    (∫⁻ mother,
-      joint.jointConditionalKernel mother (leftSet ×ˢ rightSet)
-      ∂motherMeasure) =
-    (∫⁻ mother,
-      leftConditionalKernel mother leftSet *
-        rightConditionalKernel mother rightSet
-      ∂motherMeasure) := by
-  apply lintegral_congr
-  intro mother
-  exact joint.jointKernelHasSameMotherRectangleLaw
-    mother leftSet rightSet hLeft hRight
-
-/-- Construct the finite-cylinder portion of the M10 same-mother extension.
-The integrated factorization is discharged from the common conditional
-kernel; the countable extension is required to realize those exact cylinder
-masses on its own path carrier. -/
+/-- Construct the finite-cylinder portion from the existing M10 product
+kernel. The integrated factorization is derived; only the exact countable
+extension masses remain supplied by the path-extension theorem. -/
 def ugsM10SameMotherFiniteCylinderExtensionOfKernel
-    (Mother LeftPath RightPath CountablePairPath SourceToken : Type*)
-    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    (SourceToken ParentState LeftPath RightPath CountablePairPath : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    [MeasurableSpace ParentState] [MeasurableSpace LeftPath]
     [MeasurableSpace RightPath] [MeasurableSpace CountablePairPath]
-    (motherMeasure : Measure Mother)
-    (sourceIdentity : Mother → SourceToken)
-    (leftConditionalKernel : Kernel Mother LeftPath)
-    (rightConditionalKernel : Kernel Mother RightPath)
-    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
-      RightPath SourceToken motherMeasure sourceIdentity
-      leftConditionalKernel rightConditionalKernel)
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (productPathLaw : UGSM10SameMotherResidualPreservingProductPathLaw
+      SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw)
+    (joint : UGSM10SameMotherConditionalProductKernel SourceToken ParentState
+      LeftPath RightPath source leftPathLaw rightPathLaw productPathLaw)
     (finiteCylinderLeft : ℕ → Set LeftPath)
     (finiteCylinderRight : ℕ → Set RightPath)
     (hLeftMeasurable : ∀ n, MeasurableSet (finiteCylinderLeft n))
@@ -459,24 +458,23 @@ def ugsM10SameMotherFiniteCylinderExtensionOfKernel
     (hCountablePathHasExactFiniteCylinderMass :
       ∀ n,
         countablePairPathMeasure (SetOf (finiteCylinderReadout n)) =
-          ∫⁻ mother,
-            joint.jointConditionalKernel mother
+          ∫⁻ parent,
+            productPathLaw.jointProductKernel parent
               (finiteCylinderLeft n ×ˢ finiteCylinderRight n)
-            ∂motherMeasure)
-    (countablePathMother : CountablePairPath → Mother)
-    (countablePathSourceIdentity : CountablePairPath → SourceToken)
+            ∂joint.motherSourceMeasure)
+    (countablePathMother : CountablePairPath → ParentState)
+    (countablePathSourceIdentity :
+      CountablePairPath → UGSLean.Source.SourceIdentity SourceToken)
     (hCountablePathSourceIdentity :
       ∀ path,
         countablePathSourceIdentity path =
-          sourceIdentity (countablePathMother path)) :
-    UGSM10SameMotherFiniteCylinderExtension Mother LeftPath RightPath
-      CountablePairPath SourceToken motherMeasure sourceIdentity
-      leftConditionalKernel rightConditionalKernel joint
-      finiteCylinderLeft finiteCylinderRight :=
+          joint.motherSourceIdentity (countablePathMother path)) :
+    UGSM10SameMotherFiniteCylinderExtension SourceToken ParentState
+      LeftPath RightPath CountablePairPath source leftPathLaw rightPathLaw
+      productPathLaw joint finiteCylinderLeft finiteCylinderRight :=
   { finiteCylinderMass := fun n =>
-      ugsM10SameMotherFiniteCylinderMass Mother LeftPath RightPath
-        SourceToken motherMeasure sourceIdentity leftConditionalKernel
-        rightConditionalKernel joint
+      ugsM10SameMotherFiniteCylinderMass SourceToken ParentState LeftPath
+        RightPath source leftPathLaw rightPathLaw productPathLaw joint
         (finiteCylinderLeft n) (finiteCylinderRight n)
     finiteCylinderMassIsCommonMotherIntegral := by
       intro n
@@ -484,8 +482,8 @@ def ugsM10SameMotherFiniteCylinderExtensionOfKernel
     finiteCylinderMassIsConditionalFactorIntegral := by
       intro n
       exact ugsM10_sameMother_finiteCylinder_integral_eq
-        Mother LeftPath RightPath SourceToken motherMeasure sourceIdentity
-        leftConditionalKernel rightConditionalKernel joint
+        SourceToken ParentState LeftPath RightPath source
+        leftPathLaw rightPathLaw productPathLaw joint
         (finiteCylinderLeft n) (finiteCylinderRight n)
         (hLeftMeasurable n) (hRightMeasurable n)
     countablePairPathMeasure := countablePairPathMeasure
