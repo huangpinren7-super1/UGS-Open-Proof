@@ -1,0 +1,226 @@
+import Mathlib.Probability.Kernel.Basic
+import UGSLean.MInterfaces
+import Mathlib.MeasureTheory.Measure.Prod
+
+/-!
+# M10 — original independent literal-disjoint finite-pairing factorization
+AnTT port: UGS-Rattle/antt/src/M10.antt
+The literal independent pair, product path law, Hilbert/GNS tensor and
+amplitude factorization remain distinct receiving layers.
+-/
+
+open MeasureTheory
+
+namespace UGSLean.M10
+
+universe uC uS uB uV uR uPL uPR uHL uHR uHT uBT uA
+
+structure UGSM10OriginalIndependentLiteralDisjointPair
+    (Cobordism SourceSystem BoundarySystem DynamicalVariable Receipt : Type*)
+    (admitted : Cobordism → Prop)
+    (sourceSystem : Cobordism → SourceSystem)
+    (boundarySystem : Cobordism → BoundarySystem)
+    (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
+    (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop)
+    (closedPairingFinite : Cobordism → Prop) where
+  leftComponent : Cobordism
+  rightComponent : Cobordism
+  leftIsAdmitted : admitted leftComponent
+  rightIsAdmitted : admitted rightComponent
+  literalUnionIsAdmitted : admitted (literalDisjointUnion leftComponent rightComponent)
+  sourceSystemsAreDisjoint : sourceSystemsDisjoint leftComponent rightComponent
+  boundarySystemsAreDisjoint : boundarySystemsDisjoint leftComponent rightComponent
+  dynamicalVariablesNotShared : noSharedDynamicalVariables leftComponent rightComponent
+  crossComponentInteractionAbsent : noCrossComponentInteraction leftComponent rightComponent
+  leftClosedPairingFinite : closedPairingFinite leftComponent
+  rightClosedPairingFinite : closedPairingFinite rightComponent
+  unionClosedPairingFinite :
+    closedPairingFinite (literalDisjointUnion leftComponent rightComponent)
+  literalUnionSourceIsComponentUnion : Receipt
+  literalUnionBoundaryIsComponentUnion : Receipt
+
+structure UGSM10OriginalProductPathLaw
+    (LeftPath RightPath : Type*)
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath) where
+  productPathLaw : Measure (LeftPath × RightPath)
+  productPathLawIsLiteralMeasureProduct :
+    productPathLaw = Measure.prod leftPathLaw rightPathLaw
+
+def ugsM10OriginalProductPathLawOfComponentLaws
+    (LeftPath RightPath : Type*)
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath) :
+    UGSM10OriginalProductPathLaw LeftPath RightPath leftPathLaw rightPathLaw :=
+  { productPathLaw := Measure.prod leftPathLaw rightPathLaw
+    productPathLawIsLiteralMeasureProduct := rfl }
+
+structure UGSM10OriginalHilbertGNSProduct
+    (LeftHilbert RightHilbert TensorHilbert BoundaryTensor Receipt : Type*) where
+  boundaryTensor : BoundaryTensor
+  boundaryTensorOfPureTensor : LeftHilbert → RightHilbert → BoundaryTensor
+  boundaryTensorToTensorHilbert : BoundaryTensor → TensorHilbert
+  pureTensor : LeftHilbert → RightHilbert → TensorHilbert
+  pureTensorIsOriginalBoundaryTensorImage :
+    ∀ left right,
+      pureTensor left right =
+        boundaryTensorToTensorHilbert (boundaryTensorOfPureTensor left right)
+  tensorProductIdentification : TensorHilbert
+  tensorProductIdentificationIsCanonicalBoundaryTensor :
+    tensorProductIdentification = boundaryTensorToTensorHilbert boundaryTensor
+  canonicalBoundaryTensorReceipt : Receipt
+  productStateReceipt : Receipt
+  productGNSRepresentationReceipt : Receipt
+  productNullQuotientOnlyAtRepresentationLevel : Prop
+  sourceOwnerHistoryAndResidualCarriersNotQuotiented : Receipt
+
+/-- Original M10 construction on the independent literal-disjoint pair. -/
+structure UGSM10OriginalConstruction
+    (Cobordism SourceSystem BoundarySystem DynamicalVariable Receipt
+      LeftPath RightPath LeftHilbert RightHilbert TensorHilbert BoundaryTensor
+      Amplitude : Type*)
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (ScalarProduct : Amplitude → Amplitude → Amplitude)
+    (unitAmplitude : Amplitude)
+    (admitted : Cobordism → Prop)
+    (sourceSystem : Cobordism → SourceSystem)
+    (boundarySystem : Cobordism → BoundarySystem)
+    (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
+    (rightBoundaryHilbert : BoundarySystem → RightHilbert)
+    (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
+    (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop)
+    (closedPairingFinite : Cobordism → Prop)
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (amplitude : Cobordism → Amplitude) (emptyCobordism : Cobordism) where
+  independentPair :
+    UGSM10OriginalIndependentLiteralDisjointPair Cobordism SourceSystem
+      BoundarySystem DynamicalVariable Receipt admitted sourceSystem boundarySystem
+      literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+      noSharedDynamicalVariables noCrossComponentInteraction closedPairingFinite
+  productPathSystem :
+    UGSM10OriginalProductPathLaw LeftPath RightPath leftPathLaw rightPathLaw
+  hilbertGNSProduct :
+    UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert TensorHilbert
+      BoundaryTensor Receipt
+  disjointUnionOperatorTensorReceipt : Receipt
+  amplitudeFactorizationOnOriginalPair :
+    amplitude (literalDisjointUnion independentPair.leftComponent independentPair.rightComponent) =
+      ScalarProduct (amplitude independentPair.leftComponent)
+        (amplitude independentPair.rightComponent)
+  emptyCobordismIsAdmitted : admitted emptyCobordism
+  emptyCobordismAmplitudeIsMonoidalUnit : amplitude emptyCobordism = unitAmplitude
+  finiteClosedPairingTraceMultiplicativity : Receipt
+  noExtensionToCorrelatedOrInteractingPairs : Receipt
+  noGeneralUnboundedTraceClassExtension : Receipt
+
+def ugsM10InterfaceOfOriginalConstruction
+    (Cobordism SourceSystem BoundarySystem DynamicalVariable Receipt
+      LeftPath RightPath LeftHilbert RightHilbert TensorHilbert BoundaryTensor
+      Amplitude : Type*)
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (ScalarProduct : Amplitude → Amplitude → Amplitude)
+    (unitAmplitude : Amplitude)
+    (admitted : Cobordism → Prop)
+    (sourceSystem : Cobordism → SourceSystem)
+    (boundarySystem : Cobordism → BoundarySystem)
+    (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
+    (rightBoundaryHilbert : BoundarySystem → RightHilbert)
+    (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
+    (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop)
+    (closedPairingFinite : Cobordism → Prop)
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (amplitude : Cobordism → Amplitude) (emptyCobordism : Cobordism)
+    (construction : UGSM10OriginalConstruction Cobordism SourceSystem BoundarySystem
+      DynamicalVariable Receipt LeftPath RightPath LeftHilbert RightHilbert
+      TensorHilbert BoundaryTensor Amplitude ScalarProduct unitAmplitude admitted
+      sourceSystem boundarySystem leftBoundaryHilbert rightBoundaryHilbert
+      literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+      noSharedDynamicalVariables noCrossComponentInteraction closedPairingFinite
+      leftPathLaw rightPathLaw amplitude emptyCobordism) :
+    UGSM10DisjointUnionMonoidalFactorization BoundarySystem LeftHilbert
+      TensorHilbert Amplitude Receipt :=
+  { disjointUnionHilbertTensor := fun left right =>
+      construction.hilbertGNSProduct.pureTensor
+        (leftBoundaryHilbert left) (rightBoundaryHilbert right)
+    tensorProductIdentification := construction.hilbertGNSProduct.tensorProductIdentification
+    disjointUnionAmplitudeProduct := ScalarProduct
+    emptyCobordismUnit := unitAmplitude
+    productStateAndGNSReceipt := construction.hilbertGNSProduct.productGNSRepresentationReceipt
+    finitePairingTraceMultiplicativity := construction.finiteClosedPairingTraceMultiplicativity }
+
+
+/-!
+## Original-definition source/path and canonical tensor statements
+
+These records make explicit the source-native product path law and the
+three distinct Hilbert realizations in §§11.7–11.9.  They are syntax-level
+interfaces only; no component law, Gaussian vector, Fock vector or GNS
+instance is constructed here.
+-/
+
+/-- Product path law from the same UGS mother source, retaining both complete
+physical-plus-typed-residual destination carriers and their provenance. -/
+structure UGSM10SameMotherResidualPreservingProductPathLaw
+    (SourceToken ParentState LeftPath RightPath : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    [MeasurableSpace ParentState]
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath) where
+  motherSourceRoot : UGSLean.Source.SourceIdentity SourceToken
+  motherSourceRootIsIndexedSource : motherSourceRoot = source
+  leftComponentPathLaw : Measure LeftPath
+  leftComponentPathLawIsIndexedLaw : leftComponentPathLaw = leftPathLaw
+  rightComponentPathLaw : Measure RightPath
+  rightComponentPathLawIsIndexedLaw : rightComponentPathLaw = rightPathLaw
+  leftComponentKernel : Kernel ParentState LeftPath
+  rightComponentKernel : Kernel ParentState RightPath
+  jointProductKernel : Kernel ParentState (LeftPath × RightPath)
+  leftComponentKernelIsProbability : IsMarkovKernel leftComponentKernel
+  rightComponentKernelIsProbability : IsMarkovKernel rightComponentKernel
+  jointProductKernelIsProbability : IsMarkovKernel jointProductKernel
+  jointKernelIsProductAtEveryParent :
+    ∀ parent,
+      jointProductKernel parent =
+        Measure.prod (leftComponentKernel parent) (rightComponentKernel parent)
+  jointProductPathLaw : Measure (LeftPath × RightPath)
+  jointLawIsProductOfComponentLaws :
+    jointProductPathLaw = Measure.prod leftComponentPathLaw rightComponentPathLaw
+  sameOriginalMotherKernelForBothComponents : Prop
+  componentKernelsAreOriginalSourceRestrictions : Prop
+  finiteCylinderProductIdentity : Prop
+  countableExtensionFromPrefixConsistentFiniteLaws : Prop
+  completePhysicalAndTypedResidualDestinationProduct : Prop
+  physicalPhysicalDestinationPairsRetained : Prop
+  physicalTypedDestinationPairsRetained : Prop
+  typedPhysicalDestinationPairsRetained : Prop
+  typedTypedDestinationPairsRetained : Prop
+  leftOriginalDenominatorAndRNProvenanceRetained : Prop
+  rightOriginalDenominatorAndRNProvenanceRetained : Prop
+  noPhysicalOnlyConditioningOrRenormalization : Prop
+  noCrossComponentInteractionOnOriginalPair : Prop
+
+/-- Canonical boundary, Gaussian/Fock and product-GNS tensor interfaces. -/
+structure UGSM10CanonicalBoundaryAndGNSFactorization
+    (LeftBoundaryPhaseSpace RightBoundaryPhaseSpace ProductBoundaryPhaseSpace
+      LeftHilbert RightHilbert GaussianTensorHilbert FockTensorHilbert
+      ProductGNSHilbert : Type*) where
+  productBoundaryPhaseSpace : ProductBoundaryPhaseSpace
+  canonicalBoundarySpaceIsDirectProduct : Prop
+  symplecticFormIsDirectSum : Prop
+  crossComponentPoissonBracketsVanish : Prop
+  finiteModeGaussianTensorIsometry : Prop
+  infiniteModeBosonicFockTensorUnitary : Prop
+  productPositiveStateOnSpatialTensorAlgebra : Prop
+  productGNSHilbert : ProductGNSHilbert
+  productGNSIsCanonicalHilbertTensor : Prop
+  productGNSRepresentationActsFactorwise : Prop
+  productNullQuotientOnlyAtRepresentationLevel : Prop
+  UGSComponentSourceCarriersAreNotQuotiented : Prop
+  ownerHistoryDenominatorAndTypedResidualMassPreserved : Prop
+  gaussianFockAndGNSIntertwinersAreSeparatelyDeclared : Prop
+
+
+end UGSLean.M10
