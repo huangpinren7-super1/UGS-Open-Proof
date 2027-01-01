@@ -1,0 +1,213 @@
+import UGSLean.DRA03H
+import UGSLean.MInterfaces
+import UGSLean.Source
+
+/-!
+# M8 — original H1–H5, same-carrier bounded multiplier action and amplitudes
+AnTT port: UGS-Rattle/antt/src/M8.antt
+The complete-history associator/pentagon and certified rotation/R1 phase
+structures are reused; R1 data are not promoted to an all-arrow phase lift.
+-/
+
+namespace UGSLean.M8
+
+open UGSLean.Source UGSLean.DRA03H UGSLean.MInterfaces
+
+universe uS uC uB uT uF uOmega uJ uL uConn uA uLift uR
+universe uAlg uComp uHilbert uX uArrow uRR uU uZ uP uPentagon
+
+structure UGSM8OriginalH1H5
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (CommonReducedBase CommonReducedTangent FisherForm M6ReducedSymplecticForm
+      CompatiblePolarization PrequantumLine PrequantumConnection
+      AdmittedArrow ConnectionPreservingLift Receipt : Type*) where
+  commonReducedBase : CommonReducedBase
+  commonReducedTangent : CommonReducedTangent
+  H1CompleteSourceFisherForm : FisherForm
+  H1PositiveFisherReceipt : Receipt
+  H2SameSourcePH02DistributionIdentity : Receipt
+  H3SameSourceOnShellPHADM6Receiving : Receipt
+  H4SameTangentFisherM6Polarization : CompatiblePolarization
+  H4PositiveMetricAndNondegenerateSymplecticReceipt : Receipt
+  H5RelativeIntegralityReceipt : Receipt
+  H5PrequantumLine : PrequantumLine
+  H5PrequantumConnection : PrequantumConnection
+  H5ConnectionPreservingLift : AdmittedArrow → ConnectionPreservingLift
+  H5LiftPreservesComposition : Receipt
+  H5NormalizedU1ComparisonCocycle : Receipt
+
+structure UGSM8OriginalBoundedMultiplierAction
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (AdmittedCutStarAlgebra L2TauCompletion : Type*)
+    (L2Norm : L2TauCompletion → ℝ) (Receipt : Type*)
+    (multiply : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra → AdmittedCutStarAlgebra)
+    (dagger : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra)
+    (unit : AdmittedCutStarAlgebra)
+    (coreEmbedding : AdmittedCutStarAlgebra → L2TauCompletion) where
+  l2CompletionObject : L2TauCompletion
+  leftRightActionsAreBounded : Prop
+  leftRightActionsAreBoundedReceipt : leftRightActionsAreBounded
+  H1H5CommonReducedDomainBoundedMultiplierReceipt : Receipt
+  M8LineSectionSameCutMultiplierReceipt : Receipt
+  originalMultiplierNorm : AdmittedCutStarAlgebra → ℝ
+  originalMultiplierNormNonnegative :
+    ∀ a, 0 ≤ originalMultiplierNorm a
+  originalStarOrderBound : Receipt
+  leftMultiplication :
+    AdmittedCutStarAlgebra → L2TauCompletion → L2TauCompletion
+  rightMultiplication :
+    AdmittedCutStarAlgebra → L2TauCompletion → L2TauCompletion
+  leftActionAgreesWithCutProduct :
+    ∀ a x, leftMultiplication a (coreEmbedding x) = coreEmbedding (multiply a x)
+  rightActionAgreesWithCutProduct :
+    ∀ a x, rightMultiplication a (coreEmbedding x) = coreEmbedding (multiply x a)
+  leftActionOperatorNormBound :
+    ∀ a x, L2Norm (leftMultiplication a x) ≤ originalMultiplierNorm a * L2Norm x
+  rightActionOperatorNormBound :
+    ∀ a x, L2Norm (rightMultiplication a x) ≤ originalMultiplierNorm a * L2Norm x
+  adjointActionMatchesOriginalDagger : Receipt
+  boundedInsertionsAreOriginalAdmittedInsertions : Receipt
+  noGeneralL2NormBoundAssumed : Receipt
+
+structure UGSM8SameCarrierHilbertReadout
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (L2TauCompletion PhysicalHilbert Receipt : Type*) where
+  existingPhysicalHilbert : PhysicalHilbert
+  faithfulSameCarrierReadout : L2TauCompletion → PhysicalHilbert
+  readoutIsometryAndFaithfulness : Receipt
+  M8LineSectionMultiplicationIntertwining : Receipt
+
+structure UGSM8OriginalAmplitudeData
+    (CompleteState : Type uX)
+    (AdmittedArrow : CompleteState → CompleteState → Type uArrow)
+    (UnitaryMap Amplitude AmplitudeReceipt : Type*)
+    (RotationR1Arrow : CompleteState → CompleteState → Type uRR) where
+  unitaryAction : (x y : CompleteState) → AdmittedArrow x y → UnitaryMap
+  amplitude :
+    (x y z : CompleteState) →
+      AdmittedArrow x y → AdmittedArrow y z → Amplitude
+  originalH1H5CommonReducedDomainReceipt : AmplitudeReceipt
+  sourcePreservingDiffeomorphismNaturality : AmplitudeReceipt
+  cutGluingPhaseLineNaturality : AmplitudeReceipt
+  correspondenceAssociatorAndPentagon : AmplitudeReceipt
+  rotationR1ArrowEmbedding :
+    ∀ x y, RotationR1Arrow x y → AdmittedArrow x y
+  rotationR1PhaseNaturality : AmplitudeReceipt
+
+def ugsM8OriginalAmplitudeOfH1H5
+    (CompleteState : Type uX)
+    (AdmittedArrow : CompleteState → CompleteState → Type uArrow)
+    (RotationR1Arrow : CompleteState → CompleteState → Type uRR)
+    (PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar : Type*)
+    (PentagonCoherence :
+      (x y z w v : CompleteState) →
+      AdmittedArrow x y → AdmittedArrow y z →
+      AdmittedArrow z w → AdmittedArrow w v → Type uPentagon)
+    (historyCorrespondence :
+      UGSCompleteHistoryCorrespondenceSystem CompleteState AdmittedArrow
+        PentagonCoherence)
+    (rotationR1Phase :
+      UGSRotationR1PhaseInterface CompleteState RotationR1Arrow
+        PhaseLine PhaseScalar)
+    (amplitudeData : UGSM8OriginalAmplitudeData CompleteState AdmittedArrow
+      UnitaryMap Amplitude AmplitudeReceipt RotationR1Arrow) :
+    UGSM8AdmittedAmplitudeCorrespondence CompleteState AdmittedArrow
+      RotationR1Arrow PhaseLine UnitaryMap Amplitude AmplitudeReceipt
+      PhaseScalar PentagonCoherence historyCorrespondence rotationR1Phase :=
+  { unitaryAction := amplitudeData.unitaryAction
+    amplitude := amplitudeData.amplitude
+    originalH1H5CommonReducedDomainReceipt :=
+      amplitudeData.originalH1H5CommonReducedDomainReceipt
+    sourcePreservingDiffeomorphismNaturality :=
+      amplitudeData.sourcePreservingDiffeomorphismNaturality
+    cutGluingPhaseLineNaturality := amplitudeData.cutGluingPhaseLineNaturality
+    correspondenceAssociatorAndPentagon := amplitudeData.correspondenceAssociatorAndPentagon
+    rotationR1ArrowEmbedded := amplitudeData.rotationR1ArrowEmbedding
+    rotationR1PhaseNaturalityReceipt := amplitudeData.rotationR1PhaseNaturality }
+
+/-- Chapter-10 receiving bundle keeps H1–H5, the original bounded
+multipliers, same-carrier physical Hilbert readout and admitted-arrow
+amplitude correspondence together on one source/cut. -/
+structure UGSM8Chapter10OriginalTheoremWitness
+    (H1H5 BoundedMultipliers HilbertReadout AmplitudeCorrespondence Receipt : Type*) where
+  originalH1H5CommonDomain : H1H5
+  originalBoundedLeftRightMultiplierAction : BoundedMultipliers
+  sameSourceCutPhysicalHilbertReadout : HilbertReadout
+  originalAdmittedArrowAmplitudeCorrespondence : AmplitudeCorrespondence
+  H1H5IsAmplitudeTheoremCommonDomain : Receipt
+  multiplierActionUsesOriginalH1H5CutDomain : Receipt
+  multiplierActionUsesSameL2Completion : Receipt
+  lineSectionMultiplicationIntertwinesSameCutReadout : Receipt
+  R1PhaseNotPromotedBeyondAdmittedArrowDomain : Receipt
+
+
+/-!
+## Original Theorem 8.1 and amplitude-naturality statement layer
+
+This layer keeps the original admitted arrow/cut domain and distinguishes
+source disintegration, geometric boundary receiving and quantum phase
+sewing.  It is declaration-only and does not instantiate H1–H5.
+-/
+
+/-- Four original M8 amplitude invariances on the admitted common domain. -/
+structure UGSM8OriginalCutAndAmplitudeNaturality
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut CompleteState : Type*)
+    (AdmittedDiffeomorphism AdmittedCutChange AdmittedGluing
+      AdmittedBoundaryChartFrame : Type*)
+    (Amplitude IdentityResolution MultiCutError : Type*) where
+  admittedDiffeomorphismAction :
+    AdmittedDiffeomorphism → CompleteState → CompleteState
+  admittedCutChange : AdmittedCutChange → Cut → Cut
+  gluingReassociationAction : AdmittedGluing → AdmittedGluing
+  admittedBoundaryChartFrameAction :
+    AdmittedBoundaryChartFrame → CompleteState → CompleteState
+  boundaryFrameRepresentative : AdmittedBoundaryChartFrame → AdmittedBoundaryChartFrame
+  amplitude : CompleteState → Amplitude
+  cutAmplitude : Cut → Amplitude
+  gluingAmplitude : AdmittedGluing → Amplitude
+  boundaryFrameAmplitude : AdmittedBoundaryChartFrame → Amplitude
+  identityResolution : Cut → IdentityResolution
+  identityResolutionIsAbsolutelyConvergent : Prop
+  finiteMultiCutProjectionRestorationEstimate : MultiCutError
+  admittedDiffeomorphismAmplitudeInvariance :
+    ∀ arrow state,
+      amplitude (admittedDiffeomorphismAction arrow state) = amplitude state
+  homologousCutLocationAmplitudeInvariance :
+    ∀ cutChange cut,
+      cutAmplitude (admittedCutChange cutChange cut) = cutAmplitude cut
+  gluingReparenthesizationAmplitudeInvariance :
+    ∀ gluing,
+      gluingAmplitude (gluingReassociationAction gluing) = gluingAmplitude gluing
+  boundaryChartFrameRepresentativeInvariance :
+    ∀ frame,
+      boundaryFrameAmplitude (boundaryFrameRepresentative frame) =
+        boundaryFrameAmplitude frame
+  allInvariancesUseSameAdmittedCommonDomain : Prop
+  sourceIdentityOwnerHistoryAndDenominatorRNNaturality : Prop
+  geometricBoundaryReceivingIsNotInformationHistoryBoundary : Prop
+  R3IsDirectedStateUpdateNotInvertibleArrow : Prop
+  phaseLiftIsRestrictedToOriginalAdmittedArrowDomain : Prop
+  noAdditionalCanonicalRootOrInstanceGate : Prop
+
+/-- Statement form of the original five-hypothesis M8 theorem. -/
+structure UGSM8OriginalTheorem81Statement
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (OriginalH1H5 OriginalAmplitudeNaturality : Type*) where
+  originalH1H5 : OriginalH1H5
+  originalAmplitudeNaturality : OriginalAmplitudeNaturality
+  H1CompleteSourceFisherForm : Prop
+  H2SameSourcePH02DistributionIdentity : Prop
+  H3SameRootOnShellPHADM6Receiving : Prop
+  H4SameReducedTangentFisherSymplecticPolarization : Prop
+  H5RelativeIntegralityPrequantumLineAndAdmittedLift : Prop
+  H1ThroughH5ImplyOriginalM8AmplitudeConclusion : Prop
+  originalAdmittedGroupoidScopePreserved : Prop
+  noExtraInstanceOrCanonicalRootRequirement : Prop
+
+
+end UGSLean.M8
