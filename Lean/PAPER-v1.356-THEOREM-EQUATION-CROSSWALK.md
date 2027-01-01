@@ -100,3 +100,10 @@ No Lean build was run for this inventory or for the source-level updates.
 - Each row records the exact source line, nearest paper subsection, relevant existing Lean module, actual declaration locators, and a coverage qualification. The mapping follows the source subsection headings, not a crude formula-number split.
 - The audit deliberately distinguishes carrier/receiving coverage from equation-level theorem coverage. It does not claim that all 463 formulas already have individual theorem proofs; only specifically named Lean identities are marked as equation-level declarations.
 - Together with the existing 97-row Chapters 24–25 map, all 560 tags in Chapters 19–25 now have individual audit rows; Chapters 1–18 and 26 remain outside these two formula-level files.
+
+
+## 16. Theorem 26.1 receiving-object audit — 2027-01-02
+
+The source statement remains the five-part M1–M12 input-realization theorem at v1.356 lines 8136–8149. The existing receiving chain is concrete through M1–M7 (M1–M5 same-source chain; M6 same-source M1–M5 receiving; M7 same-M6 boundary and same-root N3/Newton calibration) and through M11–M12 (same physical Hilbert, Stone generator, and PVM). M8 is source/cut indexed, and M9 carries an actual M8 line-section intertwining on that cut. M10 has its own same-mother residual-preserving product-path/cylinder extension and product-GNS factorization.
+
+The final synthesis declaration is **not** added in this pass. The verified source does not justify identifying M9's existing cut-core Hilbert completion with M10's product GNS Hilbert as one and the same object. The needed join is the actual M9-to-M10 tensor-product receiving on the original literal-disjoint pair, not a generic equality field or an extra assumed proposition. This remains a formalization task; it does not reopen the source theorem's stated closure or add a new paper hypothesis.
