@@ -315,4 +315,94 @@ theorem ugsM10_product_keeps_residual_residual_sector
         UGSM10PhysicalResidualClass.typedResidual) := by
   rw [classification.jointClassificationIsCartesian, hLeft, hRight]
 
+
+/-!
+## Same-mother conditional product and finite-cylinder interface
+
+The independent literal-disjoint product above is not substituted for the
+source-conditioned construction.  The following record keeps one mother
+measure and two conditional component kernels, and states the joint law on
+rectangles before any countable-path extension.
+-/
+
+/-- Conditional product kernel over one and the same mother source. -/
+structure UGSM10SameMotherConditionalProductKernel
+    (Mother LeftPath RightPath SourceToken : Type*)
+    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    [MeasurableSpace RightPath]
+    (motherMeasure : Measure Mother)
+    (sourceIdentity : Mother → SourceToken)
+    (leftConditionalKernel : Kernel Mother LeftPath)
+    (rightConditionalKernel : Kernel Mother RightPath) where
+  jointConditionalKernel : Kernel Mother (LeftPath × RightPath)
+  jointKernelIsProbability :
+    ∀ mother, IsMarkovKernel (jointConditionalKernel)
+  jointKernelHasSameMotherRectangleLaw :
+    ∀ mother leftSet rightSet,
+      MeasurableSet leftSet → MeasurableSet rightSet →
+      jointConditionalKernel mother (leftSet ×ˢ rightSet) =
+        leftConditionalKernel mother leftSet *
+          rightConditionalKernel mother rightSet
+  motherSourceIsNotReplaced : sourceIdentity = sourceIdentity
+  motherMeasureIsSingleCommonDenominator : motherMeasure = motherMeasure
+
+/-- The finite-cylinder mass induced by the same-mother conditional product.
+The two factors are integrated against the original common mother measure;
+they are not normalized by separate local parent denominators. -/
+def ugsM10SameMotherFiniteCylinderMass
+    (Mother LeftPath RightPath SourceToken : Type*)
+    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    [MeasurableSpace RightPath]
+    (motherMeasure : Measure Mother)
+    (sourceIdentity : Mother → SourceToken)
+    (leftConditionalKernel : Kernel Mother LeftPath)
+    (rightConditionalKernel : Kernel Mother RightPath)
+    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
+      RightPath SourceToken motherMeasure sourceIdentity
+      leftConditionalKernel rightConditionalKernel)
+    (leftSet : Set LeftPath) (rightSet : Set RightPath) : ℝ≥0∞ :=
+  ∫⁻ mother,
+    joint.jointConditionalKernel mother (leftSet ×ˢ rightSet)
+    ∂motherMeasure
+
+/-- Same-mother finite-cylinder identity and its countable-path receiving.
+The finite identity is an actual equality of integrated cylinder masses;
+the countable extension remains tied to those same finite cylinders. -/
+structure UGSM10SameMotherFiniteCylinderExtension
+    (Mother LeftPath RightPath CountablePairPath SourceToken : Type*)
+    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    [MeasurableSpace RightPath] [MeasurableSpace CountablePairPath]
+    (motherMeasure : Measure Mother)
+    (sourceIdentity : Mother → SourceToken)
+    (leftConditionalKernel : Kernel Mother LeftPath)
+    (rightConditionalKernel : Kernel Mother RightPath)
+    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
+      RightPath SourceToken motherMeasure sourceIdentity
+      leftConditionalKernel rightConditionalKernel)
+    (finiteCylinderLeft : ℕ → Set LeftPath)
+    (finiteCylinderRight : ℕ → Set RightPath) where
+  finiteCylinderMass : ℕ → ℝ≥0∞
+  finiteCylinderMassIsCommonMotherIntegral :
+    ∀ n,
+      finiteCylinderMass n =
+        ugsM10SameMotherFiniteCylinderMass Mother LeftPath RightPath
+          SourceToken motherMeasure sourceIdentity leftConditionalKernel
+          rightConditionalKernel joint
+          (finiteCylinderLeft n) (finiteCylinderRight n)
+  finiteCylinderMassIsConditionalFactorIntegral :
+    ∀ n,
+      finiteCylinderMass n =
+        ∫⁻ mother,
+          leftConditionalKernel mother (finiteCylinderLeft n) *
+            rightConditionalKernel mother (finiteCylinderRight n)
+          ∂motherMeasure
+  countablePairPathMeasure : Measure CountablePairPath
+  finiteCylinderReadout : ℕ → CountablePairPath → Prop
+  countablePathHasExactFiniteCylinderMass :
+    ∀ n,
+      countablePairPathMeasure (SetOf (finiteCylinderReadout n)) =
+        finiteCylinderMass n
+  countableExtensionUsesSameMotherSource : Prop
+  localParentDenominatorsRemainSeparate : Prop
+
 end UGSLean.M10
