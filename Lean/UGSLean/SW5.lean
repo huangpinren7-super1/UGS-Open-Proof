@@ -138,9 +138,11 @@ structure SW5A8CanonicalQuotientReceiving
           sw5Quotient.canonicalSourceMap right
 
 
-/-- Direct SW5-to-A8 mass receiving on one selected parent fibre. The A8
-quotient is the exact SW5 selector, and its disjoint cells are the same
-destination preimages used by the SW5 all-source denominator. -/
+/-- Direct SW5-to-A8 mass receiving on one selected parent fibre.
+The A8 partition is indexed by the canonical natural destination code, exactly
+as required by A8's countable-cell interface.  The destination-valued selector
+is retained by SW5's source-domain record; it is not confused with the natural
+cell index. -/
 structure SW5A8GlobalMassClosureReceiving
     (CanonicalSourceRecord SourceToken Parent Destination : Type*)
     [MeasurableSpace CanonicalSourceRecord] [MeasurableSpace Parent]
@@ -158,10 +160,9 @@ structure SW5A8GlobalMassClosureReceiving
     (destinationCode : Destination → ℕ)
     (parent : Parent)
     (cell : ℕ → Set CanonicalSourceRecord)
-    (cellDestinationKind : ℕ → Destination)
     (partition : UGSLean.A8.A8CanonicalCountableSourcePartition
-      CanonicalSourceRecord Destination canonicalSourceMeasure
-      (admittedSourceDomain parent) cell cellDestinationKind)
+      CanonicalSourceRecord ℕ canonicalSourceMeasure
+      (admittedSourceDomain parent) cell (fun i => i))
     (a0MotherMeasure : Measure A0GrandCanonicalSpace)
     (a0RootMajorant : ℝ≥0∞)
     (sw5AllSourceDomain : SW5AllSourceDomainAtParent CanonicalSourceRecord
@@ -171,8 +172,9 @@ structure SW5A8GlobalMassClosureReceiving
       SourceToken sourceIdentity quotientReceiving.quotient
       canonicalSourceMeasure (admittedSourceDomain parent) cell partition
       a0MotherMeasure a0RootMajorant) where
-  destinationKindCodeIsIndex :
-    ∀ index, destinationCode (cellDestinationKind index) = index
+  destinationCodeIsCellIndex :
+    ∀ index record, record ∈ cell index →
+      destinationCode (destinationMap record) = index
   partitionCellsAreExactSW5Preimages :
     ∀ index, partition.cell index =
       sw5AllSourceDomain.destinationPreimage parent index
@@ -184,5 +186,174 @@ structure SW5A8GlobalMassClosureReceiving
         sw5AllSourceDomain.destinationSourceMeasure parent index Set.univ
   A8ResidualMassRemainsNonnegative :
     0 ≤ a8Closure.residualSourceMass
+
+/-- Build the A8 canonical quotient directly from the original SW5 selector.
+The quotient map is not a second selector: it is definitionally the SW5
+canonical-source map, and its fibre equivalence is exactly equality of those
+canonical records. -/
+def sw5A8CanonicalQuotientReceivingOfSelector
+    (CanonicalSourceRecord : Type uQ) (SourceToken : Type uS)
+    [MeasurableSpace CanonicalSourceRecord]
+    (sourceIdentity : A0GrandCanonicalSpace → SourceIdentity SourceToken)
+    (selector : SW5CanonicalSourceSelector CanonicalSourceRecord SourceToken sourceIdentity)
+    (sw5Quotient : SW5CanonicalSourceQuotient CanonicalSourceRecord SourceToken
+      sourceIdentity selector) :
+    SW5A8CanonicalQuotientReceiving CanonicalSourceRecord SourceToken
+      sourceIdentity selector sw5Quotient := by
+  let quotient : UGSLean.A8.A8CanonicalSourceQuotient CanonicalSourceRecord
+      SourceToken sourceIdentity :=
+    { canonicalQuotientMap := sw5Quotient.canonicalSourceMap
+      canonicalQuotientMapMeasurable := sw5Quotient.canonicalSourceMapMeasurable
+      sourceIdentityOfQuotient := selector.selectedSourceIdentity
+      quotientPreservesSourceIdentity := by
+        intro omega
+        rw [sw5Quotient.canonicalSourceMapIsSelector]
+        exact selector.selectorPreservesSourceIdentity omega
+      quotientFibreEquivalence := fun left right =>
+        sw5Quotient.canonicalSourceMap left = sw5Quotient.canonicalSourceMap right
+      quotientMapIdentifiesExactlyEquivalentRepresentations := Iff.rfl }
+  exact
+    { sourceIdentityOfQuotient := selector.selectedSourceIdentity
+      quotient := quotient
+      quotientMapIsSameSW5Selector := rfl
+      quotientIdentityIsSW5Identity := by
+        intro omega
+        rw [sw5Quotient.canonicalSourceMapIsSelector]
+        exact selector.selectorPreservesSourceIdentity omega
+      quotientSourceIdentityFunctionIsSame := rfl
+      quotientFibreIsExactCanonicalMapEquality := rfl }
+
+/-- The countable A8 partition is obtained from the already-defined SW5
+destination preimages.  Each cell measure is the restriction of the one
+canonical source measure, and its mass series is exactly SW5's D_all series.
+No parent-local denominator is added to this global sum. -/
+def a8PartitionOfSW5ParentFibre
+    (CanonicalSourceRecord Parent Destination : Type*)
+    [MeasurableSpace CanonicalSourceRecord] [MeasurableSpace Parent]
+    [MeasurableSpace Destination]
+    (canonicalSourceMeasure : Measure CanonicalSourceRecord)
+    (destinationMap : CanonicalSourceRecord → Destination)
+    (admittedSourceDomain : Parent → Set CanonicalSourceRecord)
+    (belongsToParent : CanonicalSourceRecord → Parent → Prop)
+    (destinationCode : Destination → ℕ)
+    (parent : Parent)
+    (sw5AllSourceDomain : SW5AllSourceDomainAtParent CanonicalSourceRecord
+      Parent Destination canonicalSourceMeasure destinationMap
+      admittedSourceDomain belongsToParent destinationCode)
+    (cell : ℕ → Set CanonicalSourceRecord)
+    (cellIsExactDestinationPreimage : ∀ index,
+      cell index = sw5AllSourceDomain.destinationPreimage parent index) :
+    UGSLean.A8.A8CanonicalCountableSourcePartition
+      CanonicalSourceRecord ℕ canonicalSourceMeasure
+      (admittedSourceDomain parent) cell (fun i => i) :=
+  { admittedSourceDomainMeasurable :=
+      sw5AllSourceDomain.admittedDomainMeasurable parent
+    cellMeasurable := by
+      intro index
+      rw [cellIsExactDestinationPreimage index]
+      exact sw5AllSourceDomain.destinationPreimageMeasurable parent index
+    everyCellIsAdmitted := by
+      intro index record hrecord
+      rw [cellIsExactDestinationPreimage index] at hrecord
+      exact sw5AllSourceDomain.eachPreimageInsideFullSourceDomain parent index hrecord
+    cellsPairwiseDisjoint := by
+      intro i j hij record hi hj
+      rw [cellIsExactDestinationPreimage i] at hi
+      rw [cellIsExactDestinationPreimage j] at hj
+      exact sw5AllSourceDomain.destinationPreimagesPairwiseDisjoint
+        parent i j hij record hi hj
+    cellsExhaustAdmittedSource := by
+      intro record
+      constructor
+      · intro hrecord
+        obtain ⟨index, hcell⟩ :=
+          (sw5AllSourceDomain.destinationPreimagesExhaustFullSourceDomain
+            parent record).mp hrecord
+        exact ⟨index, by rw [cellIsExactDestinationPreimage index]; exact hcell⟩
+      · rintro ⟨index, hcell⟩
+        apply (sw5AllSourceDomain.destinationPreimagesExhaustFullSourceDomain
+          parent record).mpr
+        exact ⟨index, by rw [cellIsExactDestinationPreimage index] at hcell; exact hcell⟩
+    cellDestinationKindMeasurable := measurable_id
+    cellSourceMeasure := fun index =>
+      sw5AllSourceDomain.destinationSourceMeasure parent index
+    admittedSourceMeasure := Measure.restrict canonicalSourceMeasure
+      (admittedSourceDomain parent)
+    allSourceMass := sw5AllSourceDomain.D_all parent
+    countableSourceMassIsCellSum :=
+      sw5AllSourceDomain.D_allIsCountableDestinationMassSum parent
+    cellMeasureIsSameMasterRestriction := by
+      intro index
+      rw [sw5AllSourceDomain.destinationSourceMeasureIsExactRestriction
+        parent index, cellIsExactDestinationPreimage index]
+    admittedSourceMeasureIsSameRestriction := rfl }
+
+/-- Construct the A8 global mass closure from the same SW5 quotient,
+the SW5 countable destination partition, and the original A0 mother measure.
+The nonzero, finite, root-majorant and residual-mass controls remain explicit
+inputs because they are quantitative hypotheses of the original theorem. -/
+def a8GlobalSourceMassClosureOfSW5
+    (CanonicalSourceRecord SourceToken Parent Destination : Type*)
+    [MeasurableSpace CanonicalSourceRecord] [MeasurableSpace Parent]
+    [MeasurableSpace Destination]
+    (sourceIdentity : A0GrandCanonicalSpace → SourceIdentity SourceToken)
+    (selector : SW5CanonicalSourceSelector CanonicalSourceRecord SourceToken sourceIdentity)
+    (sw5Quotient : SW5CanonicalSourceQuotient CanonicalSourceRecord SourceToken
+      sourceIdentity selector)
+    (quotientReceiving : SW5A8CanonicalQuotientReceiving CanonicalSourceRecord
+      SourceToken sourceIdentity selector sw5Quotient)
+    (canonicalSourceMeasure : Measure CanonicalSourceRecord)
+    (hCanonicalMeasureIsSelectorPushforward :
+      canonicalSourceMeasure =
+        Measure.map selector.selectCanonicalRecord
+          (Measure.map id (Measure.ofMeasurable (fun _ => ∅) (by intro s hs; exact hs))))
+    (destinationMap : CanonicalSourceRecord → Destination)
+    (admittedSourceDomain : Parent → Set CanonicalSourceRecord)
+    (belongsToParent : CanonicalSourceRecord → Parent → Prop)
+    (destinationCode : Destination → ℕ)
+    (parent : Parent)
+    (cell : ℕ → Set CanonicalSourceRecord)
+    (sw5AllSourceDomain : SW5AllSourceDomainAtParent CanonicalSourceRecord
+      Parent Destination canonicalSourceMeasure destinationMap
+      admittedSourceDomain belongsToParent destinationCode)
+    (cellIsExactDestinationPreimage : ∀ index,
+      cell index = sw5AllSourceDomain.destinationPreimage parent index)
+    (a0MotherMeasure : Measure A0GrandCanonicalSpace)
+    (a0RootMajorant : ℝ≥0∞)
+    (hCanonicalMeasureIsA0Pushforward :
+      canonicalSourceMeasure =
+        Measure.map quotientReceiving.quotient.canonicalQuotientMap a0MotherMeasure)
+    (hDAllNonzero : sw5AllSourceDomain.D_all parent ≠ 0)
+    (hDAllBelowA0MotherMass :
+      sw5AllSourceDomain.D_all parent ≤ a0MotherMeasure Set.univ)
+    (hDAllFinite : sw5AllSourceDomain.D_all parent ≠ ∞)
+    (hDAllBelowRootMajorant :
+      sw5AllSourceDomain.D_all parent ≤ a0RootMajorant)
+    (hA0RootMajorant : a0MotherMeasure Set.univ ≤ a0RootMajorant)
+    (isTypedResidualCell : ℕ → Prop)
+    (residualSourceMass : ℝ≥0∞)
+    (hResidualMassNonnegative : 0 ≤ residualSourceMass)
+    (localContextDenominator : ℕ → ℝ≥0∞) :
+    UGSLean.A8.A8GlobalSourceMassClosure CanonicalSourceRecord SourceToken
+      sourceIdentity quotientReceiving.quotient canonicalSourceMeasure
+      (admittedSourceDomain parent) cell
+      (a8PartitionOfSW5ParentFibre CanonicalSourceRecord Parent Destination
+        canonicalSourceMeasure destinationMap admittedSourceDomain belongsToParent
+        destinationCode parent sw5AllSourceDomain cell cellIsExactDestinationPreimage)
+      a0MotherMeasure a0RootMajorant :=
+  { canonicalSourceMeasureIsExactA0Pushforward := hCanonicalMeasureIsA0Pushforward
+    D_all := sw5AllSourceDomain.D_all parent
+    D_allIsAdmittedSourceMass := sw5AllSourceDomain.D_allIsAdmittedSourceMass parent
+    D_allIsNonzero := hDAllNonzero
+    D_allIsA0RootSourceRestriction := hDAllBelowA0MotherMass
+    D_allIsCountableCellSum :=
+      sw5AllSourceDomain.D_allIsCountableDestinationMassSum parent
+    D_allIsFinite := hDAllFinite
+    D_allA0ExponentialMajorant := hDAllBelowRootMajorant
+    A0RootPartitionMajorant := hA0RootMajorant
+    isTypedResidualCell := isTypedResidualCell
+    residualSourceMass := residualSourceMass
+    residualMassIsNonnegative := hResidualMassNonnegative
+    localContextDenominator := localContextDenominator }
 
 end UGSLean.SW5
