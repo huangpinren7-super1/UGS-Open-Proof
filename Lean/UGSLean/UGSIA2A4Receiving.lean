@@ -104,6 +104,7 @@ theorem a2A4_sameUGSISuccessor
     {source : UGSLean.Source.SourceIdentity SourceToken}
     [MeasurableSpace CompleteState] [MeasurableSpace ObservationValue]
     [MeasurableSpace PrimitiveMark] [MeasurableSpace Destination]
+    [MeasurableSpace (UGSLean.Source.SourceIdentity SourceToken)]
     [MeasurableSpace PrimitiveDraw] [∀ f, MeasurableSpace (View f)]
     (psc : UGSLean.UGSI.UGSI_PrimitiveSelfClosureConditions
       SourceToken CompleteState ObservationValue PrimitiveMark Destination
