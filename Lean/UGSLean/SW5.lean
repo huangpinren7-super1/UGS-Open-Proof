@@ -303,10 +303,6 @@ def a8GlobalSourceMassClosureOfSW5
     (quotientReceiving : SW5A8CanonicalQuotientReceiving CanonicalSourceRecord
       SourceToken sourceIdentity selector sw5Quotient)
     (canonicalSourceMeasure : Measure CanonicalSourceRecord)
-    (hCanonicalMeasureIsSelectorPushforward :
-      canonicalSourceMeasure =
-        Measure.map selector.selectCanonicalRecord
-          (Measure.map id (Measure.ofMeasurable (fun _ => ∅) (by intro s hs; exact hs))))
     (destinationMap : CanonicalSourceRecord → Destination)
     (admittedSourceDomain : Parent → Set CanonicalSourceRecord)
     (belongsToParent : CanonicalSourceRecord → Parent → Prop)
@@ -319,10 +315,10 @@ def a8GlobalSourceMassClosureOfSW5
     (cellIsExactDestinationPreimage : ∀ index,
       cell index = sw5AllSourceDomain.destinationPreimage parent index)
     (a0MotherMeasure : Measure A0GrandCanonicalSpace)
-    (a0RootMajorant : ℝ≥0∞)
-    (hCanonicalMeasureIsA0Pushforward :
+    (hCanonicalMeasureIsSelectorPushforward :
       canonicalSourceMeasure =
-        Measure.map quotientReceiving.quotient.canonicalQuotientMap a0MotherMeasure)
+        Measure.map selector.selectCanonicalRecord a0MotherMeasure)
+    (a0RootMajorant : ℝ≥0∞)
     (hDAllNonzero : sw5AllSourceDomain.D_all parent ≠ 0)
     (hDAllBelowA0MotherMass :
       sw5AllSourceDomain.D_all parent ≤ a0MotherMeasure Set.univ)
@@ -341,7 +337,10 @@ def a8GlobalSourceMassClosureOfSW5
         canonicalSourceMeasure destinationMap admittedSourceDomain belongsToParent
         destinationCode parent sw5AllSourceDomain cell cellIsExactDestinationPreimage)
       a0MotherMeasure a0RootMajorant :=
-  { canonicalSourceMeasureIsExactA0Pushforward := hCanonicalMeasureIsA0Pushforward
+  { canonicalSourceMeasureIsExactA0Pushforward := by
+      rw [quotientReceiving.quotientMapIsSameSW5Selector,
+        sw5Quotient.canonicalSourceMapIsSelector]
+      exact hCanonicalMeasureIsSelectorPushforward
     D_all := sw5AllSourceDomain.D_all parent
     D_allIsAdmittedSourceMass := sw5AllSourceDomain.D_allIsAdmittedSourceMass parent
     D_allIsNonzero := hDAllNonzero
