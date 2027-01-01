@@ -406,4 +406,94 @@ structure UGSM10SameMotherFiniteCylinderExtension
       countablePathSourceIdentity path =
         sourceIdentity (countablePathMother path)
 
+
+/-- The integrated finite-cylinder identity follows directly from the
+pointwise rectangle identity of the joint conditional kernel. -/
+theorem ugsM10_sameMother_finiteCylinder_integral_eq
+    (Mother LeftPath RightPath SourceToken : Type*)
+    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    [MeasurableSpace RightPath]
+    (motherMeasure : Measure Mother)
+    (sourceIdentity : Mother → SourceToken)
+    (leftConditionalKernel : Kernel Mother LeftPath)
+    (rightConditionalKernel : Kernel Mother RightPath)
+    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
+      RightPath SourceToken motherMeasure sourceIdentity
+      leftConditionalKernel rightConditionalKernel)
+    (leftSet : Set LeftPath) (rightSet : Set RightPath)
+    (hLeft : MeasurableSet leftSet) (hRight : MeasurableSet rightSet) :
+    (∫⁻ mother,
+      joint.jointConditionalKernel mother (leftSet ×ˢ rightSet)
+      ∂motherMeasure) =
+    (∫⁻ mother,
+      leftConditionalKernel mother leftSet *
+        rightConditionalKernel mother rightSet
+      ∂motherMeasure) := by
+  apply lintegral_congr
+  intro mother
+  exact joint.jointKernelHasSameMotherRectangleLaw
+    mother leftSet rightSet hLeft hRight
+
+/-- Construct the finite-cylinder portion of the M10 same-mother extension.
+The integrated factorization is discharged from the common conditional
+kernel; the countable extension is required to realize those exact cylinder
+masses on its own path carrier. -/
+def ugsM10SameMotherFiniteCylinderExtensionOfKernel
+    (Mother LeftPath RightPath CountablePairPath SourceToken : Type*)
+    [MeasurableSpace Mother] [MeasurableSpace LeftPath]
+    [MeasurableSpace RightPath] [MeasurableSpace CountablePairPath]
+    (motherMeasure : Measure Mother)
+    (sourceIdentity : Mother → SourceToken)
+    (leftConditionalKernel : Kernel Mother LeftPath)
+    (rightConditionalKernel : Kernel Mother RightPath)
+    (joint : UGSM10SameMotherConditionalProductKernel Mother LeftPath
+      RightPath SourceToken motherMeasure sourceIdentity
+      leftConditionalKernel rightConditionalKernel)
+    (finiteCylinderLeft : ℕ → Set LeftPath)
+    (finiteCylinderRight : ℕ → Set RightPath)
+    (hLeftMeasurable : ∀ n, MeasurableSet (finiteCylinderLeft n))
+    (hRightMeasurable : ∀ n, MeasurableSet (finiteCylinderRight n))
+    (countablePairPathMeasure : Measure CountablePairPath)
+    (finiteCylinderReadout : ℕ → CountablePairPath → Prop)
+    (hCountablePathHasExactFiniteCylinderMass :
+      ∀ n,
+        countablePairPathMeasure (SetOf (finiteCylinderReadout n)) =
+          ∫⁻ mother,
+            joint.jointConditionalKernel mother
+              (finiteCylinderLeft n ×ˢ finiteCylinderRight n)
+            ∂motherMeasure)
+    (countablePathMother : CountablePairPath → Mother)
+    (countablePathSourceIdentity : CountablePairPath → SourceToken)
+    (hCountablePathSourceIdentity :
+      ∀ path,
+        countablePathSourceIdentity path =
+          sourceIdentity (countablePathMother path)) :
+    UGSM10SameMotherFiniteCylinderExtension Mother LeftPath RightPath
+      CountablePairPath SourceToken motherMeasure sourceIdentity
+      leftConditionalKernel rightConditionalKernel joint
+      finiteCylinderLeft finiteCylinderRight :=
+  { finiteCylinderMass := fun n =>
+      ugsM10SameMotherFiniteCylinderMass Mother LeftPath RightPath
+        SourceToken motherMeasure sourceIdentity leftConditionalKernel
+        rightConditionalKernel joint
+        (finiteCylinderLeft n) (finiteCylinderRight n)
+    finiteCylinderMassIsCommonMotherIntegral := by
+      intro n
+      rfl
+    finiteCylinderMassIsConditionalFactorIntegral := by
+      intro n
+      exact ugsM10_sameMother_finiteCylinder_integral_eq
+        Mother LeftPath RightPath SourceToken motherMeasure sourceIdentity
+        leftConditionalKernel rightConditionalKernel joint
+        (finiteCylinderLeft n) (finiteCylinderRight n)
+        (hLeftMeasurable n) (hRightMeasurable n)
+    countablePairPathMeasure := countablePairPathMeasure
+    finiteCylinderReadout := finiteCylinderReadout
+    countablePathHasExactFiniteCylinderMass := by
+      intro n
+      rw [hCountablePathHasExactFiniteCylinderMass n]
+    countablePathMother := countablePathMother
+    countablePathSourceIdentity := countablePathSourceIdentity
+    countablePathSourceIdentityIsMotherIdentity := hCountablePathSourceIdentity }
+
 end UGSLean.M10
