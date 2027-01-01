@@ -335,16 +335,13 @@ structure UGSM10SameMotherConditionalProductKernel
     (leftConditionalKernel : Kernel Mother LeftPath)
     (rightConditionalKernel : Kernel Mother RightPath) where
   jointConditionalKernel : Kernel Mother (LeftPath × RightPath)
-  jointKernelIsProbability :
-    ∀ mother, IsMarkovKernel (jointConditionalKernel)
+  jointKernelIsProbability : IsMarkovKernel jointConditionalKernel
   jointKernelHasSameMotherRectangleLaw :
     ∀ mother leftSet rightSet,
       MeasurableSet leftSet → MeasurableSet rightSet →
       jointConditionalKernel mother (leftSet ×ˢ rightSet) =
         leftConditionalKernel mother leftSet *
           rightConditionalKernel mother rightSet
-  motherSourceIsNotReplaced : sourceIdentity = sourceIdentity
-  motherMeasureIsSingleCommonDenominator : motherMeasure = motherMeasure
 
 /-- The finite-cylinder mass induced by the same-mother conditional product.
 The two factors are integrated against the original common mother measure;
@@ -402,7 +399,11 @@ structure UGSM10SameMotherFiniteCylinderExtension
     ∀ n,
       countablePairPathMeasure (SetOf (finiteCylinderReadout n)) =
         finiteCylinderMass n
-  countableExtensionUsesSameMotherSource : Prop
-  localParentDenominatorsRemainSeparate : Prop
+  countablePathMother : CountablePairPath → Mother
+  countablePathSourceIdentity : CountablePairPath → SourceToken
+  countablePathSourceIdentityIsMotherIdentity :
+    ∀ path,
+      countablePathSourceIdentity path =
+        sourceIdentity (countablePathMother path)
 
 end UGSLean.M10
