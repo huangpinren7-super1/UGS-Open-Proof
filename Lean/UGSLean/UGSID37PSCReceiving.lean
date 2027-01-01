@@ -347,6 +347,28 @@ def psc5Input
     repeatedOccurrenceDoesNotReintegrate :=
       psc.PSC5RepeatedOccurrencesDoNotRepeatPrimitiveOwnerIntegration }
 
+/-- PSC-6: named receiving of the common primitive draw and its
+Borel/projective regularity package.  This is definitionally the original
+PSC-6 payload; it introduces no second primitive draw or additional premise. -/
+def psc6Input
+    {SourceToken CompleteState ObservationValue PrimitiveMark Destination
+      SourceFamily OwnerLedger DenominatorPayload RNProvenance BorelViewIndex
+      PrimitiveDraw FiniteViewFamily : Type*}
+    {View : FiniteViewFamily → Type*}
+    {ViewRefinement : FiniteViewFamily → FiniteViewFamily → Type*}
+    {source : UGSLean.Source.SourceIdentity SourceToken}
+    [MeasurableSpace CompleteState] [MeasurableSpace ObservationValue]
+    [MeasurableSpace PrimitiveMark] [MeasurableSpace Destination]
+    [MeasurableSpace PrimitiveDraw] [∀ f, MeasurableSpace (View f)]
+    (psc : UGSI_PrimitiveSelfClosureConditions SourceToken CompleteState
+      ObservationValue PrimitiveMark Destination SourceFamily OwnerLedger
+      DenominatorPayload RNProvenance BorelViewIndex PrimitiveDraw
+      FiniteViewFamily View ViewRefinement source) :
+    D37PSC6BorelProjectiveRegularity CompleteState PrimitiveDraw
+      FiniteViewFamily View ViewRefinement :=
+  psc.PSC6CommonPrimitiveDraw
+
+
 /-- The six typed PSC inputs are now the six fields of one D37 primitive
 self-closure record; no PSC slot is supplied independently. -/
 noncomputable def ugsiToD37PrimitiveSelfClosure
@@ -382,7 +404,7 @@ noncomputable def ugsiToD37PrimitiveSelfClosure
     destinationTagMeasurable := psc.destinationTagIsBorel
     psc4CompleteDestinationRow := psc4Input psc
     psc5OwnerMeasureIntegrity := psc5Input psc
-    psc6BorelProjectiveRegularity := psc.PSC6CommonPrimitiveDraw }
+    psc6BorelProjectiveRegularity := psc6Input psc }
 
 
 /-- Build one source-native D37 admission directly from the six typed PSC
