@@ -210,4 +210,90 @@ structure UGSM8OriginalTheorem81Statement
   noExtraInstanceOrCanonicalRootRequirement : Prop
 
 
+/-- The literal H1--H5 premise bundle, expressed from the data carried by
+the original same-source/same-cut package. This names the hypotheses rather
+than leaving them as five unrelated proposition placeholders. -/
+def UGSM8OriginalH1H5Premises
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cut : Type uC} {cut : Cut}
+    {CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift Receipt : Type*}
+    (h : UGSM8OriginalH1H5 SourceToken source Cut cut
+      CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift Receipt) : Prop :=
+  Nonempty h.commonReducedBase ∧
+  Nonempty h.commonReducedTangent ∧
+  Nonempty h.H1CompleteSourceFisherForm ∧
+  Nonempty h.H1PositiveFisherReceipt ∧
+  Nonempty h.H2SameSourcePH02DistributionIdentity ∧
+  Nonempty h.H3SameSourceOnShellPHADM6Receiving ∧
+  Nonempty h.H4SameTangentFisherM6Polarization ∧
+  Nonempty h.H4PositiveMetricAndNondegenerateSymplecticReceipt ∧
+  Nonempty h.H5RelativeIntegralityReceipt ∧
+  Nonempty h.H5PrequantumLine ∧
+  Nonempty h.H5PrequantumConnection ∧
+  (∀ arrow, Nonempty (h.H5ConnectionPreservingLift arrow)) ∧
+  Nonempty h.H5LiftPreservesComposition ∧
+  Nonempty h.H5NormalizedU1ComparisonCocycle
+
+/-- The four amplitude naturalities and the original convergence/domain
+restrictions, stated as one explicit M8 conclusion on the admitted domain. -/
+def UGSM8OriginalAmplitudeNaturalityConclusion
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cut CompleteState : Type*}
+    {AdmittedDiffeomorphism AdmittedCutChange AdmittedGluing
+      AdmittedBoundaryChartFrame Amplitude IdentityResolution
+      MultiCutError : Type*}
+    (n : UGSM8OriginalCutAndAmplitudeNaturality SourceToken source
+      Cut CompleteState AdmittedDiffeomorphism AdmittedCutChange
+      AdmittedGluing AdmittedBoundaryChartFrame Amplitude
+      IdentityResolution MultiCutError) : Prop :=
+  (∀ arrow state,
+    n.amplitude (n.admittedDiffeomorphismAction arrow state) = n.amplitude state) ∧
+  (∀ cutChange cut,
+    n.cutAmplitude (n.admittedCutChange cutChange cut) = n.cutAmplitude cut) ∧
+  (∀ gluing,
+    n.gluingAmplitude (n.gluingReassociationAction gluing) = n.gluingAmplitude gluing) ∧
+  (∀ frame,
+    n.boundaryFrameAmplitude (n.boundaryFrameRepresentative frame) =
+      n.boundaryFrameAmplitude frame) ∧
+  n.identityResolutionIsAbsolutelyConvergent ∧
+  n.allInvariancesUseSameAdmittedCommonDomain ∧
+  n.sourceIdentityOwnerHistoryAndDenominatorRNNaturality ∧
+  n.geometricBoundaryReceivingIsNotInformationHistoryBoundary ∧
+  n.R3IsDirectedStateUpdateNotInvertibleArrow ∧
+  n.phaseLiftIsRestrictedToOriginalAdmittedArrowDomain ∧
+  n.noAdditionalCanonicalRootOrInstanceGate
+
+/-- Typed theorem contract for the original M8 Theorem 8.1: its premise is
+the actual H1--H5 package, its conclusion is the four original amplitude
+naturality statements, and both are indexed by the same source and cut.
+This is a statement/interface declaration, not a fabricated proof. -/
+structure UGSM8OriginalTheorem81TypedStatement
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cut : Type uC} {cut : Cut}
+    {CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift Receipt : Type*}
+    {CompleteState : Type*}
+    {AdmittedDiffeomorphism AdmittedCutChange AdmittedGluing
+      AdmittedBoundaryChartFrame Amplitude IdentityResolution
+      MultiCutError : Type*}
+    (h1h5 : UGSM8OriginalH1H5 SourceToken source Cut cut
+      CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift Receipt)
+    (naturality : UGSM8OriginalCutAndAmplitudeNaturality SourceToken source
+      Cut CompleteState AdmittedDiffeomorphism AdmittedCutChange
+      AdmittedGluing AdmittedBoundaryChartFrame Amplitude
+      IdentityResolution MultiCutError) where
+  sameSourceAndCutIdentity : Prop
+  H1ThroughH5ImplyOriginalAmplitudeNaturality :
+    UGSM8OriginalH1H5Premises h1h5 →
+      UGSM8OriginalAmplitudeNaturalityConclusion naturality
+  originalAdmittedGroupoidScopePreserved : Prop
+  noExtraInstanceOrCanonicalRootRequirement : Prop
+
 end UGSLean.M8
