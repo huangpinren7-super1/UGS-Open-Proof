@@ -92,3 +92,11 @@ No Lean build was run for this inventory or for the source-level updates.
 - `Lean/PAPER-v1.356-FORMULA-DECLARATION-MAP-24-25.md` now enumerates all 97 individual tags in Chapters 24–25, each with the exact source line and the relevant existing declaration family.
 - This closes the formula inventory/mapping pass for M9–M12. It is intentionally a declaration-family crosswalk rather than a proof-verification report; explicit witness inputs and conditional analytic estimates remain identified as such.
 - The remaining formula-level pass is Chapters 19–23 (463 tags). No claim is made that those 463 are individually mapped by the chapter routing in §2.
+
+
+## 15. Formula-level declaration audit — Chapters 19–23 (2027-01-02)
+
+- Added `Lean/PAPER-v1.356-FORMULA-DECLARATION-MAP-19-23.md` with 463 individual rows, one for each formula tag (19.1–19.108, 20.1–20.117, 21.1–21.77, 22.1–22.84, 23.1–23.77).
+- Each row records the exact source line, nearest paper subsection, relevant existing Lean module, actual declaration locators, and a coverage qualification. The mapping follows the source subsection headings, not a crude formula-number split.
+- The audit deliberately distinguishes carrier/receiving coverage from equation-level theorem coverage. It does not claim that all 463 formulas already have individual theorem proofs; only specifically named Lean identities are marked as equation-level declarations.
+- Together with the existing 97-row Chapters 24–25 map, all 560 tags in Chapters 19–25 now have individual audit rows; Chapters 1–18 and 26 remain outside these two formula-level files.
