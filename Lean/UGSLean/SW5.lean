@@ -505,4 +505,61 @@ def a8GlobalSourceMassClosureOfSW5FiniteA0
     hDAllBelowA0MotherMass le_rfl isTypedResidualCell residualSourceMass
     (zero_le residualSourceMass) localContextDenominator
 
+
+/-- Fully A0-majorant-driven version: the finite-mother receipt used by the
+A8 closure is constructed from the original factorial exponential-series
+majorant already present in A0. -/
+noncomputable def a8GlobalSourceMassClosureOfSW5FactorialMajorant
+    (CanonicalSourceRecord SourceToken Parent Destination : Type*)
+    [MeasurableSpace CanonicalSourceRecord] [MeasurableSpace Parent]
+    [MeasurableSpace Destination]
+    (sourceIdentity : A0GrandCanonicalSpace → SourceIdentity SourceToken)
+    (selector : SW5CanonicalSourceSelector CanonicalSourceRecord SourceToken sourceIdentity)
+    (sw5Quotient : SW5CanonicalSourceQuotient CanonicalSourceRecord SourceToken
+      sourceIdentity selector)
+    (quotientReceiving : SW5A8CanonicalQuotientReceiving CanonicalSourceRecord
+      SourceToken sourceIdentity selector sw5Quotient)
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (hFactorialMajorantFinite :
+      (∑' n : ℕ, (a0FactorialWeight epsilon n : ℝ≥0∞) *
+        ((a0M0 f0 h1 : ℝ≥0∞) ^ n)) < ∞)
+    (hCanonicalMeasureIsSelectorPushforward :
+      sw5Quotient.canonicalSourceMeasure epsilon f0 h1 =
+        Measure.map selector.selectCanonicalRecord
+          (a0GrandCanonicalMeasure epsilon f0 h1))
+    (destinationMap : CanonicalSourceRecord → Destination)
+    (admittedSourceDomain : Parent → Set CanonicalSourceRecord)
+    (belongsToParent : CanonicalSourceRecord → Parent → Prop)
+    (destinationCode : Destination → ℕ)
+    (parent : Parent)
+    (cell : ℕ → Set CanonicalSourceRecord)
+    (sw5AllSourceDomain : SW5AllSourceDomainAtParent CanonicalSourceRecord
+      Parent Destination (sw5Quotient.canonicalSourceMeasure epsilon f0 h1)
+      destinationMap admittedSourceDomain belongsToParent destinationCode)
+    (cellIsExactDestinationPreimage : ∀ index,
+      cell index = sw5AllSourceDomain.destinationPreimage parent index)
+    (hDAllNonzero : sw5AllSourceDomain.D_all parent ≠ 0)
+    (isTypedResidualCell : ℕ → Prop)
+    (residualSourceMass : ℝ≥0∞)
+    (localContextDenominator : ℕ → ℝ≥0∞) :
+    UGSLean.A8.A8GlobalSourceMassClosure CanonicalSourceRecord SourceToken
+      sourceIdentity quotientReceiving.quotient
+      (sw5Quotient.canonicalSourceMeasure epsilon f0 h1)
+      (admittedSourceDomain parent) cell
+      (a8PartitionOfSW5ParentFibre CanonicalSourceRecord Parent Destination
+        (sw5Quotient.canonicalSourceMeasure epsilon f0 h1)
+        destinationMap admittedSourceDomain belongsToParent destinationCode
+        parent sw5AllSourceDomain cell cellIsExactDestinationPreimage)
+      (a0GrandCanonicalMeasure epsilon f0 h1)
+      (a0GrandCanonicalMeasure epsilon f0 h1 Set.univ) :=
+  a8GlobalSourceMassClosureOfSW5FiniteA0
+    CanonicalSourceRecord SourceToken Parent Destination sourceIdentity
+    selector sw5Quotient quotientReceiving epsilon f0 h1
+    (a0RootFinitePositiveOfFactorialMajorant epsilon f0 h1
+      hFactorialMajorantFinite)
+    hCanonicalMeasureIsSelectorPushforward
+    destinationMap admittedSourceDomain belongsToParent destinationCode
+    parent cell sw5AllSourceDomain cellIsExactDestinationPreimage
+    hDAllNonzero isTypedResidualCell residualSourceMass localContextDenominator
+
 end UGSLean.SW5
