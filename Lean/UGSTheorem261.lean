@@ -31,12 +31,18 @@ open UGSLean.M9M10Unified
 /-- The five original realization outputs named in Theorem 26.1.
 The first two outputs are projections from one source-indexed M1--M5
 same-source package; the final three are source-indexed original receiving
-objects for M6--M7, M8--M10, and M11--M12. -/
+objects for M6--M7, M8--M10, and M11--M12. Parts 3--5 are dependent on the
+same earlier chain, so they cannot be assembled from unrelated source roots. -/
 structure UGSTheorem261FivePartSynthesis
     (SourceToken : Type*)
     (source : SourceIdentity SourceToken)
-    (Part12 Part1 Part2 Part3 Part4 Part5 :
+    (Part12 Part1 Part2 :
       SourceIdentity SourceToken → Type*)
+    (Part3 :
+      (s : SourceIdentity SourceToken) → Part12 s → Type*)
+    (Part4 Part5 :
+      (s : SourceIdentity SourceToken) → (firstTwo : Part12 s) →
+        Part3 s firstTwo → Type*)
     (part1Of : Part12 source → Part1 source)
     (part2Of : Part12 source → Part2 source) where
   originalM1M5SameSourcePackage : Part12 source
@@ -44,26 +50,37 @@ structure UGSTheorem261FivePartSynthesis
     part1Of originalM1M5SameSourcePackage
   part2OpticsAndCharacteristicCapCorner : Part2 source :=
     part2Of originalM1M5SameSourcePackage
-  part3BoundaryPhaseSpaceAndNewtonCoupling : Part3 source
-  part4AmplitudeHilbertAndIndependentFactorization : Part4 source
-  part5PhysicalTimeAndSpectralStructure : Part5 source
+  part3BoundaryPhaseSpaceAndNewtonCoupling :
+    Part3 source originalM1M5SameSourcePackage
+  part4AmplitudeHilbertAndIndependentFactorization :
+    Part4 source originalM1M5SameSourcePackage
+      part3BoundaryPhaseSpaceAndNewtonCoupling
+  part5PhysicalTimeAndSpectralStructure :
+    Part5 source originalM1M5SameSourcePackage
+      part3BoundaryPhaseSpaceAndNewtonCoupling
 
 /-- Assemble the five conclusions while retaining the exact M1--M5 package
-from which parts 1 and 2 are projected. The caller cannot substitute
-independent part-1 or part-2 values unrelated to that chain. -/
+from which parts 1 and 2 are projected. Parts 3--5 are dependent on that
+same original chain; parts 4 and 5 are further indexed by the very same
+M6--M7 receiving object carried in part 3. -/
 def ugsTheorem261FivePartSynthesisOfOriginalReceivings
     {SourceToken : Type*}
     (source : SourceIdentity SourceToken)
-    {Part12 Part1 Part2 Part3 Part4 Part5 :
+    {Part12 Part1 Part2 :
       SourceIdentity SourceToken → Type*}
+    {Part3 :
+      (s : SourceIdentity SourceToken) → Part12 s → Type*}
+    {Part4 Part5 :
+      (s : SourceIdentity SourceToken) → (firstTwo : Part12 s) →
+        Part3 s firstTwo → Type*}
     {part1Of : Part12 source → Part1 source}
     {part2Of : Part12 source → Part2 source}
     (originalM1M5SameSourcePackage : Part12 source)
-    (part3 : Part3 source)
-    (part4 : Part4 source)
-    (part5 : Part5 source) :
-    UGSTheorem261FivePartSynthesis SourceToken Part12 Part1 Part2 Part3
-      Part4 Part5 part1Of part2Of source :=
+    (part3 : Part3 source originalM1M5SameSourcePackage)
+    (part4 : Part4 source originalM1M5SameSourcePackage part3)
+    (part5 : Part5 source originalM1M5SameSourcePackage part3) :
+    UGSTheorem261FivePartSynthesis SourceToken source Part12 Part1 Part2
+      Part3 Part4 Part5 part1Of part2Of :=
   { originalM1M5SameSourcePackage := originalM1M5SameSourcePackage
     part3BoundaryPhaseSpaceAndNewtonCoupling := part3
     part4AmplitudeHilbertAndIndependentFactorization := part4
