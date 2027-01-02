@@ -91,6 +91,8 @@ structure UGSM9M10OriginalTensorProductReceiving
     (Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
       LeftPath RightPath TensorHilbert BoundaryTensor Amplitude : Type*)
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
     (ScalarProduct : Amplitude → Amplitude → Amplitude)
     (unitAmplitude : Amplitude)
     (admitted : Cobordism → Prop)
@@ -188,6 +190,8 @@ variable
     {Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
       LeftPath RightPath TensorHilbert BoundaryTensor Amplitude : Type*}
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
     {ScalarProduct : Amplitude → Amplitude → Amplitude}
     {unitAmplitude : Amplitude}
     {admitted : Cobordism → Prop}
@@ -332,10 +336,6 @@ bilinearity relations.
 -/
 
 section FiniteAlgebraicTensor
-
-variable
-    [InnerProductSpace ℂ TensorHilbert]
-    [CompleteSpace TensorHilbert]
 
 /-- The actual M10 pure tensor indexed by the two boundary readouts. -/
 def originalM10FiniteTensorGenerator
