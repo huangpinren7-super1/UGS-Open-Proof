@@ -454,6 +454,104 @@ noncomputable def a0MarkTupleVolume (h : ℕ) :
     Measure (A0FiniteConfiguration h) :=
   Measure.pi (fun _ : Fin h => a0MarkVolume)
 
+/-- Finite-product Fubini identity for a measurable rectangle and a
+coordinatewise nonnegative density.  This is the ordered finite-product
+calculation used in the A0.3 insertion theorem. -/
+theorem a0_lintegral_pi_rect
+    (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) :
+    ∀ n (s : Fin n → Set A0Mark),
+      (∀ i, MeasurableSet (s i)) →
+      (∫⁻ Z : A0FiniteConfiguration n,
+        ∏ i : Fin n, (s i).indicator f0 (Z i)
+        ∂a0MarkTupleVolume n) =
+        ∏ i : Fin n, ∫⁻ z in s i, f0 z ∂a0MarkVolume := by
+  intro n
+  induction n with
+  | zero =>
+      intro s hs
+      simp [a0MarkTupleVolume]
+  | succ n ih =>
+      intro s hs
+      let μ : Fin (n + 1) → Measure A0Mark := fun _ => a0MarkVolume
+      let e : (A0FiniteConfiguration (n + 1)) ≃
+          (A0Mark × A0FiniteConfiguration n) :=
+        (MeasurableEquiv.piFinSuccAbove
+          (fun _ : Fin (n + 1) => A0Mark) 0).symm
+      let tail : Fin n → Set A0Mark := fun i => s (Fin.succ i)
+      let tailDensity (Z : A0FiniteConfiguration n) : ℝ≥0∞ :=
+        ∏ i : Fin n, (tail i).indicator f0 (Z i)
+      have hTail : Measurable tailDensity := by
+        apply Finset.measurable_prod
+        intro i hi
+        exact (hs (Fin.succ i)).indicator h1.1
+      have hIntegrand : Measurable (fun p : A0Mark × A0FiniteConfiguration n =>
+          (s 0).indicator f0 p.1 * tailDensity p.2) := by
+        exact ((hs 0).indicator h1.1).mul hTail.comp measurable_snd
+      have hSplit := measurePreserving_piFinSuccAbove μ 0
+      calc
+        (∫⁻ Z : A0FiniteConfiguration (n + 1),
+            ∏ i : Fin (n + 1), (s i).indicator f0 (Z i)
+            ∂a0MarkTupleVolume (n + 1)) =
+          ∫⁻ p : A0Mark × A0FiniteConfiguration n,
+            (s 0).indicator f0 p.1 * tailDensity p.2
+            ∂(a0MarkVolume.prod (a0MarkTupleVolume n)) := by
+              rw [← hSplit.symm.lintegral_comp_emb e.measurableEmbedding]
+              congr 1
+              funext p
+              simp [a0MarkTupleVolume, e, tailDensity, tail, Fin.prod_univ_succ]
+        _ = ∫⁻ x : A0Mark,
+              ∫⁻ Z : A0FiniteConfiguration n,
+                (s 0).indicator f0 x * tailDensity Z
+                ∂a0MarkTupleVolume n ∂a0MarkVolume := by
+              exact MeasureTheory.lintegral_prod _ hIntegrand.aemeasurable
+        _ = ∫⁻ x : A0Mark,
+              ((s 0).indicator f0 x) *
+                (∫⁻ Z : A0FiniteConfiguration n, tailDensity Z
+                  ∂a0MarkTupleVolume n) ∂a0MarkVolume := by
+              apply lintegral_congr
+              intro x
+              rw [lintegral_const_mul]
+              exact hTail
+        _ = (∫⁻ x in s 0, f0 x ∂a0MarkVolume) *
+              (∫⁻ Z : A0FiniteConfiguration n, tailDensity Z
+                ∂a0MarkTupleVolume n) := by
+              rw [lintegral_mul_const]
+              · rw [lintegral_indicator (hs 0)]
+              · exact (hs 0).indicator h1.1
+        _ = (∫⁻ x in s 0, f0 x ∂a0MarkVolume) *
+              ∏ i : Fin n, ∫⁻ z in tail i, f0 z ∂a0MarkVolume := by
+              rw [ih tail (fun i => hs (Fin.succ i))]
+        _ = ∏ i : Fin (n + 1), ∫⁻ z in s i, f0 z ∂a0MarkVolume := by
+              rw [Fin.prod_univ_succ]
+              rfl
+
+/-- The ordered product of the original A0 primitive source measures is
+the reference finite product measure with the product density. -/
+theorem a0OrderedProductMeasure_eq_withDensity
+    (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) (n : ℕ) :
+    a0OrderedProductMeasure f0 h1 n =
+      (a0MarkTupleVolume n).withDensity
+        (fun Z : A0FiniteConfiguration n => ∏ i : Fin n, f0 (Z i)) := by
+  apply Measure.pi_eq
+  intro s hs
+  rw [a0OrderedProductMeasure, Measure.pi_pi]
+  rw [Measure.withDensity_apply (MeasurableSet.univ_pi hs),
+    lintegral_indicator (MeasurableSet.univ_pi hs)]
+  have hIndicator :
+      (Set.univ.pi s).indicator
+          (fun Z : A0FiniteConfiguration n => ∏ i : Fin n, f0 (Z i)) =
+        fun Z => ∏ i : Fin n, (s i).indicator f0 (Z i) := by
+    funext Z
+    by_cases hZ : ∀ i, Z i ∈ s i
+    · simp [hZ]
+    · obtain ⟨i, hi⟩ := not_forall.mp hZ
+      simp [Set.mem_pi, hi]
+  rw [hIndicator, a0_lintegral_pi_rect f0 h1 n s hs]
+  apply Finset.prod_congr rfl
+  intro i hi
+  exact (a0PrimitiveMarkMeasure_apply f0 h1 (hs i)).symm
+
+
 /-- Residual partition after forbidding every inserted hard-core ball. -/
 noncomputable def a0InsertionResidualPartition
     (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
