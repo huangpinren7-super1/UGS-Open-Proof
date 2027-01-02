@@ -978,6 +978,107 @@ theorem originalM9M10ProductGNSCompletion_eq_top :
     LinearMap.range] using originalM9M10ComponentFiniteTensorMap_dense
 
 
+/-
+## Full component algebraic tensor and product-GNS completion
+
+The algebraic tensor index is the Cartesian product of the two original
+M9 component Hilbert carriers. The finite-support coefficient space is
+therefore the finite algebraic tensor span in (24.32), rather than the
+span of one fixed finite family of boundary occurrences.
+-/
+
+/-- The M10 pure tensor of arbitrary vectors in the two original component
+M9 Hilbert carriers. -/
+def originalM9M10ComponentPureTensor
+    (pair : LeftHilbert × RightHilbert) : TensorHilbert :=
+  m10Product.pureTensor pair.1 pair.2
+
+/-- The algebraic finite-tensor map on all component Hilbert-vector pairs. -/
+noncomputable def originalM9M10ComponentFiniteTensorLinearMap :
+    (LeftHilbert × RightHilbert →₀ ℂ) →ₗ[ℂ] TensorHilbert :=
+  Finsupp.linearCombination ℂ originalM9M10ComponentPureTensor
+
+/-- The product cut form on finite component tensors, with the M9 left and
+right cut pairings retained separately. -/
+def originalM9M10ComponentFiniteProductForm
+    (left right : LeftHilbert × RightHilbert →₀ ℂ) : ℂ :=
+  left.sum (fun i a =>
+    right.sum (fun j b =>
+      star a *
+        (b *
+          (cutInnerProductL i.1 j.1 * cutInnerProductR i.2 j.2))))
+
+/-- Full finite-sum inner-product identity (24.33) on the original
+component Hilbert carriers. -/
+theorem originalM9M10ComponentFiniteProductForm_eq_M10_inner
+    (left right : LeftHilbert × RightHilbert →₀ ℂ) :
+    originalM9M10ComponentFiniteProductForm left right =
+      inner
+        (originalM9M10ComponentFiniteTensorLinearMap left)
+        (originalM9M10ComponentFiniteTensorLinearMap right) := by
+  classical
+  simp only [originalM9M10ComponentFiniteProductForm,
+    originalM9M10ComponentFiniteTensorLinearMap,
+    Finsupp.linearCombination_apply,
+    originalM9M10ComponentPureTensor]
+  rw [Finsupp.sum_inner, Finsupp.inner_sum]
+  simp_rw [inner_smul_left, inner_smul_right,
+    ← tensorInnerProductIsHilbertInner,
+    ← tensorInnerProductIsOriginal.pureTensorInnerProduct]
+
+/-- The product finite-sum form is positive semidefinite. -/
+theorem originalM9M10ComponentFiniteProductForm_self_nonnegative
+    (coefficients : LeftHilbert × RightHilbert →₀ ℂ) :
+    0 ≤
+      (originalM9M10ComponentFiniteProductForm coefficients coefficients).re := by
+  rw [originalM9M10ComponentFiniteProductForm_eq_M10_inner]
+  exact inner_self_nonneg _
+
+/-- The product zero-norm submodule is exactly the kernel of the
+finite-tensor map. -/
+def originalM9M10ComponentFiniteTensorNullSubmodule :
+    Submodule ℂ (LeftHilbert × RightHilbert →₀ ℂ) :=
+  LinearMap.ker originalM9M10ComponentFiniteTensorLinearMap
+
+theorem originalM9M10ComponentFiniteProductForm_zero_iff_memNull
+    (coefficients : LeftHilbert × RightHilbert →₀ ℂ) :
+    originalM9M10ComponentFiniteProductForm coefficients coefficients = 0 ↔
+      coefficients ∈ originalM9M10ComponentFiniteTensorNullSubmodule := by
+  rw [originalM9M10ComponentFiniteProductForm_eq_M10_inner]
+  simp [originalM9M10ComponentFiniteTensorNullSubmodule,
+    originalM9M10ComponentFiniteTensorLinearMap, inner_self_eq_zero]
+
+/-- The original product zero-norm quotient is linearly represented by the
+finite algebraic tensor range in the M10 product-GNS Hilbert. -/
+def originalM9M10ComponentFiniteTensorQuotientEquivRange :
+    ((LeftHilbert × RightHilbert →₀ ℂ) ⧸
+      originalM9M10ComponentFiniteTensorNullSubmodule) ≃ₗ[ℂ]
+        LinearMap.range originalM9M10ComponentFiniteTensorLinearMap :=
+  LinearMap.quotKerEquivRange originalM9M10ComponentFiniteTensorLinearMap
+
+/-- The finite algebraic pure-tensor map has dense range in the full
+product-GNS Hilbert, by the typed completion result in the original M10
+GNS product object. -/
+theorem originalM9M10ComponentFiniteTensorMap_dense :
+    DenseRange originalM9M10ComponentFiniteTensorLinearMap := by
+  simpa [originalM9M10ComponentFiniteTensorLinearMap,
+    originalM9M10ComponentPureTensor] using
+      m10Product.pureTensorSpanDense
+
+/-- Completion of the product zero-norm quotient, represented by the
+closed span in the original M10 product-GNS Hilbert. -/
+def originalM9M10ProductGNSCompletion : Submodule ℂ TensorHilbert :=
+  (LinearMap.range originalM9M10ComponentFiniteTensorLinearMap).topologicalClosure
+
+/-- The closed span of finite algebraic tensors is the whole original M10
+product-GNS Hilbert. This is the completion step of (24.32)–(24.33). -/
+theorem originalM9M10ProductGNSCompletion_eq_top :
+    originalM9M10ProductGNSCompletion = ⊤ := by
+  apply Submodule.dense_iff_topologicalClosure_eq_top.mp
+  simpa [originalM9M10ProductGNSCompletion,
+    LinearMap.range] using originalM9M10ComponentFiniteTensorMap_dense
+
+
 end OriginalM10PairFamily
 
 end UGSLean.M9M10RGPBridge
