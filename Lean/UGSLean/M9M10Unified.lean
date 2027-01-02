@@ -244,6 +244,96 @@ def originalUnifiedReceiving : UGSM9M10UnifiedOriginalReceiving :=
     rightBoundaryReadoutIsOriginalM8LineSection :=
       rightBoundaryReadoutIsOriginalM8LineSection }
 
+
+/-- The full fourth interface of Theorem 26.1: left/right M8 Chapter-10
+receivers are source-indexed on the corresponding original M9 cuts, and
+the M9/M10 tensor receiver is the unified object constructed above. Both
+M8 amplitude conclusions are obtained from the original Theorem 8.1
+contracts on their H1--H5 premises. -/
+structure UGSM8M9M10OriginalTheoremReceiving
+    (LeftCommonReducedBase LeftCommonReducedTangent LeftFisherForm
+      LeftM6ReducedSymplecticForm LeftCompatiblePolarization LeftPrequantumLine
+      LeftPrequantumConnection LeftAdmittedArrow LeftConnectionPreservingLift
+      LeftM8Receipt : Type*)
+    (LeftAdmittedCutStarAlgebra LeftL2TauCompletion : Type*)
+    (leftL2Norm : LeftL2TauCompletion → ℝ) (LeftMultiplierReceipt : Type*)
+    (leftMultiply :
+      LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra)
+    (leftDagger : LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra)
+    (leftUnit : LeftAdmittedCutStarAlgebra)
+    (leftCoreEmbedding : LeftAdmittedCutStarAlgebra → LeftL2TauCompletion)
+    (LeftHilbert LeftHilbertReadoutReceipt : Type*)
+    (RightCommonReducedBase RightCommonReducedTangent RightFisherForm
+      RightM6ReducedSymplecticForm RightCompatiblePolarization RightPrequantumLine
+      RightPrequantumConnection RightAdmittedArrow RightConnectionPreservingLift
+      RightM8Receipt : Type*)
+    (RightAdmittedCutStarAlgebra RightL2TauCompletion : Type*)
+    (rightL2Norm : RightL2TauCompletion → ℝ) (RightMultiplierReceipt : Type*)
+    (rightMultiply :
+      RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra)
+    (rightDagger : RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra)
+    (rightUnit : RightAdmittedCutStarAlgebra)
+    (rightCoreEmbedding : RightAdmittedCutStarAlgebra → RightL2TauCompletion)
+    (RightHilbert RightHilbertReadoutReceipt : Type*)
+    (CompleteState : Type uX)
+    (RotationR1Arrow : CompleteState → CompleteState → Type uRR)
+    (PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar : Type*)
+    (PentagonCoherence :
+      (x y z w v : CompleteState) →
+      LeftAdmittedArrow x y → LeftAdmittedArrow y z →
+      LeftAdmittedArrow z w → LeftAdmittedArrow w v → Type uPentagon)
+    (historyCorrespondence :
+      UGSCompleteHistoryCorrespondenceSystem CompleteState LeftAdmittedArrow
+        PentagonCoherence)
+    (rotationR1Phase :
+      UGSRotationR1PhaseInterface CompleteState RotationR1Arrow
+        PhaseLine PhaseScalar)
+    (LeftAdmittedDiffeomorphism LeftAdmittedCutChange LeftAdmittedGluing
+      LeftAdmittedBoundaryChartFrame LeftIdentityResolution LeftMultiCutError
+      RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
+      RightAdmittedBoundaryChartFrame RightIdentityResolution RightMultiCutError
+      : Type*) where
+  leftM8Chapter10 :
+    UGSM8SameSourceCutChapter10Receiving SourceToken source CutL
+      (m10Original.hilbertGNSProduct.boundaryTensorToTensorHilbert
+        (m10Original.hilbertGNSProduct.boundaryTensorOfPureTensor
+          (leftBoundaryHilbert (boundarySystem m10Original.independentPair.leftComponent))
+          (rightBoundaryHilbert (boundarySystem m10Original.independentPair.rightComponent))))
+      LeftCommonReducedBase LeftCommonReducedTangent LeftFisherForm
+      LeftM6ReducedSymplecticForm LeftCompatiblePolarization LeftPrequantumLine
+      LeftPrequantumConnection LeftAdmittedArrow LeftConnectionPreservingLift
+      LeftM8Receipt LeftAdmittedCutStarAlgebra LeftL2TauCompletion leftL2Norm
+      LeftMultiplierReceipt leftMultiply leftDagger leftUnit leftCoreEmbedding
+      LeftHilbert LeftHilbertReadoutReceipt CompleteState RotationR1Arrow
+      PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar
+      PentagonCoherence historyCorrespondence rotationR1Phase
+      LeftAdmittedDiffeomorphism LeftAdmittedCutChange LeftAdmittedGluing
+      LeftAdmittedBoundaryChartFrame LeftIdentityResolution LeftMultiCutError
+  rightM8Chapter10 :
+    UGSM8SameSourceCutChapter10Receiving SourceToken source CutR
+      (m10Original.hilbertGNSProduct.boundaryTensorToTensorHilbert
+        (m10Original.hilbertGNSProduct.boundaryTensorOfPureTensor
+          (leftBoundaryHilbert (boundarySystem m10Original.independentPair.leftComponent))
+          (rightBoundaryHilbert (boundarySystem m10Original.independentPair.rightComponent))))
+      RightCommonReducedBase RightCommonReducedTangent RightFisherForm
+      RightM6ReducedSymplecticForm RightCompatiblePolarization RightPrequantumLine
+      RightPrequantumConnection RightAdmittedArrow RightConnectionPreservingLift
+      RightM8Receipt RightAdmittedCutStarAlgebra RightL2TauCompletion rightL2Norm
+      RightMultiplierReceipt rightMultiply rightDagger rightUnit rightCoreEmbedding
+      RightHilbert RightHilbertReadoutReceipt CompleteState RotationR1Arrow
+      PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar
+      PentagonCoherence historyCorrespondence rotationR1Phase
+      RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
+      RightAdmittedBoundaryChartFrame RightIdentityResolution RightMultiCutError
+  unifiedM9M10Receiving : UGSM9M10UnifiedOriginalReceiving
+  leftOriginalAmplitudeNaturality :
+    UGSM8OriginalAmplitudeNaturalityConclusion
+      leftM8Chapter10.originalAmplitudeNaturality
+  rightOriginalAmplitudeNaturality :
+    UGSM8OriginalAmplitudeNaturalityConclusion
+      rightM8Chapter10.originalAmplitudeNaturality
+
+
 end OriginalUnifiedReceiving
 
 end UGSLean.M9M10Unified
