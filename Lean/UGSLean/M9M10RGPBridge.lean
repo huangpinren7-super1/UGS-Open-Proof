@@ -64,6 +64,8 @@ structure UGSM9M10FiniteGramBoundaryBridge
       CutR PreparationR CutAlgebraR domainR zetaLR)
     (BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
       TensorHilbert BoundaryTensor M10Receipt : Type*)
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
     (m10Product : UGSM10OriginalHilbertGNSProduct
       LeftBoundaryHilbert RightBoundaryHilbert TensorHilbert BoundaryTensor
       M10Receipt)
@@ -336,6 +338,8 @@ variable
       CutR PreparationR CutAlgebraR domainR zetaLR}
     {BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
       TensorHilbert BoundaryTensor M10Receipt : Type*}
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
     {m10Product : UGSM10OriginalHilbertGNSProduct
       LeftBoundaryHilbert RightBoundaryHilbert TensorHilbert BoundaryTensor
       M10Receipt}
