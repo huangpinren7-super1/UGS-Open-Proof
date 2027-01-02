@@ -134,6 +134,66 @@ def a1MarkedSourceMeasureFrom
       SourceCoordinateFibre DenominatorPayload) :=
   Measure.map lift a0MotherMeasure
 
+/-- A source-preserving marked lift automatically has the original A0
+measure as its primitive marginal. This follows from the pushforward
+definition and exact retraction of the lift by the primitive projection. -/
+theorem a1MarkedSourceMeasureFrom_primitiveMarginal
+    {A0Space MarkedRecord : Type*}
+    [MeasurableSpace A0Space] [MeasurableSpace MarkedRecord]
+    (lift : A0Space → MarkedRecord) (primitiveProjection : MarkedRecord → A0Space)
+    (a0MotherMeasure : Measure A0Space)
+    (liftMeasurable : Measurable lift)
+    (primitiveProjectionMeasurable : Measurable primitiveProjection)
+    (primitiveProjectionIsRetraction :
+      ∀ omega, primitiveProjection (lift omega) = omega) :
+    Measure.map primitiveProjection
+        (a1MarkedSourceMeasureFrom lift a0MotherMeasure) =
+      a0MotherMeasure := by
+  rw [a1MarkedSourceMeasureFrom]
+  rw [← Measure.map_map primitiveProjectionMeasurable liftMeasurable]
+  have hComposition :
+      primitiveProjection ∘ lift = id := by
+    funext omega
+    exact primitiveProjectionIsRetraction omega
+  rw [hComposition, Measure.map_id]
+
+namespace A1CanonicalMarkedSourceLiftGeneric
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {A0Space A0Datum : Type*}
+    {MarkPayload : Type uM} {OwnerProvenance : Type uO}
+    {ParentPayload : Type uP} {ContextPayload : Type uC}
+    {PhaseSpaceFibre : Type uF} {SourceCoordinateFibre : Type uQ}
+    {DenominatorPayload : Type uD}
+    {epsilon : ℝ≥0} {primitiveSource : A0Datum}
+    {a0MotherMeasure : A0Datum → Measure A0Space}
+    {FiniteConfiguration : ℕ → Type uFin}
+    {rawFiniteConfiguration : (n : ℕ) → FiniteConfiguration n → A0Space}
+    {FactorialInsertionReceipt : ℕ → Type uR}
+    [MeasurableSpace A0Space]
+    [MeasurableSpace
+      (A1MarkedSourceRecord SourceToken source A0Space MarkPayload
+        OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
+        SourceCoordinateFibre DenominatorPayload)]
+    (lift : A1CanonicalMarkedSourceLiftGeneric SourceToken source A0Space
+      A0Datum MarkPayload OwnerProvenance ParentPayload ContextPayload
+      PhaseSpaceFibre SourceCoordinateFibre DenominatorPayload epsilon
+      primitiveSource a0MotherMeasure FiniteConfiguration rawFiniteConfiguration
+      FactorialInsertionReceipt)
+
+/-- The primitive marginal is the original A0 mother measure. -/
+theorem primitiveMarginalPreserved :
+    Measure.map lift.primitiveProjection lift.markedSourceMeasure =
+      a0MotherMeasure primitiveSource := by
+  rw [lift.markedSourceMeasureIsOriginalA0Pushforward]
+  exact a1MarkedSourceMeasureFrom_primitiveMarginal
+    lift.markedSourceLift lift.primitiveProjection
+    (a0MotherMeasure primitiveSource) lift.markedSourceLiftMeasurable
+    lift.primitiveProjectionMeasurable lift.liftPreservesPrimitiveSource
+
+end A1CanonicalMarkedSourceLiftGeneric
+
 /-- Full marked-source lift, retaining the exact A0 marginal and factorial
 insertion law as explicit source-native receipts. -/
 structure A1CanonicalMarkedSourceLiftGeneric
@@ -182,9 +242,6 @@ structure A1CanonicalMarkedSourceLiftGeneric
   markedSourceMeasureIsOriginalA0Pushforward :
     markedSourceMeasure =
       a1MarkedSourceMeasureFrom markedSourceLift (a0MotherMeasure primitiveSource)
-  primitiveMarginalPreserved :
-    Measure.map primitiveProjection markedSourceMeasure =
-      a0MotherMeasure primitiveSource
   factorialInsertedRecord :
     (n : ℕ) → FiniteConfiguration n →
       A1MarkedSourceRecord SourceToken source A0Space MarkPayload
@@ -244,21 +301,6 @@ def a1CanonicalMarkedSourceLiftOfMaps
         (A1MarkedSourceRecord SourceToken source A0Space MarkPayload
           OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
           SourceCoordinateFibre DenominatorPayload))
-    (primitiveMarginalReceipt :
-      Measure.map
-        (fun record :
-          A1MarkedSourceRecord SourceToken source A0Space MarkPayload
-            OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
-            SourceCoordinateFibre DenominatorPayload =>
-          record.primitiveConfiguration)
-        (a1MarkedSourceMeasureFrom
-          (a1CanonicalMarkedSourceRecordOfA0 SourceToken source A0Space
-            MarkPayload OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
-            SourceCoordinateFibre DenominatorPayload markPayload ownerProvenance
-            parentData contextData phaseSpaceFibre sourceCoordinateFibre
-            contextWeight contextDenominator)
-          (a0MotherMeasure primitiveSource)) =
-        a0MotherMeasure primitiveSource)
     (factorialInsertionLaw : (n : ℕ) → FactorialInsertionReceipt n) :
     A1CanonicalMarkedSourceLiftGeneric SourceToken source A0Space A0Datum
       MarkPayload OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
@@ -281,7 +323,6 @@ def a1CanonicalMarkedSourceLiftOfMaps
     liftPreservesSourceIdentity := fun omega => rfl
     markedSourceMeasure := a1MarkedSourceMeasureFrom lift (a0MotherMeasure primitiveSource)
     markedSourceMeasureIsOriginalA0Pushforward := rfl
-    primitiveMarginalPreserved := primitiveMarginalReceipt
     factorialInsertedRecord := fun n config => lift (rawFiniteConfiguration n config)
     factorialInsertedRecordUsesSameLift := fun n config => rfl
     factorialInsertedRecordRawSource := fun n config => rfl
@@ -378,21 +419,7 @@ noncomputable def a1OriginalMarkedSourceLiftOfMaps
         (A1MarkedSourceRecord SourceToken source A0GrandCanonicalSpace
           MarkPayload OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
           SourceCoordinateFibre DenominatorPayload))
-    (primitiveMarginalReceipt :
-      Measure.map
-        (fun record :
-          A1MarkedSourceRecord SourceToken source A0GrandCanonicalSpace
-            MarkPayload OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
-            SourceCoordinateFibre DenominatorPayload =>
-          record.primitiveConfiguration)
-        (a1MarkedSourceMeasureFrom
-          (a1CanonicalMarkedSourceRecordOfA0 SourceToken source
-            A0GrandCanonicalSpace MarkPayload OwnerProvenance ParentPayload
-            ContextPayload PhaseSpaceFibre SourceCoordinateFibre
-            DenominatorPayload markPayload ownerProvenance parentData contextData
-            phaseSpaceFibre sourceCoordinateFibre contextWeight contextDenominator)
-          (a0OriginalGrandCanonicalMeasure epsilon primitiveSource)) =
-        a0OriginalGrandCanonicalMeasure epsilon primitiveSource) :
+    :
     A1OriginalMarkedSourceLift SourceToken source MarkPayload OwnerProvenance
       ParentPayload ContextPayload PhaseSpaceFibre SourceCoordinateFibre
       DenominatorPayload epsilon primitiveSource :=
@@ -406,7 +433,6 @@ noncomputable def a1OriginalMarkedSourceLiftOfMaps
     sourceCoordinateFibre contextWeight contextDenominator
     liftMeasurable primitiveProjectionMeasurable
     primitiveSourceStandardBorel markedSourceStandardBorel
-    primitiveMarginalReceipt
     (fun n => a0FactorialInsertionMeasure epsilon
       primitiveSource.density primitiveSource.density_h1 n)
 
@@ -553,9 +579,6 @@ structure A1CanonicalMarkedSourceLift
     marked_source_measure =
       a1MarkedSourceMeasureFrom marked_source_lift
         (a0OriginalGrandCanonicalMeasure epsilon primitiveSource)
-  primitive_marginal_preserved :
-    Measure.map primitive_projection marked_source_measure =
-      a0OriginalGrandCanonicalMeasure epsilon primitiveSource
   factorial_inserted_record :
     (h : ℕ) → A0FiniteConfiguration h →
       A1MarkedSourceRecord SourceToken source A0GrandCanonicalSpace
@@ -574,6 +597,40 @@ structure A1CanonicalMarkedSourceLift
       ∫⁻ Z, Phi Z * a0FactorialInsertionDensity epsilon hepsilon
         primitiveSource.density primitiveSource.density_h1 h Z
         ∂(a0MarkTupleVolume h)
+
+namespace A1CanonicalMarkedSourceLift
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {MarkPayload : Type uM} {OwnerProvenance : Type uO}
+    {ParentPayload : Type uP} {ContextPayload : Type uC}
+    {PhaseSpaceFibre : Type uF} {SourceCoordinateFibre : Type uQ}
+    {DenominatorPayload : Type uD} {epsilon : ℝ≥0}
+    {hepsilon : epsilon ≠ 0} {primitiveSource : A0OriginalSourceDatum}
+    [MeasurableSpace A0GrandCanonicalSpace]
+    [MeasurableSpace
+      (A1MarkedSourceRecord SourceToken source A0GrandCanonicalSpace
+        MarkPayload OwnerProvenance ParentPayload ContextPayload
+        PhaseSpaceFibre SourceCoordinateFibre DenominatorPayload)]
+    (lift : A1CanonicalMarkedSourceLift SourceToken source MarkPayload
+      OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
+      SourceCoordinateFibre DenominatorPayload epsilon hepsilon primitiveSource)
+
+/-- The fixed A1 marked-source lift preserves its original A0 marginal,
+derived from the pushforward and primitive-coordinate retraction. -/
+theorem primitive_marginal_preserved :
+    Measure.map lift.primitive_projection lift.marked_source_measure =
+      a0OriginalGrandCanonicalMeasure epsilon primitiveSource := by
+  rw [lift.marked_source_measure_is_original_A0_pushforward]
+  exact a1MarkedSourceMeasureFrom_primitiveMarginal
+    lift.marked_source_lift lift.primitive_projection
+    (a0OriginalGrandCanonicalMeasure epsilon primitiveSource)
+    lift.marked_source_lift_measurable
+    lift.primitive_projection_measurable
+    lift.lift_preserves_primitive_source
+
+end A1CanonicalMarkedSourceLift
+
 
 /-- Original-source specialization of the migrated fixed-parameter
 A1 primary record. -/
