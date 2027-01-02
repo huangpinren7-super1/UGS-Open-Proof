@@ -112,15 +112,54 @@ structure A3OwnerOnceSourceIntegration
   chargedOccurrence : OwnerIndex → OccurrenceIndex
   chargedOccurrenceIsRegistryFirst :
     ∀ owner, chargedOccurrence owner = registry.first_occurrence owner
-  sourceIntegrationCount : OwnerIndex → ℕ
-  everyPrimitiveOwnerIntegratedExactlyOnce :
-    ∀ owner, sourceIntegrationCount owner = 1
-  freshOwnerSourceMeasure : ℕ → Measure OwnerIndex
-  freshOwnerMeasureIsSameMeasureRestriction :
-    ∀ n, freshOwnerSourceMeasure n =
-      Measure.restrict ownerSourceMeasure (freshOwnerDomain n)
   ownerMark : OwnerIndex → A0Mark
   ownerMarkMeasurable : Measurable ownerMark
+
+namespace A3OwnerOnceSourceIntegration
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {OwnerToken : Type uO} {OccurrenceToken : Type uE}
+    {GenealogyPayload : Type uG} {OwnerProvenance : Type uOV}
+    {OccurrencePayload : Type uEV} {ChronologyPayload : Type uT}
+    {chronologyStage : ChronologyPayload → ℕ}
+    {InsertionProvenance AliasPayload IncidencePayload : Type uIV}
+    {OwnerIndex : Type uOI} {OccurrenceIndex : Type uEI}
+    {AliasIndex : Type uAI} {IncidenceIndex : Type uII}
+    {registry : OwnerRegistryRecord OwnerToken OccurrenceToken SourceToken
+      source GenealogyPayload OwnerProvenance OccurrencePayload
+      ChronologyPayload InsertionProvenance AliasPayload IncidencePayload
+      OwnerIndex OccurrenceIndex AliasIndex IncidenceIndex}
+    [MeasurableSpace OwnerIndex] [MeasurableSpace OccurrenceIndex]
+    (ledger : A3OwnerOnceSourceIntegration SourceToken source OwnerToken
+      OccurrenceToken GenealogyPayload OwnerProvenance OccurrencePayload
+      ChronologyPayload chronologyStage InsertionProvenance AliasPayload
+      IncidencePayload OwnerIndex OccurrenceIndex AliasIndex IncidenceIndex registry)
+
+/-- The integration multiplicity of each primitive owner is definitionally
+one: the ledger is indexed by the unique registered owner, and its charge
+is assigned to that owner's recorded first occurrence. -/
+def sourceIntegrationCount : OwnerIndex → ℕ := fun _ => 1
+
+/-- Each primitive owner is integrated exactly once. -/
+theorem everyPrimitiveOwnerIntegratedExactlyOnce (owner : OwnerIndex) :
+    ledger.sourceIntegrationCount owner = 1 := rfl
+
+/-- The source measure assigned to a fresh-owner generation is the
+restriction of the one original owner-source measure to that generation's
+first-insertion domain. -/
+def freshOwnerSourceMeasure (generation : ℕ) : Measure OwnerIndex :=
+  Measure.restrict ledger.ownerSourceMeasure (ledger.freshOwnerDomain generation)
+
+/-- Fresh-owner generation measures are exactly restrictions of the same
+mother owner measure. -/
+theorem freshOwnerMeasureIsSameMeasureRestriction (generation : ℕ) :
+    ledger.freshOwnerSourceMeasure generation =
+      Measure.restrict ledger.ownerSourceMeasure
+        (ledger.freshOwnerDomain generation) := rfl
+
+end A3OwnerOnceSourceIntegration
+
 
 /-- The three mutually exclusive source-coordinate representations. -/
 inductive A3PrimitiveOwnerCoordinateMode
@@ -479,12 +518,6 @@ def a3OwnerOnceLedgerOfRegistry
     firstInsertionStageIsRegistryChronology := fun _ => rfl
     chargedOccurrence := registry.first_occurrence
     chargedOccurrenceIsRegistryFirst := fun _ => rfl
-    sourceIntegrationCount := fun _ => 1
-    everyPrimitiveOwnerIntegratedExactlyOnce := fun _ => rfl
-    freshOwnerSourceMeasure := fun generation =>
-      Measure.restrict ownerSourceMeasure
-        (a3FreshOwnerDomainOfRegistry chronologyStage registry generation)
-    freshOwnerMeasureIsSameMeasureRestriction := fun _ => rfl
     ownerMark := fun owner => (registry.owners owner).provenance.primitiveMark
     ownerMarkMeasurable := ownerMarkMeasurable }
 
