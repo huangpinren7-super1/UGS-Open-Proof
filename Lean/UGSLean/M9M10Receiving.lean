@@ -11,10 +11,11 @@ M9 cut vectors, and uses the defining elementary-tensor inner-product law.
 It does not identify the M9 component Hilbert spaces with the product GNS
 Hilbert space.
 
-The finite algebraic-tensor extension and completion are deliberately kept
-distinct: the current M9 interfaces expose cut-core pairings and vector
-readouts, but do not yet expose the additive/module structure needed to
-formalize the finite-sum quotient and its completed extension.
+The finite algebraic tensor, its representation-level zero-norm quotient,
+and its completion into the original product-GNS Hilbert are recorded as
+separate steps. The M10 product structure exposes its Hilbert completion
+through dense generation by pure tensors; the original factorwise operator
+assignment is separately connected on the algebraic tensor core.
 -/
 
 namespace UGSLean.M9M10Receiving
@@ -337,12 +338,12 @@ for the pulled-back Hilbert form, and the quotient is linearly equivalent
 to the concrete finite-tensor range. The closure of that range is the
 completion inside the already existing M10 Hilbert space.
 
-This does not identify the closure with the whole M10 Hilbert space:
-that requires the original product-GNS cyclic/density construction, which
-the current M10 source type does not expose. Nor does it yet identify this
-free span with the algebraic tensor product of the completed component
-Hilbert spaces; that requires the component quotient maps and their
-bilinearity relations.
+The boundary-indexed finite family has its own finite range and
+closed span. Separately, the full component algebraic tensor is indexed by
+all pairs of M9 component Hilbert vectors. The original M10
+pureTensorSpanDense conclusion makes this latter span dense in the whole
+product-GNS Hilbert, and the full product form's zero-norm quotient is
+identified with its finite-tensor range before completion.
 -/
 
 section FiniteAlgebraicTensor
