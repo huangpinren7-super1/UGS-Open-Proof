@@ -157,42 +157,7 @@ theorem a1MarkedSourceMeasureFrom_primitiveMarginal
     exact primitiveProjectionIsRetraction omega
   rw [hComposition, Measure.map_id]
 
-namespace A1CanonicalMarkedSourceLiftGeneric
 
-variable
-    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
-    {A0Space A0Datum : Type*}
-    {MarkPayload : Type uM} {OwnerProvenance : Type uO}
-    {ParentPayload : Type uP} {ContextPayload : Type uC}
-    {PhaseSpaceFibre : Type uF} {SourceCoordinateFibre : Type uQ}
-    {DenominatorPayload : Type uD}
-    {epsilon : ℝ≥0} {primitiveSource : A0Datum}
-    {a0MotherMeasure : A0Datum → Measure A0Space}
-    {FiniteConfiguration : ℕ → Type uFin}
-    {rawFiniteConfiguration : (n : ℕ) → FiniteConfiguration n → A0Space}
-    {FactorialInsertionReceipt : ℕ → Type uR}
-    [MeasurableSpace A0Space]
-    [MeasurableSpace
-      (A1MarkedSourceRecord SourceToken source A0Space MarkPayload
-        OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
-        SourceCoordinateFibre DenominatorPayload)]
-    (lift : A1CanonicalMarkedSourceLiftGeneric SourceToken source A0Space
-      A0Datum MarkPayload OwnerProvenance ParentPayload ContextPayload
-      PhaseSpaceFibre SourceCoordinateFibre DenominatorPayload epsilon
-      primitiveSource a0MotherMeasure FiniteConfiguration rawFiniteConfiguration
-      FactorialInsertionReceipt)
-
-/-- The primitive marginal is the original A0 mother measure. -/
-theorem primitiveMarginalPreserved :
-    Measure.map lift.primitiveProjection lift.markedSourceMeasure =
-      a0MotherMeasure primitiveSource := by
-  rw [lift.markedSourceMeasureIsOriginalA0Pushforward]
-  exact a1MarkedSourceMeasureFrom_primitiveMarginal
-    lift.markedSourceLift lift.primitiveProjection
-    (a0MotherMeasure primitiveSource) lift.markedSourceLiftMeasurable
-    lift.primitiveProjectionMeasurable lift.liftPreservesPrimitiveSource
-
-end A1CanonicalMarkedSourceLiftGeneric
 
 /-- Full marked-source lift, retaining the exact A0 marginal and factorial
 insertion law as explicit source-native receipts. -/
@@ -328,6 +293,43 @@ def a1CanonicalMarkedSourceLiftOfMaps
     factorialInsertedRecordRawSource := fun n config => rfl
     factorialInsertionLaw := factorialInsertionLaw }
 
+
+namespace A1CanonicalMarkedSourceLiftGeneric
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {A0Space A0Datum : Type*}
+    {MarkPayload : Type uM} {OwnerProvenance : Type uO}
+    {ParentPayload : Type uP} {ContextPayload : Type uC}
+    {PhaseSpaceFibre : Type uF} {SourceCoordinateFibre : Type uQ}
+    {DenominatorPayload : Type uD}
+    {epsilon : ℝ≥0} {primitiveSource : A0Datum}
+    {a0MotherMeasure : A0Datum → Measure A0Space}
+    {FiniteConfiguration : ℕ → Type uFin}
+    {rawFiniteConfiguration : (n : ℕ) → FiniteConfiguration n → A0Space}
+    {FactorialInsertionReceipt : ℕ → Type uR}
+    [MeasurableSpace A0Space]
+    [MeasurableSpace
+      (A1MarkedSourceRecord SourceToken source A0Space MarkPayload
+        OwnerProvenance ParentPayload ContextPayload PhaseSpaceFibre
+        SourceCoordinateFibre DenominatorPayload)]
+    (lift : A1CanonicalMarkedSourceLiftGeneric SourceToken source A0Space
+      A0Datum MarkPayload OwnerProvenance ParentPayload ContextPayload
+      PhaseSpaceFibre SourceCoordinateFibre DenominatorPayload epsilon
+      primitiveSource a0MotherMeasure FiniteConfiguration rawFiniteConfiguration
+      FactorialInsertionReceipt)
+
+/-- The primitive marginal is the original A0 mother measure. -/
+theorem primitiveMarginalPreserved :
+    Measure.map lift.primitiveProjection lift.markedSourceMeasure =
+      a0MotherMeasure primitiveSource := by
+  rw [lift.markedSourceMeasureIsOriginalA0Pushforward]
+  exact a1MarkedSourceMeasureFrom_primitiveMarginal
+    lift.markedSourceLift lift.primitiveProjection
+    (a0MotherMeasure primitiveSource) lift.markedSourceLiftMeasurable
+    lift.primitiveProjectionMeasurable lift.liftPreservesPrimitiveSource
+
+end A1CanonicalMarkedSourceLiftGeneric
 
 /-- A1 specialization whose mother source is the original A0 grand-canonical
 measure and whose factorial receipt is the A0 restricted insertion measure. -/
