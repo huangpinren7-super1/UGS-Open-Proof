@@ -342,10 +342,7 @@ structure UGSII_GlobalHistorySourcePreimageLedger
     ∀ n, activeCell n → ¬ residualCell n
   activeResidualIndicesExhaust :
     ∀ n, activeCell n ∨ residualCell n
-  nuAlpha : ℕ → Measure CanonicalSource
-  nuAlphaIsExactMasterRestriction :
-    ∀ n, nuAlpha n = Measure.restrict masterSourceMeasure (cell n)
-  nuAct nuRes nuComplete : Measure CanonicalSource
+  nuAct nuRes : Measure CanonicalSource
   nuActIsCountableActiveCellSum :
     ∀ measurableSet, MeasurableSet measurableSet →
       nuAct measurableSet =
@@ -354,10 +351,129 @@ structure UGSII_GlobalHistorySourcePreimageLedger
     ∀ measurableSet, MeasurableSet measurableSet →
       nuRes measurableSet =
         ∑' n, if residualCell n then nuAlpha n measurableSet else 0
-  nuCompleteIsExactAdmittedRestriction :
-    nuComplete = Measure.restrict masterSourceMeasure admittedSourceDomain
-  completeMeasureIsActivePlusResidual :
-    nuComplete = nuAct + nuRes
+
+namespace UGSII_GlobalHistorySourcePreimageLedger
+
+variable
+    {CanonicalSource : Type uS}
+    [MeasurableSpace CanonicalSource]
+    {masterSourceMeasure : Measure CanonicalSource}
+    {admittedSourceDomain : Set CanonicalSource}
+    {cell : ℕ → Set CanonicalSource}
+    {activeCell residualCell : ℕ → Prop}
+    [DecidablePred activeCell] [DecidablePred residualCell]
+    (ledger : UGSII_GlobalHistorySourcePreimageLedger
+      CanonicalSource masterSourceMeasure admittedSourceDomain cell
+      activeCell residualCell)
+
+/-- Every destination cell uses the same canonical mother measure. -/
+def nuAlpha (n : ℕ) : Measure CanonicalSource :=
+  Measure.restrict masterSourceMeasure (cell n)
+
+theorem nuAlphaIsExactMasterRestriction (n : ℕ) :
+    ledger.nuAlpha n = Measure.restrict masterSourceMeasure (cell n) := rfl
+
+/-- The complete measure is the restriction of the master source measure
+to the exact admitted destination domain. -/
+def nuComplete : Measure CanonicalSource :=
+  Measure.restrict masterSourceMeasure admittedSourceDomain
+
+theorem nuCompleteIsExactAdmittedRestriction :
+    ledger.nuComplete =
+      Measure.restrict masterSourceMeasure admittedSourceDomain := rfl
+
+/-- The countable destination cells exhaust the admitted source domain. -/
+theorem admittedDomainIsCellUnion :
+    admittedSourceDomain = ⋃ n, cell n := by
+  ext x
+  simp only [Set.mem_iUnion]
+  exact ledger.cellsExhaustAdmitted x
+
+/-- The active and typed-residual class indicators split every cell exactly
+once, preserving the original disjoint classification. -/
+theorem cellMassSplitsActiveAndResidual
+    (measurableSet : Set CanonicalSource) (hMeasurable : MeasurableSet measurableSet) :
+    (∑' n, ledger.nuAlpha n measurableSet) =
+      (∑' n, if activeCell n then ledger.nuAlpha n measurableSet else 0) +
+        ∑' n, if residualCell n then ledger.nuAlpha n measurableSet else 0 := by
+  have hPoint (n : ℕ) :
+      ledger.nuAlpha n measurableSet =
+        (if activeCell n then ledger.nuAlpha n measurableSet else 0) +
+          (if residualCell n then ledger.nuAlpha n measurableSet else 0) := by
+    by_cases hActive : activeCell n
+    · have hNotResidual := ledger.activeResidualIndexDisjoint n hActive
+      simp [hActive, hNotResidual]
+    · have hResidual := (ledger.activeResidualIndicesExhaust n).resolve_left hActive
+      simp [hActive, hResidual]
+  calc
+    (∑' n, ledger.nuAlpha n measurableSet) =
+        ∑' n,
+          ((if activeCell n then ledger.nuAlpha n measurableSet else 0) +
+            (if residualCell n then ledger.nuAlpha n measurableSet else 0)) := by
+              apply tsum_congr
+              exact hPoint
+    _ =
+        (∑' n, if activeCell n then ledger.nuAlpha n measurableSet else 0) +
+          ∑' n, if residualCell n then ledger.nuAlpha n measurableSet else 0 :=
+      ENNReal.tsum_add
+
+/-- Countable additivity over the disjoint cell partition, for every
+measurable source set. -/
+theorem nuCompleteIsCellSum
+    (measurableSet : Set CanonicalSource) (hMeasurable : MeasurableSet measurableSet) :
+    ledger.nuComplete measurableSet = ∑' n, ledger.nuAlpha n measurableSet := by
+  have hCellPairwise : Pairwise (Disjoint on fun n => cell n ∩ measurableSet) := by
+    intro i j hij
+    exact Set.disjoint_left.mpr (fun x hxI hxJ =>
+      ledger.cellsPairwiseDisjoint i j hij x hxI.1 hxJ.1)
+  have hCellUnion :
+      measurableSet ∩ admittedSourceDomain =
+        ⋃ n, (cell n ∩ measurableSet) := by
+    ext x
+    constructor
+    · intro hx
+      obtain ⟨n, hCell⟩ := (ledger.cellsExhaustAdmitted x).mp hx.2
+      exact Set.mem_iUnion.mpr ⟨n, ⟨hCell, hx.1⟩⟩
+    · intro hx
+      obtain ⟨n, hCell, hSet⟩ := Set.mem_iUnion.mp hx
+      exact ⟨hSet, ledger.eachCellInsideAdmitted n hCell⟩
+  calc
+    ledger.nuComplete measurableSet =
+        masterSourceMeasure (measurableSet ∩ admittedSourceDomain) := by
+          rw [nuComplete]
+          exact Measure.restrict_apply hMeasurable
+    _ = masterSourceMeasure
+          (⋃ n, (cell n ∩ measurableSet)) := by rw [hCellUnion]
+    _ = ∑' n, masterSourceMeasure (cell n ∩ measurableSet) :=
+      MeasureTheory.measure_iUnion hCellPairwise
+        (fun n => (ledger.cellMeasurable n).inter hMeasurable)
+    _ = ∑' n, ledger.nuAlpha n measurableSet := by
+          apply tsum_congr
+          intro n
+          rw [nuAlpha, Measure.restrict_apply hMeasurable]
+          simp [Set.inter_comm]
+
+/-- The countable active and residual component measures sum exactly to the
+complete admitted measure. This is the UGS-II (20.3) identity, now derived
+from the common mother measure and the original countable disjoint partition. -/
+theorem completeMeasureIsActivePlusResidual :
+    ledger.nuComplete = ledger.nuAct + ledger.nuRes := by
+  apply Measure.ext
+  intro measurableSet hMeasurable
+  calc
+    ledger.nuComplete measurableSet =
+        ∑' n, ledger.nuAlpha n measurableSet :=
+      ledger.nuCompleteIsCellSum measurableSet hMeasurable
+    _ =
+        (∑' n, if activeCell n then ledger.nuAlpha n measurableSet else 0) +
+          ∑' n, if residualCell n then ledger.nuAlpha n measurableSet else 0 :=
+      ledger.cellMassSplitsActiveAndResidual measurableSet hMeasurable
+    _ = ledger.nuAct measurableSet + ledger.nuRes measurableSet := by
+          rw [ledger.nuActIsCountableActiveCellSum measurableSet hMeasurable,
+            ledger.nuResIsCountableResidualCellSum measurableSet hMeasurable]
+
+end UGSII_GlobalHistorySourcePreimageLedger
+
 
 /-- The measure identity in UGS-II (20.3), stated on the same master
 source measure and admitted domain as the preimage ledger. -/
