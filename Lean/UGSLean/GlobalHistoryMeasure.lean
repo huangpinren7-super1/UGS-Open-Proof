@@ -318,6 +318,15 @@ theorem countableMassConservation :
 end UGSII_CountableHistoryResidualRefinement
 
 
+/-- The canonical measure of one source-preimage cell, always a
+restriction of the same original master source measure. -/
+def ugsiiSourceCellMeasure
+    (CanonicalSource : Type uS) [MeasurableSpace CanonicalSource]
+    (masterSourceMeasure : Measure CanonicalSource)
+    (cell : ℕ → Set CanonicalSource) (n : ℕ) : Measure CanonicalSource :=
+  Measure.restrict masterSourceMeasure (cell n)
+
+
 /-- Source-preimage ledger from UGS-II §20.2. The cells are the
 countable disjoint Borel preimages of the complete destination map. Each
 cell measure is the restriction of the one master source measure; active
@@ -346,11 +355,11 @@ structure UGSII_GlobalHistorySourcePreimageLedger
   nuActIsCountableActiveCellSum :
     ∀ measurableSet, MeasurableSet measurableSet →
       nuAct measurableSet =
-        ∑' n, if activeCell n then nuAlpha n measurableSet else 0
+        ∑' n, if activeCell n then ugsiiSourceCellMeasure CanonicalSource masterSourceMeasure cell n measurableSet else 0
   nuResIsCountableResidualCellSum :
     ∀ measurableSet, MeasurableSet measurableSet →
       nuRes measurableSet =
-        ∑' n, if residualCell n then nuAlpha n measurableSet else 0
+        ∑' n, if residualCell n then ugsiiSourceCellMeasure CanonicalSource masterSourceMeasure cell n measurableSet else 0
 
 namespace UGSII_GlobalHistorySourcePreimageLedger
 
@@ -368,7 +377,7 @@ variable
 
 /-- Every destination cell uses the same canonical mother measure. -/
 def nuAlpha (n : ℕ) : Measure CanonicalSource :=
-  Measure.restrict masterSourceMeasure (cell n)
+  ugsiiSourceCellMeasure CanonicalSource masterSourceMeasure cell n
 
 theorem nuAlphaIsExactMasterRestriction (n : ℕ) :
     ledger.nuAlpha n = Measure.restrict masterSourceMeasure (cell n) := rfl
