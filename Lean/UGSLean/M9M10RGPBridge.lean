@@ -534,20 +534,11 @@ variable
       PsiCutR cutInnerProductR}
     {rightRGP : UGSM9OriginalRGPStatement SourceToken source
       CutR Cobordism CutAlgebraR domainR zetaLR}
+    {M8LineSectionL M8LineSectionR : Type*}
     {leftM8M9 : UGSM9M8LineSectionIntertwining SourceToken source
-      CutL Cobordism CoreL BoundarySystem LeftHilbert ReceiptL JSCutL PsiCutL}
+      CutL Cobordism CoreL M8LineSectionL LeftHilbert ReceiptL JSCutL PsiCutL}
     {rightM8M9 : UGSM9M8LineSectionIntertwining SourceToken source
-      CutR Cobordism CoreR BoundarySystem RightHilbert ReceiptR JSCutR PsiCutR}
-    (leftM8SectionIsOriginalM10Boundary :
-      ∀ preparation,
-        leftM8M9.M8LineSection preparation = boundarySystem preparation)
-    (leftM8ReadoutIsOriginalM10BoundaryHilbert :
-      leftM8M9.lineSectionToHilbert = leftBoundaryHilbert)
-    (rightM8SectionIsOriginalM10Boundary :
-      ∀ preparation,
-        rightM8M9.M8LineSection preparation = boundarySystem preparation)
-    (rightM8ReadoutIsOriginalM10BoundaryHilbert :
-      rightM8M9.lineSectionToHilbert = rightBoundaryHilbert)
+      CutR Cobordism CoreR M8LineSectionR RightHilbert ReceiptR JSCutR PsiCutR}
     (leftDomainUsesOriginalM10AdmittedClass : domainL.admitted = admitted)
     (rightDomainUsesOriginalM10AdmittedClass : domainR.admitted = admitted)
     {n : ℕ}
@@ -557,6 +548,16 @@ variable
         boundarySystem literalDisjointUnion sourceSystemsDisjoint
         boundarySystemsDisjoint noSharedDynamicalVariables
         noCrossComponentInteraction closedPairingFinite)
+    (leftM10BoundaryReadoutIsM8SectionReadout :
+      ∀ i : Fin n,
+        leftBoundaryHilbert (boundarySystem (pairFamily i).leftComponent) =
+          leftM8M9.lineSectionToHilbert
+            (leftM8M9.M8LineSection (pairFamily i).leftComponent))
+    (rightM10BoundaryReadoutIsM8SectionReadout :
+      ∀ i : Fin n,
+        rightBoundaryHilbert (boundarySystem (pairFamily i).rightComponent) =
+          rightM8M9.lineSectionToHilbert
+            (rightM8M9.M8LineSection (pairFamily i).rightComponent))
     {TensorHilbert BoundaryTensor M10ProductReceipt : Type*}
     (m10Product : UGSM10OriginalHilbertGNSProduct
       LeftHilbert RightHilbert TensorHilbert BoundaryTensor M10ProductReceipt)
@@ -634,14 +635,11 @@ theorem originalPairLeftBoundaryReadout_eq_M9Vector (i : Fin n) :
   calc
     leftBoundaryHilbert (boundarySystem (pairFamily i).leftComponent) =
         leftM8M9.lineSectionToHilbert
-          (leftM8M9.M8LineSection
-            (originalPairLeftPreparation pairFamily i)) := by
-              rw [← leftM8ReadoutIsOriginalM10BoundaryHilbert,
-                ← leftM8SectionIsOriginalM10Boundary,
-                originalPairLeftPreparation_eq_component]
-    _ = PsiCutL (JSCutL (originalPairLeftPreparation pairFamily i)) :=
-      leftM8M9.sameCutHilbertVector
-        (originalPairLeftPreparation pairFamily i)
+          (leftM8M9.M8LineSection (pairFamily i).leftComponent) :=
+      leftM10BoundaryReadoutIsM8SectionReadout i
+    _ = PsiCutL (JSCutL (originalPairLeftPreparation pairFamily i)) := by
+      rw [originalPairLeftPreparation_eq_component]
+      exact leftM8M9.sameCutHilbertVector (pairFamily i).leftComponent
 
 /-- The M10 right boundary Hilbert readout on the original pair/component
 occurrence is exactly its M9 cut-evaluation vector. -/
@@ -651,14 +649,11 @@ theorem originalPairRightBoundaryReadout_eq_M9Vector (i : Fin n) :
   calc
     rightBoundaryHilbert (boundarySystem (pairFamily i).rightComponent) =
         rightM8M9.lineSectionToHilbert
-          (rightM8M9.M8LineSection
-            (originalPairRightPreparation pairFamily i)) := by
-              rw [← rightM8ReadoutIsOriginalM10BoundaryHilbert,
-                ← rightM8SectionIsOriginalM10Boundary,
-                originalPairRightPreparation_eq_component]
-    _ = PsiCutR (JSCutR (originalPairRightPreparation pairFamily i)) :=
-      rightM8M9.sameCutHilbertVector
-        (originalPairRightPreparation pairFamily i)
+          (rightM8M9.M8LineSection (pairFamily i).rightComponent) :=
+      rightM10BoundaryReadoutIsM8SectionReadout i
+    _ = PsiCutR (JSCutR (originalPairRightPreparation pairFamily i)) := by
+      rw [originalPairRightPreparation_eq_component]
+      exact rightM8M9.sameCutHilbertVector (pairFamily i).rightComponent
 
 /-- The left R/G/P finite Gram matrix evaluated on the left components of
 one finite family of original M10 independent pairs. -/
