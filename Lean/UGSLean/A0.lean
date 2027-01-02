@@ -644,39 +644,6 @@ noncomputable def a0InsertionResidualFiberDensityIntegral
     a0InsertionResidualFiberSet epsilon h m inserted,
       ∏ j : Fin m, f0 (residual j) ∂a0MarkTupleVolume m
 
-/-- The residual-fibre integral is exactly the mass of the original
-ordered A0 source restricted to the residual hard-core set and the
-forbidden-ball complement. -/
-theorem a0InsertionResidualFiberDensityIntegral_eq_sourceMass
-    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
-    (h m : ℕ) (inserted : A0FiniteConfiguration h) :
-    a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted =
-      (Measure.restrict (a0OrderedProductMeasure f0 h1 m)
-        (a0InsertionResidualFiberSet epsilon h m inserted)) Set.univ := by
-  have hFiber : MeasurableSet (a0InsertionResidualFiberSet epsilon h m inserted) :=
-    a0InsertionResidualFiberSet_measurable epsilon h m inserted
-  rw [Measure.restrict_apply_univ hFiber,
-    a0OrderedProductMeasure_eq_withDensity f0 h1 m,
-    Measure.withDensity_apply hFiber]
-  rfl
-
-/-- Summing the original weighted residual strata is exactly the residual
-partition already defined as a restriction of the one grand-canonical
-mother measure. -/
-theorem a0InsertionResidualPartition_eq_weightedFiber_tsum
-    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
-    (h : ℕ) (inserted : A0FiniteConfiguration h) :
-    a0InsertionResidualPartition epsilon f0 h1 h inserted =
-      ∑' m : ℕ,
-        (a0FactorialWeight epsilon m : ℝ≥0∞) *
-          a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted := by
-  rw [a0InsertionResidualPartition_eq_tsum]
-  apply tsum_congr
-  intro m
-  rw [a0InsertionResidualFiberDensityIntegral_eq_sourceMass]
-  rfl
-
-
 theorem a0InsertionResidualFiberDensityIntegral_measurable
     (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
     (h m : ℕ) :
@@ -1137,6 +1104,39 @@ theorem a0InsertionResidualPartition_eq_tsum
   simp only [Set.univ_inter, Set.inter_comm
     (a0ForbiddenFiberEvent F n) (a0HardCoreSet epsilon n)]
   rfl
+
+/-- The residual-fibre integral is exactly the mass of the original
+ordered A0 source restricted to the residual hard-core set and the
+forbidden-ball complement. -/
+theorem a0InsertionResidualFiberDensityIntegral_eq_sourceMass
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h m : ℕ) (inserted : A0FiniteConfiguration h) :
+    a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted =
+      (Measure.restrict (a0OrderedProductMeasure f0 h1 m)
+        (a0InsertionResidualFiberSet epsilon h m inserted)) Set.univ := by
+  have hFiber : MeasurableSet (a0InsertionResidualFiberSet epsilon h m inserted) :=
+    a0InsertionResidualFiberSet_measurable epsilon h m inserted
+  rw [Measure.restrict_apply_univ hFiber,
+    a0OrderedProductMeasure_eq_withDensity f0 h1 m,
+    Measure.withDensity_apply hFiber]
+  rfl
+
+/-- Summing the original weighted residual strata is exactly the residual
+partition already defined as a restriction of the one grand-canonical
+mother measure. -/
+theorem a0InsertionResidualPartition_eq_weightedFiber_tsum
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h : ℕ) (inserted : A0FiniteConfiguration h) :
+    a0InsertionResidualPartition epsilon f0 h1 h inserted =
+      ∑' m : ℕ,
+        (a0FactorialWeight epsilon m : ℝ≥0∞) *
+          a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted := by
+  rw [a0InsertionResidualPartition_eq_tsum]
+  apply tsum_congr
+  intro m
+  rw [a0InsertionResidualFiberDensityIntegral_eq_sourceMass]
+  rfl
+
 
 
 /-- The unmasked factorial insertion density. Its carrier is restricted
