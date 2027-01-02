@@ -201,13 +201,25 @@ The present source now connects the M8 multiplier operators, the two original M9
 | Unified M8/M9/M10 receiving | originalUnifiedReceivingOfM8BoundedM10Construction; originalUnifiedReceiving | The same constructed M10 object, its product-GNS object, the M9 boundary bridge, and the same-mother path law are fed into the existing unified receiver. The GNS receipt type is the same ReceiptM used by that M10 object. |
 | Same-carrier line-section and boundary readouts | leftM8LineSectionUsesSameCarrierReadout; rightM8LineSectionUsesSameCarrierReadout; leftBoundaryReadoutIsOriginalM8L2; rightBoundaryReadoutIsOriginalM8L2 | The M8 line-section vector, its original L2 representative, the M8 isometric readout, the M9 PsiCut vector and M10 boundary readout are all tied to the same factor carrier. |
 
-**Remaining condition.** These are typed constructors and derived receiving equations. The concrete M8/M9/M10 source model still has to supply the original data fields listed in Formalization Gap Register §26. The repository does not yet contain one instantiated physical/source model inhabiting the full M8–M10 chain. This does not re-open or alter M1–M7 or M11–M12 and does not mark Theorem 26.1 complete. No compilation status is asserted.
+**Remaining condition.** These are typed constructors and derived receiving equations. The paper's target is the universally quantified admitted-domain theorem, not a particular physical/source model. The remaining task is to turn theorem-level implications currently stored as M8/M10 source-law or trace receipts into Lean proof terms over their original quantified domains. No concrete model instance is required. This does not re-open or alter M1–M7 or M11–M12 and does not mark Theorem 26.1 complete. No compilation status is asserted.
 
 
-## 27. Original-source boundary of the M8–M9–M10 part-4 instance — 2027-01-02
+## 27. Universal M8–M9–M10 formalization status — 2027-01-02
 
-The original `tau_L` pairing and existing cut-core representation identities. M10 §24.2 provides the universal independent-literal-disjoint product law, Hilbert tensor/GNS, operator tensor, finite-closure trace factorization and empty-unit conclusions. The controlling M10 derivation explicitly states that it introduces no numerical or concrete component instance.
+The original v1.356 statements are universal theorems on the declared admitted domains. The Lean target is the corresponding universal theorem and its proof; a selected source model, independent pair inhabitant, or concrete Hilbert carrier is not required.
 
-The Lean declarations now connect M8 bounded multipliers to the actual M9 carrier types, construct the canonical M10 tensor completion and factorwise bounded action, and feed one M10 object plus the same M9 boundary bridge and same-mother path law into the unified receiver. They do not instantiate those source-specific objects. In particular, the current source contains no concrete inhabitant of `UGSM10OriginalConstruction` or `UGSM8M9M10OriginalTheoremReceiving`; the original text does not supply a named concrete pair, component path spaces/measures, boundary-preparation maps, L2 representatives, or concrete product-state/GNS/finite-trace records from which such an inhabitant could be built.
+**M9 finite Gram proof.**
+- `ugsM9HilbertFiniteGramQuadraticForm_eq_inner` proves the finite Gram quadratic identity for every finite family of vectors in any complex Hilbert space.
+- `ugsM9OriginalRGPStatementOfCutPairingRepresentation` now derives the Gram entries from the existing cut-core trace/Hilbert identity, proves Hermiticity by conjugate symmetry, and proves reality/nonnegativity as a norm-square.
+- The previous `gramWitness` input has been removed from this primary construction. The same-cut trace isometry and the identification of `cutInnerProduct` with the existing Hilbert inner product remain theorem premises, exactly as in the paper. The alternative reflection-only adapter is retained separately.
 
-This is an instance-availability boundary, not an additional mathematical premise for the original universal M9/M10 theorems. No arbitrary model, pair, map, receipt or axiom is introduced to fill it. Theorem 26.1 part 4 therefore remains uninstantiated at the repository-model level, while its constructor and type-level same-source wiring remain in place. See Formalization Gap Register §27 for the field-by-field source audit. No Lean/Lake compilation is claimed.
+**M10 product path proof.**
+- `ugsM10OriginalProductPathLaw_rectangle` derives the rectangle identity from `Measure.prod_prod`.
+- `ugsM10SameMotherJointKernelRectangleLaw` derives the pointwise conditional rectangle identity from the same-mother product-kernel equation at every parent.
+- `ugsM10_sameMother_finiteCylinder_integral_eq` integrates that pointwise theorem against the original mother measure. The parallel rectangle-law receipt and redundant measurability arguments have been removed.
+- The countable-path extension measure and the exact finite-dimensional marginals still belong to the countable extension theorem. They are not inferred solely from the one-step kernel identity.
+
+**Boundary of the current M8 and M10 declarations.**
+The M8 transport adapter still receives complex linearity, same-carrier isometry/norm identification and line-section representative laws. These are not concrete-model obligations; they are universal analytic facts to derive from the original M8 algebra/Hilbert definitions when those definitions expose sufficient structure. The M10 construction still carries the original product-state/GNS, operator-tensor, amplitude, empty-unit and finite-trace conclusions in its universal admitted-pair domain. Those fields must be replaced by direct theorem derivations where the paper supplies the proof; they must not be filled by arbitrary instances or extra assumptions.
+
+No whole M8–M10 theorem or Theorem 26.1 part-4 closure is claimed at this stage. The present edits prove the named universal sub-results above. No Lean/Lake compilation is claimed.
