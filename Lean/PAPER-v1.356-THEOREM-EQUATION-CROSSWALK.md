@@ -170,3 +170,20 @@ The chapter-level composition objects are now named:
 - UGSTheorem261FivePartSynthesis: a source-indexed dependent assembly in which parts 1–2 are projected from one M1–M5 package, part 3 depends on that package, and parts 4–5 depend on the same M6–M7 receiving object.
 
 The root module imports UGSTheorem261.lean. This completes the five-part receiving assembly interface; it does not assert that each original source model has already supplied every inhabitant. In particular, no concrete UGSM10OriginalConstruction or UGSM8SameSourceCutChapter10Receiving instance is currently present in the repository, so the part-4 receiving still awaits those same-source/same-cut inputs together with its M9/M10 bridge and product path law. The top-level synthesis remains a receiving package, not a fabricated proof from the primitive UGS hypotheses. Theorem 26.1 is not marked complete; M1–M7 and M11–M12 are not re-proved.
+
+
+## 25. Canonical M10 tensor completion and bounded factor action — 2027-01-02
+
+This section maps the newly constructed Lean layer to the original equations in v1.356 Chapter 24. It does not mark Theorem 26.1 as complete.
+
+| Paper item | Lean receiving | Formalization result and scope |
+|---|---|---|
+| (24.31) product-GNS Hilbert tensor completion | `UGSM10AlgebraicHilbertTensor`, `UGSM10CompletedHilbertTensor`, `ugsM10OriginalHilbertGNSProductOfCanonicalCompletion` | The M10 product Hilbert carrier is realized as the completion of the algebraic Hilbert tensor product of the two component Hilbert spaces. |
+| (24.32) finite algebraic pure-tensor core | `ugsM10AlgebraicPureTensorCombination`, `ugsM10AlgebraicPureTensorCombination_surjective` | Finitely supported linear combinations of elementary tensors span the algebraic tensor product. |
+| (24.31)–(24.33) density and completion | `ugsM10CanonicalPureTensorSpan_dense` | The full component pure-tensor core is dense in the completed product Hilbert. This is not a density assertion for one finite pair-indexed family. |
+| (24.33) elementary tensor inner product | `ugsM10OriginalTensorHilbertInnerProductOfCanonicalCompletion` | The product inner product on elementary tensors is derived from the complex Hilbert tensor inner product. Existing M9–M10 finite-sum and quotient results consume this law. |
+| (24.34) independent factorwise action | `ugsM10FactorwiseActionOfBoundedComponents` | Actual bounded component operators, supplied as continuous linear maps, induce a continuous tensor-product operator on the completed Hilbert tensor product and satisfy the elementary-tensor action law. |
+
+**Scope restrictions.** The operator construction is for bounded component actions. It does not prove an arbitrary unbounded-operator tensor theorem. The original finite-closure trace multiplicativity, product-state/GNS receipts, source-native same-mother path law, Gaussian/Fock realization, amplitude factorization, and empty-cobordism unit remain supplied by the original M10 construction and are not consequences of tensor density alone. The same-source M8–M9–M10 readout composition from Section 24 is reused.
+
+**Status.** The canonical tensor completion and bounded factor-action constructors are now present in source. A concrete original M10 model and its remaining source-specific receiving data are not yet instantiated. Consequently Theorem 26.1 remains open at the source-instance/whole-synthesis level. No Lean/Lake build result is asserted.
