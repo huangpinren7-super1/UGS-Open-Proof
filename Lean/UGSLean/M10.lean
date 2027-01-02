@@ -57,8 +57,13 @@ def ugsM10OriginalProductPathLawOfComponentLaws
   { productPathLaw := Measure.prod leftPathLaw rightPathLaw
     productPathLawIsLiteralMeasureProduct := rfl }
 
+/-- The product-GNS Hilbert is the completion of the algebraic span
+of its original pure tensors. This is the concrete density content of the
+canonical Hilbert tensor-product construction in the original M10 result. -/
 structure UGSM10OriginalHilbertGNSProduct
-    (LeftHilbert RightHilbert TensorHilbert BoundaryTensor Receipt : Type*) where
+    (LeftHilbert RightHilbert TensorHilbert BoundaryTensor Receipt : Type*)
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert] where
   boundaryTensor : BoundaryTensor
   boundaryTensorOfPureTensor : LeftHilbert → RightHilbert → BoundaryTensor
   boundaryTensorToTensorHilbert : BoundaryTensor → TensorHilbert
@@ -75,6 +80,11 @@ structure UGSM10OriginalHilbertGNSProduct
   productGNSRepresentationReceipt : Receipt
   productNullQuotientOnlyAtRepresentationLevel : Prop
   sourceOwnerHistoryAndResidualCarriersNotQuotiented : Receipt
+  pureTensorSpanDense :
+    DenseRange
+      (Finsupp.linearCombination ℂ
+        (fun pair : LeftHilbert × RightHilbert =>
+          pureTensor pair.1 pair.2))
 
 /-- Original M10 construction on the independent literal-disjoint pair. -/
 structure UGSM10OriginalConstruction
@@ -82,6 +92,8 @@ structure UGSM10OriginalConstruction
       LeftPath RightPath LeftHilbert RightHilbert TensorHilbert BoundaryTensor
       Amplitude : Type*)
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
     (ScalarProduct : Amplitude → Amplitude → Amplitude)
     (unitAmplitude : Amplitude)
     (admitted : Cobordism → Prop)
@@ -121,6 +133,8 @@ def ugsM10InterfaceOfOriginalConstruction
       LeftPath RightPath LeftHilbert RightHilbert TensorHilbert BoundaryTensor
       Amplitude : Type*)
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
     (ScalarProduct : Amplitude → Amplitude → Amplitude)
     (unitAmplitude : Amplitude)
     (admitted : Cobordism → Prop)
