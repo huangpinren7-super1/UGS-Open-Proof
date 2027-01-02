@@ -469,6 +469,7 @@ theorem a0InsertionComplementCard
     (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
     Fintype.card
         {k : Fin (h + m) // k ∉ Set.range (indices : Fin h → Fin (h + m))} = m := by
+  classical
   have hImageCard :
       Fintype.card (Set.range (indices : Fin h → Fin (h + m))) = h := by
     simpa using Set.card_range_of_injective indices.injective
@@ -481,15 +482,18 @@ noncomputable def a0InsertionComplementEquiv
     (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
     Fin m ≃
       {k : Fin (h + m) // k ∉ Set.range (indices : Fin h → Fin (h + m))} :=
-  Fintype.equivOfCardEq (by
-    rw [Fintype.card_fin, a0InsertionComplementCard m h indices])
+  by
+    classical
+    exact Fintype.equivOfCardEq (by
+      rw [Fintype.card_fin, a0InsertionComplementCard m h indices])
 
 /-- The disjoint-sum index equivalence combines the ordered inserted labels
 and the enumerated residual labels. -/
 noncomputable def a0InsertionIndexSumEquiv
     (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
-    Fin h ⊕ Fin m ≃ Fin (h + m) :=
-  (Equiv.sumCongr
+    Fin h ⊕ Fin m ≃ Fin (h + m) := by
+  classical
+  exact (Equiv.sumCongr
     (a0InsertionImageEquiv m h indices)
     (a0InsertionComplementEquiv m h indices)).trans
       (Equiv.Set.sumCompl
@@ -553,7 +557,7 @@ theorem a0InsertionCoordinateEquiv_measurePreserving
       ((MeasurableEquiv.sumPiEquivProdPi
         (fun _ : Fin h ⊕ Fin m => A0Mark)).symm)
       ((a0MarkTupleVolume h).prod (a0MarkTupleVolume m))
-      (Measure.pi (fun _ : Fin h ⊕ Fin m => a0MarkVolume) :=
+      (Measure.pi (fun _ : Fin h ⊕ Fin m => a0MarkVolume)) :=
     measurePreserving_sumPiEquivProdPi_symm (fun _ => a0MarkVolume)
   let second : MeasurePreserving
       (MeasurableEquiv.piCongrLeft
