@@ -603,6 +603,74 @@ theorem a0InsertionAvoidanceFiberEvent_iff_forbiddenFiberEvent
     dist_comm, not_le]
 
 
+/-- Residual configurations compatible with a fixed ordered inserted tuple
+are exactly the original residual hard-core configurations avoiding the
+union of the inserted exclusion balls. -/
+def a0InsertionResidualFiberSet
+    (epsilon : ℝ≥0) (h m : ℕ) (inserted : A0FiniteConfiguration h) :
+    Set (A0FiniteConfiguration m) :=
+  a0HardCoreSet epsilon m ∩
+    a0ForbiddenFiberEvent (a0InsertionForbiddenSet epsilon h inserted) m
+
+theorem a0InsertionResidualFiberSet_measurable
+    (epsilon : ℝ≥0) (h m : ℕ) (inserted : A0FiniteConfiguration h) :
+    MeasurableSet (a0InsertionResidualFiberSet epsilon h m inserted) := by
+  exact (a0HardCoreSet_measurable epsilon m).inter
+    (a0ForbiddenFiberEvent_measurable
+      (a0InsertionForbiddenSet epsilon h inserted)
+      (a0InsertionForbiddenSet_measurable epsilon h inserted) m)
+
+/-- Joint residual compatibility set on the product of inserted and
+residual finite configuration carriers. -/
+def a0InsertionResidualPairSet
+    (epsilon : ℝ≥0) (h m : ℕ) :
+    Set (A0FiniteConfiguration h × A0FiniteConfiguration m) :=
+  {p | p.2 ∈ a0HardCoreSet epsilon m ∧
+    p ∈ a0InsertionAvoidanceFiberEvent epsilon h m}
+
+theorem a0InsertionResidualPairSet_measurable
+    (epsilon : ℝ≥0) (h m : ℕ) :
+    MeasurableSet (a0InsertionResidualPairSet epsilon h m) := by
+  exact (a0HardCoreSet_measurable epsilon m).preimage measurable_snd |>.inter
+    (a0InsertionAvoidanceFiberEvent_measurable epsilon h m)
+
+/-- The original residual source mass in the fiber over a fixed inserted
+configuration, expressed as an integral over the unnormalized A0 reference
+product measure. -/
+noncomputable def a0InsertionResidualFiberDensityIntegral
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h m : ℕ) (inserted : A0FiniteConfiguration h) : ℝ≥0∞ :=
+  ∫⁻ residual : A0FiniteConfiguration m in
+    a0InsertionResidualFiberSet epsilon h m inserted,
+      ∏ j : Fin m, f0 (residual j) ∂a0MarkTupleVolume m
+
+theorem a0InsertionResidualFiberDensityIntegral_measurable
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h m : ℕ) :
+    Measurable (a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m) := by
+  let pairDensity : A0FiniteConfiguration h × A0FiniteConfiguration m → ℝ≥0∞ :=
+    fun p => ∏ j : Fin m, f0 (p.2 j)
+  have hPairDensity : Measurable pairDensity := by
+    apply Finset.measurable_prod
+    intro j hj
+    exact h1.1.comp (measurable_pi_apply j).comp measurable_snd
+  have hFiberIntegral :
+      (fun inserted : A0FiniteConfiguration h =>
+        ∫⁻ residual : A0FiniteConfiguration m,
+          (a0InsertionResidualPairSet epsilon h m).indicator pairDensity
+            (inserted, residual)
+          ∂a0MarkTupleVolume m) =
+      a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m := by
+    funext inserted
+    apply lintegral_congr
+    intro residual
+    simp [a0InsertionResidualPairSet, pairDensity,
+      a0InsertionResidualFiberSet, a0InsertionAvoidanceFiberEvent]
+  rw [← hFiberIntegral]
+  exact (Measurable.lintegral_prod_right'
+    (a0InsertionResidualPairSet_measurable epsilon h m).indicator hPairDensity)
+
+
 /-- The original hard-core relation on h+m coordinates is precisely the
 conjunction of the inserted h-coordinate relation, the residual
 m-coordinate relation, and cross-avoidance between the two groups. -/
