@@ -271,3 +271,8 @@ The A3 original-source joint factorial receiving no longer accepts a separate A0
 `UGSII_CountableHistoryResidualRefinement` defines each cell measure by the master-source restriction and proves countable mass conservation from the Borel disjoint exhaustive partition. `UGSII_GlobalHistorySourcePreimageLedger` defines `nuAlpha` and `nuComplete` canonically and proves `completeMeasureIsActivePlusResidual` on every measurable source set by countable additivity and the active/residual index partition.
 
 `UGSII_GlobalHistoryResidualMassConservation` now derives the two-channel source mass identity and full destination pushforward mass from one mother measure and the exact history/residual partition. Its source and destination measures are not independent input objects.
+## 35. A0 residual partition ratio — 2027-01-02
+
+`a0ResidualPartition_ratio` derives the original residual partition divided by the root partition as the normalized grand-canonical probability of the forbidden event. The proof uses the exact mother-measure restriction identity, the root mass identity, vacuum-stratum positivity, and `FiniteMeasure.normalize_eq_of_ne_zero`. It is universal over every measurable forbidden set.
+
+The A0.3 factorial insertion identity remains a separate unproved universal proposition. The current theorem formalizes its normalized residual-partition input but does not claim the ordered-embedding/Fubini/factorial insertion expansion itself.
