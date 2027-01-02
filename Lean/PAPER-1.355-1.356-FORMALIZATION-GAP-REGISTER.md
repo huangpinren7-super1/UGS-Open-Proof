@@ -429,3 +429,17 @@ These additions formalize universal measure-theoretic consequences under the ori
 **Remaining A6 extension boundary.** `A6CountablePathExtension` still records a countable path measure with its exact finite marginals. Constructing that measure in the fully generic `Path n` interface still requires an explicit adapter to the dependent-product path carrier used by Mathlib's Ionescu–Tulcea `Kernel.traj` construction. The existing D37/UGSCore countable-path kernel is reusable on that canonical carrier; this A6 edit does not claim a general construction for arbitrary unrelated path types.
 
 The three prefix laws are the semantic definition of finite-history truncation, not physical hypotheses. No mother denominator, complete-row mass, typed residual, or stage kernel is changed. No Lean/Lake compilation is claimed.
+## 31. A1 primitive marginal and A0 finite grand-canonical source — 2027-01-02
+
+**A1 primitive marginal is derived, not separately received.**
+- `a1MarkedSourceMeasureFrom_primitiveMarginal` proves that if the marked measure is the pushforward of the original A0 mother measure and the primitive projection retracts the marked lift pointwise, then mapping the marked measure back gives exactly the original A0 mother measure. The proof is `Measure.map_map` followed by `Measure.map_id`.
+- Both `A1CanonicalMarkedSourceLiftGeneric` and the fixed `A1CanonicalMarkedSourceLift` no longer carry a separate primitive-marginal field. Their namespace theorems `primitiveMarginalPreserved` and `primitive_marginal_preserved` derive the exact original marginal from the lift/retraction equations.
+- The duplicated `primitiveMarginalReceipt` inputs were removed from the generic and source-specialized map constructors. No assumption on the source law, owner genealogy, or denominators is changed.
+
+**A0 factorial majorant is finite under the original H1 source condition.**
+- With (M_0) the original finite one-mark mass and activity (epsilon^{-2}), the factorial majorant is the exponential series with nonnegative parameter (x=M_0epsilon^{-2}).
+- `a0FactorialMajorantSeries_lt_top` identifies its (n)-th term with (x^n/n!), invokes `Real.summable_pow_div_factorial`, transfers summability to `NNReal`, and then uses `ENNReal.tsum_coe_ne_top_iff_summable` to obtain a finite ENNReal sum.
+- `a0RootFinitePositiveOfH1` now constructs `A0RootPartitionFinitePositive` from the original A0 H1 condition alone. It reuses the already proved ordered-product mass, hard-core restriction, and factorial stratum bound.
+- The fixed A1 record no longer takes a separate `rootBounds` field; its factorial-insertion expectation uses `a0RootFinitePositiveOfH1` directly. The original density, radius, factorial insertion law and ordered-label normalization are unchanged.
+
+These are universal source-law and pushforward consequences. No source model or numerical density is selected. The A0.3 factorial-insertion identity itself remains a separate original theorem input in the present Lean record; this entry only closes the finite-root normalization dependency and A1 marginal identity. No Lean/Lake compilation is claimed.
