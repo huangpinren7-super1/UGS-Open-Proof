@@ -145,28 +145,16 @@ structure A4BorelHistoryTotalization
   exceptionalPayloadMeasurable : Measurable exceptionalPayload
   destinationExceptionalPayloadMeasurable : Measurable destinationExceptionalPayload
   destinationExceptionalClassMeasurable : Measurable destinationExceptionalClass
-  physicalSourceDomain : Set SourcePoint
-  exceptionalSourceDomain : Set SourcePoint
-  physicalDomainMeasurable : MeasurableSet physicalSourceDomain
-  exceptionalDomainMeasurable : MeasurableSet exceptionalSourceDomain
-  physicalDomainIsAdmitted : physicalSourceDomain ⊆ admittedDomain
-  physicalDomainIffReceipt :
-    ∀ x, x ∈ physicalSourceDomain ↔ hasPhysicalSuccessorReceipt x
+  hasPhysicalSuccessorReceiptMeasurable :
+    MeasurableSet {x | hasPhysicalSuccessorReceipt x}
+  physicalReceiptImpliesAdmitted :
+    ∀ x, hasPhysicalSuccessorReceipt x → x ∈ admittedDomain
   destinationReceiptIffPhysical :
     ∀ x, hasPhysicalSuccessorReceipt x ↔
       destinationHasPhysicalReceipt (totalDestination x)
   receiptDestinationIsPhysical :
     ∀ x, destinationHasPhysicalReceipt (totalDestination x) →
       isPhysicalDestination (totalDestination x)
-  exceptionalDomainIsNoPhysicalReceipt :
-    ∀ x, x ∈ exceptionalSourceDomain → ¬ hasPhysicalSuccessorReceipt x
-  exceptionalDomainIsAdmitted : exceptionalSourceDomain ⊆ admittedDomain
-  admittedDomainIsPhysicalOrExceptional :
-    admittedDomain = physicalSourceDomain ∪ exceptionalSourceDomain
-  physicalAndExceptionalDisjoint :
-    Disjoint physicalSourceDomain exceptionalSourceDomain
-  physicalPointsHaveActualDestinations :
-    ∀ x, x ∈ physicalSourceDomain → isPhysicalDestination (totalDestination x)
   exceptionalPointsAreTypedResiduals :
     ∀ x, x ∈ exceptionalSourceDomain →
       isTypedResidualDestination (totalDestination x)
@@ -176,6 +164,93 @@ structure A4BorelHistoryTotalization
   exceptionalPayloadIsPreserved :
     ∀ x, x ∈ exceptionalSourceDomain →
       destinationExceptionalPayload (totalDestination x) = exceptionalPayload x
+
+namespace A4BorelHistoryTotalization
+
+variable
+    {SourcePoint : Type uS} {Destination : Type uD}
+    {ExceptionalPayload : Type uE}
+    {admittedDomain : Set SourcePoint}
+    {totalDestination : SourcePoint → Destination}
+    {exceptionalClass : SourcePoint → Option A4ExceptionalHistoryClass}
+    {exceptionalPayload : SourcePoint → ExceptionalPayload}
+    {destinationExceptionalPayload : Destination → ExceptionalPayload}
+    {hasPhysicalSuccessorReceipt : SourcePoint → Prop}
+    {destinationHasPhysicalReceipt : Destination → Prop}
+    {isPhysicalDestination isTypedResidualDestination : Destination → Prop}
+    {destinationExceptionalClass : Destination → Option A4ExceptionalHistoryClass}
+    [MeasurableSpace SourcePoint] [MeasurableSpace Destination]
+    [MeasurableSpace ExceptionalPayload]
+    [MeasurableSpace (Option A4ExceptionalHistoryClass)]
+    (totalization : A4BorelHistoryTotalization SourcePoint Destination
+      ExceptionalPayload admittedDomain totalDestination exceptionalClass
+      exceptionalPayload destinationExceptionalPayload
+      hasPhysicalSuccessorReceipt destinationHasPhysicalReceipt
+      isPhysicalDestination isTypedResidualDestination
+      destinationExceptionalClass)
+
+/-- The physical source domain is exactly the Borel set on which the
+original complete successor generator has a physical-successor receipt. -/
+def physicalSourceDomain : Set SourcePoint :=
+  {x | hasPhysicalSuccessorReceipt x}
+
+/-- Every admitted source point without a physical-successor receipt is
+retained as an exceptional typed-residual source point. -/
+def exceptionalSourceDomain : Set SourcePoint :=
+  admittedDomain \ totalization.physicalSourceDomain
+
+theorem physicalDomainMeasurable :
+    MeasurableSet totalization.physicalSourceDomain :=
+  totalization.hasPhysicalSuccessorReceiptMeasurable
+
+theorem exceptionalDomainMeasurable :
+    MeasurableSet totalization.exceptionalSourceDomain :=
+  totalization.admittedDomainMeasurable.diff
+    totalization.hasPhysicalSuccessorReceiptMeasurable
+
+theorem physicalDomainIsAdmitted :
+    totalization.physicalSourceDomain ⊆ admittedDomain := by
+  intro x hx
+  exact totalization.physicalReceiptImpliesAdmitted x hx
+
+theorem physicalDomainIffReceipt (x : SourcePoint) :
+    x ∈ totalization.physicalSourceDomain ↔ hasPhysicalSuccessorReceipt x :=
+  Iff.rfl
+
+theorem exceptionalDomainIsNoPhysicalReceipt :
+    ∀ x, x ∈ totalization.exceptionalSourceDomain →
+      ¬ hasPhysicalSuccessorReceipt x := by
+  intro x hx hReceipt
+  exact hx.2 hReceipt
+
+theorem exceptionalDomainIsAdmitted :
+    totalization.exceptionalSourceDomain ⊆ admittedDomain :=
+  Set.diff_subset
+
+theorem admittedDomainIsPhysicalOrExceptional :
+    admittedDomain =
+      totalization.physicalSourceDomain ∪ totalization.exceptionalSourceDomain := by
+  ext x
+  simp [exceptionalSourceDomain, physicalSourceDomain]
+  tauto
+
+theorem physicalAndExceptionalDisjoint :
+    Disjoint totalization.physicalSourceDomain
+      totalization.exceptionalSourceDomain := by
+  apply Set.disjoint_left.mpr
+  intro x hxPhysical hxExceptional
+  exact hxExceptional.2 hxPhysical
+
+theorem physicalPointsHaveActualDestinations :
+    ∀ x, x ∈ totalization.physicalSourceDomain →
+      isPhysicalDestination (totalDestination x) := by
+  intro x hx
+  exact totalization.receiptDestinationIsPhysical x
+    ((totalization.destinationReceiptIffPhysical x).mp
+      (totalization.physicalDomainIffReceipt x |>.mp hx))
+
+end A4BorelHistoryTotalization
+
 
 /-- Complete source-to-destination transport through one state generator. -/
 structure A4CompleteBorelHistoryTransport
@@ -195,6 +270,28 @@ structure A4CompleteBorelHistoryTransport
   completeSourceToDestinationIsComposition :
     completeSourceToDestination =
       fun pair => destinationReadout (completeStateGenerator pair)
-  completeSourceToDestinationMeasurable : Measurable completeSourceToDestination
+
+namespace A4CompleteBorelHistoryTransport
+
+variable
+    {CompleteState : Type uS} {PrimitiveMark : Type uZ}
+    {SourceToken : Type uT} {Destination : Type uD}
+    [MeasurableSpace CompleteState] [MeasurableSpace PrimitiveMark]
+    [MeasurableSpace (SourceIdentity SourceToken)]
+    [MeasurableSpace Destination]
+    (transport : A4CompleteBorelHistoryTransport CompleteState PrimitiveMark
+      SourceToken Destination)
+
+/-- The complete source-to-destination map is measurable because it is the
+composition of the original complete-state generator with the destination
+readout. -/
+theorem completeSourceToDestinationMeasurable :
+    Measurable transport.completeSourceToDestination := by
+  rw [transport.completeSourceToDestinationIsComposition]
+  exact transport.destinationReadoutMeasurable.comp
+    transport.completeStateGeneratorMeasurable
+
+end A4CompleteBorelHistoryTransport
+
 
 end UGSLean.A4
