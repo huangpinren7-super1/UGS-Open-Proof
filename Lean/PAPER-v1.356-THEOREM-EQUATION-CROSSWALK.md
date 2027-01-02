@@ -187,3 +187,18 @@ This section maps the newly constructed Lean layer to the original equations in 
 **Scope restrictions.** The operator construction is for bounded component actions. It does not prove an arbitrary unbounded-operator tensor theorem. The original finite-closure trace multiplicativity, product-state/GNS receipts, source-native same-mother path law, Gaussian/Fock realization, amplitude factorization, and empty-cobordism unit remain supplied by the original M10 construction and are not consequences of tensor density alone. The same-source M8–M9–M10 readout composition from Section 24 is reused.
 
 **Status.** The canonical tensor completion and bounded factor-action constructors are now present in source. A concrete original M10 model and its remaining source-specific receiving data are not yet instantiated. Consequently Theorem 26.1 remains open at the source-instance/whole-synthesis level. No Lean/Lake build result is asserted.
+
+
+## 26. Same-source M8–M9–M10 construction chain — 2027-01-02
+
+The present source now connects the M8 multiplier operators, the two original M9 Hilbert carriers, one canonical M10 product-GNS completion, and the pre-existing unified receiver.
+
+| Receiving layer | Lean declarations | Result |
+|---|---|---|
+| M8 bounded multiplier → same-carrier Hilbert | UGSM8BoundedMultiplierHilbertTransport; leftMultiplicationContinuousLinearMap; rightMultiplicationContinuousLinearMap; leftActionOnHilbert; rightActionOnHilbert | The original L2 multiplier maps are made complex-linear from explicit source laws, bounded via the original M8 norm estimates, then conjugated through the original same-carrier Hilbert isometry. |
+| M9 Hilbert carriers used as the M10 factors | UGSM9M10FiniteGramBoundaryBridge; UGSM8M9M10OriginalTheoremReceiving | M10 boundary-Hilbert readouts now have the exact M9 left/right Hilbert carrier types; the previous separate carrier parameters have been removed. |
+| One original M10 object | ugsM10OriginalConstructionOfM8BoundedMultipliers | Constructs UGSM10OriginalConstruction with the same M8-derived factor actions and the canonical Hilbert tensor completion of the M9 factors. Original M10 source/path/amplitude/trace data remain explicit inputs. |
+| Unified M8/M9/M10 receiving | originalUnifiedReceivingOfM8BoundedM10Construction; originalUnifiedReceiving | The same constructed M10 object, its product-GNS object, the M9 boundary bridge, and the same-mother path law are fed into the existing unified receiver. |
+| Same-carrier line-section and boundary readouts | leftM8LineSectionUsesSameCarrierReadout; rightM8LineSectionUsesSameCarrierReadout; leftBoundaryReadoutIsOriginalM8L2; rightBoundaryReadoutIsOriginalM8L2 | The M8 line-section vector, its original L2 representative, the M8 isometric readout, the M9 PsiCut vector and M10 boundary readout are all tied to the same factor carrier. |
+
+**Remaining condition.** These are typed constructors and derived receiving equations. The concrete M8/M9/M10 source model still has to supply the original data fields listed in Formalization Gap Register §26. The repository does not yet contain one instantiated physical/source model inhabiting the full M8–M10 chain. This does not re-open or alter M1–M7 or M11–M12 and does not mark Theorem 26.1 complete. No compilation status is asserted.
