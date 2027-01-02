@@ -719,6 +719,7 @@ structure UGSM6M7SameSourceOriginalReceiving
       ReducedPhaseSpace CapHamiltonian Receipt CoframeRegularityReceipt : Type*)
     (childState : CompleteState × PrimitiveMark → CompleteState)
     (regularGeometryCarrier regularAffineFlatCarrier : Set CompleteState)
+    (M1M5Receiving : Type*) (m1m5Receiving : M1M5Receiving)
     (projection :
       UGSLean.M6.UGSM6M1M5StatewiseReceivingProjection SourceToken source
         CompleteState regularGeometryCarrier M5BoundaryComplex Coframe
@@ -753,6 +754,8 @@ structure UGSM6M7SameSourceOriginalReceiving
       ReducedPhaseSpace CapHamiltonian Receipt CoframeRegularityReceipt
       childState regularGeometryCarrier regularAffineFlatCarrier
       projection coframeRegularityToReceipt m6
+  projectionUsesTheorem261M1M5Receiving :
+    projection.receiving = m1m5Receiving
   M6Chapter8OriginalTheoremWitness :
     UGSLean.M6.UGSM6Chapter8OriginalTheoremWitness
       (UGSLean.M6.UGSM6OriginalConstruction SourceToken source CompleteState
