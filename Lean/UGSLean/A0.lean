@@ -1800,8 +1800,11 @@ theorem a0OrderedInsertionStratumIntegral_eq_count_mul_fiber
           Phi inserted *
             a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
           ∂a0OrderedProductMeasure f0 h1 h) := by
-            rw [← a0OrderedInsertionIndices_count m h]
-            simp [Fintype.sum_const, nsmul_eq_mul]
+            have hCard :
+                Fintype.card indicesType = a0OrderedDistinctLabelCount m h := by
+              rw [a0OrderedInsertionIndices_card]
+              simp [a0OrderedDistinctLabelCount, Nat.add_comm]
+            rw [Finset.sum_const, nsmul_eq_mul, hCard]
 
 
 /-- Ordered pair index with the distinct-label condition retained in its type. -/
