@@ -170,17 +170,24 @@ def a2DisjointBorelSourcePartitionOfExactPreimages
   have hDomain :
       admittedDomain = activeHistoryPreimage ∪ typedResidualPreimage := by
     ext x
-    exact domainIsHistoryOrResidual x
+    simpa [Set.mem_union] using domainIsHistoryOrResidual x
   have hMass :
       activeHistorySourceMeasure Set.univ +
         typedResidualSourceMeasure Set.univ =
           admittedSourceMeasure Set.univ := by
-    dsimp [activeHistorySourceMeasure, typedResidualSourceMeasure,
-      admittedSourceMeasure]
-    rw [Measure.restrict_apply_univ, Measure.restrict_apply_univ,
-      Measure.restrict_apply_univ, hDomain]
-    exact (Measure.measure_union activePreimageResidualPreimagesDisjoint
-      typedResidualPreimageMeasurable).symm
+    calc
+      activeHistorySourceMeasure Set.univ +
+          typedResidualSourceMeasure Set.univ =
+          originalMotherMeasure activeHistoryPreimage +
+            originalMotherMeasure typedResidualPreimage := by
+              simp [activeHistorySourceMeasure, typedResidualSourceMeasure,
+                Measure.restrict_apply_univ]
+      _ = originalMotherMeasure admittedDomain := by
+            rw [hDomain]
+            exact (Measure.measure_union activePreimageResidualPreimagesDisjoint
+              typedResidualPreimageMeasurable).symm
+      _ = admittedSourceMeasure Set.univ := by
+            simp [admittedSourceMeasure, Measure.restrict_apply_univ]
   have hPushforwardMass :
       destinationMeasure Set.univ = admittedSourceMeasure Set.univ := by
     dsimp [destinationMeasure]
