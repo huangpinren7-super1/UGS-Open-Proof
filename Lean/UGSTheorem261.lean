@@ -32,34 +32,42 @@ open UGSLean.M9M10Unified
 parameters are filled by the exact source-indexed chapter receiving objects,
 not by newly introduced theorem propositions. -/
 structure UGSTheorem261FivePartSynthesis
-    (SourceToken : Type*) (source : SourceIdentity SourceToken)
-    (GeometryAndCausalDiamond OpticsAndCharacteristicBoundary
-      BoundaryPhaseSpaceAndNewton AmplitudeHilbertAndFactorization
-      PhysicalTimeAndSpectralStructure : Type*) where
-  part1GeometryAndCausalDiamonds : GeometryAndCausalDiamond
-  part2OpticsAndCharacteristicCapCorner : OpticsAndCharacteristicBoundary
-  part3BoundaryPhaseSpaceAndNewtonCoupling : BoundaryPhaseSpaceAndNewton
+    (SourceToken : Type*)
+    (Part1GeometryAndCausalDiamonds Part2OpticsAndCharacteristicCapCorner
+      Part3BoundaryPhaseSpaceAndNewton Part4AmplitudeHilbertAndFactorization
+      Part5PhysicalTimeAndSpectralStructure :
+        SourceIdentity SourceToken → Type*)
+    (source : SourceIdentity SourceToken) where
+  part1GeometryAndCausalDiamonds :
+    Part1GeometryAndCausalDiamonds source
+  part2OpticsAndCharacteristicCapCorner :
+    Part2OpticsAndCharacteristicCapCorner source
+  part3BoundaryPhaseSpaceAndNewtonCoupling :
+    Part3BoundaryPhaseSpaceAndNewton source
   part4AmplitudeHilbertAndIndependentFactorization :
-    AmplitudeHilbertAndFactorization
-  part5PhysicalTimeAndSpectralStructure : PhysicalTimeAndSpectralStructure
+    Part4AmplitudeHilbertAndFactorization source
+  part5PhysicalTimeAndSpectralStructure :
+    Part5PhysicalTimeAndSpectralStructure source
 
-/-- Assemble the five outputs from the five original receiving objects.
-The caller supplies the already source-indexed original chapter objects;
-this constructor only places them in the exact order of Theorem 26.1. -/
+/-- Assemble the five outputs from five original source-indexed receiving
+objects. Every component is indexed by the very same SourceIdentity value;
+a component from a different source cannot inhabit the corresponding slot. -/
 def ugsTheorem261FivePartSynthesisOfOriginalReceivings
-    {SourceToken : Type*} {source : SourceIdentity SourceToken}
-    {GeometryAndCausalDiamond OpticsAndCharacteristicBoundary
-      BoundaryPhaseSpaceAndNewton AmplitudeHilbertAndFactorization
-      PhysicalTimeAndSpectralStructure : Type*}
-    (part1 : GeometryAndCausalDiamond)
-    (part2 : OpticsAndCharacteristicBoundary)
-    (part3 : BoundaryPhaseSpaceAndNewton)
-    (part4 : AmplitudeHilbertAndFactorization)
-    (part5 : PhysicalTimeAndSpectralStructure) :
-    UGSTheorem261FivePartSynthesis SourceToken source
-      GeometryAndCausalDiamond OpticsAndCharacteristicBoundary
-      BoundaryPhaseSpaceAndNewton AmplitudeHilbertAndFactorization
-      PhysicalTimeAndSpectralStructure :=
+    {SourceToken : Type*}
+    {Part1GeometryAndCausalDiamonds Part2OpticsAndCharacteristicCapCorner
+      Part3BoundaryPhaseSpaceAndNewton Part4AmplitudeHilbertAndFactorization
+      Part5PhysicalTimeAndSpectralStructure :
+        SourceIdentity SourceToken → Type*}
+    (source : SourceIdentity SourceToken)
+    (part1 : Part1GeometryAndCausalDiamonds source)
+    (part2 : Part2OpticsAndCharacteristicCapCorner source)
+    (part3 : Part3BoundaryPhaseSpaceAndNewton source)
+    (part4 : Part4AmplitudeHilbertAndFactorization source)
+    (part5 : Part5PhysicalTimeAndSpectralStructure source) :
+    UGSTheorem261FivePartSynthesis SourceToken
+      Part1GeometryAndCausalDiamonds Part2OpticsAndCharacteristicCapCorner
+      Part3BoundaryPhaseSpaceAndNewton Part4AmplitudeHilbertAndFactorization
+      Part5PhysicalTimeAndSpectralStructure source :=
   { part1GeometryAndCausalDiamonds := part1
     part2OpticsAndCharacteristicCapCorner := part2
     part3BoundaryPhaseSpaceAndNewtonCoupling := part3
