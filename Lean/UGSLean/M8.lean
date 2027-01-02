@@ -80,6 +80,189 @@ structure UGSM8SameCarrierHilbertReadout
   readoutIsometryAndFaithfulness : Receipt
   M8LineSectionMultiplicationIntertwining : Receipt
 
+
+/-!
+## Transport of the original bounded M8 multipliers to the same-carrier Hilbert space
+
+The original M8 multiplier operators are first defined on the original
+\(L^2(\tau_L)\) completion.  This adapter retains those very operators,
+uses the same-carrier Hilbert readout as a linear isometry, and derives
+continuous-linear operators on the physical Hilbert space.  It does not
+replace the M8 multiplier norm estimate or enlarge its admitted cut domain.
+-/
+
+/-- The exact M8-to-Hilbert transport data needed to realize the original
+bounded left/right multipliers as continuous-linear operators on the
+existing same-carrier physical Hilbert space.  Additivity and scalar
+homogeneity are stated as equations for the actual M8 multiplication maps;
+the norm identity identifies the supplied M8 L2 norm with the Hilbert norm.
+-/
+structure UGSM8BoundedMultiplierHilbertTransport
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (AdmittedCutStarAlgebra L2TauCompletion : Type*)
+    (L2Norm : L2TauCompletion → ℝ) (MultiplierReceipt : Type*)
+    (multiply : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra → AdmittedCutStarAlgebra)
+    (dagger : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra)
+    (unit : AdmittedCutStarAlgebra)
+    (coreEmbedding : AdmittedCutStarAlgebra → L2TauCompletion)
+    (PhysicalHilbert HilbertReadoutReceipt : Type*)
+    (multipliers :
+      UGSM8OriginalBoundedMultiplierAction SourceToken source Cut cut
+        AdmittedCutStarAlgebra L2TauCompletion L2Norm MultiplierReceipt
+        multiply dagger unit coreEmbedding)
+    (readout :
+      UGSM8SameCarrierHilbertReadout SourceToken source Cut cut
+        L2TauCompletion PhysicalHilbert HilbertReadoutReceipt)
+    [NormedAddCommGroup L2TauCompletion]
+    [InnerProductSpace ℂ L2TauCompletion]
+    [NormedAddCommGroup PhysicalHilbert]
+    [InnerProductSpace ℂ PhysicalHilbert] where
+  readoutIsometry : L2TauCompletion ≃ₗᵢ[ℂ] PhysicalHilbert
+  readoutIsometryIsExistingReadout :
+    ∀ x, readoutIsometry x = readout.faithfulSameCarrierReadout x
+  L2NormIsHilbertNorm : ∀ x, L2Norm x = ‖x‖
+  leftMultiplicationAdditive :
+    ∀ a x y,
+      multipliers.leftMultiplication a (x + y) =
+        multipliers.leftMultiplication a x +
+          multipliers.leftMultiplication a y
+  leftMultiplicationSmul :
+    ∀ a (c : ℂ) x,
+      multipliers.leftMultiplication a (c • x) =
+        c • multipliers.leftMultiplication a x
+  rightMultiplicationAdditive :
+    ∀ a x y,
+      multipliers.rightMultiplication a (x + y) =
+        multipliers.rightMultiplication a x +
+          multipliers.rightMultiplication a y
+  rightMultiplicationSmul :
+    ∀ a (c : ℂ) x,
+      multipliers.rightMultiplication a (c • x) =
+        c • multipliers.rightMultiplication a x
+
+namespace UGSM8BoundedMultiplierHilbertTransport
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cut : Type uC} {cut : Cut}
+    {AdmittedCutStarAlgebra L2TauCompletion : Type*}
+    {L2Norm : L2TauCompletion → ℝ} {MultiplierReceipt : Type*}
+    {multiply : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra → AdmittedCutStarAlgebra}
+    {dagger : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra}
+    {unit : AdmittedCutStarAlgebra}
+    {coreEmbedding : AdmittedCutStarAlgebra → L2TauCompletion}
+    {PhysicalHilbert HilbertReadoutReceipt : Type*}
+    [NormedAddCommGroup L2TauCompletion]
+    [InnerProductSpace ℂ L2TauCompletion]
+    [NormedAddCommGroup PhysicalHilbert]
+    [InnerProductSpace ℂ PhysicalHilbert]
+    (transport :
+      UGSM8BoundedMultiplierHilbertTransport SourceToken source Cut cut
+        AdmittedCutStarAlgebra L2TauCompletion L2Norm MultiplierReceipt
+        multiply dagger unit coreEmbedding PhysicalHilbert
+        HilbertReadoutReceipt
+        (by exact Classical.choice (by infer_instance))
+        (by exact Classical.choice (by infer_instance)))
+
+/-- The original left multiplication, now exposed as a complex-linear map
+on the original L2 completion. -/
+def leftMultiplicationLinearMap (a : AdmittedCutStarAlgebra) :
+    L2TauCompletion →ₗ[ℂ] L2TauCompletion where
+  toFun := transport.multipliers.leftMultiplication a
+  map_add' := transport.leftMultiplicationAdditive a
+  map_smul' := transport.leftMultiplicationSmul a
+
+/-- The original right multiplication, as a complex-linear map. -/
+def rightMultiplicationLinearMap (a : AdmittedCutStarAlgebra) :
+    L2TauCompletion →ₗ[ℂ] L2TauCompletion where
+  toFun := transport.multipliers.rightMultiplication a
+  map_add' := transport.rightMultiplicationAdditive a
+  map_smul' := transport.rightMultiplicationSmul a
+
+/-- The original M8 left multiplier is continuous with its original
+multiplier-norm bound. -/
+noncomputable def leftMultiplicationContinuousLinearMap
+    (a : AdmittedCutStarAlgebra) :
+    L2TauCompletion →L[ℂ] L2TauCompletion :=
+  (leftMultiplicationLinearMap transport a).mkContinuous
+    (transport.multipliers.originalMultiplierNorm a) (by
+      intro x
+      calc
+        ‖transport.multipliers.leftMultiplication a x‖ =
+            transport.multipliers.L2Norm
+              (transport.multipliers.leftMultiplication a x) :=
+          (transport.L2NormIsHilbertNorm _).symm
+        _ ≤ transport.multipliers.originalMultiplierNorm a *
+              transport.multipliers.L2Norm x :=
+          transport.multipliers.leftActionOperatorNormBound a x
+        _ = transport.multipliers.originalMultiplierNorm a * ‖x‖ := by
+          rw [transport.L2NormIsHilbertNorm x])
+
+/-- The original M8 right multiplier is continuous with its original
+multiplier-norm bound. -/
+noncomputable def rightMultiplicationContinuousLinearMap
+    (a : AdmittedCutStarAlgebra) :
+    L2TauCompletion →L[ℂ] L2TauCompletion :=
+  (rightMultiplicationLinearMap transport a).mkContinuous
+    (transport.multipliers.originalMultiplierNorm a) (by
+      intro x
+      calc
+        ‖transport.multipliers.rightMultiplication a x‖ =
+            transport.multipliers.L2Norm
+              (transport.multipliers.rightMultiplication a x) :=
+          (transport.L2NormIsHilbertNorm _).symm
+        _ ≤ transport.multipliers.originalMultiplierNorm a *
+              transport.multipliers.L2Norm x :=
+          transport.multipliers.rightActionOperatorNormBound a x
+        _ = transport.multipliers.originalMultiplierNorm a * ‖x‖ := by
+          rw [transport.L2NormIsHilbertNorm x])
+
+/-- Conjugate the original M8 left multiplier by the same-carrier readout
+isometry.  The output acts on the exact Hilbert carrier used by M9. -/
+noncomputable def leftActionOnHilbert
+    (a : AdmittedCutStarAlgebra) :
+    PhysicalHilbert →L[ℂ] PhysicalHilbert :=
+  transport.readoutIsometry.toContinuousLinearEquiv.toContinuousLinearMap.comp
+    ((leftMultiplicationContinuousLinearMap transport a).comp
+      transport.readoutIsometry.symm.toContinuousLinearEquiv.toContinuousLinearMap)
+
+/-- Conjugate the original M8 right multiplier by the same-carrier readout
+isometry. -/
+noncomputable def rightActionOnHilbert
+    (a : AdmittedCutStarAlgebra) :
+    PhysicalHilbert →L[ℂ] PhysicalHilbert :=
+  transport.readoutIsometry.toContinuousLinearEquiv.toContinuousLinearMap.comp
+    ((rightMultiplicationContinuousLinearMap transport a).comp
+      transport.readoutIsometry.symm.toContinuousLinearEquiv.toContinuousLinearMap)
+
+/-- The left Hilbert action is exactly the original L2 action transported
+through the actual M8 same-carrier readout. -/
+theorem leftActionOnHilbert_intertwinesReadout
+    (a : AdmittedCutStarAlgebra) (x : L2TauCompletion) :
+    leftActionOnHilbert transport a
+        (transport.readout.faithfulSameCarrierReadout x) =
+      transport.readout.faithfulSameCarrierReadout
+        (transport.multipliers.leftMultiplication a x) := by
+  rw [← transport.readoutIsometryIsExistingReadout x]
+  simp [leftActionOnHilbert, leftMultiplicationContinuousLinearMap,
+    leftMultiplicationLinearMap]
+
+/-- The right Hilbert action is exactly the original L2 action transported
+through the actual M8 same-carrier readout. -/
+theorem rightActionOnHilbert_intertwinesReadout
+    (a : AdmittedCutStarAlgebra) (x : L2TauCompletion) :
+    rightActionOnHilbert transport a
+        (transport.readout.faithfulSameCarrierReadout x) =
+      transport.readout.faithfulSameCarrierReadout
+        (transport.multipliers.rightMultiplication a x) := by
+  rw [← transport.readoutIsometryIsExistingReadout x]
+  simp [rightActionOnHilbert, rightMultiplicationContinuousLinearMap,
+    rightMultiplicationLinearMap]
+
+end UGSM8BoundedMultiplierHilbertTransport
+
+
 structure UGSM8OriginalAmplitudeData
     (CompleteState : Type uX)
     (AdmittedArrow : CompleteState → CompleteState → Type uArrow)
