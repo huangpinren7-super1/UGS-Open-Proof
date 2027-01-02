@@ -723,12 +723,14 @@ theorem a0FactorialMajorantSeries_lt_top
             a0FactorialWeight epsilon n * (a0M0 f0 h1) ^ n =
                 (a0Activity epsilon ^ n * (a0M0 f0 h1) ^ n) /
                   (n.factorial : ℝ≥0) := by
-                    rfl
+                    simp [a0FactorialWeight]
+                    ring
             _ = ((a0Activity epsilon * a0M0 f0 h1) ^ n) /
                   (n.factorial : ℝ≥0) := by
                     rw [← mul_pow]
             _ = x ^ n / (n.factorial : ℝ≥0) := by
-                    rfl
+                    dsimp [x]
+                    rw [mul_comm (a0Activity epsilon) (a0M0 f0 h1)]
         exact_mod_cast hTerm
     _ < ∞ := lt_top_iff_ne_top.mpr hCoeFinite
 
