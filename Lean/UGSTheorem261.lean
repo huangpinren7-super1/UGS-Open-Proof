@@ -34,11 +34,11 @@ same-source package; the final three are source-indexed original receiving
 objects for M6--M7, M8--M10, and M11--M12. -/
 structure UGSTheorem261FivePartSynthesis
     (SourceToken : Type*)
+    (source : SourceIdentity SourceToken)
     (Part12 Part1 Part2 Part3 Part4 Part5 :
       SourceIdentity SourceToken → Type*)
     (part1Of : Part12 source → Part1 source)
-    (part2Of : Part12 source → Part2 source)
-    (source : SourceIdentity SourceToken) where
+    (part2Of : Part12 source → Part2 source) where
   originalM1M5SameSourcePackage : Part12 source
   part1GeometryAndCausalDiamonds : Part1 source :=
     part1Of originalM1M5SameSourcePackage
@@ -53,11 +53,11 @@ from which parts 1 and 2 are projected. The caller cannot substitute
 independent part-1 or part-2 values unrelated to that chain. -/
 def ugsTheorem261FivePartSynthesisOfOriginalReceivings
     {SourceToken : Type*}
+    (source : SourceIdentity SourceToken)
     {Part12 Part1 Part2 Part3 Part4 Part5 :
       SourceIdentity SourceToken → Type*}
     {part1Of : Part12 source → Part1 source}
     {part2Of : Part12 source → Part2 source}
-    (source : SourceIdentity SourceToken)
     (originalM1M5SameSourcePackage : Part12 source)
     (part3 : Part3 source)
     (part4 : Part4 source)
