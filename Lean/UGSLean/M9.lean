@@ -245,6 +245,42 @@ def ugsM9FiniteGramQuadraticForm {n : ℕ}
   ∑ i : Fin n, ∑ j : Fin n,
     star (coefficients i) * gram i j * coefficients j
 
+/-- The finite Gram quadratic form of vectors in a complex Hilbert
+space is exactly the squared Hilbert norm of their finite linear
+combination, written as its self-inner-product. This is the analytic
+identity used by the original M9-P proof. -/
+theorem ugsM9HilbertFiniteGramQuadraticForm_eq_inner
+    {HilbertVector : Type*}
+    [NormedAddCommGroup HilbertVector]
+    [InnerProductSpace ℂ HilbertVector]
+    {n : ℕ}
+    (vectors : Fin n → HilbertVector)
+    (coefficients : Fin n → ℂ) :
+    ugsM9FiniteGramQuadraticForm
+        (fun i j => inner ℂ (vectors i) (vectors j)) coefficients =
+      inner ℂ
+        (∑ i : Fin n, coefficients i • vectors i)
+        (∑ j : Fin n, coefficients j • vectors j) := by
+  unfold ugsM9FiniteGramQuadraticForm
+  calc
+    (∑ i : Fin n, ∑ j : Fin n,
+        star (coefficients i) *
+          inner ℂ (vectors i) (vectors j) * coefficients j) =
+      ∑ i : Fin n, ∑ j : Fin n,
+        inner ℂ (coefficients i • vectors i)
+          (coefficients j • vectors j) := by
+        apply Finset.sum_congr rfl
+        intro i hi
+        apply Finset.sum_congr rfl
+        intro j hj
+        rw [inner_smul_left, inner_smul_right]
+        ring
+    _ = inner ℂ
+          (∑ i : Fin n, coefficients i • vectors i)
+          (∑ j : Fin n, coefficients j • vectors j) := by
+        simp only [sum_inner, inner_sum]
+
+
 /-- Original M9 reality, reflection-gluing and finite Gram PSD statement. -/
 structure UGSM9OriginalRGPStatement
     (SourceToken : Type*) (source : UGSLean.Source.SourceIdentity SourceToken)
@@ -386,9 +422,9 @@ def ugsM9OriginalRGPStatementOfCutPairingRepresentation
         have hQuadratic :
             ugsM9FiniteGramQuadraticForm gram coefficients =
               inner ℂ vector vector := by
-          simp [ugsM9FiniteGramQuadraticForm, gram, vectors, vector,
-            sum_inner, inner_sum, inner_smul_left, inner_smul_right,
-            mul_assoc]
+          simpa [gram, vector] using
+            ugsM9HilbertFiniteGramQuadraticForm_eq_inner
+              vectors coefficients
         constructor
         · have hImaginary : (inner ℂ vector vector).im = 0 :=
             inner_self_im vector
