@@ -263,7 +263,9 @@ structure UGSM8M9M10OriginalTheoremReceiving
     (leftDagger : LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra)
     (leftUnit : LeftAdmittedCutStarAlgebra)
     (leftCoreEmbedding : LeftAdmittedCutStarAlgebra → LeftL2TauCompletion)
-    (LeftHilbert LeftHilbertReadoutReceipt : Type*)
+    (LeftHilbertReadoutReceipt : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [CompleteSpace LeftHilbert]
     (leftCut : CutL)
     (RightCommonReducedBase RightCommonReducedTangent RightFisherForm
       RightM6ReducedSymplecticForm RightCompatiblePolarization RightPrequantumLine
@@ -276,7 +278,9 @@ structure UGSM8M9M10OriginalTheoremReceiving
     (rightDagger : RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra)
     (rightUnit : RightAdmittedCutStarAlgebra)
     (rightCoreEmbedding : RightAdmittedCutStarAlgebra → RightL2TauCompletion)
-    (RightHilbert RightHilbertReadoutReceipt : Type*)
+    (RightHilbertReadoutReceipt : Type*)
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert]
+    [CompleteSpace RightHilbert]
     (rightCut : CutR)
     (CompleteState : Type uX)
     (LeftRotationR1Arrow RightRotationR1Arrow :
@@ -335,6 +339,42 @@ structure UGSM8M9M10OriginalTheoremReceiving
       RightPhaseScalar RightPentagonCoherence rightHistoryCorrespondence
       rightRotationR1Phase RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
       RightAdmittedBoundaryChartFrame RightIdentityResolution RightMultiCutError
+  /-- The original M8 left multiplier is transported to the exact M9 left
+  Hilbert carrier used by this same M9/M10 receiver. -/
+  leftM8MultiplierHilbertTransport :
+    UGSM8BoundedMultiplierHilbertTransport SourceToken source CutL leftCut
+      LeftAdmittedCutStarAlgebra LeftL2TauCompletion leftL2Norm
+      LeftMultiplierReceipt leftMultiply leftDagger leftUnit leftCoreEmbedding
+      LeftHilbert LeftHilbertReadoutReceipt
+      leftM8Chapter10.originalBoundedMultiplierAction
+      leftM8Chapter10.sameCarrierPhysicalHilbertReadout
+  /-- The original M8 right multiplier is transported to the exact M9 right
+  Hilbert carrier used by this same M9/M10 receiver. -/
+  rightM8MultiplierHilbertTransport :
+    UGSM8BoundedMultiplierHilbertTransport SourceToken source CutR rightCut
+      RightAdmittedCutStarAlgebra RightL2TauCompletion rightL2Norm
+      RightMultiplierReceipt rightMultiply rightDagger rightUnit rightCoreEmbedding
+      RightHilbert RightHilbertReadoutReceipt
+      rightM8Chapter10.originalBoundedMultiplierAction
+      rightM8Chapter10.sameCarrierPhysicalHilbertReadout
+  /-- Operator labels in the M10 witness are exactly the original M8
+  admitted multiplier algebras, up to the displayed type equivalences. -/
+  leftOperatorEquiv : LeftAdmittedCutStarAlgebra ≃ LeftOperator
+  rightOperatorEquiv : RightAdmittedCutStarAlgebra ≃ RightOperator
+  /-- The M10 operator actions used by the unified tensor receiving are the
+  transported M8 bounded multiplier actions, not separately chosen maps. -/
+  leftM10ActionIsOriginalM8Multiplier :
+    ∀ operator vector,
+      leftOperatorAction (leftOperatorEquiv operator) vector =
+        leftM8MultiplierHilbertTransport.leftActionOnHilbert operator vector
+  rightM10ActionIsOriginalM8Multiplier :
+    ∀ operator vector,
+      rightOperatorAction (rightOperatorEquiv operator) vector =
+        rightM8MultiplierHilbertTransport.rightActionOnHilbert operator vector
+  /-- The product Hilbert in the same M10 witness is the canonical
+  completion of these two M9 Hilbert carriers. -/
+  m10TensorHilbertIsCanonicalM9Completion :
+    TensorHilbert = UGSM10CompletedHilbertTensor LeftHilbert RightHilbert
   unifiedM9M10Receiving :
     UGSM9M10UnifiedOriginalReceiving leftCut rightCut
   leftOriginalAmplitudeNaturality :
