@@ -503,11 +503,11 @@ noncomputable def a0InsertionIndexSumEquiv
 injection of the h inserted labels into h+m total labels. -/
 noncomputable def a0InsertionCoordinateEquiv
     (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
-    (A0FiniteConfiguration h × A0FiniteConfiguration m) ≃
+    (A0FiniteConfiguration h × A0FiniteConfiguration m) ≃ᵐ
       A0FiniteConfiguration (h + m) :=
   (MeasurableEquiv.sumPiEquivProdPi
-    (fun _ : Fin h ⊕ Fin m => A0Mark)).symm.toEquiv.trans
-      (Equiv.piCongrLeft (fun _ : Fin (h + m) => A0Mark)
+    (fun _ : Fin h ⊕ Fin m => A0Mark)).symm.trans
+      (MeasurableEquiv.piCongrLeft (fun _ : Fin (h + m) => A0Mark)
         (a0InsertionIndexSumEquiv m h indices))
 
 /-- Under the coordinate equivalence, every inserted label is read in its
