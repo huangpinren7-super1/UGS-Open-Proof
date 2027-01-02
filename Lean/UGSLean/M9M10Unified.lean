@@ -393,6 +393,50 @@ structure UGSM8M9M10OriginalTheoremReceiving
     TensorHilbert = UGSM10CompletedHilbertTensor LeftHilbert RightHilbert
   unifiedM9M10Receiving :
     UGSM9M10UnifiedOriginalReceiving leftCut rightCut
+  /-- Derived same-carrier equation: the M10 left boundary readout is the
+  actual M8 line-section vector, then the same-carrier L2-to-Hilbert readout
+  used by the bounded multiplier action. -/
+  leftBoundaryReadoutIsOriginalM8L2 :
+    ∀ boundary : BoundarySystem,
+      leftBoundaryHilbert boundary =
+        leftM8MultiplierHilbertTransport.readoutIsometry
+          (leftM8LineSectionToOriginalL2
+            (leftM8M9.M8LineSection
+              (bridge.leftBoundaryPreparation boundary))) := by
+    intro boundary
+    calc
+      leftBoundaryHilbert boundary =
+          leftM8M9.lineSectionToHilbert
+            (leftM8M9.M8LineSection
+              (bridge.leftBoundaryPreparation boundary)) :=
+        unifiedM9M10Receiving.leftBoundaryReadoutIsOriginalM8LineSection
+          boundary
+      _ = leftM8MultiplierHilbertTransport.readoutIsometry
+            (leftM8LineSectionToOriginalL2
+              (leftM8M9.M8LineSection
+                (bridge.leftBoundaryPreparation boundary))) :=
+        leftM8LineSectionUsesSameCarrierReadout _
+  /-- The corresponding right-factor same-carrier receiving equation. -/
+  rightBoundaryReadoutIsOriginalM8L2 :
+    ∀ boundary : BoundarySystem,
+      rightBoundaryHilbert boundary =
+        rightM8MultiplierHilbertTransport.readoutIsometry
+          (rightM8LineSectionToOriginalL2
+            (rightM8M9.M8LineSection
+              (bridge.rightBoundaryPreparation boundary))) := by
+    intro boundary
+    calc
+      rightBoundaryHilbert boundary =
+          rightM8M9.lineSectionToHilbert
+            (rightM8M9.M8LineSection
+              (bridge.rightBoundaryPreparation boundary)) :=
+        unifiedM9M10Receiving.rightBoundaryReadoutIsOriginalM8LineSection
+          boundary
+      _ = rightM8MultiplierHilbertTransport.readoutIsometry
+            (rightM8LineSectionToOriginalL2
+              (rightM8M9.M8LineSection
+                (bridge.rightBoundaryPreparation boundary))) :=
+        rightM8LineSectionUsesSameCarrierReadout _
   leftOriginalAmplitudeNaturality :
     UGSM8OriginalAmplitudeNaturalityConclusion
       leftM8Chapter10.originalAmplitudeNaturality
