@@ -316,16 +316,22 @@ def ugsM9OriginalRGPStatementOfReflectionGram
       nullQuotientIsOnlyAtHilbertRepresentationLevel }
 
 
-/-- Derive the original M9 R/G/P statement from the already-constructed
-source-native cut-pairing representation.  The finite Gram witness is stated
-on the existing cut-core Hilbert vectors; the trace isometry transports each
-entry back to the original unnormalized tau_L pairing.  Thus the R/G/P
-pairing is not introduced as an independent scalar kernel. -/
+/-- Derive the universal original M9 R/G/P statement from the
+source-native cut-pairing representation.
+
+The only Hilbert-space identification made explicit here is that the
+existing cut-core pairing is the Hilbert inner product on the already named
+cut-core carrier.  With that identity, finite Gram positivity is proved
+directly as the norm-square of the finite linear combination of the
+existing cut vectors.  No Gram witness or concrete preparation family is
+assumed. -/
 def ugsM9OriginalRGPStatementOfCutPairingRepresentation
     (SourceToken : Type*)
     (source : UGSLean.Source.SourceIdentity SourceToken)
     (Cut Preparation CutAlgebra FinitePairingCutCore HilbertVector
       FiniteAdmittedFamily CoefficientVector Receipt : Type*)
+    [NormedAddCommGroup HilbertVector]
+    [InnerProductSpace ℂ HilbertVector]
     (domain : UGSM9OriginalPreparationDomain
       SourceToken source Cut Preparation CutAlgebra)
     (JSCut : Preparation → FinitePairingCutCore)
@@ -340,20 +346,11 @@ def ugsM9OriginalRGPStatementOfCutPairingRepresentation
       SourceToken source Cut Preparation CutAlgebra FinitePairingCutCore
       HilbertVector ℂ Receipt domain JSCut coreToAlgebra algebraMultiply
       algebraDagger tauL zetaL PsiCut cutInnerProduct)
+    (cutInnerProductIsExistingHilbertInner :
+      ∀ x y, cutInnerProduct x y = inner ℂ x y)
     (realityGram : UGSM9OriginalRealityReflectionGram
       SourceToken source Cut Preparation CutAlgebra ℂ FiniteAdmittedFamily
       CoefficientVector Receipt domain zetaL star)
-    (gramWitness :
-      ∀ n : ℕ, ∀ family : Fin n → Preparation,
-        (∀ i, domain.admitted (family i)) →
-        ∃ gram : Fin n → Fin n → ℂ,
-          (∀ i j, gram i j =
-            cutInnerProduct (PsiCut (JSCut (family i)))
-              (PsiCut (JSCut (family j)))) ∧
-          (∀ i j, gram i j = star (gram j i)) ∧
-          (∀ coefficients : Fin n → ℂ,
-            (ugsM9FiniteGramQuadraticForm gram coefficients).im = 0 ∧
-            0 ≤ (ugsM9FiniteGramQuadraticForm gram coefficients).re))
     (nonzeroNullPreparationsArePermitted
       noStrictPositiveDefinitenessRequirement
       nullQuotientIsOnlyAtHilbertRepresentationLevel : Prop) :
@@ -367,18 +364,38 @@ def ugsM9OriginalRGPStatementOfCutPairingRepresentation
       exact representation.originalScalarToTraceExchange left right hLeft hRight
     finiteGramFamily := by
       intro n family hAdmitted
-      obtain ⟨gram, hGram, hHermitian, hPositive⟩ :=
-        gramWitness n family hAdmitted
-      refine ⟨gram, ?_, hHermitian, hPositive⟩
-      intro i j
-      calc
-        gram i j =
-            cutInnerProduct (PsiCut (JSCut (family i)))
-              (PsiCut (JSCut (family j))) := hGram i j
-        _ = representation.originalTauLPairing
-            (JSCut (family i)) (JSCut (family j)) :=
-          (representation.existingCutCoreTraceIsometry
-            (JSCut (family i)) (JSCut (family j))).symm
+      let vectors : Fin n → HilbertVector :=
+        fun i => PsiCut (JSCut (family i))
+      let gram : Fin n → Fin n → ℂ :=
+        fun i j => inner ℂ (vectors i) (vectors j)
+      refine ⟨gram, ?_, ?_, ?_⟩
+      · intro i j
+        calc
+          gram i j = inner ℂ (vectors i) (vectors j) := rfl
+          _ = cutInnerProduct (vectors i) (vectors j) :=
+            (cutInnerProductIsExistingHilbertInner (vectors i) (vectors j)).symm
+          _ = representation.originalTauLPairing
+              (JSCut (family i)) (JSCut (family j)) :=
+            (representation.existingCutCoreTraceIsometry
+              (JSCut (family i)) (JSCut (family j))).symm
+      · intro i j
+        exact (inner_conj_symm (vectors i) (vectors j)).symm
+      · intro coefficients
+        let vector : HilbertVector :=
+          ∑ i : Fin n, coefficients i • vectors i
+        have hQuadratic :
+            ugsM9FiniteGramQuadraticForm gram coefficients =
+              inner ℂ vector vector := by
+          simp [ugsM9FiniteGramQuadraticForm, gram, vectors, vector,
+            sum_inner, inner_sum, inner_smul_left, inner_smul_right,
+            mul_assoc]
+        constructor
+        · have hImaginary : (inner ℂ vector vector).im = 0 :=
+            inner_self_im vector
+          simpa [hQuadratic] using hImaginary
+        · have hNonnegative : 0 ≤ (inner ℂ vector vector).re :=
+            inner_self_nonneg
+          simpa [hQuadratic] using hNonnegative
     nonzeroNullPreparationsArePermitted := nonzeroNullPreparationsArePermitted
     noStrictPositiveDefinitenessRequirement := noStrictPositiveDefinitenessRequirement
     nullQuotientIsOnlyAtHilbertRepresentationLevel :=
