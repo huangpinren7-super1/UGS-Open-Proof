@@ -151,6 +151,13 @@ structure A7R1SourcePreservingRNOverlap
       rightMeasureRestricted.withDensity rnDensity
 
 /-- RN triple cocycle on one triple common-source overlap. -/
+/-- The three-chart RN data on one genuine common-source overlap.
+
+All chart measures are pulled back to the same `ChartX` source carrier and
+restricted to the triple overlap.  The intermediate and direct density
+identities are the original pairwise Radon--Nikodym definitions.  The
+multiplicative cocycle itself is not an input: it is derived almost
+everywhere from these measure identities and uniqueness of RN densities. -/
 structure A7RNTripleCocycle
     (ChartX : Type uX) (ChartY : Type uY) (ChartZ : Type uD)
     [MeasurableSpace ChartX] [MeasurableSpace ChartY]
@@ -159,18 +166,93 @@ structure A7RNTripleCocycle
     (overlapXZ : Set ChartX)
     (rhoXY : ChartX → ℝ≥0∞) (rhoYZ : ChartY → ℝ≥0∞)
     (rhoXZ : ChartX → ℝ≥0∞) (transitionXY : ChartX → ChartY)
-    (tripleCommonSourceDomain : Set ChartX) where
+    (tripleCommonSourceDomain : Set ChartX)
+    (motherReferenceMeasure : Measure ChartX)
+    [SigmaFinite (Measure.restrict motherReferenceMeasure tripleCommonSourceDomain)] where
   tripleDomainMeasurable : MeasurableSet tripleCommonSourceDomain
   tripleDomainIsInAllOverlapDomains :
     tripleCommonSourceDomain ⊆ overlapXY ∩ overlapXZ
   transitionYZDefinedOnImage :
     ∀ x, x ∈ tripleCommonSourceDomain → transitionXY x ∈ overlapYZ
+  transitionXYMeasurable : Measurable transitionXY
   rhoXYMeasurable : Measurable rhoXY
   rhoYZMeasurable : Measurable rhoYZ
   rhoXZMeasurable : Measurable rhoXZ
-  sourceRNTripleCocycle :
-    ∀ x, x ∈ tripleCommonSourceDomain →
-      rhoXZ x = rhoXY x * rhoYZ (transitionXY x)
+  /-- Pullback of the Y-chart measure to the common X-source carrier,
+  expressed relative to the pulled-back Z-chart reference measure. -/
+  intermediateChartMeasure : Measure ChartX
+  intermediateChartMeasureIsYZDensity :
+    intermediateChartMeasure =
+      (Measure.restrict motherReferenceMeasure tripleCommonSourceDomain).withDensity
+        (fun x => rhoYZ (transitionXY x))
+  /-- The X-chart measure, obtained by applying the X-to-Y RN density to
+  the same pulled-back intermediate chart measure. -/
+  compositeChartMeasure : Measure ChartX
+  compositeChartMeasureIsXYDensity :
+    compositeChartMeasure = intermediateChartMeasure.withDensity rhoXY
+  /-- The same X-chart measure, obtained directly from the pulled-back
+  Z-chart reference measure by the X-to-Z RN density. -/
+  compositeChartMeasureIsXZDensity :
+    compositeChartMeasure =
+      (Measure.restrict motherReferenceMeasure tripleCommonSourceDomain).withDensity rhoXZ
+
+namespace A7RNTripleCocycle
+
+variable
+    {ChartX : Type uX} {ChartY : Type uY} {ChartZ : Type uD}
+    [MeasurableSpace ChartX] [MeasurableSpace ChartY]
+    [MeasurableSpace ChartZ]
+    {overlapXY : Set ChartX} {overlapYZ : Set ChartY}
+    {overlapXZ : Set ChartX}
+    {rhoXY : ChartX → ℝ≥0∞} {rhoYZ : ChartY → ℝ≥0∞}
+    {rhoXZ : ChartX → ℝ≥0∞} {transitionXY : ChartX → ChartY}
+    {tripleCommonSourceDomain : Set ChartX}
+    {motherReferenceMeasure : Measure ChartX}
+    [SigmaFinite (Measure.restrict motherReferenceMeasure tripleCommonSourceDomain)]
+    (triple : A7RNTripleCocycle ChartX ChartY ChartZ
+      overlapXY overlapYZ overlapXZ rhoXY rhoYZ rhoXZ transitionXY
+      tripleCommonSourceDomain motherReferenceMeasure)
+
+/-- Theorem 3.2's multiplicative RN cocycle holds almost everywhere on the
+genuine triple-overlap source measure.  It is derived by composing the
+intermediate density and comparing it with the direct density; the result
+is deliberately not strengthened to pointwise equality. -/
+theorem sourceRNTripleCocycle :
+    rhoXZ =ᵐ[Measure.restrict motherReferenceMeasure tripleCommonSourceDomain]
+      (fun x => rhoXY x * rhoYZ (transitionXY x)) := by
+  let tripleMeasure : Measure ChartX :=
+    Measure.restrict motherReferenceMeasure tripleCommonSourceDomain
+  let pulledBackYZ : ChartX → ℝ≥0∞ :=
+    fun x => rhoYZ (transitionXY x)
+  have hPulledBackYZ : Measurable pulledBackYZ :=
+    triple.rhoYZMeasurable.comp triple.transitionXYMeasurable
+  have hCompositeDensity :
+      triple.compositeChartMeasure =
+        tripleMeasure.withDensity (fun x => pulledBackYZ x * rhoXY x) := by
+    calc
+      triple.compositeChartMeasure =
+          triple.intermediateChartMeasure.withDensity rhoXY :=
+        triple.compositeChartMeasureIsXYDensity
+      _ = (tripleMeasure.withDensity pulledBackYZ).withDensity rhoXY := by
+        rw [triple.intermediateChartMeasureIsYZDensity]
+      _ = tripleMeasure.withDensity (pulledBackYZ * rhoXY) :=
+        (MeasureTheory.withDensity_mul₀
+          hPulledBackYZ.aemeasurable triple.rhoXYMeasurable.aemeasurable).symm
+  have hDirectDensity :
+      triple.compositeChartMeasure = tripleMeasure.withDensity rhoXZ :=
+    triple.compositeChartMeasureIsXZDensity
+  have hDensity :
+      (fun x => pulledBackYZ x * rhoXY x) =ᵐ[tripleMeasure] rhoXZ :=
+    (MeasureTheory.withDensity_eq_iff_of_sigmaFinite
+      hPulledBackYZ.aemeasurable.mul triple.rhoXYMeasurable.aemeasurable
+      triple.rhoXZMeasurable.aemeasurable).mp
+        (hCompositeDensity.symm.trans hDirectDensity)
+  filter_upwards [hDensity] with x hx
+  calc
+    rhoXZ x = pulledBackYZ x * rhoXY x := hx.symm
+    _ = rhoXY x * pulledBackYZ x := mul_comm _ _
+
+end A7RNTripleCocycle
 
 /-- R2: pairwise-disjoint restrictions of one mother measure. -/
 structure A7R2DisjointMotherRestriction
