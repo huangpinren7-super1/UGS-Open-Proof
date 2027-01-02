@@ -1,6 +1,9 @@
 import Mathlib.Probability.Kernel.Basic
 import UGSLean.MInterfaces
 import Mathlib.MeasureTheory.Measure.Prod
+import Mathlib.Analysis.InnerProductSpace.TensorProduct
+import Mathlib.Analysis.InnerProductSpace.Completion
+import Mathlib.Topology.Algebra.LinearMapCompletion
 
 /-!
 # M10 — original independent literal-disjoint finite-pairing factorization
@@ -106,6 +109,208 @@ structure UGSM10OriginalFactorwiseOperatorAction
       pureTensor
         (leftAction leftOperator left)
         (rightAction rightOperator right)
+
+
+/-!
+## Canonical Hilbert tensor completion for the M10 product-GNS space
+
+The product-GNS Hilbert carrier is realized as the Hausdorff completion of
+the algebraic Hilbert tensor product of the two original component Hilbert
+spaces. The two outputs previously carried as M10 fields are now available
+from this canonical construction: pure tensors have dense finite span, and
+bounded component operators lift continuously to the completed tensor
+product. Source-state, Gaussian/Fock, and finite-closure trace data remain
+separate original-M10 inputs; this construction does not manufacture those
+receipts.
+-/
+
+abbrev UGSM10AlgebraicHilbertTensor (LeftHilbert RightHilbert : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert] :=
+  TensorProduct ℂ LeftHilbert RightHilbert
+
+abbrev UGSM10CompletedHilbertTensor (LeftHilbert RightHilbert : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert] :=
+  Completion (UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert)
+
+/-- The canonical image of an elementary tensor in the completed Hilbert
+tensor product. -/
+def ugsM10CanonicalPureTensor
+    {LeftHilbert RightHilbert : Type*}
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert]
+    (left : LeftHilbert) (right : RightHilbert) :
+    UGSM10CompletedHilbertTensor LeftHilbert RightHilbert :=
+  (left ⊗ₜ[ℂ] right :
+    UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert)
+
+/-- Finite algebraic combinations of elementary tensors span the algebraic
+tensor product. -/
+noncomputable def ugsM10AlgebraicPureTensorCombination
+    (LeftHilbert RightHilbert : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert] :
+    (LeftHilbert × RightHilbert →₀ ℂ) →ₗ[ℂ]
+      UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert :=
+  Finsupp.linearCombination ℂ
+    (fun pair : LeftHilbert × RightHilbert =>
+      (pair.1 ⊗ₜ[ℂ] pair.2 :
+        UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert))
+
+/-- Surjectivity of the algebraic pure-tensor finite-combination map follows
+from Mathlib's universal spanning theorem for tensor products. -/
+theorem ugsM10AlgebraicPureTensorCombination_surjective
+    (LeftHilbert RightHilbert : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert] :
+    Function.Surjective
+      (ugsM10AlgebraicPureTensorCombination LeftHilbert RightHilbert) := by
+  classical
+  have hset :
+      Set.range
+          (fun pair : LeftHilbert × RightHilbert =>
+            (pair.1 ⊗ₜ[ℂ] pair.2 :
+              UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert)) =
+        { tensor : UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert |
+          ∃ left right, (left ⊗ₜ[ℂ] right :
+            UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert) = tensor } := by
+    ext tensor
+    constructor
+    · rintro ⟨⟨left, right⟩, rfl⟩
+      exact ⟨left, right, rfl⟩
+    · rintro ⟨left, right, rfl⟩
+      exact ⟨(left, right), rfl⟩
+  have hspan :
+      Submodule.span ℂ
+          (Set.range
+            (fun pair : LeftHilbert × RightHilbert =>
+              (pair.1 ⊗ₜ[ℂ] pair.2 :
+                UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert))) = ⊤ := by
+    rw [hset]
+    exact TensorProduct.span_tmul_eq_top ℂ LeftHilbert RightHilbert
+  exact
+    (Finsupp.span_range_eq_top_iff_surjective_finsuppLinearCombination).mp
+      hspan
+
+/-- The finite pure-tensor span is dense in the completed Hilbert tensor
+product. This is the actual completion step used by (24.31)–(24.33), not
+a density assumption attached to an arbitrary finite pair family. -/
+theorem ugsM10CanonicalPureTensorSpan_dense
+    (LeftHilbert RightHilbert : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert] :
+    DenseRange
+      (Finsupp.linearCombination ℂ
+        (fun pair : LeftHilbert × RightHilbert =>
+          ugsM10CanonicalPureTensor pair.1 pair.2)) := by
+  classical
+  let algebraicCombination :=
+    ugsM10AlgebraicPureTensorCombination LeftHilbert RightHilbert
+  have hsurjective : Function.Surjective algebraicCombination := by
+    exact ugsM10AlgebraicPureTensorCombination_surjective
+      LeftHilbert RightHilbert
+  have hcoeDense :
+      DenseRange
+        (fun tensor : UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert =>
+          (tensor : UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)) :=
+    UniformSpace.Completion.denseRange_coe
+  have hcoeContinuous :
+      Continuous
+        (fun tensor : UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert =>
+          (tensor : UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)) := by
+    simpa only [UniformSpace.Completion.coe_toComplL] using
+      (UniformSpace.Completion.toComplL :
+        UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert →L[ℂ]
+          UGSM10CompletedHilbertTensor LeftHilbert RightHilbert).continuous
+  have halgebraicDense : DenseRange (fun coefficients => algebraicCombination coefficients) :=
+    hsurjective.denseRange
+  have hcompletedDense :
+      DenseRange
+        (fun coefficients =>
+          ((algebraicCombination coefficients :
+            UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert) :
+            UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)) :=
+    hcoeDense.comp halgebraicDense hcoeContinuous
+  have hmap :
+      (Finsupp.linearCombination ℂ
+        (fun pair : LeftHilbert × RightHilbert =>
+          ugsM10CanonicalPureTensor pair.1 pair.2)) =
+        (fun coefficients =>
+          ((algebraicCombination coefficients :
+            UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert) :
+            UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)) := by
+    ext coefficients
+    simp [algebraicCombination, ugsM10AlgebraicPureTensorCombination,
+      ugsM10CanonicalPureTensor, Finsupp.linearCombination_apply]
+  simpa only [hmap] using hcompletedDense
+
+/-- Build the M10 product-GNS Hilbert realization from the canonical
+completed tensor product. The source-state and GNS receipts remain explicit
+inputs from the original M10 construction, while pure-tensor density is
+proved above. -/
+noncomputable def ugsM10OriginalHilbertGNSProductOfCanonicalCompletion
+    (LeftHilbert RightHilbert Receipt : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [CompleteSpace LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert]
+    [CompleteSpace RightHilbert]
+    (boundaryTensor :
+      UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert)
+    (canonicalBoundaryTensorReceipt productStateReceipt
+      productGNSRepresentationReceipt sourceOwnerHistoryAndResidualCarriersNotQuotiented :
+        Receipt)
+    (productNullQuotientOnlyAtRepresentationLevel : Prop) :
+    UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
+      (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
+      (UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert) Receipt := by
+  let tensorToHilbert :
+      UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert →
+        UGSM10CompletedHilbertTensor LeftHilbert RightHilbert :=
+    fun tensor => tensor
+  exact
+    { boundaryTensor := boundaryTensor
+      boundaryTensorOfPureTensor := fun left right => left ⊗ₜ[ℂ] right
+      boundaryTensorToTensorHilbert := tensorToHilbert
+      pureTensor := ugsM10CanonicalPureTensor
+      pureTensorIsOriginalBoundaryTensorImage := by
+        intro left right
+        rfl
+      tensorProductIdentification := tensorToHilbert boundaryTensor
+      tensorProductIdentificationIsCanonicalBoundaryTensor := rfl
+      canonicalBoundaryTensorReceipt := canonicalBoundaryTensorReceipt
+      productStateReceipt := productStateReceipt
+      productGNSRepresentationReceipt := productGNSRepresentationReceipt
+      productNullQuotientOnlyAtRepresentationLevel :=
+        productNullQuotientOnlyAtRepresentationLevel
+      sourceOwnerHistoryAndResidualCarriersNotQuotiented :=
+        sourceOwnerHistoryAndResidualCarriersNotQuotiented
+      pureTensorSpanDense := by
+        simpa [ugsM10CanonicalPureTensor] using
+          ugsM10CanonicalPureTensorSpan_dense LeftHilbert RightHilbert }
+
+/-- Lift bounded component actions through the algebraic tensor map and
+then to the Hilbert completion. The elementary-tensor law is proved by the
+tensor-product map theorem and the extension theorem for continuous linear
+maps on completions. -/
+noncomputable def ugsM10FactorwiseActionOfBoundedComponents
+    (LeftHilbert RightHilbert LeftOperator RightOperator : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert]
+    (leftAction : LeftOperator → LeftHilbert →L[ℂ] LeftHilbert)
+    (rightAction : RightOperator → RightHilbert →L[ℂ] RightHilbert) :
+    UGSM10OriginalFactorwiseOperatorAction LeftOperator RightOperator
+      LeftHilbert RightHilbert
+      (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
+      (ugsM10CanonicalPureTensor)
+      (fun operator vector => leftAction operator vector)
+      (fun operator vector => rightAction operator vector) :=
+  { productOperatorAction := fun leftOperator rightOperator =>
+      (TensorProduct.mapL (leftAction leftOperator)
+        (rightAction rightOperator)).completion
+    productOperatorActionIsFactorwise := by
+      intro leftOperator rightOperator left right
+      simp [ugsM10CanonicalPureTensor, TensorProduct.mapL_tmul] }
 
 /-- Original M10 construction on the independent literal-disjoint pair. -/
 structure UGSM10OriginalConstruction
