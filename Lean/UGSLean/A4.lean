@@ -197,7 +197,7 @@ def physicalSourceDomain : Set SourcePoint :=
 /-- Every admitted source point without a physical-successor receipt is
 retained as an exceptional typed-residual source point. -/
 def exceptionalSourceDomain : Set SourcePoint :=
-  admittedDomain \ totalization.physicalSourceDomain
+  a4ExceptionalSourceDomain admittedDomain hasPhysicalSuccessorReceipt
 
 theorem physicalDomainMeasurable :
     MeasurableSet totalization.physicalSourceDomain :=
