@@ -67,13 +67,45 @@ structure UGSM9OriginalCutPairingRepresentation
   PsiIsExistingCutCoreRepresentation : Receipt
   noNewVacuumOrRebuiltGNS : Receipt
 
+/-- Original M8/M9 same-cut line-section intertwining, with its
+actual Hilbert readout made explicit. This is the vector-level form of
+paper (24.15): after reading the M8 line section in the original cut
+Hilbert carrier, it is the existing M9 cut-evaluation vector. The receipt
+records the accompanying source/naturality compatibility; it does not stand
+in for the vector equality. -/
 structure UGSM9M8LineSectionIntertwining
     (SourceToken : Type uS) (source : SourceIdentity SourceToken)
-    (Cut Preparation FinitePairingCutCore M8LineSection Receipt : Type*)
-    (JSCut : Preparation → FinitePairingCutCore) where
+    (Cut Preparation FinitePairingCutCore M8LineSection HilbertVector Receipt : Type*)
+    (JSCut : Preparation → FinitePairingCutCore)
+    (PsiCut : FinitePairingCutCore → HilbertVector) where
   M8LineSection : Preparation → M8LineSection
-  existingCutRepresentation : FinitePairingCutCore → M8LineSection
-  sameCutVectorIntertwining : ∀ preparation, Receipt
+  lineSectionToHilbert : M8LineSection → HilbertVector
+  existingCutRepresentation : FinitePairingCutCore → HilbertVector
+  existingCutRepresentationIsPsiCut :
+    ∀ core, existingCutRepresentation core = PsiCut core
+  sameCutVectorIntertwining :
+    ∀ preparation,
+      lineSectionToHilbert (M8LineSection preparation) =
+        existingCutRepresentation (JSCut preparation)
+  sameCutVectorIntertwiningReceipt : Receipt
+
+/-- The concrete Hilbert-vector equality of the original M8/M9
+intertwining, after identifying the existing cut representation with
+the M9 map PsiCut. -/
+theorem UGSM9M8LineSectionIntertwining.sameCutHilbertVector
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cut Preparation FinitePairingCutCore M8LineSection HilbertVector Receipt : Type*}
+    {JSCut : Preparation → FinitePairingCutCore}
+    {PsiCut : FinitePairingCutCore → HilbertVector}
+    (intertwining : UGSM9M8LineSectionIntertwining SourceToken source
+      Cut Preparation FinitePairingCutCore M8LineSection HilbertVector Receipt
+      JSCut PsiCut)
+    (preparation : Preparation) :
+    intertwining.lineSectionToHilbert
+      (intertwining.M8LineSection preparation) =
+        PsiCut (JSCut preparation) := by
+  rw [intertwining.sameCutVectorIntertwining,
+    intertwining.existingCutRepresentationIsPsiCut]
 
 structure UGSM9OriginalRealityReflectionGram
     (SourceToken : Type uS) (source : SourceIdentity SourceToken)
@@ -163,7 +195,8 @@ structure UGSM9OriginalConstruction
     originalCutPairing = originalCutPairingRepresentation.originalTauLPairing
   M8LineSectionIntertwining :
     UGSM9M8LineSectionIntertwining SourceToken source Cut Preparation
-      FinitePairingCutCore M8LineSection Receipt generator.JSCut
+      FinitePairingCutCore M8LineSection HilbertVector Receipt generator.JSCut
+      PsiCut
   realityReflectionGram :
     UGSM9OriginalRealityReflectionGram SourceToken source Cut Preparation
       CutAlgebra Scalar FiniteAdmittedFamily CoefficientVector Receipt
