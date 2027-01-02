@@ -214,3 +214,18 @@ Extended `M9.lean` directly from `UGSM9OriginalRGPStatement.finiteGramFamily`:
 **Exact remaining distinction:** the converse implication (zero quadratic form implies Gram-action kernel) has not yet been established, so this algebraic quotient is not yet identified with the positive-form zero-norm quotient. This is precisely where the finite-dimensional positive-semidefinite null lemma must be supplied. In addition, the current M9–M10 receiving still lacks concrete boundary-to-admitted-preparation maps on both factors. Without those maps, the R/G/P family Gram matrices cannot yet be evaluated on the M10 boundary generators, and no finite-sum M9-product/M10-tensor isometry is claimed.
 
 No M9 theorem is reproved, no new physical assumption is added, and Theorem 26.1 remains incomplete. No Lean build or compilation was run.
+
+
+## 20. M9 R/G/P finite Gram matrices received by M10 tensor generators — 2027-01-02
+
+Added `UGSLean.M9M10RGPBridge` in `M9M10RGPBridge.lean` and registered it in the root module.
+
+The bridge is source-indexed by the same `SourceIdentity` on both M9 components. It takes the original left/right `UGSM9OriginalRGPStatement`, the matching M9 cut-pairing representations, and explicit boundary-to-admitted-preparation maps. From the original R/G/P Gram witness and the existing M9 scalar-to-trace exchange plus cut-core trace isometry, it derives:
+
+- `leftBoundaryGram_eq_M9_inner`: each selected left R/G/P Gram entry equals the actual left M9 cut-Hilbert pairing of the corresponding M10 boundary readouts.
+- `rightBoundaryGram_eq_M9_inner`: the same result for the right component.
+- `productGram_eq_M10_tensorGram`: for every finite boundary family, the entrywise product of the two original M9 Gram matrices equals the M10 pure-tensor Gram matrix, using the original elementary tensor inner-product identity.
+
+This is stronger than a separately stated elementary tensor identity: the entries are now transported from the original M9 R/G/P finite Gram witnesses through the actual reflection-gluing, unnormalized trace pairing, and cut-core isometry to the M10 pure-tensor Gram matrix.
+
+**Exact boundary:** the boundary-to-admitted-preparation maps are explicit fields of `UGSM9M10FiniteGramBoundaryBridge`; the current upstream modules do not yet derive them from the original M10 boundary system. The bridge therefore specifies the concrete source-side map needed for an instance but does not claim an instance exists. The pairwise Gram identity is not yet the finite-sum quotient isometry: the positive-form null equivalence, finite linear-combination pairing equality, dense-range completion, and factorwise operator action remain. No M9/M10 theorem is reproved, no physical assumption is added, and Theorem 26.1 remains incomplete. No Lean build or compilation was run.
