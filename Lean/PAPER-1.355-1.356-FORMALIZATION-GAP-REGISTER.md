@@ -185,3 +185,17 @@ Added `Lean/UGSLean/M9M10Receiving.lean` and registered it in `Lean/UGSLean.lean
 **Precise remaining boundary:** the current M9 representation types do not expose additive-group/module operations on finite linear combinations of cut vectors, and the M10 product-GNS receipt does not expose the completed quotient map as a concrete function. Therefore the finite algebraic-tensor extension, product zero-norm quotient isometry, dense-range/completion extension, and factorwise operator intertwining are not yet derived. The new module deliberately does not claim those stronger conclusions or identify a component M9 Hilbert with the product GNS Hilbert. These are the remaining exact ingredients needed before the M8–M10 part of Theorem 26.1 can be composed.
 
 No Lean build or compilation was run.
+
+
+## 18. M9–M10 finite pure-tensor span and representation-level null quotient — 2027-01-02
+
+Extended `UGSLean.M9M10Receiving` with a finite-combination map built from the actual M10 pure-tensor readout on pairs of original boundary systems:
+
+- `originalM10FiniteTensorLinearMap` maps finitely supported complex coefficients on `BoundarySystem × BoundarySystem` to finite linear combinations of the M10 pure-tensor vectors.
+- `originalM10FiniteTensorPairing` pulls the existing M10 Hilbert inner product back along that map. Its diagonal is nonnegative, and `originalM10FiniteTensorZeroNorm_iff_memNull` identifies its zero-norm vectors exactly with the kernel of the finite-combination map.
+- `originalM10FiniteTensorQuotientEquivRange` identifies the algebraic zero-kernel quotient with the concrete finite-tensor range.
+- `originalM10FiniteTensorCompletion` is the closed span of that range inside the existing M10 Hilbert space. This is a genuine completion carrier, not an assertion that the span is dense in the entire product-GNS Hilbert space.
+
+**Exact boundary retained:** this increment constructs the free finite span of the M10 boundary-pair generators. It is not yet the algebraic tensor product of the completed M9 component Hilbert spaces. The current M9 `HilbertVector` parameters still expose no module structure or concrete component quotient maps. The M10 source type still does not identify its abstract `tensorInnerProduct` parameter with the Lean Hilbert inner product, nor does it expose density of the pure-tensor span in the full product-GNS Hilbert space. Consequently, equality with the independently defined M9 product positive form on arbitrary finite sums, the completed product-GNS equivalence, and factorwise operator intertwining remain unformalized.
+
+No source theorem or physical hypothesis was changed. M9/M10 are not reproved. Theorem 26.1 remains unregistered as complete. No Lean build or compilation was run.
