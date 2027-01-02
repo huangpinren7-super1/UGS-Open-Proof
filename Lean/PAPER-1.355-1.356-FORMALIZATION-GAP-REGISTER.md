@@ -485,3 +485,8 @@ The cell measurability, pairwise disjointness, exhaustion, original mother measu
 This is the precise normalized-measure identity used by the original A0 insertion argument (`a0ResidualPartition_ratio`). It is proved on the full measurable forbidden-event class and does not assume any insertion or source-instance receipt.
 
 **Remaining A0.3 boundary.** The universal factorial insertion identity `A0FactorialInsertionIdentityStatement` is still only stated as a proposition/receipt type and has not yet been proved from the finite-stratum expansion, ordered-embedding count, product-measure permutation/Fubini identities, and residual-partition ratio. The present result closes the normalization input only; it must not be reported as completing the factorial insertion identity.
+## 36. D37 R3 conditional-kernel Markov property — 2027-01-02
+
+`D37R3ParentDependentExtension` no longer takes `conditionalKernelMarkov` as an independent field. The kernel is already defined by the exact normalized-fibre equation, while `denominatorIsFibreMass` identifies the denominator with the total mass of the original parent fibre and `denominatorNonzero` supplies its invertibility. The namespace theorem `D37R3ParentDependentExtension.conditionalKernelMarkov` evaluates the normalized row on `Set.univ` and derives mass one from these three original D37 fields.
+
+This removes a duplicated probability receipt without changing the parent-specific denominator, source-fibre measure, or complete physical-plus-typed-residual destination law. A5's normalized-fibre mass proof now reuses this D37 theorem. No Lean/Lake compilation is claimed.
