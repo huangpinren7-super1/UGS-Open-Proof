@@ -4,17 +4,17 @@ import UGSLean.M10
 /-!
 # M9-to-M10 original tensor-product receiving
 
-This module connects the original M9 cut-pairing representations to the
-original M10 literal-disjoint product construction.  The component cut
-representations are indexed by the same UGS source identity.  The product
-pairing is the product of the two original M9 cut pairings, and its
-elementary-vector realization is the M10 pure-tensor map.
+The two component M9 cut representations and the M10 literal-disjoint
+construction are retained as their actual module objects.  The receiving
+identifies the M10 component boundary Hilbert readouts with the corresponding
+M9 cut vectors, and uses the defining elementary-tensor inner-product law.
+It does not identify the M9 component Hilbert spaces with the product GNS
+Hilbert space.
 
-The tensor inner-product law below is the defining elementary-tensor law
-of the original Hilbert tensor product (the content used in paper (24.33)).
-It is kept separate from the product-GNS completion: the present M9
-interfaces do not yet expose the additive/module operations on finite
-linear combinations or the completed product quotient map.
+The finite algebraic-tensor extension and completion are deliberately kept
+distinct: the current M9 interfaces expose cut-core pairings and vector
+readouts, but do not yet expose the additive/module structure needed to
+formalize the finite-sum quotient and its completed extension.
 -/
 
 namespace UGSLean.M9M10Receiving
@@ -25,8 +25,9 @@ open UGSLean.M10
 
 universe uS
 
-/-- The elementary-tensor inner product of the original Hilbert tensor
-product.  This is the concrete inner-product identity used in (24.33). -/
+/-- The defining elementary-tensor inner-product identity of the original
+Hilbert tensor product, corresponding to the inner-product calculation in
+paper (24.33). -/
 structure UGSM10OriginalTensorHilbertInnerProduct
     (LeftHilbert RightHilbert TensorHilbert Scalar : Type*)
     (leftInnerProduct : LeftHilbert → LeftHilbert → Scalar)
@@ -43,12 +44,13 @@ structure UGSM10OriginalTensorHilbertInnerProduct
           (leftInnerProduct left₁ left₂)
           (rightInnerProduct right₁ right₂)
 
-/-- M9-to-M10 receiving on the original component cut representations.
+/-- Same-source M9-to-M10 receiving on the original literal-disjoint pair.
 
-Both M9 representations are indexed by the same source identity.  M10's
-literal-disjoint pair, same-mother product path law, product path law, and
-canonical Hilbert-GNS tensor are retained as their actual typed objects.
-No arbitrary proposition-valued conclusion slot is introduced.
+The M10 object is the complete original construction, not a parallel
+collection of unrelated placeholders.  Its own independent pair,
+product-path system, and product GNS tensor are therefore used together.
+The boundary-cut equalities are the concrete component identification
+required to reuse the original M9 cut vectors in the M10 tensor product.
 -/
 structure UGSM9M10OriginalTensorProductReceiving
     (SourceToken : Type uS) (source : SourceIdentity SourceToken)
@@ -87,51 +89,72 @@ structure UGSM9M10OriginalTensorProductReceiving
         domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
         tauLR zetaLR PsiCutR cutInnerProductR)
     (Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath TensorHilbert BoundaryTensor : Type*)
+      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude : Type*)
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (ScalarProduct : Amplitude → Amplitude → Amplitude)
+    (unitAmplitude : Amplitude)
     (admitted : Cobordism → Prop)
     (sourceSystem : Cobordism → SourceSystem)
     (boundarySystem : Cobordism → BoundarySystem)
+    (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
+    (rightBoundaryHilbert : BoundarySystem → RightHilbert)
     (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
     (sourceSystemsDisjoint boundarySystemsDisjoint
       noSharedDynamicalVariables noCrossComponentInteraction :
         Cobordism → Cobordism → Prop)
     (closedPairingFinite : Cobordism → Prop)
-    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
     (leftPathLaw : Measure LeftPath)
     (rightPathLaw : Measure RightPath)
-    (ParentState : Type*)
-    [MeasurableSpace ParentState]
+    (amplitude : Cobordism → Amplitude)
+    (emptyCobordism : Cobordism)
+    (m10Original :
+      UGSM10OriginalConstruction
+        Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
+        LeftPath RightPath LeftHilbert RightHilbert TensorHilbert
+        BoundaryTensor Amplitude ScalarProduct unitAmplitude admitted
+        sourceSystem boundarySystem leftBoundaryHilbert rightBoundaryHilbert
+        literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+        noSharedDynamicalVariables noCrossComponentInteraction
+        closedPairingFinite leftPathLaw rightPathLaw amplitude emptyCobordism)
+    (ParentState : Type*) [MeasurableSpace ParentState]
     (scalarMultiply : Scalar → Scalar → Scalar)
-    (tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar)
-    (m10PureTensor :
-      UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
-        TensorHilbert BoundaryTensor ReceiptM) where
-  literalDisjointPair :
-    UGSM10OriginalIndependentLiteralDisjointPair
-      Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      admitted sourceSystem boundarySystem literalDisjointUnion
-      sourceSystemsDisjoint boundarySystemsDisjoint
-      noSharedDynamicalVariables noCrossComponentInteraction closedPairingFinite
+    (tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar) where
   sameMotherProductPath :
     UGSM10SameMotherResidualPreservingProductPathLaw
       SourceToken ParentState LeftPath RightPath source
       leftPathLaw rightPathLaw
-  originalProductPath :
-    UGSM10OriginalProductPathLaw LeftPath RightPath
-      leftPathLaw rightPathLaw
+  leftBoundaryCut : BoundarySystem → CoreL
+  rightBoundaryCut : BoundarySystem → CoreR
+  leftBoundaryHilbertIsM9Cut :
+    ∀ boundary,
+      leftBoundaryHilbert boundary = PsiCutL (leftBoundaryCut boundary)
+  rightBoundaryHilbertIsM9Cut :
+    ∀ boundary,
+      rightBoundaryHilbert boundary = PsiCutR (rightBoundaryCut boundary)
   tensorInnerProductIsOriginal :
     UGSM10OriginalTensorHilbertInnerProduct
       LeftHilbert RightHilbert TensorHilbert Scalar
       cutInnerProductL cutInnerProductR scalarMultiply
-      tensorInnerProduct m10PureTensor.pureTensor
+      tensorInnerProduct m10Original.hilbertGNSProduct.pureTensor
+  leftComponentCut : CoreL
+  rightComponentCut : CoreR
+  leftComponentBoundaryCutIsIndexed :
+    leftBoundaryCut
+      (boundarySystem m10Original.independentPair.leftComponent) =
+        leftComponentCut
+  rightComponentBoundaryCutIsIndexed :
+    rightBoundaryCut
+      (boundarySystem m10Original.independentPair.rightComponent) =
+        rightComponentCut
 
-/-- The M9 cut vector on each component is sent to the actual M10 pure
-tensor; this is the elementary part of the product GNS receiving. -/
-def productCutVector
+section OriginalReceiving
+
+variable
     {SourceToken : Type uS} {source : SourceIdentity SourceToken}
     {CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL : Type*}
-    {domainL : UGSM9OriginalPreparationDomain SourceToken source
-      CutL PreparationL CutAlgebraL}
+    {domainL :
+      UGSM9OriginalPreparationDomain SourceToken source
+        CutL PreparationL CutAlgebraL}
     {JSCutL : PreparationL → CoreL}
     {coreToAlgebraL : CoreL → CutAlgebraL}
     {algebraMultiplyL : CutAlgebraL → CutAlgebraL → CutAlgebraL}
@@ -146,8 +169,9 @@ def productCutVector
         domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
         tauLL zetaLL PsiCutL cutInnerProductL}
     {CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR : Type*}
-    {domainR : UGSM9OriginalPreparationDomain SourceToken source
-      CutR PreparationR CutAlgebraR}
+    {domainR :
+      UGSM9OriginalPreparationDomain SourceToken source
+        CutR PreparationR CutAlgebraR}
     {JSCutR : PreparationR → CoreR}
     {coreToAlgebraR : CoreR → CutAlgebraR}
     {algebraMultiplyR : CutAlgebraR → CutAlgebraR → CutAlgebraR}
@@ -162,24 +186,36 @@ def productCutVector
         domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
         tauLR zetaLR PsiCutR cutInnerProductR}
     {Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath TensorHilbert BoundaryTensor : Type*}
+      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude : Type*}
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    {ScalarProduct : Amplitude → Amplitude → Amplitude}
+    {unitAmplitude : Amplitude}
     {admitted : Cobordism → Prop}
     {sourceSystem : Cobordism → SourceSystem}
     {boundarySystem : Cobordism → BoundarySystem}
+    {leftBoundaryHilbert : BoundarySystem → LeftHilbert}
+    {rightBoundaryHilbert : BoundarySystem → RightHilbert}
     {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
     {sourceSystemsDisjoint boundarySystemsDisjoint
       noSharedDynamicalVariables noCrossComponentInteraction :
         Cobordism → Cobordism → Prop}
     {closedPairingFinite : Cobordism → Prop}
-    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
     {leftPathLaw : Measure LeftPath}
     {rightPathLaw : Measure RightPath}
-    {ParentState : Type*}
-    [MeasurableSpace ParentState]
+    {amplitude : Cobordism → Amplitude}
+    {emptyCobordism : Cobordism}
+    {m10Original :
+      UGSM10OriginalConstruction
+        Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
+        LeftPath RightPath LeftHilbert RightHilbert TensorHilbert
+        BoundaryTensor Amplitude ScalarProduct unitAmplitude admitted
+        sourceSystem boundarySystem leftBoundaryHilbert rightBoundaryHilbert
+        literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+        noSharedDynamicalVariables noCrossComponentInteraction
+        closedPairingFinite leftPathLaw rightPathLaw amplitude emptyCobordism}
+    {ParentState : Type*} [MeasurableSpace ParentState]
     {scalarMultiply : Scalar → Scalar → Scalar}
     {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
-    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
-      TensorHilbert BoundaryTensor ReceiptM}
     (receiving :
       UGSM9M10OriginalTensorProductReceiving
         SourceToken source
@@ -190,264 +226,92 @@ def productCutVector
         domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
         tauLR zetaLR PsiCutR cutInnerProductR rightM9
         Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-        LeftPath RightPath TensorHilbert BoundaryTensor
-        admitted sourceSystem boundarySystem literalDisjointUnion
+        LeftPath RightPath TensorHilbert BoundaryTensor Amplitude
+        ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+        leftBoundaryHilbert rightBoundaryHilbert literalDisjointUnion
         sourceSystemsDisjoint boundarySystemsDisjoint
         noSharedDynamicalVariables noCrossComponentInteraction
-        closedPairingFinite leftPathLaw rightPathLaw ParentState
-        scalarMultiply tensorInnerProduct m10PureTensor)
-    (left : CoreL) (right : CoreR) : TensorHilbert :=
-  receiving.m10PureTensor.pureTensor (PsiCutL left) (PsiCutR right)
+        closedPairingFinite leftPathLaw rightPathLaw amplitude
+        emptyCobordism m10Original ParentState scalarMultiply tensorInnerProduct)
 
-/-- The product cut pairing is exactly the product of the two original M9
-cut pairings; no new vacuum, cut, or component pairing is introduced. -/
+def productCutVector (leftBoundary rightBoundary : BoundarySystem) :
+    TensorHilbert :=
+  m10Original.hilbertGNSProduct.pureTensor
+    (leftBoundaryHilbert leftBoundary)
+    (rightBoundaryHilbert rightBoundary)
+
 def productCutPairing
-    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
-    {CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL : Type*}
-    {domainL : UGSM9OriginalPreparationDomain SourceToken source
-      CutL PreparationL CutAlgebraL}
-    {JSCutL : PreparationL → CoreL}
-    {coreToAlgebraL : CoreL → CutAlgebraL}
-    {algebraMultiplyL : CutAlgebraL → CutAlgebraL → CutAlgebraL}
-    {algebraDaggerL : CutAlgebraL → CutAlgebraL}
-    {tauLL : CutAlgebraL → Scalar}
-    {zetaLL : PreparationL → Scalar}
-    {PsiCutL : CoreL → LeftHilbert}
-    {cutInnerProductL : LeftHilbert → LeftHilbert → Scalar}
-    {leftM9 :
-      UGSM9OriginalCutPairingRepresentation SourceToken source
-        CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL
-        domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
-        tauLL zetaLL PsiCutL cutInnerProductL}
-    {CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR : Type*}
-    {domainR : UGSM9OriginalPreparationDomain SourceToken source
-      CutR PreparationR CutAlgebraR}
-    {JSCutR : PreparationR → CoreR}
-    {coreToAlgebraR : CoreR → CutAlgebraR}
-    {algebraMultiplyR : CutAlgebraR → CutAlgebraR → CutAlgebraR}
-    {algebraDaggerR : CutAlgebraR → CutAlgebraR}
-    {tauLR : CutAlgebraR → Scalar}
-    {zetaLR : PreparationR → Scalar}
-    {PsiCutR : CoreR → RightHilbert}
-    {cutInnerProductR : RightHilbert → RightHilbert → Scalar}
-    {rightM9 :
-      UGSM9OriginalCutPairingRepresentation SourceToken source
-        CutR PreparationR CutAlgebraR CoreR RightHilbert Scalar ReceiptR
-        domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
-        tauLR zetaLR PsiCutR cutInnerProductR}
-    {Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath TensorHilbert BoundaryTensor : Type*}
-    {admitted : Cobordism → Prop}
-    {sourceSystem : Cobordism → SourceSystem}
-    {boundarySystem : Cobordism → BoundarySystem}
-    {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
-    {sourceSystemsDisjoint boundarySystemsDisjoint
-      noSharedDynamicalVariables noCrossComponentInteraction :
-        Cobordism → Cobordism → Prop}
-    {closedPairingFinite : Cobordism → Prop}
-    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
-    {leftPathLaw : Measure LeftPath}
-    {rightPathLaw : Measure RightPath}
-    {ParentState : Type*}
-    [MeasurableSpace ParentState]
-    {scalarMultiply : Scalar → Scalar → Scalar}
-    {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
-    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
-      TensorHilbert BoundaryTensor ReceiptM}
-    (receiving :
-      UGSM9M10OriginalTensorProductReceiving
-        SourceToken source
-        CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL
-        domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
-        tauLL zetaLL PsiCutL cutInnerProductL leftM9
-        CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
-        domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
-        tauLR zetaLR PsiCutR cutInnerProductR rightM9
-        Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-        LeftPath RightPath TensorHilbert BoundaryTensor
-        admitted sourceSystem boundarySystem literalDisjointUnion
-        sourceSystemsDisjoint boundarySystemsDisjoint
-        noSharedDynamicalVariables noCrossComponentInteraction
-        closedPairingFinite leftPathLaw rightPathLaw ParentState
-        scalarMultiply tensorInnerProduct m10PureTensor)
-    (left₁ left₂ : CoreL) (right₁ right₂ : CoreR) : Scalar :=
+    (left₁ left₂ right₁ right₂ : BoundarySystem) : Scalar :=
   scalarMultiply
-    (leftM9.originalTauLPairing left₁ left₂)
-    (rightM9.originalTauLPairing right₁ right₂)
+    (leftM9.originalTauLPairing
+      (receiving.leftBoundaryCut left₁) (receiving.leftBoundaryCut left₂))
+    (rightM9.originalTauLPairing
+      (receiving.rightBoundaryCut right₁) (receiving.rightBoundaryCut right₂))
 
-/-- Exact M9-to-M10 elementary tensor identity: the product of the original
-M9 cut pairings is the inner product of their M10 pure-tensor images.
-This is the elementary-vector identity in paper (24.33). -/
+/-- The product cut pairing is the product of the two original M9 pairings,
+and is represented by the M10 pure tensor on the same component cut vectors.
+This is the elementary-tensor inner-product identity of (24.33). -/
 theorem productCutPairing_eq_tensorInnerProduct
-    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
-    {CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL : Type*}
-    {domainL : UGSM9OriginalPreparationDomain SourceToken source
-      CutL PreparationL CutAlgebraL}
-    {JSCutL : PreparationL → CoreL}
-    {coreToAlgebraL : CoreL → CutAlgebraL}
-    {algebraMultiplyL : CutAlgebraL → CutAlgebraL → CutAlgebraL}
-    {algebraDaggerL : CutAlgebraL → CutAlgebraL}
-    {tauLL : CutAlgebraL → Scalar}
-    {zetaLL : PreparationL → Scalar}
-    {PsiCutL : CoreL → LeftHilbert}
-    {cutInnerProductL : LeftHilbert → LeftHilbert → Scalar}
-    {leftM9 :
-      UGSM9OriginalCutPairingRepresentation SourceToken source
-        CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL
-        domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
-        tauLL zetaLL PsiCutL cutInnerProductL}
-    {CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR : Type*}
-    {domainR : UGSM9OriginalPreparationDomain SourceToken source
-      CutR PreparationR CutAlgebraR}
-    {JSCutR : PreparationR → CoreR}
-    {coreToAlgebraR : CoreR → CutAlgebraR}
-    {algebraMultiplyR : CutAlgebraR → CutAlgebraR → CutAlgebraR}
-    {algebraDaggerR : CutAlgebraR → CutAlgebraR}
-    {tauLR : CutAlgebraR → Scalar}
-    {zetaLR : PreparationR → Scalar}
-    {PsiCutR : CoreR → RightHilbert}
-    {cutInnerProductR : RightHilbert → RightHilbert → Scalar}
-    {rightM9 :
-      UGSM9OriginalCutPairingRepresentation SourceToken source
-        CutR PreparationR CutAlgebraR CoreR RightHilbert Scalar ReceiptR
-        domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
-        tauLR zetaLR PsiCutR cutInnerProductR}
-    {Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath TensorHilbert BoundaryTensor : Type*}
-    {admitted : Cobordism → Prop}
-    {sourceSystem : Cobordism → SourceSystem}
-    {boundarySystem : Cobordism → BoundarySystem}
-    {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
-    {sourceSystemsDisjoint boundarySystemsDisjoint
-      noSharedDynamicalVariables noCrossComponentInteraction :
-        Cobordism → Cobordism → Prop}
-    {closedPairingFinite : Cobordism → Prop}
-    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
-    {leftPathLaw : Measure LeftPath}
-    {rightPathLaw : Measure RightPath}
-    {ParentState : Type*}
-    [MeasurableSpace ParentState]
-    {scalarMultiply : Scalar → Scalar → Scalar}
-    {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
-    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
-      TensorHilbert BoundaryTensor ReceiptM}
-    (receiving :
-      UGSM9M10OriginalTensorProductReceiving
-        SourceToken source
-        CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL
-        domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
-        tauLL zetaLL PsiCutL cutInnerProductL leftM9
-        CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
-        domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
-        tauLR zetaLR PsiCutR cutInnerProductR rightM9
-        Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-        LeftPath RightPath TensorHilbert BoundaryTensor
-        admitted sourceSystem boundarySystem literalDisjointUnion
-        sourceSystemsDisjoint boundarySystemsDisjoint
-        noSharedDynamicalVariables noCrossComponentInteraction
-        closedPairingFinite leftPathLaw rightPathLaw ParentState
-        scalarMultiply tensorInnerProduct m10PureTensor)
-    (left₁ left₂ : CoreL) (right₁ right₂ : CoreR) :
+    (left₁ left₂ right₁ right₂ : BoundarySystem) :
     productCutPairing receiving left₁ left₂ right₁ right₂ =
       tensorInnerProduct
         (productCutVector receiving left₁ right₁)
         (productCutVector receiving left₂ right₂) := by
   calc
     scalarMultiply
-        (leftM9.originalTauLPairing left₁ left₂)
-        (rightM9.originalTauLPairing right₁ right₂)
+        (leftM9.originalTauLPairing
+          (receiving.leftBoundaryCut left₁) (receiving.leftBoundaryCut left₂))
+        (rightM9.originalTauLPairing
+          (receiving.rightBoundaryCut right₁) (receiving.rightBoundaryCut right₂))
       =
         scalarMultiply
-          (cutInnerProductL (PsiCutL left₁) (PsiCutL left₂))
-          (cutInnerProductR (PsiCutR right₁) (PsiCutR right₂)) := by
-            rw [leftM9.existingCutCoreTraceIsometry,
-              rightM9.existingCutCoreTraceIsometry]
+          (cutInnerProductL
+            (PsiCutL (receiving.leftBoundaryCut left₁))
+            (PsiCutL (receiving.leftBoundaryCut left₂)))
+          (cutInnerProductR
+            (PsiCutR (receiving.rightBoundaryCut right₁))
+            (PsiCutR (receiving.rightBoundaryCut right₂))) := by
+              rw [leftM9.existingCutCoreTraceIsometry,
+                rightM9.existingCutCoreTraceIsometry]
+              rw [receiving.leftBoundaryHilbertIsM9Cut,
+                receiving.rightBoundaryHilbertIsM9Cut]
     _ =
         tensorInnerProduct
-          (m10PureTensor.pureTensor (PsiCutL left₁) (PsiCutR right₁))
-          (m10PureTensor.pureTensor (PsiCutL left₂) (PsiCutR right₂)) :=
-          (receiving.tensorInnerProductIsOriginal.pureTensorInnerProduct
-            (PsiCutL left₁) (PsiCutL left₂)
-            (PsiCutR right₁) (PsiCutR right₂)).symm
+          (m10Original.hilbertGNSProduct.pureTensor
+            (leftBoundaryHilbert left₁) (rightBoundaryHilbert right₁))
+          (m10Original.hilbertGNSProduct.pureTensor
+            (leftBoundaryHilbert left₂) (rightBoundaryHilbert right₂)) :=
+      (receiving.tensorInnerProductIsOriginal.pureTensorInnerProduct
+        (leftBoundaryHilbert left₁) (leftBoundaryHilbert left₂)
+        (rightBoundaryHilbert right₁) (rightBoundaryHilbert right₂)).symm
 
-/-- The product path law used by M10 is the same literal product law supplied
-by the same UGS mother source; no new component measure is introduced. -/
-theorem sameMotherPathLaw_eq_originalM10ProductPathLaw
-    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
-    {CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL : Type*}
-    {domainL : UGSM9OriginalPreparationDomain SourceToken source
-      CutL PreparationL CutAlgebraL}
-    {JSCutL : PreparationL → CoreL}
-    {coreToAlgebraL : CoreL → CutAlgebraL}
-    {algebraMultiplyL : CutAlgebraL → CutAlgebraL → CutAlgebraL}
-    {algebraDaggerL : CutAlgebraL → CutAlgebraL}
-    {tauLL : CutAlgebraL → Scalar}
-    {zetaLL : PreparationL → Scalar}
-    {PsiCutL : CoreL → LeftHilbert}
-    {cutInnerProductL : LeftHilbert → LeftHilbert → Scalar}
-    {leftM9 :
-      UGSM9OriginalCutPairingRepresentation SourceToken source
-        CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL
-        domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
-        tauLL zetaLL PsiCutL cutInnerProductL}
-    {CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR : Type*}
-    {domainR : UGSM9OriginalPreparationDomain SourceToken source
-      CutR PreparationR CutAlgebraR}
-    {JSCutR : PreparationR → CoreR}
-    {coreToAlgebraR : CoreR → CutAlgebraR}
-    {algebraMultiplyR : CutAlgebraR → CutAlgebraR → CutAlgebraR}
-    {algebraDaggerR : CutAlgebraR → CutAlgebraR}
-    {tauLR : CutAlgebraR → Scalar}
-    {zetaLR : PreparationR → Scalar}
-    {PsiCutR : CoreR → RightHilbert}
-    {cutInnerProductR : RightHilbert → RightHilbert → Scalar}
-    {rightM9 :
-      UGSM9OriginalCutPairingRepresentation SourceToken source
-        CutR PreparationR CutAlgebraR CoreR RightHilbert Scalar ReceiptR
-        domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
-        tauLR zetaLR PsiCutR cutInnerProductR}
-    {Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath TensorHilbert BoundaryTensor : Type*}
-    {admitted : Cobordism → Prop}
-    {sourceSystem : Cobordism → SourceSystem}
-    {boundarySystem : Cobordism → BoundarySystem}
-    {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
-    {sourceSystemsDisjoint boundarySystemsDisjoint
-      noSharedDynamicalVariables noCrossComponentInteraction :
-        Cobordism → Cobordism → Prop}
-    {closedPairingFinite : Cobordism → Prop}
-    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
-    {leftPathLaw : Measure LeftPath}
-    {rightPathLaw : Measure RightPath}
-    {ParentState : Type*}
-    [MeasurableSpace ParentState]
-    {scalarMultiply : Scalar → Scalar → Scalar}
-    {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
-    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
-      TensorHilbert BoundaryTensor ReceiptM}
-    (receiving :
-      UGSM9M10OriginalTensorProductReceiving
-        SourceToken source
-        CutL PreparationL CutAlgebraL CoreL LeftHilbert Scalar ReceiptL
-        domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
-        tauLL zetaLL PsiCutL cutInnerProductL leftM9
-        CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
-        domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
-        tauLR zetaLR PsiCutR cutInnerProductR rightM9
-        Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-        LeftPath RightPath TensorHilbert BoundaryTensor
-        admitted sourceSystem boundarySystem literalDisjointUnion
-        sourceSystemsDisjoint boundarySystemsDisjoint
-        noSharedDynamicalVariables noCrossComponentInteraction
-        closedPairingFinite leftPathLaw rightPathLaw ParentState
-        scalarMultiply tensorInnerProduct m10PureTensor) :
+/-- On the actual M10 literal-disjoint pair, the product vector is built
+from precisely the M9 cut vectors indexed by the two component boundaries. -/
+theorem productCutVectorOnOriginalDisjointPair :
+    productCutVector receiving
+        (boundarySystem m10Original.independentPair.leftComponent)
+        (boundarySystem m10Original.independentPair.rightComponent) =
+      m10Original.hilbertGNSProduct.pureTensor
+        (PsiCutL receiving.leftComponentCut)
+        (PsiCutR receiving.rightComponentCut) := by
+  rw [productCutVector,
+    receiving.leftBoundaryHilbertIsM9Cut,
+    receiving.rightBoundaryHilbertIsM9Cut,
+    receiving.leftComponentBoundaryCutIsIndexed,
+    receiving.rightComponentBoundaryCutIsIndexed]
+
+/-- The source-native M10 path product is the very same product measure as
+the one carried by the original M10 construction. -/
+theorem sameMotherPathLaw_eq_originalM10ProductPathLaw :
     receiving.sameMotherProductPath.jointProductPathLaw =
-      receiving.originalProductPath.productPathLaw := by
+      m10Original.productPathSystem.productPathLaw := by
   calc
     receiving.sameMotherProductPath.jointProductPathLaw =
         Measure.prod leftPathLaw rightPathLaw :=
       receiving.sameMotherProductPath.jointLawIsProductOfComponentLaws
-    _ = receiving.originalProductPath.productPathLaw :=
-      receiving.originalProductPath.productPathLawIsLiteralMeasureProduct.symm
+    _ = m10Original.productPathSystem.productPathLaw :=
+      m10Original.productPathSystem.productPathLawIsLiteralMeasureProduct.symm
+
+end OriginalReceiving
 
 end UGSLean.M9M10Receiving
