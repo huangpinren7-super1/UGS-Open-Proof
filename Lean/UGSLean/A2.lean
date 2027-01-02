@@ -184,7 +184,7 @@ def a2DisjointBorelSourcePartitionOfExactPreimages
                 Measure.restrict_apply_univ]
       _ = originalMotherMeasure admittedDomain := by
             rw [hDomain]
-            exact (Measure.measure_union activePreimageResidualPreimagesDisjoint
+            exact (MeasureTheory.measure_union activePreimageResidualPreimagesDisjoint
               typedResidualPreimageMeasurable).symm
       _ = admittedSourceMeasure Set.univ := by
             simp [admittedSourceMeasure, Measure.restrict_apply_univ]
