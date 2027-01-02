@@ -178,6 +178,8 @@ def productCutVector
     [MeasurableSpace ParentState]
     {scalarMultiply : Scalar → Scalar → Scalar}
     {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
+    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
+      TensorHilbert BoundaryTensor ReceiptM}
     (receiving :
       UGSM9M10OriginalTensorProductReceiving
         SourceToken source
@@ -250,6 +252,8 @@ def productCutPairing
     [MeasurableSpace ParentState]
     {scalarMultiply : Scalar → Scalar → Scalar}
     {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
+    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
+      TensorHilbert BoundaryTensor ReceiptM}
     (receiving :
       UGSM9M10OriginalTensorProductReceiving
         SourceToken source
@@ -325,6 +329,8 @@ theorem productCutPairing_eq_tensorInnerProduct
     [MeasurableSpace ParentState]
     {scalarMultiply : Scalar → Scalar → Scalar}
     {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
+    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
+      TensorHilbert BoundaryTensor ReceiptM}
     (receiving :
       UGSM9M10OriginalTensorProductReceiving
         SourceToken source
@@ -417,6 +423,8 @@ theorem sameMotherPathLaw_eq_originalM10ProductPathLaw
     [MeasurableSpace ParentState]
     {scalarMultiply : Scalar → Scalar → Scalar}
     {tensorInnerProduct : TensorHilbert → TensorHilbert → Scalar}
+    {m10PureTensor : UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert
+      TensorHilbert BoundaryTensor ReceiptM}
     (receiving :
       UGSM9M10OriginalTensorProductReceiving
         SourceToken source
