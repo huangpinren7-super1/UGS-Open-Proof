@@ -199,14 +199,50 @@ def originalTensorProductReceivingOfBoundaryBridge :
     leftComponentBoundaryCutIsIndexed := rfl
     rightComponentBoundaryCutIsIndexed := rfl }
 
-/-- One same-source receiving object now contains the original M9/M10
-tensor receiving and the two M8-line-section readout identities derived
-from the same M9 boundary bridge. The product is an ordinary dependent
-tuple of the concrete receiving and its two proved compatibility families. -/
-def originalUnifiedReceiving :=
-  (originalTensorProductReceivingOfBoundaryBridge,
-    leftBoundaryReadoutIsOriginalM8LineSection,
-    rightBoundaryReadoutIsOriginalM8LineSection)
+/-- Named form of the single original M8/M9/M10 receiving. Its tensor
+product object is constructed from the same M10 original construction and
+the same M9/M10 boundary bridge; its two line-section readout identities
+are derived from those bridge equations and M9's same-cut vector theorem. -/
+structure UGSM9M10UnifiedOriginalReceiving where
+  tensorProductReceiving :
+    UGSM9M10OriginalTensorProductReceiving
+      SourceToken source
+      CutL PreparationL CutAlgebraL CoreL LeftHilbert ℂ ReceiptL
+      domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
+      tauLL zetaLL PsiCutL cutInnerProductL leftM9
+      CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
+      domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
+      tauLR zetaLR PsiCutR cutInnerProductR rightM9
+      Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
+      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude
+      LeftOperator RightOperator
+      ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+      leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
+      rightOperatorAction literalDisjointUnion sourceSystemsDisjoint
+      boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite leftPathLaw
+      rightPathLaw amplitude emptyCobordism m10Original ParentState
+      (fun x y => x * y) tensorInnerProduct
+  leftBoundaryReadoutIsOriginalM8LineSection :
+    ∀ boundary : BoundarySystem,
+      leftBoundaryHilbert boundary =
+        leftM8M9.lineSectionToHilbert
+          (leftM8M9.M8LineSection (bridge.leftBoundaryPreparation boundary))
+  rightBoundaryReadoutIsOriginalM8LineSection :
+    ∀ boundary : BoundarySystem,
+      rightBoundaryHilbert boundary =
+        rightM8M9.lineSectionToHilbert
+          (rightM8M9.M8LineSection (bridge.rightBoundaryPreparation boundary))
+
+/-- Construct the named unified M9/M10 receiver from one boundary bridge
+and the same-cut M8/M9 intertwining already carried by the two original
+M9 component representations. -/
+def originalUnifiedReceiving : UGSM9M10UnifiedOriginalReceiving :=
+  { tensorProductReceiving := originalTensorProductReceivingOfBoundaryBridge
+    leftBoundaryReadoutIsOriginalM8LineSection :=
+      leftBoundaryReadoutIsOriginalM8LineSection
+    rightBoundaryReadoutIsOriginalM8LineSection :=
+      rightBoundaryReadoutIsOriginalM8LineSection }
 
 end OriginalUnifiedReceiving
 
