@@ -417,6 +417,61 @@ theorem originalM10FiniteTensor_single
 
 end FiniteAlgebraicTensor
 
+/-!
+## Original M10 factorwise operator intertwining
+
+The original M10 factorwise operator assignment is a continuous operator
+on the product-GNS Hilbert. Its defining equality on pure tensors is
+(24.34). The following finite-sum theorem is the algebraic tensor
+intertwining obtained by linear extension; no correlated-pair or general
+unbounded-operator extension is introduced.
+-/
+
+/-- The finite algebraic tensor map obtained by applying the two original
+component operators before taking their M10 pure tensor. -/
+noncomputable def originalM10FactorwiseFiniteTensorLinearMap
+    (leftOperator : LeftOperator) (rightOperator : RightOperator) :
+    (BoundarySystem × BoundarySystem →₀ ℂ) →ₗ[ℂ] TensorHilbert :=
+  Finsupp.linearCombination ℂ
+    (fun pair =>
+      m10Original.hilbertGNSProduct.pureTensor
+        (leftOperatorAction leftOperator (leftBoundaryHilbert pair.1))
+        (rightOperatorAction rightOperator (rightBoundaryHilbert pair.2))
+
+/-- On each original elementary boundary tensor, the M10 product operator
+is exactly the tensor of the two component actions. -/
+theorem originalM10FactorwiseActionOnBoundaryTensor
+    (leftOperator : LeftOperator) (rightOperator : RightOperator)
+    (leftBoundary rightBoundary : BoundarySystem) :
+    m10Original.factorwiseOperatorAction.productOperatorAction
+        leftOperator rightOperator
+        (productCutVector receiving leftBoundary rightBoundary) =
+      m10Original.hilbertGNSProduct.pureTensor
+        (leftOperatorAction leftOperator
+          (leftBoundaryHilbert leftBoundary))
+        (rightOperatorAction rightOperator
+          (rightBoundaryHilbert rightBoundary)) := by
+  exact m10Original.factorwiseOperatorAction.productOperatorActionIsFactorwise
+    leftOperator rightOperator
+    (leftBoundaryHilbert leftBoundary)
+    (rightBoundaryHilbert rightBoundary)
+
+/-- Finite algebraic tensor intertwining for the original M10 operator
+assignment. This is (24.34) on the algebraic tensor core. -/
+theorem originalM10FactorwiseAction_intertwinesFiniteTensor
+    (leftOperator : LeftOperator) (rightOperator : RightOperator)
+    (coefficients : BoundarySystem × BoundarySystem →₀ ℂ) :
+    m10Original.factorwiseOperatorAction.productOperatorAction
+        leftOperator rightOperator
+        (originalM10FiniteTensorLinearMap receiving coefficients) =
+      originalM10FactorwiseFiniteTensorLinearMap
+        leftOperator rightOperator coefficients := by
+  classical
+  simp [originalM10FiniteTensorLinearMap,
+    originalM10FactorwiseFiniteTensorLinearMap,
+    Finsupp.linearCombination_apply, productCutVector,
+    m10Original.factorwiseOperatorAction.productOperatorActionIsFactorwise]
+
 end OriginalReceiving
 
 end UGSLean.M9M10Receiving
