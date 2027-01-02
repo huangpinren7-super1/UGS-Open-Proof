@@ -189,7 +189,7 @@ theorem leftBoundaryGram_eq_M9_inner {n : ℕ}
         (bridge.leftBoundaryPreparationAdmitted (family j))
     _ = cutInnerProductL
           (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (family i))))
-          (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (family j))) :=
+          (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (family j)))) :=
       leftM9.existingCutCoreTraceIsometry _ _
     _ = cutInnerProductL
           (leftBoundaryHilbert (family i))
@@ -229,7 +229,7 @@ theorem rightBoundaryGram_eq_M9_inner {n : ℕ}
         (bridge.rightBoundaryPreparationAdmitted (family j))
     _ = cutInnerProductR
           (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (family i))))
-          (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (family j))) :=
+          (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (family j)))) :=
       rightM9.existingCutCoreTraceIsometry _ _
     _ = cutInnerProductR
           (rightBoundaryHilbert (family i))
