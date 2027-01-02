@@ -128,3 +128,10 @@ This is deliberately narrower than the full paper (24.28)–(24.33) receiving. T
 New module `UGSLean.M9M10RGPBridge` derives the finite-family entrywise Gram identity from the original M9 R/G/P statements. For each finite family of M10 boundary labels, the selected left and right M9 Gram matrices are tied to the same boundary Hilbert readouts by the original reflection-gluing pairing, scalar-to-trace exchange, and existing cut-core trace isometry. Their entrywise product is then identified with the M10 pure-tensor Gram matrix using the original elementary tensor inner-product law.
 
 The bridge explicitly requires boundary-to-admitted-preparation maps on both M9 components; these maps are not presently derived by the existing M9 or M10 source types. This is the exact unresolved source join, not a new physical hypothesis. The result is a pairwise Gram-matrix receiving, not yet the finite-sum quotient isometry or completed product-GNS intertwiner. The M9 Gram-action kernel quotient remains distinct from the zero-norm quotient until the converse null implication is proved. Theorem 26.1 remains uncompleted.
+
+
+## 21. Original component/preparation identification for M9–M10 — 2027-01-02
+
+The original M10 pair's left and right component objects are now mapped into the original M9 admitted preparation class by pair-indexed boundary-occurrence maps in M9M10RGPBridge.lean. The component admission proofs are inherited directly from M10's original pair. This uses the original common component/preparation object class; it does not choose an inverse of the component-to-boundary map.
+
+The correspondence is pair-indexed rather than a global function on every abstract boundary-system value. The M10 boundary Hilbert readout must still be identified with the image of the corresponding M9 source-native JSCut map through the original same-cut M8/M9 intertwining. Only after that exact readout identification can the pairwise Gram receiving be lifted over finite families and finite sums. This update does not register Theorem 26.1 as complete.
