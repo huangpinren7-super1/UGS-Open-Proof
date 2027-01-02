@@ -32,12 +32,22 @@ structure A6FiniteStagePathSystem
   prefixProjection : (m n : ℕ) → m ≤ n → Path n → Path m
   prefixProjectionMeasurable :
     ∀ m n (h : m ≤ n), Measurable (prefixProjection m n h)
+  prefixProjectionIdentity :
+    ∀ n, prefixProjection n n (Nat.le_refl n) = id
+  prefixProjectionComposition :
+    ∀ l m n (h₁ : l ≤ m) (h₂ : m ≤ n),
+      prefixProjection l n (Nat.le_trans h₁ h₂) =
+        prefixProjection l m h₁ ∘ prefixProjection m n h₂
   pathExtensionKernel : (n : ℕ) → Kernel (Path n) (Path (n+1))
   pathExtensionKernelIsExactFullRowLift :
     ∀ n path,
       pathExtensionKernel n path =
         Measure.map (fun next => appendNextState n (path,next))
           (completeStageKernel n (lastState n path))
+  prefixProjectionAppendIsIdentity :
+    ∀ n path next,
+      prefixProjection n (n+1) (Nat.le_succ n)
+        (appendNextState n (path,next)) = path
   initialCompletePathMeasure : Measure (Path 0)
   initialPathMeasureIsProbability :
     initialCompletePathMeasure Set.univ = 1
@@ -50,9 +60,6 @@ structure A6FiniteStagePathSystem
   finitePathLawZero : finitePathLaw 0 = initialCompletePathMeasure
   finitePathLawSuccessor :
     ∀ n, finitePathLaw (n+1) = pathLawExtension n (finitePathLaw n)
-  finitePathProjectiveCompatibility :
-    ∀ m n (h : m ≤ n),
-      Measure.map (prefixProjection m n h) (finitePathLaw n) = finitePathLaw m
 
 namespace A6FiniteStagePathSystem
 
@@ -96,6 +103,104 @@ theorem everyFinitePathLawIsProbability :
                 path |>.measure_univ
         _ = system.finitePathLaw n Set.univ := by simp
         _ = 1 := ih
+
+
+/-- The one-step path extension has the old path as its exact marginal.
+This follows by mapping the appended path back through the one-step prefix
+projection; the next-state kernel disappears because its complete row has
+mass one. -/
+theorem oneStepPrefixMarginal
+    {State : ℕ → Type uX} {Path : ℕ → Type uP}
+    [∀ n, MeasurableSpace (State n)] [∀ n, MeasurableSpace (Path n)]
+    (system : A6FiniteStagePathSystem State Path) (n : ℕ) :
+    Measure.map (system.prefixProjection n (n+1) (Nat.le_succ n))
+      (system.finitePathLaw (n+1)) = system.finitePathLaw n := by
+  ext event hEvent
+  rw [Measure.map_apply
+    (system.prefixProjectionMeasurable n (n+1) (Nat.le_succ n)) hEvent]
+  rw [system.finitePathLawSuccessor,
+    system.pathLawExtensionIntegralFormula n (system.finitePathLaw n)
+      ((system.prefixProjection n (n+1) (Nat.le_succ n)) ⁻¹' event)
+      (hEvent.preimage
+        (system.prefixProjectionMeasurable n (n+1) (Nat.le_succ n)))]
+  have hKernel (path : Path n) :
+      system.pathExtensionKernel n path
+        ((system.prefixProjection n (n+1) (Nat.le_succ n)) ⁻¹' event) =
+          if path ∈ event then 1 else 0 := by
+    rw [system.pathExtensionKernelIsExactFullRowLift n path,
+      Measure.map_apply (system.appendNextStateMeasurable n)
+        (hEvent.preimage
+          (system.prefixProjectionMeasurable n (n+1) (Nat.le_succ n)))]
+    have hPreimage :
+        (fun next => system.appendNextState n (path,next)) ⁻¹'
+          ((system.prefixProjection n (n+1) (Nat.le_succ n)) ⁻¹' event) =
+            if path ∈ event then Set.univ else ∅ := by
+      ext next
+      by_cases h : path ∈ event <;>
+        simp [h, system.prefixProjectionAppendIsIdentity n path next]
+    rw [hPreimage]
+    split_ifs with h
+    · exact (system.completeStageKernelMarkov n).isProbabilityMeasure
+        (system.lastState n path) |>.measure_univ
+    · simp
+  calc
+    (∫⁻ path, system.pathExtensionKernel n path
+        ((system.prefixProjection n (n+1) (Nat.le_succ n)) ⁻¹' event)
+        ∂system.finitePathLaw n) =
+      ∫⁻ path, (if path ∈ event then (1 : ℝ≥0∞) else 0)
+        ∂system.finitePathLaw n := by
+          apply lintegral_congr
+          intro path
+          exact hKernel path
+    _ = system.finitePathLaw n event := by
+          rw [← lintegral_indicator_one hEvent]
+          congr 1
+          funext path
+          by_cases h : path ∈ event <;> simp [h]
+
+/-- All finite-stage laws are projectively compatible once the prefix maps
+obey the defining identity, append and composition laws of finite histories. -/
+theorem finitePathProjectiveCompatibility
+    {State : ℕ → Type uX} {Path : ℕ → Type uP}
+    [∀ n, MeasurableSpace (State n)] [∀ n, MeasurableSpace (Path n)]
+    (system : A6FiniteStagePathSystem State Path) :
+    ∀ m n (h : m ≤ n),
+      Measure.map (system.prefixProjection m n h) (system.finitePathLaw n) =
+        system.finitePathLaw m := by
+  intro m n
+  induction n with
+  | zero =>
+      intro h
+      have hm : m = 0 := Nat.eq_zero_of_le_zero h
+      subst m
+      rw [system.prefixProjectionIdentity 0]
+      simp
+  | succ n ih =>
+      intro h
+      by_cases hEq : m = n + 1
+      · subst m
+        rw [system.prefixProjectionIdentity (n+1)]
+        simp
+      · have hmn : m ≤ n := by omega
+        let hStep : n ≤ n+1 := Nat.le_succ n
+        have hCompose :
+            system.prefixProjection m (n+1) (Nat.le_trans hmn hStep) =
+              system.prefixProjection m n hmn ∘
+                system.prefixProjection n (n+1) hStep :=
+          system.prefixProjectionComposition m n (n+1) hmn hStep
+        calc
+          Measure.map (system.prefixProjection m (n+1) h) (system.finitePathLaw (n+1)) =
+              Measure.map (system.prefixProjection m n hmn)
+                (Measure.map (system.prefixProjection n (n+1) hStep)
+                  (system.finitePathLaw (n+1))) := by
+                    have hProof : h = Nat.le_trans hmn hStep := Subsingleton.elim _ _
+                    rw [hProof, hCompose, ← Measure.map_map
+                      (system.prefixProjectionMeasurable m n hmn)
+                      (system.prefixProjectionMeasurable n (n+1) hStep)]
+          _ = Measure.map (system.prefixProjection m n hmn)
+                (system.finitePathLaw n) := by
+                  rw [system.oneStepPrefixMarginal n]
+          _ = system.finitePathLaw m := ih hmn
 
 end A6FiniteStagePathSystem
 
