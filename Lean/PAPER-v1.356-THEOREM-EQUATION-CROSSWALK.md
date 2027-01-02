@@ -223,3 +223,12 @@ The original v1.356 statements are universal theorems on the declared admitted d
 The M8 transport adapter still receives complex linearity, same-carrier isometry/norm identification and line-section representative laws. These are not concrete-model obligations; they are universal analytic facts to derive from the original M8 algebra/Hilbert definitions when those definitions expose sufficient structure. The M10 construction still carries the original product-state/GNS, operator-tensor, amplitude, empty-unit and finite-trace conclusions in its universal admitted-pair domain. Those fields must be replaced by direct theorem derivations where the paper supplies the proof; they must not be filled by arbitrary instances or extra assumptions.
 
 No whole M8–M10 theorem or Theorem 26.1 part-4 closure is claimed at this stage. The present edits prove the named universal sub-results above. No Lean/Lake compilation is claimed.
+
+
+## 28. A2 and A8/SW5 universal source-mass identities — 2027-01-02
+
+**A2 / Theorem 2.2.** The Lean declaration `a2DisjointBorelSourcePartitionOfExactPreimages` builds the two-class admitted-source partition from measurable disjoint preimages of the same mother measure. It derives active-history plus typed-residual mass conservation by finite additivity on their disjoint union and derives total-mass preservation of the destination pushforward by `Measure.map_apply`. The preimage classification/exhaustion remains the original A2 theorem premise; the two mass equations are now proofs.
+
+**A8 / SW5.** `a8CanonicalCountableSourcePartitionOfExactCells` derives countable source-mass conservation from measurable, pairwise-disjoint destination cells exhausting the admitted source domain, using `MeasureTheory.measure_iUnion`. `SW5AllSourceDomainAtParent.D_allIsCountableDestinationMassSum` is now a theorem, not a structure field: it follows from the admitted-fibre mass identity and the exact destination-preimage partition. The A0 finite-mother and root-majorant controls remain separate quantitative conclusions and are not inferred from countable additivity alone.
+
+These are universal measure-theoretic results and require no selected source model. No additional destination class, denominator identification, residual deletion or normalization is introduced. No Lean/Lake compilation is claimed.
