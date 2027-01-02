@@ -64,15 +64,14 @@ structure UGSM9M10FiniteGramBoundaryBridge
       algebraDaggerR tauLR zetaLR PsiCutR cutInnerProductR)
     (rightRGP : UGSM9OriginalRGPStatement SourceToken source
       CutR PreparationR CutAlgebraR domainR zetaLR)
-    (BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
-      TensorHilbert BoundaryTensor M10Receipt : Type*)
+    (BoundarySystem TensorHilbert BoundaryTensor M10Receipt : Type*)
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
     (m10Product : UGSM10OriginalHilbertGNSProduct
-      LeftBoundaryHilbert RightBoundaryHilbert TensorHilbert BoundaryTensor
+      LeftHilbert RightHilbert TensorHilbert BoundaryTensor
       M10Receipt)
-    (leftBoundaryHilbert : BoundarySystem → LeftBoundaryHilbert)
-    (rightBoundaryHilbert : BoundarySystem → RightBoundaryHilbert)
+    (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
+    (rightBoundaryHilbert : BoundarySystem → RightHilbert)
     (tensorInnerProduct : TensorHilbert → TensorHilbert → ℂ) where
   leftBoundaryPreparation : BoundarySystem → PreparationL
   rightBoundaryPreparation : BoundarySystem → PreparationR
@@ -90,7 +89,7 @@ structure UGSM9M10FiniteGramBoundaryBridge
         PsiCutR (JSCutR (rightBoundaryPreparation boundary))
   tensorInnerProductIsOriginal :
     UGSM10OriginalTensorHilbertInnerProduct
-      LeftBoundaryHilbert RightBoundaryHilbert TensorHilbert ℂ
+      LeftHilbert RightHilbert TensorHilbert ℂ
       cutInnerProductL cutInnerProductR (fun x y => x * y)
       tensorInnerProduct m10Product.pureTensor
 
@@ -338,15 +337,14 @@ variable
       algebraDaggerR tauLR zetaLR PsiCutR cutInnerProductR}
     {rightRGP : UGSM9OriginalRGPStatement SourceToken source
       CutR PreparationR CutAlgebraR domainR zetaLR}
-    {BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
-      TensorHilbert BoundaryTensor M10Receipt : Type*}
+    {BoundarySystem TensorHilbert BoundaryTensor M10Receipt : Type*}
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
     {m10Product : UGSM10OriginalHilbertGNSProduct
-      LeftBoundaryHilbert RightBoundaryHilbert TensorHilbert BoundaryTensor
+      LeftHilbert RightHilbert TensorHilbert BoundaryTensor
       M10Receipt}
-    {leftBoundaryHilbert : BoundarySystem → LeftBoundaryHilbert}
-    {rightBoundaryHilbert : BoundarySystem → RightBoundaryHilbert}
+    {leftBoundaryHilbert : BoundarySystem → LeftHilbert}
+    {rightBoundaryHilbert : BoundarySystem → RightHilbert}
     {tensorInnerProduct : TensorHilbert → TensorHilbert → ℂ}
     (bridge : UGSM9M10FiniteGramBoundaryBridge
       SourceToken source
@@ -356,7 +354,7 @@ variable
       CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
       domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
       tauLR zetaLR PsiCutR cutInnerProductR rightM9 rightRGP
-      BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
+      BoundarySystem LeftHilbert RightHilbert
       TensorHilbert BoundaryTensor M10Receipt m10Product
       leftBoundaryHilbert rightBoundaryHilbert tensorInnerProduct)
 
