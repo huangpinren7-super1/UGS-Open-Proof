@@ -254,7 +254,7 @@ The original M8/M9 line-section record in M9.lean now exposes the vector identit
 Added the OriginalM10PairFamily receiving in M9M10RGPBridge.lean. Its finite family is Fin n-indexed by actual UGSM10OriginalIndependentLiteralDisjointPair witnesses, not bare boundary-system values. At each index:
 - the left/right M10 components are sent into the corresponding M9 admitted preparation classes by the pair-indexed maps from Section 21;
 - their M9 admittedness is derived from the original pair's leftIsAdmitted and rightIsAdmitted;
-- the M8 line-section and Hilbert-readout maps are tied by exact function equalities to the original M10 boundarySystem, leftBoundaryHilbert, and rightBoundaryHilbert maps. These are equality-level map identifications, not generic Receipt fields; they are reflexive when the M8/M9 structure is instantiated with these original M10 readout maps.
+- the M8 line-section carrier remains distinct from the M10 BoundarySystem carrier. On each original pair/component occurrence, an exact equality identifies the M10 boundary-Hilbert readout with the Hilbert readout of the M8 line section. This is the specific M10-to-M8 readout compatibility consumed by the theorem; no equality of the underlying M8 line-section and BoundarySystem types is imposed.
 
 From the M8/M9 vector identity (24.15), the code derives both component equations:
 \[
