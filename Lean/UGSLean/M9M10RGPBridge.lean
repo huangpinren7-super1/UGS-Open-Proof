@@ -146,32 +146,32 @@ variable
       TensorHilbert BoundaryTensor M10Receipt m10Product
       leftBoundaryHilbert rightBoundaryHilbert tensorInnerProduct)
 
-def leftBoundaryGram {n : ℕ} (family : Fin n → BoundarySystem) :
+def leftBoundaryGram {n : ℕ} (leftFamily : Fin n → BoundarySystem) :
     Fin n → Fin n → ℂ :=
   ugsM9OriginalFiniteGram leftRGP
-    (fun i => bridge.leftBoundaryPreparation (family i))
-    (fun i => bridge.leftBoundaryPreparationAdmitted (family i))
+    (fun i => bridge.leftBoundaryPreparation (leftFamily i))
+    (fun i => bridge.leftBoundaryPreparationAdmitted (leftFamily i))
 
-def rightBoundaryGram {n : ℕ} (family : Fin n → BoundarySystem) :
+def rightBoundaryGram {n : ℕ} (rightFamily : Fin n → BoundarySystem) :
     Fin n → Fin n → ℂ :=
   ugsM9OriginalFiniteGram rightRGP
-    (fun i => bridge.rightBoundaryPreparation (family i))
-    (fun i => bridge.rightBoundaryPreparationAdmitted (family i))
+    (fun i => bridge.rightBoundaryPreparation (rightFamily i))
+    (fun i => bridge.rightBoundaryPreparationAdmitted (rightFamily i))
 
 theorem leftBoundaryGram_eq_M9_inner {n : ℕ}
-    (family : Fin n → BoundarySystem) (i j : Fin n) :
-    leftBoundaryGram bridge family i j =
+    (leftFamily : Fin n → BoundarySystem) (i j : Fin n) :
+    leftBoundaryGram bridge leftFamily i j =
       cutInnerProductL
-        (leftBoundaryHilbert (family i))
-        (leftBoundaryHilbert (family j)) := by
+        (leftBoundaryHilbert (leftFamily i))
+        (leftBoundaryHilbert (leftFamily j)) := by
   calc
     leftBoundaryGram bridge family i j =
         leftRGP.originalCutPairing
-          (bridge.leftBoundaryPreparation (family i))
-          (bridge.leftBoundaryPreparation (family j)) :=
+          (bridge.leftBoundaryPreparation (leftFamily i))
+          (bridge.leftBoundaryPreparation (leftFamily j)) :=
       ugsM9OriginalFiniteGram_eq_pairing leftRGP
-        (fun k => bridge.leftBoundaryPreparation (family k))
-        (fun k => bridge.leftBoundaryPreparationAdmitted (family k)) i j
+        (fun k => bridge.leftBoundaryPreparation (leftFamily k))
+        (fun k => bridge.leftBoundaryPreparationAdmitted (leftFamily k)) i j
     _ = zetaLL (domainL.reflectionGluing
           (bridge.leftBoundaryPreparation (family i))
           (bridge.leftBoundaryPreparation (family j))) :=
@@ -193,25 +193,25 @@ theorem leftBoundaryGram_eq_M9_inner {n : ℕ}
           (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (family j)))) :=
       leftM9.existingCutCoreTraceIsometry _ _
     _ = cutInnerProductL
-          (leftBoundaryHilbert (family i))
-          (leftBoundaryHilbert (family j)) := by
-      rw [bridge.leftBoundaryHilbertIsM9Preparation (family i),
-        bridge.leftBoundaryHilbertIsM9Preparation (family j)]
+          (leftBoundaryHilbert (leftFamily i))
+          (leftBoundaryHilbert (leftFamily j)) := by
+      rw [bridge.leftBoundaryHilbertIsM9Preparation (leftFamily i),
+        bridge.leftBoundaryHilbertIsM9Preparation (leftFamily j)]
 
 theorem rightBoundaryGram_eq_M9_inner {n : ℕ}
-    (family : Fin n → BoundarySystem) (i j : Fin n) :
-    rightBoundaryGram bridge family i j =
+    (rightFamily : Fin n → BoundarySystem) (i j : Fin n) :
+    rightBoundaryGram bridge rightFamily i j =
       cutInnerProductR
-        (rightBoundaryHilbert (family i))
-        (rightBoundaryHilbert (family j)) := by
+        (rightBoundaryHilbert (rightFamily i))
+        (rightBoundaryHilbert (rightFamily j)) := by
   calc
     rightBoundaryGram bridge family i j =
         rightRGP.originalCutPairing
-          (bridge.rightBoundaryPreparation (family i))
-          (bridge.rightBoundaryPreparation (family j)) :=
+          (bridge.rightBoundaryPreparation (rightFamily i))
+          (bridge.rightBoundaryPreparation (rightFamily j)) :=
       ugsM9OriginalFiniteGram_eq_pairing rightRGP
-        (fun k => bridge.rightBoundaryPreparation (family k))
-        (fun k => bridge.rightBoundaryPreparationAdmitted (family k)) i j
+        (fun k => bridge.rightBoundaryPreparation (rightFamily k))
+        (fun k => bridge.rightBoundaryPreparationAdmitted (rightFamily k)) i j
     _ = zetaLR (domainR.reflectionGluing
           (bridge.rightBoundaryPreparation (family i))
           (bridge.rightBoundaryPreparation (family j))) :=
@@ -233,28 +233,28 @@ theorem rightBoundaryGram_eq_M9_inner {n : ℕ}
           (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (family j)))) :=
       rightM9.existingCutCoreTraceIsometry _ _
     _ = cutInnerProductR
-          (rightBoundaryHilbert (family i))
-          (rightBoundaryHilbert (family j)) := by
-      rw [bridge.rightBoundaryHilbertIsM9Preparation (family i),
-        bridge.rightBoundaryHilbertIsM9Preparation (family j)]
+          (rightBoundaryHilbert (rightFamily i))
+          (rightBoundaryHilbert (rightFamily j)) := by
+      rw [bridge.rightBoundaryHilbertIsM9Preparation (rightFamily i),
+        bridge.rightBoundaryHilbertIsM9Preparation (rightFamily j)]
 
 /-- For every finite boundary family, the entrywise product of the two
 original M9 R/G/P Gram matrices is exactly the M10 pure-tensor Gram matrix.
 This is the finite-family Gram-level M9-to-M10 receiving, before the
 linear-combination and zero-norm quotient steps. -/
 theorem productGram_eq_M10_tensorGram {n : ℕ}
-    (family : Fin n → BoundarySystem) (i j : Fin n) :
-    leftBoundaryGram bridge family i j *
-        rightBoundaryGram bridge family i j =
+    (leftFamily rightFamily : Fin n → BoundarySystem) (i j : Fin n) :
+    leftBoundaryGram bridge leftFamily i j *
+        rightBoundaryGram bridge rightFamily i j =
       tensorInnerProduct
         (m10Product.pureTensor
-          (leftBoundaryHilbert (family i))
-          (rightBoundaryHilbert (family i)))
+          (leftBoundaryHilbert (leftFamily i))
+          (rightBoundaryHilbert (rightFamily i)))
         (m10Product.pureTensor
-          (leftBoundaryHilbert (family j))
-          (rightBoundaryHilbert (family j))) := by
-  rw [leftBoundaryGram_eq_M9_inner bridge family i j,
-    rightBoundaryGram_eq_M9_inner bridge family i j]
+          (leftBoundaryHilbert (leftFamily j))
+          (rightBoundaryHilbert (rightFamily j))) := by
+  rw [leftBoundaryGram_eq_M9_inner bridge leftFamily i j,
+    rightBoundaryGram_eq_M9_inner bridge rightFamily i j]
   exact (bridge.tensorInnerProductIsOriginal.pureTensorInnerProduct
     (leftBoundaryHilbert (family i))
     (leftBoundaryHilbert (family j))
