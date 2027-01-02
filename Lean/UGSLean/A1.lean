@@ -527,10 +527,7 @@ theorem a1FactorialInsertionRawSource
 and positive-radius witness are fixed parameters, rather than independently
 selectable mother measures or generic configuration families.
 
-The explicit `rootBounds` parameter records the finite-root input currently
-required by the Lean probability-measure normalization. It is not an
-additional mathematical hypothesis in the AnTT source interface; it exposes
-the dependency that the A0 port still has to eliminate by completing A0.1. -/
+The root partition is finite by the A0 H1 factorial-majorant theorem. -/
 structure A1CanonicalMarkedSourceLift
     (SourceToken : Type uS) (source : SourceIdentity SourceToken)
     (MarkPayload : Type uM) (OwnerProvenance : Type uO)
@@ -544,11 +541,6 @@ structure A1CanonicalMarkedSourceLift
       (A1MarkedSourceRecord SourceToken source A0GrandCanonicalSpace
         MarkPayload OwnerProvenance ParentPayload ContextPayload
         PhaseSpaceFibre SourceCoordinateFibre DenominatorPayload)] where
-  /-- Lean-side finite-root normalization dependency. The AnTT source
-  record has no independent root-bounds parameter; this field is discharged
-  when the A0 exponential-series source bound is ported. -/
-  rootBounds : A0RootPartitionFinitePositive epsilon
-    primitiveSource.density primitiveSource.density_h1
   primitive_source_standard_borel :
     StandardBorelSpace A0GrandCanonicalSpace
   marked_source_standard_borel :
@@ -595,7 +587,9 @@ structure A1CanonicalMarkedSourceLift
       Measurable Phi →
       (↑ℝ≥0∞ ((a0Activity epsilon) ^ h)⁻¹) *
         a0OrderedInsertionExpectation epsilon primitiveSource.density
-          primitiveSource.density_h1 rootBounds h Phi =
+          primitiveSource.density_h1
+          (a0RootFinitePositiveOfH1 epsilon primitiveSource.density
+            primitiveSource.density_h1) h Phi =
       ∫⁻ Z, Phi Z * a0FactorialInsertionDensity epsilon hepsilon
         primitiveSource.density primitiveSource.density_h1 h Z
         ∂(a0MarkTupleVolume h)
