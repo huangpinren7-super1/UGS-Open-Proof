@@ -779,8 +779,6 @@ theorem originalPairProductGram_eq_M10TensorGram (i j : Fin n) :
     (rightBoundaryHilbert (boundarySystem (pairFamily i).rightComponent))
     (rightBoundaryHilbert (boundarySystem (pairFamily j).rightComponent))).symm
 
-end OriginalM10PairFamily
-
 /-
 ## Finite algebraic tensor, product form, and its exact null quotient
 
@@ -876,5 +874,7 @@ theorem originalPairFiniteProductForm_eq_inner_of_quotient_representatives
         (originalPairFiniteTensorLinearMap pairFamily right) :=
   originalPairFiniteProductForm_eq_M10_inner pairFamily left right
 
+
+end OriginalM10PairFamily
 
 end UGSLean.M9M10RGPBridge
