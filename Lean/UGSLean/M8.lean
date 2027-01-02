@@ -296,4 +296,120 @@ structure UGSM8OriginalTheorem81TypedStatement
   originalAdmittedGroupoidScopePreserved : Prop
   noExtraInstanceOrCanonicalRootRequirement : Prop
 
+/-- Same-source/same-cut M8 Chapter-10 bundle. The H1--H5 data,
+bounded multiplier action, existing physical Hilbert readout, admitted-arrow
+amplitude correspondence, and Theorem 8.1 naturality statement are all
+indexed by the same source identity and cut. -/
+structure UGSM8SameSourceCutChapter10Receiving
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift M8Receipt : Type*)
+    (AdmittedCutStarAlgebra L2TauCompletion : Type*)
+    (L2Norm : L2TauCompletion → ℝ) (MultiplierReceipt : Type*)
+    (multiply : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra → AdmittedCutStarAlgebra)
+    (dagger : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra)
+    (unit : AdmittedCutStarAlgebra)
+    (coreEmbedding : AdmittedCutStarAlgebra → L2TauCompletion)
+    (PhysicalHilbert HilbertReadoutReceipt : Type*)
+    (CompleteState : Type uX)
+    (RotationR1Arrow : CompleteState → CompleteState → Type uRR)
+    (PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar : Type*)
+    (PentagonCoherence :
+      (x y z w v : CompleteState) →
+      AdmittedArrow x y → AdmittedArrow y z →
+      AdmittedArrow z w → AdmittedArrow w v → Type uPentagon)
+    (historyCorrespondence :
+      UGSCompleteHistoryCorrespondenceSystem CompleteState AdmittedArrow
+        PentagonCoherence)
+    (rotationR1Phase :
+      UGSRotationR1PhaseInterface CompleteState RotationR1Arrow
+        PhaseLine PhaseScalar)
+    (AdmittedDiffeomorphism AdmittedCutChange AdmittedGluing
+      AdmittedBoundaryChartFrame IdentityResolution MultiCutError : Type*) where
+  originalH1H5 :
+    UGSM8OriginalH1H5 SourceToken source Cut cut
+      CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift M8Receipt
+  originalBoundedMultiplierAction :
+    UGSM8OriginalBoundedMultiplierAction SourceToken source Cut cut
+      AdmittedCutStarAlgebra L2TauCompletion L2Norm MultiplierReceipt
+      multiply dagger unit coreEmbedding
+  sameCarrierPhysicalHilbertReadout :
+    UGSM8SameCarrierHilbertReadout SourceToken source Cut cut
+      L2TauCompletion PhysicalHilbert HilbertReadoutReceipt
+  originalAdmittedArrowAmplitudeCorrespondence :
+    UGSM8AdmittedAmplitudeCorrespondence CompleteState AdmittedArrow
+      RotationR1Arrow PhaseLine UnitaryMap Amplitude AmplitudeReceipt
+      PhaseScalar PentagonCoherence historyCorrespondence rotationR1Phase
+  originalAmplitudeNaturality :
+    UGSM8OriginalCutAndAmplitudeNaturality SourceToken source Cut
+      CompleteState AdmittedDiffeomorphism AdmittedCutChange AdmittedGluing
+      AdmittedBoundaryChartFrame Amplitude IdentityResolution MultiCutError
+  originalTheorem81 :
+    UGSM8OriginalTheorem81TypedStatement originalH1H5 originalAmplitudeNaturality
+  originalChapter10Witness :
+    UGSM8Chapter10OriginalTheoremWitness
+      (UGSM8OriginalH1H5 SourceToken source Cut cut
+        CommonReducedBase CommonReducedTangent FisherForm
+        M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+        PrequantumConnection AdmittedArrow ConnectionPreservingLift M8Receipt)
+      (UGSM8OriginalBoundedMultiplierAction SourceToken source Cut cut
+        AdmittedCutStarAlgebra L2TauCompletion L2Norm MultiplierReceipt
+        multiply dagger unit coreEmbedding)
+      (UGSM8SameCarrierHilbertReadout SourceToken source Cut cut
+        L2TauCompletion PhysicalHilbert HilbertReadoutReceipt)
+      (UGSM8AdmittedAmplitudeCorrespondence CompleteState AdmittedArrow
+        RotationR1Arrow PhaseLine UnitaryMap Amplitude AmplitudeReceipt
+        PhaseScalar PentagonCoherence historyCorrespondence rotationR1Phase)
+      M8Receipt
+  originalH1H5Premises : UGSM8OriginalH1H5Premises originalH1H5
+
+/-- The exact amplitude-naturality conclusion supplied by the original
+M8 Theorem 8.1 contract on its named H1--H5 premises. -/
+def UGSM8SameSourceCutChapter10Receiving.amplitudeNaturalityConclusion
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cut : Type uC} {cut : Cut}
+    {CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift M8Receipt : Type*}
+    {AdmittedCutStarAlgebra L2TauCompletion : Type*}
+    {L2Norm : L2TauCompletion → ℝ} {MultiplierReceipt : Type*}
+    {multiply : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra → AdmittedCutStarAlgebra}
+    {dagger : AdmittedCutStarAlgebra → AdmittedCutStarAlgebra}
+    {unit : AdmittedCutStarAlgebra}
+    {coreEmbedding : AdmittedCutStarAlgebra → L2TauCompletion}
+    {PhysicalHilbert HilbertReadoutReceipt : Type*}
+    {CompleteState : Type uX}
+    {RotationR1Arrow : CompleteState → CompleteState → Type uRR}
+    {PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar : Type*}
+    {PentagonCoherence :
+      (x y z w v : CompleteState) →
+      AdmittedArrow x y → AdmittedArrow y z →
+      AdmittedArrow z w → AdmittedArrow w v → Type uPentagon}
+    {historyCorrespondence :
+      UGSCompleteHistoryCorrespondenceSystem CompleteState AdmittedArrow
+        PentagonCoherence}
+    {rotationR1Phase :
+      UGSRotationR1PhaseInterface CompleteState RotationR1Arrow
+        PhaseLine PhaseScalar}
+    {AdmittedDiffeomorphism AdmittedCutChange AdmittedGluing
+      AdmittedBoundaryChartFrame IdentityResolution MultiCutError : Type*}
+    (receiving : UGSM8SameSourceCutChapter10Receiving
+      SourceToken source Cut cut
+      CommonReducedBase CommonReducedTangent FisherForm
+      M6ReducedSymplecticForm CompatiblePolarization PrequantumLine
+      PrequantumConnection AdmittedArrow ConnectionPreservingLift M8Receipt
+      AdmittedCutStarAlgebra L2TauCompletion L2Norm MultiplierReceipt
+      multiply dagger unit coreEmbedding PhysicalHilbert HilbertReadoutReceipt
+      CompleteState RotationR1Arrow PhaseLine UnitaryMap Amplitude
+      AmplitudeReceipt PhaseScalar PentagonCoherence historyCorrespondence
+      rotationR1Phase AdmittedDiffeomorphism AdmittedCutChange AdmittedGluing
+      AdmittedBoundaryChartFrame IdentityResolution MultiCutError) :
+    UGSM8OriginalAmplitudeNaturalityConclusion receiving.originalAmplitudeNaturality :=
+  receiving.originalTheorem81.H1ThroughH5ImplyOriginalAmplitudeNaturality
+    receiving.originalH1H5Premises
+
 end UGSLean.M8
