@@ -386,3 +386,14 @@ The original A2/UGS Theorem 2.2 uses the measurable disjoint decomposition of th
 - No residual branch is discarded or renormalized, and no concrete source model is selected.
 
 The partition/preimage hypotheses are the semantic A2 classification and exhaustion statement. The two mass equations are now consequences rather than additional receipt assumptions. The broader A2–A8/D37 chain still requires a per-theorem field audit; this entry does not declare all of those modules complete. No Lean/Lake compilation is claimed.
+
+
+## 28. A8/SW5 countable mass identity — 2027-01-02
+
+The original A8 conclusion is countable additivity on the canonical source quotient's disjoint destination partition. SW5 already carries exactly the hypotheses needed: measurable destination preimages, pairwise disjointness, exhaustion of the admitted parent fibre, and each cell measure as a restriction of the same canonical source measure.
+
+**New A8 construction:** `a8CanonicalCountableSourcePartitionOfExactCells` builds the canonical partition from any such family of cells. It defines the cell measures by restriction, the admitted measure by restriction to the admitted domain, and derives the admitted-domain measurability from the countable measurable union. The cell-mass series follows from Mathlib's `MeasureTheory.measure_iUnion`.
+
+**New SW5 theorem:** `SW5AllSourceDomainAtParent.D_allIsCountableDestinationMassSum` is no longer an input field. It is proved from `D_allIsAdmittedSourceMass`, the exhaustive disjoint destination-preimage family, and the exact restriction identity for each destination-source measure. The existing A8/SW5 constructors continue to call this theorem through the same field-style projection name; no source denominator or residual mass is changed.
+
+The A0 root finite-mass/exponential-majorant bounds remain distinct quantitative inputs, as in the original paper. Countable additivity itself is no longer assumed as an extra SW5 receipt. No Lean/Lake compilation is claimed.
