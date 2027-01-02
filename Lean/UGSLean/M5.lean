@@ -481,4 +481,133 @@ theorem ugsM45ConcreteSameM3CapRadius
   simp [ugsM45ConcreteCapBoundaryRadius, ugsM5CapBoundaryRadius,
     ugsM5CharacteristicRadius, w.characteristicUsesExactM3Diamond]
 
+
+/-- The first two conclusions of Theorem 26.1 are the exact chapter-6
+and chapter-7 projections of one already assembled M1--M5 same-source
+chain. This record adds no independent M1/M2/M3/M4/M5 input. -/
+structure UGSM1M5Theorem261Parts
+    (SourceToken : Type*) (source : UGSLean.Source.SourceIdentity SourceToken)
+    (CompleteState Geometry : Type*)
+    (RegularGeometryCarrier : Set CompleteState)
+    (Receipt SignatureReceipt ChildRecomputationReceipt SourceCellReceipt
+      M3Receipt M4Receipt M5Receipt : Type*)
+    (positiveSourceCell : SourceCellReceipt)
+    (Coframe PlebanskiBranch CoframeRegularityReceipt BranchSelectionReceipt : Type*)
+    (Diamond NullSheet SpacelikeCap CommonCorner EventChart D15AffineSegment
+      PositiveTimeWidth Velocity : Type*)
+    (ScreenMetric NullSecondFundamentalForm Expansion Shear WeylTidalMatrix
+      RadiativeClock FlatClockReadout : Type*)
+    (CharacteristicData CapData CornerData NullNormalData TransverseData
+      InaffinityData : Type*)
+    (m1Complete :
+      UGSLean.M1.UGSM1CompleteSourceGeometryReceiving source CompleteState Geometry
+        RegularGeometryCarrier Receipt SignatureReceipt ChildRecomputationReceipt
+        SourceCellReceipt positiveSourceCell)
+    (m2Complete :
+      UGSLean.M2.UGSM2CompleteCoframeBranchReceiving SourceToken source
+        CompleteState Geometry RegularGeometryCarrier SignatureReceipt
+        ChildRecomputationReceipt Coframe PlebanskiBranch
+        CoframeRegularityReceipt BranchSelectionReceipt Receipt
+        m1Complete.sourceGeneratedGeometry)
+    (m3 :
+      UGSLean.M3.UGSM3CompleteFiniteDiamondReceiving CompleteState Diamond
+        NullSheet SpacelikeCap CommonCorner EventChart D15AffineSegment
+        PositiveTimeWidth M3Receipt Velocity RegularGeometryCarrier)
+    (m4 :
+      UGSM4OriginalTwoBranchConstruction NullSheet ScreenMetric
+        NullSecondFundamentalForm Expansion Shear WeylTidalMatrix
+        RadiativeClock FlatClockReadout M4Receipt)
+    (m5 :
+      UGSM5CompleteCharacteristicCapCornerReceiving CharacteristicData
+        CapData CornerData NullNormalData TransverseData InaffinityData M5Receipt)
+    (chain : UGSM1M5SameSourceReceivingChain SourceToken source
+      CompleteState Geometry RegularGeometryCarrier Receipt SignatureReceipt
+      ChildRecomputationReceipt SourceCellReceipt M3Receipt M4Receipt M5Receipt
+      positiveSourceCell Coframe PlebanskiBranch CoframeRegularityReceipt
+      BranchSelectionReceipt Diamond NullSheet SpacelikeCap CommonCorner
+      EventChart D15AffineSegment PositiveTimeWidth Velocity ScreenMetric
+      NullSecondFundamentalForm Expansion Shear WeylTidalMatrix RadiativeClock
+      FlatClockReadout CharacteristicData CapData CornerData NullNormalData
+      TransverseData InaffinityData m1Complete m2Complete m3 m4 m5) where
+  part1Geometry :
+    UGSM3Chapter6SameCarrierTheoremWitness SourceToken source CompleteState
+      Geometry RegularGeometryCarrier Receipt SignatureReceipt
+      ChildRecomputationReceipt SourceCellReceipt positiveSourceCell M3Receipt
+      Coframe PlebanskiBranch CoframeRegularityReceipt BranchSelectionReceipt
+      Diamond NullSheet SpacelikeCap CommonCorner EventChart D15AffineSegment
+      PositiveTimeWidth Velocity m1Complete m2Complete m3
+  part2Optics :
+    UGSM4Chapter7SameCarrierTheoremWitness CompleteState Diamond NullSheet
+      SpacelikeCap CommonCorner EventChart D15AffineSegment PositiveTimeWidth
+      ScreenMetric NullSecondFundamentalForm Expansion Shear WeylTidalMatrix
+      RadiativeClock FlatClockReadout M3Receipt M4Receipt Velocity
+      RegularGeometryCarrier m3 m4
+  part2CharacteristicCapCorner :
+    UGSM5Chapter7SameCarrierTheoremWitness CompleteState Diamond NullSheet
+      SpacelikeCap CommonCorner EventChart D15AffineSegment PositiveTimeWidth
+      CharacteristicData CapData CornerData NullNormalData TransverseData
+      InaffinityData ScreenMetric NullSecondFundamentalForm Expansion Shear
+      WeylTidalMatrix RadiativeClock FlatClockReadout M3Receipt M4Receipt
+      M5Receipt Velocity RegularGeometryCarrier m3 m4 m5
+
+/-- Project the two original same-carrier chapter witnesses from the single
+M1--M5 chain without reconstructing any theorem input. -/
+def ugsM1M5Theorem261PartsOfSameSourceChain
+    (SourceToken : Type*) (source : UGSLean.Source.SourceIdentity SourceToken)
+    (CompleteState Geometry : Type*)
+    (RegularGeometryCarrier : Set CompleteState)
+    (Receipt SignatureReceipt ChildRecomputationReceipt SourceCellReceipt
+      M3Receipt M4Receipt M5Receipt : Type*)
+    (positiveSourceCell : SourceCellReceipt)
+    (Coframe PlebanskiBranch CoframeRegularityReceipt BranchSelectionReceipt : Type*)
+    (Diamond NullSheet SpacelikeCap CommonCorner EventChart D15AffineSegment
+      PositiveTimeWidth Velocity : Type*)
+    (ScreenMetric NullSecondFundamentalForm Expansion Shear WeylTidalMatrix
+      RadiativeClock FlatClockReadout : Type*)
+    (CharacteristicData CapData CornerData NullNormalData TransverseData
+      InaffinityData : Type*)
+    (m1Complete :
+      UGSLean.M1.UGSM1CompleteSourceGeometryReceiving source CompleteState Geometry
+        RegularGeometryCarrier Receipt SignatureReceipt ChildRecomputationReceipt
+        SourceCellReceipt positiveSourceCell)
+    (m2Complete :
+      UGSLean.M2.UGSM2CompleteCoframeBranchReceiving SourceToken source
+        CompleteState Geometry RegularGeometryCarrier SignatureReceipt
+        ChildRecomputationReceipt Coframe PlebanskiBranch
+        CoframeRegularityReceipt BranchSelectionReceipt Receipt
+        m1Complete.sourceGeneratedGeometry)
+    (m3 :
+      UGSLean.M3.UGSM3CompleteFiniteDiamondReceiving CompleteState Diamond
+        NullSheet SpacelikeCap CommonCorner EventChart D15AffineSegment
+        PositiveTimeWidth M3Receipt Velocity RegularGeometryCarrier)
+    (m4 :
+      UGSM4OriginalTwoBranchConstruction NullSheet ScreenMetric
+        NullSecondFundamentalForm Expansion Shear WeylTidalMatrix
+        RadiativeClock FlatClockReadout M4Receipt)
+    (m5 :
+      UGSM5CompleteCharacteristicCapCornerReceiving CharacteristicData
+        CapData CornerData NullNormalData TransverseData InaffinityData M5Receipt)
+    (chain : UGSM1M5SameSourceReceivingChain SourceToken source
+      CompleteState Geometry RegularGeometryCarrier Receipt SignatureReceipt
+      ChildRecomputationReceipt SourceCellReceipt M3Receipt M4Receipt M5Receipt
+      positiveSourceCell Coframe PlebanskiBranch CoframeRegularityReceipt
+      BranchSelectionReceipt Diamond NullSheet SpacelikeCap CommonCorner
+      EventChart D15AffineSegment PositiveTimeWidth Velocity ScreenMetric
+      NullSecondFundamentalForm Expansion Shear WeylTidalMatrix RadiativeClock
+      FlatClockReadout CharacteristicData CapData CornerData NullNormalData
+      TransverseData InaffinityData m1Complete m2Complete m3 m4 m5) :
+    UGSM1M5Theorem261Parts SourceToken source CompleteState Geometry
+      RegularGeometryCarrier Receipt SignatureReceipt ChildRecomputationReceipt
+      SourceCellReceipt M3Receipt M4Receipt M5Receipt positiveSourceCell
+      Coframe PlebanskiBranch CoframeRegularityReceipt BranchSelectionReceipt
+      Diamond NullSheet SpacelikeCap CommonCorner EventChart D15AffineSegment
+      PositiveTimeWidth Velocity ScreenMetric NullSecondFundamentalForm
+      Expansion Shear WeylTidalMatrix RadiativeClock FlatClockReadout
+      CharacteristicData CapData CornerData NullNormalData TransverseData
+      InaffinityData m1Complete m2Complete m3 m4 m5 chain :=
+  { part1Geometry := chain.chapter6M1M2M3
+    part2Optics := chain.chapter7M4
+    part2CharacteristicCapCorner := chain.chapter7M5 }
+
+
 end UGSLean.M5
