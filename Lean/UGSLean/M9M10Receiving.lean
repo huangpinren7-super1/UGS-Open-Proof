@@ -236,9 +236,9 @@ variable
 
 def productCutVector (leftBoundary rightBoundary : BoundarySystem) :
     TensorHilbert :=
-  m10Original.hilbertGNSProduct.pureTensor
-    (leftBoundaryHilbert leftBoundary)
-    (rightBoundaryHilbert rightBoundary)
+  receiving.m10Original.hilbertGNSProduct.pureTensor
+    (receiving.leftBoundaryHilbert leftBoundary)
+    (receiving.rightBoundaryHilbert rightBoundary)
 
 def productCutPairing
     (left₁ left₂ right₁ right₂ : BoundarySystem) : Scalar :=
