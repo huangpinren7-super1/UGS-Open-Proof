@@ -88,8 +88,6 @@ structure UGSII_GlobalHistoryResidualTotalizer
   allAdmittedDestinationsPreserveSource :
     ∀ x, x ∈ admittedSourceDomain → sourceIdentityOfPoint x = source
 
-/-- Exact mass accounting on one admitted source domain. Both pieces are
-restrictions of the same mother measure and form an exhaustive partition. -/
 /-- Exact mass accounting on one admitted source domain. The source
 measures and total masses are defined from restrictions of the same mother
 measure; conservation is proved from the exhaustive disjoint history/residual
@@ -109,10 +107,7 @@ structure UGSII_GlobalHistoryResidualMassConservation
     (totalizer :
       UGSII_GlobalHistoryResidualTotalizer CanonicalSource HistoryPayload
         TypedResidualPayload SourceToken source admittedSourceDomain
-        historyOfSource residualOfSource hasCompletePhysicalSuccessorReceipt)
-    [MeasurableSpace CanonicalSource]
-    [MeasurableSpace HistoryPayload]
-    [MeasurableSpace TypedResidualPayload] where
+        historyOfSource residualOfSource hasCompletePhysicalSuccessorReceipt) where
   /-- The physical and residual source domains form the exact admitted set. -/
   admittedDomainIsExactHistoryOrResidual :
     ∀ x, x ∈ admittedSourceDomain ↔
