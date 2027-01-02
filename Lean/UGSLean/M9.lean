@@ -454,7 +454,16 @@ def ugsM9FiniteGramKernel {n : ℕ}
     simp [ugsM9FiniteGramAction, Finset.sum_add_distrib, hx i, hy i]
   smul_mem' := by
     intro c x hx i
-    simp [ugsM9FiniteGramAction, Finset.mul_sum, hx i, mul_comm]
+    calc
+      (∑ j : Fin n, gram i j * (c * x j)) =
+          ∑ j : Fin n, c * (gram i j * x j) := by
+        apply Finset.sum_congr rfl
+        intro j hj
+        ring
+      _ = c * (∑ j : Fin n, gram i j * x j) := by
+        rw [Finset.mul_sum]
+      _ = 0 := by
+        simp [ugsM9FiniteGramAction, hx i]
 
 /-- The algebraic quotient by the finite Gram-action kernel. The M9
 positive witness proves this kernel is contained in the zero set of the
