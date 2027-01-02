@@ -669,6 +669,42 @@ noncomputable def a0InsertionResidualPartition
     (h : ℕ) (Z : A0FiniteConfiguration h) : ℝ≥0∞ :=
   a0ResidualPartition epsilon f0 h1 (a0InsertionForbiddenSet epsilon h Z)
 
+/-- The residual partition after inserting an ordered h-tuple is the
+countable sum of the original hard-core grand-canonical residual strata.
+The same mother measure and original factorial weights occur on every term. -/
+theorem a0InsertionResidualPartition_eq_tsum
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h : ℕ) (Z : A0FiniteConfiguration h) :
+    a0InsertionResidualPartition epsilon f0 h1 h Z =
+      ∑' n : ℕ,
+        (a0FactorialWeight epsilon n : ℝ≥0∞) *
+          (Measure.restrict (a0OrderedProductMeasure f0 h1 n)
+            (a0HardCoreSet epsilon n ∩
+              a0ForbiddenFiberEvent
+                (a0InsertionForbiddenSet epsilon h Z) n)) Set.univ := by
+  let F := a0InsertionForbiddenSet epsilon h Z
+  have hF : MeasurableSet F :=
+    a0InsertionForbiddenSet_measurable epsilon h Z
+  have hEvent : MeasurableSet (a0ForbiddenEvent F) :=
+    a0ForbiddenEvent_measurable F hF
+  rw [a0InsertionResidualPartition, a0ResidualPartition_eq_root_event
+    epsilon f0 h1 F hEvent]
+  rw [a0GrandCanonicalMeasure, Measure.sum_apply _ hEvent]
+  apply tsum_congr
+  intro n
+  rw [a0WeightedStratumMeasure, Measure.smul_apply,
+    a0HardCoreStratumMeasure,
+    Measure.map_apply (by fun_prop) hEvent,
+    a0ForbiddenEvent_preimage_eq_fiber]
+  rw [Measure.restrict_apply (a0ForbiddenFiberEvent_measurable F hF n)]
+  rw [Measure.restrict_apply_univ
+    ((a0HardCoreSet_measurable epsilon n).inter
+      (a0ForbiddenFiberEvent_measurable F hF n))]
+  simp only [Set.univ_inter, Set.inter_comm
+    (a0ForbiddenFiberEvent F n) (a0HardCoreSet epsilon n)]
+  rfl
+
+
 /-- The unmasked factorial insertion density. Its carrier is restricted
 to the hard-core admissible set in a0FactorialInsertionMeasure; this avoids
 introducing a nonconstructive decidability assumption for real-coordinate
