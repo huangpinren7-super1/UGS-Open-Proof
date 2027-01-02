@@ -267,13 +267,56 @@ structure UGSII_CountableHistoryResidualRefinement
     ∀ i j, i ≠ j → ∀ x, x ∈ cell i → x ∈ cell j → False
   cellsExhaustAdmittedDomain :
     ∀ x, x ∈ admittedSourceDomain ↔ ∃ n, x ∈ cell n
-  cellSourceMeasure : ℕ → Measure CanonicalSource
-  cellSourceMeasureIsExactMotherRestriction :
-    ∀ n, cellSourceMeasure n =
-      Measure.restrict canonicalSourceMeasure (cell n)
-  countableMassConservation :
+
+namespace UGSII_CountableHistoryResidualRefinement
+
+variable
+    {CanonicalSource : Type uS} {DestinationCode : Type uD}
+    [MeasurableSpace CanonicalSource] [MeasurableSpace DestinationCode]
+    {canonicalSourceMeasure : Measure CanonicalSource}
+    {admittedSourceDomain : Set CanonicalSource}
+    {destinationCode : CanonicalSource → DestinationCode}
+    {cell : ℕ → Set CanonicalSource}
+    (refinement : UGSII_CountableHistoryResidualRefinement
+      CanonicalSource DestinationCode canonicalSourceMeasure admittedSourceDomain
+      destinationCode cell)
+
+/-- Every destination-cell measure is the restriction of the same master
+source measure to the exact cell. -/
+def cellSourceMeasure (n : ℕ) : Measure CanonicalSource :=
+  Measure.restrict canonicalSourceMeasure (cell n)
+
+theorem cellSourceMeasureIsExactMotherRestriction (n : ℕ) :
+    refinement.cellSourceMeasure n =
+      Measure.restrict canonicalSourceMeasure (cell n) := rfl
+
+/-- Countable mass conservation follows from the measurable, pairwise
+disjoint and exhaustive destination-cell partition of the admitted domain. -/
+theorem countableMassConservation :
     (Measure.restrict canonicalSourceMeasure admittedSourceDomain) Set.univ =
-      ∑' n, (cellSourceMeasure n) Set.univ
+      ∑' n, (refinement.cellSourceMeasure n) Set.univ := by
+  have hUnion : admittedSourceDomain = ⋃ n, cell n := by
+    ext x
+    simp only [Set.mem_iUnion]
+    exact refinement.cellsExhaustAdmittedDomain x
+  have hPairwise : Pairwise (Disjoint on cell) := by
+    intro i j hij
+    exact Set.disjoint_left.mpr (fun x hxI hxJ =>
+      refinement.cellsPairwiseDisjoint i j hij x hxI hxJ)
+  calc
+    (Measure.restrict canonicalSourceMeasure admittedSourceDomain) Set.univ =
+        canonicalSourceMeasure admittedSourceDomain := by
+          simp [Measure.restrict_apply_univ]
+    _ = canonicalSourceMeasure (⋃ n, cell n) := by rw [hUnion]
+    _ = ∑' n, canonicalSourceMeasure (cell n) :=
+      MeasureTheory.measure_iUnion hPairwise refinement.cellMeasurable
+    _ = ∑' n, (refinement.cellSourceMeasure n) Set.univ := by
+          apply tsum_congr
+          intro n
+          simp [cellSourceMeasure, Measure.restrict_apply_univ]
+
+end UGSII_CountableHistoryResidualRefinement
+
 
 /-- Source-preimage ledger from UGS-II §20.2. The cells are the
 countable disjoint Borel preimages of the complete destination map. Each
