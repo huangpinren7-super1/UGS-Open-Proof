@@ -141,6 +141,48 @@ structure UGSM9M10OriginalPairPreparationMaps
     domainR.admitted =
       (fun preparation => admitted (cast preparationRIsCobordism preparation))
 
+/-- Construct both source maps directly when the original M9
+preparation class is the very same cobordism type used by M10. The two
+admissibility equalities merely record that both modules use the same
+original admitted predicate; when the domain is defined with that predicate,
+they are reflexive. -/
+def ugsM9M10OriginalPairPreparationMapsOfSameObjectClass
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt : Type*)
+    (admitted : Cobordism → Prop)
+    (sourceSystem : Cobordism → SourceSystem)
+    (boundarySystem : Cobordism → BoundarySystem)
+    (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
+    (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop)
+    (closedPairingFinite : Cobordism → Prop)
+    (m10Pair : UGSM10OriginalIndependentLiteralDisjointPair Cobordism
+      SourceSystem BoundarySystem DynamicalVariable M10Receipt admitted
+      sourceSystem boundarySystem literalDisjointUnion sourceSystemsDisjoint
+      boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite)
+    (CutL CutAlgebraL CoreL : Type*)
+    (domainL : UGSM9OriginalPreparationDomain SourceToken source
+      CutL Cobordism CutAlgebraL)
+    (JSCutL : Cobordism → CoreL)
+    (CutR CutAlgebraR CoreR : Type*)
+    (domainR : UGSM9OriginalPreparationDomain SourceToken source
+      CutR Cobordism CutAlgebraR)
+    (JSCutR : Cobordism → CoreR)
+    (leftDomainUsesOriginalAdmittedClass : domainL.admitted = admitted)
+    (rightDomainUsesOriginalAdmittedClass : domainR.admitted = admitted) :
+    UGSM9M10OriginalPairPreparationMaps SourceToken source
+      Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt
+      admitted sourceSystem boundarySystem literalDisjointUnion
+      sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite m10Pair
+      CutL Cobordism CutAlgebraL CoreL domainL JSCutL rfl
+      CutR Cobordism CutAlgebraR CoreR domainR JSCutR rfl :=
+  { leftM9AdmissibleClassIsTheOriginalM10Class := by
+      simpa using leftDomainUsesOriginalAdmittedClass
+    rightM9AdmissibleClassIsTheOriginalM10Class := by
+      simpa using rightDomainUsesOriginalAdmittedClass }
+
 variable
     {SourceToken : Type uS} {source : SourceIdentity SourceToken}
     {Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt : Type*}
