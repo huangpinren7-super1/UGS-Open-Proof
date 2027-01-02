@@ -199,3 +199,18 @@ Extended `UGSLean.M9M10Receiving` with a finite-combination map built from the a
 **Exact boundary retained:** this increment constructs the free finite span of the M10 boundary-pair generators. It is not yet the algebraic tensor product of the completed M9 component Hilbert spaces. The current M9 `HilbertVector` parameters still expose no module structure or concrete component quotient maps. The M10 source type still does not identify its abstract `tensorInnerProduct` parameter with the Lean Hilbert inner product, nor does it expose density of the pure-tensor span in the full product-GNS Hilbert space. Consequently, equality with the independently defined M9 product positive form on arbitrary finite sums, the completed product-GNS equivalence, and factorwise operator intertwining remain unformalized.
 
 No source theorem or physical hypothesis was changed. M9/M10 are not reproved. Theorem 26.1 remains unregistered as complete. No Lean build or compilation was run.
+
+
+## 19. M9 original finite-Gram family realization — 2027-01-02
+
+Extended `M9.lean` directly from `UGSM9OriginalRGPStatement.finiteGramFamily`:
+
+- `ugsM9OriginalFiniteGram` selects the exact finite Gram matrix supplied for one fixed admitted preparation family.
+- `ugsM9OriginalFiniteGram_eq_pairing` identifies every selected matrix entry with the original R/G/P cut pairing.
+- `ugsM9OriginalFiniteGram_hermitian` and `ugsM9OriginalFiniteGram_positive` expose the original Hermiticity and nonnegative finite quadratic form without adding strict positivity.
+- `ugsM9FiniteGramAction` defines the finite coefficient-space Gram action; `ugsM9FiniteGramKernel` is its concrete complex submodule; `UGSM9FiniteGramAlgebraicQuotient` is the corresponding algebraic quotient.
+- `ugsM9FiniteGramKernel_quadratic_eq_zero` proves that the Gram-action kernel is contained in the zero set of the original quadratic form.
+
+**Exact remaining distinction:** the converse implication (zero quadratic form implies Gram-action kernel) has not yet been established, so this algebraic quotient is not yet identified with the positive-form zero-norm quotient. This is precisely where the finite-dimensional positive-semidefinite null lemma must be supplied. In addition, the current M9–M10 receiving still lacks concrete boundary-to-admitted-preparation maps on both factors. Without those maps, the R/G/P family Gram matrices cannot yet be evaluated on the M10 boundary generators, and no finite-sum M9-product/M10-tensor isometry is claimed.
+
+No M9 theorem is reproved, no new physical assumption is added, and Theorem 26.1 remains incomplete. No Lean build or compilation was run.
