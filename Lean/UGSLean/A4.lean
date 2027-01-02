@@ -124,6 +124,14 @@ structure A4BorelHistoryComponents
     ∀ s z, terminationResidualProjectionOfGeneratedState (completeStateGenerator (s,z)) =
       terminationResidualDefectTagging (s,z)
 
+/-- The exceptional source domain is the admitted domain after
+removing the points with a genuine physical-successor receipt. -/
+def a4ExceptionalSourceDomain
+    {SourcePoint : Type uS}
+    (admittedDomain : Set SourcePoint)
+    (hasPhysicalSuccessorReceipt : SourcePoint → Prop) : Set SourcePoint :=
+  admittedDomain \ {x | hasPhysicalSuccessorReceipt x}
+
 /-- Whole admitted-domain Borel partition into physical and exceptional cases. -/
 structure A4BorelHistoryTotalization
     (SourcePoint : Type uS) (Destination : Type uD)
@@ -156,13 +164,13 @@ structure A4BorelHistoryTotalization
     ∀ x, destinationHasPhysicalReceipt (totalDestination x) →
       isPhysicalDestination (totalDestination x)
   exceptionalPointsAreTypedResiduals :
-    ∀ x, x ∈ exceptionalSourceDomain →
+    ∀ x, x ∈ a4ExceptionalSourceDomain admittedDomain hasPhysicalSuccessorReceipt →
       isTypedResidualDestination (totalDestination x)
   exceptionalClassIsPreserved :
-    ∀ x, x ∈ exceptionalSourceDomain →
+    ∀ x, x ∈ a4ExceptionalSourceDomain admittedDomain hasPhysicalSuccessorReceipt →
       destinationExceptionalClass (totalDestination x) = exceptionalClass x
   exceptionalPayloadIsPreserved :
-    ∀ x, x ∈ exceptionalSourceDomain →
+    ∀ x, x ∈ a4ExceptionalSourceDomain admittedDomain hasPhysicalSuccessorReceipt →
       destinationExceptionalPayload (totalDestination x) = exceptionalPayload x
 
 namespace A4BorelHistoryTotalization
