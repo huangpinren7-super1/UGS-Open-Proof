@@ -1626,46 +1626,6 @@ theorem a0ResidualPartition_lower
 
 
 
-/-- The exact A0.3 factorial-insertion identity in its original
-test-function form. The same positive-radius parameter, primitive density,
-and normalized grand-canonical mother measure occur on both sides. The
-right-hand side is on the ordered hard-core-restricted mark carrier; there
-is no permutation quotient or extra h! normalization. This is the statement
-itself, not an arbitrary receipt payload. -/
-def A0FactorialInsertionIdentityStatement
-    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
-    (bounds : A0RootPartitionFinitePositive epsilon f0 h1) : Prop :=
-  ∀ (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞),
-    Measurable Phi →
-    (↑ℝ≥0∞ ((a0Activity epsilon) ^ h)⁻¹) *
-        a0OrderedInsertionExpectation epsilon f0 h1 bounds h Phi =
-      ∫⁻ Z,
-        Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z
-        ∂(Measure.restrict (a0MarkTupleVolume h) (a0HardCoreSet epsilon h))
-
-/-- Compatibility name for the exact A0.3 proposition. -/
-abbrev A0FactorialInsertionIdentityReceipt
-    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
-    (bounds : A0RootPartitionFinitePositive epsilon f0 h1) : Prop :=
-  A0FactorialInsertionIdentityStatement epsilon f0 h1 bounds
-
-/-- Projection of the exact A0.3 statement at an arbitrary measurable
-nonnegative test observable. -/
-theorem a0FactorialInsertionIdentity_of_receipt
-    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
-    (bounds : A0RootPartitionFinitePositive epsilon f0 h1)
-    (receipt : A0FactorialInsertionIdentityReceipt epsilon f0 h1 bounds)
-    (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
-    (hPhi : Measurable Phi) :
-    (↑ℝ≥0∞ ((a0Activity epsilon) ^ h)⁻¹) *
-        a0OrderedInsertionExpectation epsilon f0 h1 bounds h Phi =
-      ∫⁻ Z,
-        Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z
-        ∂(Measure.restrict (a0MarkTupleVolume h) (a0HardCoreSet epsilon h)) :=
-  receipt h Phi hPhi
-
-
-
 /-- Physical grand-canonical measure of the same original primitive density. -/
 noncomputable def a0PhysicalGrandCanonicalMeasure
     (epsilon : A0PositiveEpsilon) (f0 : A0Mark → ℝ≥0∞)
@@ -1692,29 +1652,6 @@ noncomputable def a0PhysicalResidualPartition
     (epsilon : A0PositiveEpsilon) (f0 : A0Mark → ℝ≥0∞)
     (h1 : A0H1 f0) (F : Set A0Position) : ℝ≥0∞ :=
   a0ResidualPartition (a0PositiveEpsilonValue epsilon) f0 h1 F
-
-/-- The A0.3 identity on the physical positive-radius domain is exactly the
-same test-function receipt, with no new normalization or source measure. -/
-theorem a0PhysicalFactorialInsertionIdentity_of_receipt
-    (epsilon : A0PositiveEpsilon) (f0 : A0Mark → ℝ≥0∞)
-    (h1 : A0H1 f0)
-    (bounds : A0RootPartitionFinitePositive
-      (a0PositiveEpsilonValue epsilon) f0 h1)
-    (receipt : A0FactorialInsertionIdentityReceipt
-      (a0PositiveEpsilonValue epsilon) f0 h1 bounds)
-    (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
-    (hPhi : Measurable Phi) :
-    (↑ℝ≥0∞ ((a0PhysicalActivity epsilon) ^ h)⁻¹) *
-        a0OrderedInsertionExpectation (a0PositiveEpsilonValue epsilon)
-          f0 h1 bounds h Phi =
-      ∫⁻ Z,
-        Phi Z * a0FactorialInsertionDensityRaw
-          (a0PositiveEpsilonValue epsilon) f0 h1 h Z
-        ∂(Measure.restrict (a0MarkTupleVolume h)
-          (a0HardCoreSet (a0PositiveEpsilonValue epsilon) h)) := by
-  exact a0FactorialInsertionIdentity_of_receipt
-    (a0PositiveEpsilonValue epsilon) f0 h1 bounds receipt h Phi hPhi
-
 
 /-! ## Source-name compatibility declarations from A0.antt -/
 
@@ -1897,5 +1834,411 @@ theorem a0PhysicalRootPartition_ne_zero
     (h1 : A0H1 f0) :
     a0PhysicalRootPartition epsilon f0 h1 ≠ 0 :=
   a0RootPartition_ne_zero epsilon.1 f0 h1
+
+
+/-!
+## A0.3 — the full ordered factorial-insertion identity
+
+The finite-stratum Fubini theorem, the ordered-injection count, and the
+residual-fibre stratum expansion above are now assembled against the one
+original grand-canonical mother measure. The only reindexing is
+N = h + m: strata with N < h have no ordered injection, while every
+remaining stratum has exactly the residual size m. Tonelli then moves the
+residual partition's nonnegative countable sum through the inserted-mark
+integral. The positive-radius witness is part of the original A0.3 domain.
+-/
+
+/-- Reindex the natural numbers as the disjoint union of the first h
+strata and the tail h + m. -/
+private def a0FinSumNatEquiv (h : ℕ) : Fin h ⊕ ℕ ≃ ℕ where
+  toFun
+    | Sum.inl i => i.1
+    | Sum.inr m => h + m
+  invFun n :=
+    if hn : n < h then Sum.inl ⟨n, hn⟩ else Sum.inr (n - h)
+  left_inv := by
+    intro x
+    cases x with
+    | inl i => simp
+    | inr m =>
+        simp [Nat.not_lt.mpr (Nat.le_add_right h m)]
+  right_inv := by
+    intro n
+    by_cases hn : n < h
+    · simp [hn]
+    · have hle : h ≤ n := Nat.le_of_not_gt hn
+      simp [hn, Nat.add_sub_of_le hle]
+
+/-- A stratum below the insertion order contributes zero because there is
+no injective ordered choice of h labels from fewer than h labels. -/
+private theorem a0OrderedInsertionStratumIntegral_eq_zero_of_lt
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    {n h : ℕ} (hn : n < h)
+    (Phi : A0FiniteConfiguration h → ℝ≥0∞) :
+    a0OrderedInsertionStratumIntegral epsilon f0 h1 n h Phi = 0 := by
+  classical
+  letI : IsEmpty (A0OrderedInsertionIndices h n) :=
+    ⟨fun indices => by
+      have hle : h ≤ n := by
+        simpa [A0OrderedInsertionIndices] using
+          (Fintype.card_le_of_embedding indices)
+      omega⟩
+  simp [a0OrderedInsertionStratumIntegral, a0OrderedInsertionSum]
+
+/-- The grand-canonical integral of the ordered insertion observable is the
+activity power times the original residual-fibre series. This is the
+complete finite-to-countable back-substitution: no extra h! occurs. -/
+private theorem a0OrderedInsertionIntegral_eq_activity_pow_mul_residual_fibre_tsum
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
+    (hPhi : Measurable Phi) :
+    (∫⁻ configuration,
+      a0OrderedInsertionSum h configuration Phi
+      ∂a0GrandCanonicalMeasure epsilon f0 h1) =
+      (a0Activity epsilon : ℝ≥0∞) ^ h *
+        ∑' m : ℕ,
+          (a0FactorialWeight epsilon m : ℝ≥0∞) *
+            (∫⁻ inserted in a0HardCoreSet epsilon h,
+              Phi inserted *
+                a0InsertionResidualFiberDensityIntegral
+                  epsilon f0 h1 h m inserted
+              ∂a0OrderedProductMeasure f0 h1 h) := by
+  classical
+  let stratumTerm : ℕ → ℝ≥0∞ := fun n =>
+    (a0FactorialWeight epsilon n : ℝ≥0∞) *
+      a0OrderedInsertionStratumIntegral epsilon f0 h1 n h Phi
+  let residualFiberTerm : ℕ → ℝ≥0∞ := fun m =>
+    (∫⁻ inserted in a0HardCoreSet epsilon h,
+      Phi inserted *
+        a0InsertionResidualFiberDensityIntegral
+          epsilon f0 h1 h m inserted
+      ∂a0OrderedProductMeasure f0 h1 h)
+  have hReindex :
+      (∑' n : ℕ, stratumTerm n) =
+        ∑' m : ℕ, stratumTerm (h + m) := by
+    calc
+      (∑' n : ℕ, stratumTerm n) =
+          ∑' x : Fin h ⊕ ℕ,
+            stratumTerm (a0FinSumNatEquiv h x) := by
+              symm
+              exact (a0FinSumNatEquiv h).tsum_eq stratumTerm
+      _ = (∑ i : Fin h, stratumTerm i.1) +
+            ∑' m : ℕ, stratumTerm (h + m) := by
+              rw [tsum_sum_type]
+              simp [a0FinSumNatEquiv]
+      _ = ∑' m : ℕ, stratumTerm (h + m) := by
+            congr 1
+            apply Finset.sum_eq_zero
+            intro i hi
+            simp [stratumTerm,
+              a0OrderedInsertionStratumIntegral_eq_zero_of_lt
+                epsilon f0 h1 i.2 Phi]
+  have hActivityCancellation (m : ℕ) :
+      (a0FactorialWeight epsilon (h + m) : ℝ≥0∞) *
+          (a0OrderedDistinctLabelCount m h : ℝ≥0∞) =
+        (a0Activity epsilon : ℝ≥0∞) ^ h *
+          (a0FactorialWeight epsilon m : ℝ≥0∞) := by
+    exact_mod_cast
+      (a0InsertionActivityFactorialCancellation epsilon m h)
+  calc
+    (∫⁻ configuration,
+        a0OrderedInsertionSum h configuration Phi
+        ∂a0GrandCanonicalMeasure epsilon f0 h1) =
+        ∑' n : ℕ, stratumTerm n := by
+          simpa [stratumTerm] using
+            a0OrderedInsertionIntegral_eq_tsum_strata
+              epsilon f0 h1 h Phi hPhi
+    _ = ∑' m : ℕ, stratumTerm (h + m) := hReindex
+    _ = ∑' m : ℕ,
+          (a0Activity epsilon : ℝ≥0∞) ^ h *
+            ((a0FactorialWeight epsilon m : ℝ≥0∞) *
+              residualFiberTerm m) := by
+          apply tsum_congr
+          intro m
+          rw [stratumTerm,
+            a0OrderedInsertionStratumIntegral_eq_count_mul_fiber]
+          calc
+            (a0FactorialWeight epsilon (h + m) : ℝ≥0∞) *
+                ((a0OrderedDistinctLabelCount m h : ℝ≥0∞) *
+                  residualFiberTerm m) =
+                ((a0FactorialWeight epsilon (h + m) : ℝ≥0∞) *
+                  (a0OrderedDistinctLabelCount m h : ℝ≥0∞)) *
+                  residualFiberTerm m := by ac_rfl
+            _ = ((a0Activity epsilon : ℝ≥0∞) ^ h *
+                  (a0FactorialWeight epsilon m : ℝ≥0∞)) *
+                  residualFiberTerm m := by
+                    rw [hActivityCancellation]
+            _ = (a0Activity epsilon : ℝ≥0∞) ^ h *
+                  ((a0FactorialWeight epsilon m : ℝ≥0∞) *
+                    residualFiberTerm m) := by ac_rfl
+    _ = (a0Activity epsilon : ℝ≥0∞) ^ h *
+          ∑' m : ℕ,
+            (a0FactorialWeight epsilon m : ℝ≥0∞) *
+              residualFiberTerm m := by
+          rw [tsum_mul_left]
+
+/-- The exact A0.3 test-function identity. The root finite-positive bound
+is derived from A0-H1 by a0RootFinitePositiveOfH1; it is not a new
+hypothesis. The positive-radius witness is retained in the theorem type,
+as in the original AnTT declaration. -/
+def A0FactorialInsertionIdentityStatement
+    (epsilon : ℝ≥0) (hepsilon : epsilon ≠ 0)
+    (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) : Prop :=
+  ∀ (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞),
+    Measurable Phi →
+    (↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+        a0OrderedInsertionExpectation epsilon f0 h1
+          (a0RootFinitePositiveOfH1 epsilon f0 h1) h Phi =
+      ∫⁻ Z,
+        Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z
+        ∂(Measure.restrict (a0MarkTupleVolume h)
+          (a0HardCoreSet epsilon h))
+
+/-- Compatibility name for the original A0.3 test-function proposition.
+It is now a proved theorem, not an arbitrary receipt payload. -/
+abbrev A0FactorialInsertionIdentityReceipt
+    (epsilon : ℝ≥0) (hepsilon : epsilon ≠ 0)
+    (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) : Prop :=
+  A0FactorialInsertionIdentityStatement epsilon hepsilon f0 h1
+
+/-- A0.3, proved from the original grand-canonical source. The finite
+stratum expansion is reindexed by N=h+m, the ordered-label count cancels
+the factorial/activity weight, and Tonelli identifies the residual series
+with the original forbidden-ball partition. -/
+theorem a0FactorialInsertionIdentity
+    (epsilon : ℝ≥0) (hepsilon : epsilon ≠ 0)
+    (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) :
+    A0FactorialInsertionIdentityStatement epsilon hepsilon f0 h1 := by
+  classical
+  let bounds := a0RootFinitePositiveOfH1 epsilon f0 h1
+  intro h Phi hPhi
+  let productDensity : A0FiniteConfiguration h → ℝ≥0∞ :=
+    fun Z => ∏ j : Fin h, f0 (Z j)
+  let fiberDensity : ℕ → A0FiniteConfiguration h → ℝ≥0∞ :=
+    fun m Z =>
+      a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m Z
+  have hInsertedDensity :
+      Measurable (fun Z : A0FiniteConfiguration h =>
+        ∏ j : Fin h, f0 (Z j)) := by
+    apply Finset.measurable_prod
+    intro j hj
+    exact h1.1.comp (measurable_pi_apply j)
+  have hFiberMeasurable (m : ℕ) :
+      Measurable (fiberDensity m) := by
+    exact a0InsertionResidualFiberDensityIntegral_measurable
+      epsilon f0 h1 h m
+  have hActivityNeZero : a0Activity epsilon ≠ 0 := by
+    exact pow_ne_zero 2 (inv_ne_zero hepsilon)
+  have hInverseActivity :
+      (↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+          (a0Activity epsilon : ℝ≥0∞) ^ h = 1 := by
+    exact_mod_cast
+      (inv_mul_cancel₀ (pow_ne_zero h hActivityNeZero))
+  have hPointwise (Z : A0FiniteConfiguration h) :
+      Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z =
+        (a0RootPartition epsilon f0 h1)⁻¹ *
+          ∑' m : ℕ,
+            (a0FactorialWeight epsilon m : ℝ≥0∞) *
+              ((Phi Z * productDensity Z) * fiberDensity m Z) := by
+    rw [a0FactorialInsertionDensityRaw,
+      a0InsertionResidualPartition_eq_weightedFiber_tsum,
+      div_eq_mul_inv]
+    calc
+      Phi Z *
+          (productDensity Z *
+            ((∑' m : ℕ,
+                (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                  fiberDensity m Z) *
+              (a0RootPartition epsilon f0 h1)⁻¹)) =
+          (a0RootPartition epsilon f0 h1)⁻¹ *
+            ((Phi Z * productDensity Z) *
+              ∑' m : ℕ,
+                (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                  fiberDensity m Z) := by ac_rfl
+      _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+            ∑' m : ℕ,
+              (Phi Z * productDensity Z) *
+                ((a0FactorialWeight epsilon m : ℝ≥0∞) *
+                  fiberDensity m Z) := by
+                rw [← tsum_mul_left]
+      _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+            ∑' m : ℕ,
+              (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                ((Phi Z * productDensity Z) * fiberDensity m Z) := by
+                congr 1
+                apply tsum_congr
+                intro m
+                ac_rfl
+  have hSeriesMeasurable (m : ℕ) :
+      Measurable (fun Z : A0FiniteConfiguration h =>
+        (a0FactorialWeight epsilon m : ℝ≥0∞) *
+          ((Phi Z * productDensity Z) * fiberDensity m Z)) := by
+    exact measurable_const.mul
+      ((hPhi.mul hInsertedDensity).mul (hFiberMeasurable m))
+  have hHardCoreMeasurable :
+      MeasurableSet (a0HardCoreSet epsilon h) :=
+    a0HardCoreSet_measurable epsilon h
+  have hRightIntegral :
+      (∫⁻ Z,
+        Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z
+        ∂(Measure.restrict (a0MarkTupleVolume h)
+          (a0HardCoreSet epsilon h))) =
+      (a0RootPartition epsilon f0 h1)⁻¹ *
+        ∑' m : ℕ,
+          (a0FactorialWeight epsilon m : ℝ≥0∞) *
+            (∫⁻ Z in a0HardCoreSet epsilon h,
+              Phi Z * fiberDensity m Z
+              ∂a0OrderedProductMeasure f0 h1 h) := by
+    calc
+      _ = ∫⁻ Z,
+            (a0RootPartition epsilon f0 h1)⁻¹ *
+              ∑' m : ℕ,
+                (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                  ((Phi Z * productDensity Z) * fiberDensity m Z)
+            ∂(Measure.restrict (a0MarkTupleVolume h)
+              (a0HardCoreSet epsilon h)) := by
+              apply lintegral_congr
+              intro Z
+              exact hPointwise Z
+      _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+            ∫⁻ Z,
+              ∑' m : ℕ,
+                (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                  ((Phi Z * productDensity Z) * fiberDensity m Z)
+              ∂(Measure.restrict (a0MarkTupleVolume h)
+                (a0HardCoreSet epsilon h)) := by
+              rw [lintegral_const_mul]
+      _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+            ∑' m : ℕ,
+              ∫⁻ Z,
+                (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                  ((Phi Z * productDensity Z) * fiberDensity m Z)
+                ∂(Measure.restrict (a0MarkTupleVolume h)
+                  (a0HardCoreSet epsilon h)) := by
+              congr 1
+              exact lintegral_tsum
+                (fun m => (hSeriesMeasurable m).aemeasurable)
+      _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+            ∑' m : ℕ,
+              (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                (∫⁻ Z in a0HardCoreSet epsilon h,
+                  (Phi Z * fiberDensity m Z) * productDensity Z
+                  ∂a0MarkTupleVolume h) := by
+              congr 1
+              apply tsum_congr
+              intro m
+              rw [lintegral_const_mul]
+              apply lintegral_congr
+              intro Z
+              ac_rfl
+      _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+            ∑' m : ℕ,
+              (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                (∫⁻ Z in a0HardCoreSet epsilon h,
+                  Phi Z * fiberDensity m Z
+                  ∂a0OrderedProductMeasure f0 h1 h) := by
+              congr 1
+              apply tsum_congr
+              intro m
+              symm
+              rw [a0OrderedProductMeasure_eq_withDensity f0 h1 h]
+              exact setLIntegral_withDensity_eq_lintegral_mul₀
+                hInsertedDensity.aemeasurable
+                (hPhi.mul (hFiberMeasurable m)).aemeasurable
+                hHardCoreMeasurable
+  have hSourceIntegral :=
+    a0OrderedInsertionIntegral_eq_activity_pow_mul_residual_fibre_tsum
+      epsilon f0 h1 h Phi hPhi
+  have hExpectation :=
+    a0OrderedInsertionExpectation_eq_invRoot_lintegral
+      epsilon f0 h1 bounds h Phi hPhi
+  change
+    (↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+      a0OrderedInsertionExpectation epsilon f0 h1 bounds h Phi =
+      ∫⁻ Z,
+        Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z
+        ∂(Measure.restrict (a0MarkTupleVolume h)
+          (a0HardCoreSet epsilon h))
+  calc
+    (↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+        a0OrderedInsertionExpectation epsilon f0 h1 bounds h Phi =
+      (↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+        ((a0RootPartition epsilon f0 h1)⁻¹ *
+          ∫⁻ configuration,
+            a0OrderedInsertionSum h configuration Phi
+            ∂a0GrandCanonicalMeasure epsilon f0 h1) := by
+          rw [hExpectation]
+    _ = (↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+          ((a0RootPartition epsilon f0 h1)⁻¹ *
+            ((a0Activity epsilon : ℝ≥0∞) ^ h *
+              ∑' m : ℕ,
+                (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                  (∫⁻ inserted in a0HardCoreSet epsilon h,
+                    Phi inserted *
+                      a0InsertionResidualFiberDensityIntegral
+                        epsilon f0 h1 h m inserted
+                    ∂a0OrderedProductMeasure f0 h1 h))) := by
+          rw [hSourceIntegral]
+    _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+          ∑' m : ℕ,
+            (a0FactorialWeight epsilon m : ℝ≥0∞) *
+              (∫⁻ inserted in a0HardCoreSet epsilon h,
+                Phi inserted *
+                  a0InsertionResidualFiberDensityIntegral
+                    epsilon f0 h1 h m inserted
+                ∂a0OrderedProductMeasure f0 h1 h) := by
+          calc
+            _ =
+                ((↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+                  (a0Activity epsilon : ℝ≥0∞) ^ h) *
+                  ((a0RootPartition epsilon f0 h1)⁻¹ *
+                    ∑' m : ℕ,
+                      (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                        (∫⁻ inserted in a0HardCoreSet epsilon h,
+                          Phi inserted *
+                            a0InsertionResidualFiberDensityIntegral
+                              epsilon f0 h1 h m inserted
+                          ∂a0OrderedProductMeasure f0 h1 h)) := by ac_rfl
+            _ = 1 * ((a0RootPartition epsilon f0 h1)⁻¹ *
+                  ∑' m : ℕ,
+                    (a0FactorialWeight epsilon m : ℝ≥0∞) *
+                      (∫⁻ inserted in a0HardCoreSet epsilon h,
+                        Phi inserted *
+                          a0InsertionResidualFiberDensityIntegral
+                            epsilon f0 h1 h m inserted
+                        ∂a0OrderedProductMeasure f0 h1 h)) := by
+                    rw [hInverseActivity]
+            _ = _ := by simp
+    _ = ∫⁻ Z,
+          Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z
+          ∂(Measure.restrict (a0MarkTupleVolume h)
+            (a0HardCoreSet epsilon h)) := hRightIntegral.symm
+
+/-- The physical positive-radius version is the same A0.3 theorem with
+the original positive-radius subtype unpacked. -/
+theorem a0PhysicalFactorialInsertionIdentity
+    (epsilon : A0PositiveEpsilon) (f0 : A0Mark → ℝ≥0∞)
+    (h1 : A0H1 f0) :
+    A0FactorialInsertionIdentityReceipt
+      (a0PositiveEpsilonValue epsilon) epsilon.2 f0 h1 :=
+  a0FactorialInsertionIdentity
+    (a0PositiveEpsilonValue epsilon) epsilon.2 f0 h1
+
+/-- Projection of the proved A0.3 proposition at an arbitrary measurable
+nonnegative test observable. -/
+theorem a0FactorialInsertionIdentity_of_receipt
+    (epsilon : ℝ≥0) (hepsilon : epsilon ≠ 0)
+    (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (receipt : A0FactorialInsertionIdentityReceipt epsilon hepsilon f0 h1)
+    (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
+    (hPhi : Measurable Phi) :
+    (↑((a0Activity epsilon) ^ h)⁻¹ : ℝ≥0∞) *
+        a0OrderedInsertionExpectation epsilon f0 h1
+          (a0RootFinitePositiveOfH1 epsilon f0 h1) h Phi =
+      ∫⁻ Z,
+        Phi Z * a0FactorialInsertionDensityRaw epsilon f0 h1 h Z
+        ∂(Measure.restrict (a0MarkTupleVolume h)
+          (a0HardCoreSet epsilon h)) :=
+  receipt h Phi hPhi
 
 end UGSLean.A0
