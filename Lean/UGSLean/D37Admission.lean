@@ -95,9 +95,27 @@ structure D37R2DisjointBorelPartition
   disjointCells :
     ∀ i j, i ≠ j → ∀ x, x ∈ cell i → x ∈ cell j → False
   cellsExhaustive : ∀ x, x ∈ Set.univ ↔ ∃ i, x ∈ cell i
-  cellMeasure : Index → Measure Parent
-  cellMeasureIsMotherRestriction :
-    ∀ i, cellMeasure i = Measure.restrict motherMeasure (cell i)
+
+namespace D37R2DisjointBorelPartition
+
+variable
+    {Parent : Type uP} {Index : Type uD}
+    [MeasurableSpace Parent]
+    {motherMeasure : Measure Parent} {cell : Index → Set Parent}
+    (partition : D37R2DisjointBorelPartition Parent Index motherMeasure cell)
+
+/-- Every R2 cell measure is, by definition, the restriction of the same
+original mother measure to that cell. -/
+def cellMeasure (index : Index) : Measure Parent :=
+  Measure.restrict motherMeasure (cell index)
+
+/-- The R2 cell measure is exactly the original mother-measure restriction. -/
+theorem cellMeasureIsMotherRestriction (index : Index) :
+    partition.cellMeasure index =
+      Measure.restrict motherMeasure (cell index) := rfl
+
+end D37R2DisjointBorelPartition
+
 
 /-- R3 directed parent-dependent source extension. -/
 structure D37R3ParentDependentExtension
