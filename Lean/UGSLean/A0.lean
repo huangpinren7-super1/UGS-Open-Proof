@@ -1280,6 +1280,23 @@ noncomputable def a0OrderedInsertionSum
   ∑ indices : A0OrderedInsertionIndices h configuration.1,
     Phi (a0InsertionTuple h configuration.1 configuration.2 indices)
 
+/-- The ordered-insertion sum is measurable on the entire canonical
+grand-canonical Sigma carrier exactly because its restriction to each
+finite configuration stratum is measurable. -/
+theorem a0OrderedInsertionSum_measurable
+    (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
+    (hPhi : Measurable Phi) :
+    Measurable (a0OrderedInsertionSum h · Phi) := by
+  rw [measurable_iff_comap_le, Sigma.instMeasurableSpace,
+    MeasurableSpace.comap_iInf]
+  apply le_iInf
+  intro n
+  rw [← MeasurableSpace.comap_le_iff_le_map,
+    MeasurableSpace.comap_comp]
+  exact measurable_iff_comap_le.mp
+    (a0OrderedInsertionSum_stratum_measurable h n Phi hPhi)
+
+
 /-- Expectation of the ordered distinct-label observable under the normalized
 version of the same A0 root mother source. -/
 noncomputable def a0OrderedInsertionExpectation
