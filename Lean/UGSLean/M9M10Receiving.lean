@@ -45,6 +45,29 @@ structure UGSM10OriginalTensorHilbertInnerProduct
           (leftInnerProduct left₁ left₂)
           (rightInnerProduct right₁ right₂)
 
+
+/-- The canonical Hilbert tensor completion supplies the elementary-tensor
+inner-product law required by the M9/M10 bridge. This is the complex Hilbert
+inner product itself, not an independent scalar pairing or a normalization
+of the original M9 cut state. -/
+noncomputable def ugsM10OriginalTensorHilbertInnerProductOfCanonicalCompletion
+    (LeftHilbert RightHilbert : Type*)
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert] :
+    UGSM10OriginalTensorHilbertInnerProduct
+      LeftHilbert RightHilbert
+      (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert) ℂ
+      (fun left₁ left₂ => inner ℂ left₁ left₂)
+      (fun right₁ right₂ => inner ℂ right₁ right₂)
+      (fun x y => x * y)
+      (fun x y => inner ℂ x y)
+      (ugsM10CanonicalPureTensor) :=
+  { pureTensorInnerProduct := by
+      intro left₁ left₂ right₁ right₂
+      simp [ugsM10CanonicalPureTensor,
+        UniformSpace.Completion.inner_coe,
+        TensorProduct.inner_tmul] }
+
 /-- Same-source M9-to-M10 receiving on the original literal-disjoint pair.
 
 The M10 object is the complete original construction, not a parallel
