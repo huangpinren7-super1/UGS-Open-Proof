@@ -263,6 +263,7 @@ structure UGSM8M9M10OriginalTheoremReceiving
     (leftUnit : LeftAdmittedCutStarAlgebra)
     (leftCoreEmbedding : LeftAdmittedCutStarAlgebra → LeftL2TauCompletion)
     (LeftHilbert LeftHilbertReadoutReceipt : Type*)
+    (leftCut : CutL)
     (RightCommonReducedBase RightCommonReducedTangent RightFisherForm
       RightM6ReducedSymplecticForm RightCompatiblePolarization RightPrequantumLine
       RightPrequantumConnection RightAdmittedArrow RightConnectionPreservingLift
@@ -275,19 +276,33 @@ structure UGSM8M9M10OriginalTheoremReceiving
     (rightUnit : RightAdmittedCutStarAlgebra)
     (rightCoreEmbedding : RightAdmittedCutStarAlgebra → RightL2TauCompletion)
     (RightHilbert RightHilbertReadoutReceipt : Type*)
+    (rightCut : CutR)
     (CompleteState : Type uX)
-    (RotationR1Arrow : CompleteState → CompleteState → Type uRR)
-    (PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar : Type*)
-    (PentagonCoherence :
+    (LeftRotationR1Arrow RightRotationR1Arrow :
+      CompleteState → CompleteState → Type uRR)
+    (LeftPhaseLine LeftUnitaryMap LeftAmplitude LeftAmplitudeReceipt
+      LeftPhaseScalar RightPhaseLine RightUnitaryMap RightAmplitude
+      RightAmplitudeReceipt RightPhaseScalar : Type*)
+    (LeftPentagonCoherence :
       (x y z w v : CompleteState) →
       LeftAdmittedArrow x y → LeftAdmittedArrow y z →
       LeftAdmittedArrow z w → LeftAdmittedArrow w v → Type uPentagon)
-    (historyCorrespondence :
+    (RightPentagonCoherence :
+      (x y z w v : CompleteState) →
+      RightAdmittedArrow x y → RightAdmittedArrow y z →
+      RightAdmittedArrow z w → RightAdmittedArrow w v → Type uPentagon)
+    (leftHistoryCorrespondence :
       UGSCompleteHistoryCorrespondenceSystem CompleteState LeftAdmittedArrow
-        PentagonCoherence)
-    (rotationR1Phase :
-      UGSRotationR1PhaseInterface CompleteState RotationR1Arrow
-        PhaseLine PhaseScalar)
+        LeftPentagonCoherence)
+    (rightHistoryCorrespondence :
+      UGSCompleteHistoryCorrespondenceSystem CompleteState RightAdmittedArrow
+        RightPentagonCoherence)
+    (leftRotationR1Phase :
+      UGSRotationR1PhaseInterface CompleteState LeftRotationR1Arrow
+        LeftPhaseLine LeftPhaseScalar)
+    (rightRotationR1Phase :
+      UGSRotationR1PhaseInterface CompleteState RightRotationR1Arrow
+        RightPhaseLine RightPhaseScalar)
     (LeftAdmittedDiffeomorphism LeftAdmittedCutChange LeftAdmittedGluing
       LeftAdmittedBoundaryChartFrame LeftIdentityResolution LeftMultiCutError
       RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
@@ -295,35 +310,29 @@ structure UGSM8M9M10OriginalTheoremReceiving
       : Type*) where
   leftM8Chapter10 :
     UGSM8SameSourceCutChapter10Receiving SourceToken source CutL
-      (m10Original.hilbertGNSProduct.boundaryTensorToTensorHilbert
-        (m10Original.hilbertGNSProduct.boundaryTensorOfPureTensor
-          (leftBoundaryHilbert (boundarySystem m10Original.independentPair.leftComponent))
-          (rightBoundaryHilbert (boundarySystem m10Original.independentPair.rightComponent))))
+      leftCut
       LeftCommonReducedBase LeftCommonReducedTangent LeftFisherForm
       LeftM6ReducedSymplecticForm LeftCompatiblePolarization LeftPrequantumLine
       LeftPrequantumConnection LeftAdmittedArrow LeftConnectionPreservingLift
       LeftM8Receipt LeftAdmittedCutStarAlgebra LeftL2TauCompletion leftL2Norm
       LeftMultiplierReceipt leftMultiply leftDagger leftUnit leftCoreEmbedding
       LeftHilbert LeftHilbertReadoutReceipt CompleteState RotationR1Arrow
-      PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar
-      PentagonCoherence historyCorrespondence rotationR1Phase
-      LeftAdmittedDiffeomorphism LeftAdmittedCutChange LeftAdmittedGluing
+      LeftPhaseLine LeftUnitaryMap LeftAmplitude LeftAmplitudeReceipt
+      LeftPhaseScalar LeftPentagonCoherence leftHistoryCorrespondence
+      leftRotationR1Phase LeftAdmittedDiffeomorphism LeftAdmittedCutChange LeftAdmittedGluing
       LeftAdmittedBoundaryChartFrame LeftIdentityResolution LeftMultiCutError
   rightM8Chapter10 :
     UGSM8SameSourceCutChapter10Receiving SourceToken source CutR
-      (m10Original.hilbertGNSProduct.boundaryTensorToTensorHilbert
-        (m10Original.hilbertGNSProduct.boundaryTensorOfPureTensor
-          (leftBoundaryHilbert (boundarySystem m10Original.independentPair.leftComponent))
-          (rightBoundaryHilbert (boundarySystem m10Original.independentPair.rightComponent))))
+      rightCut
       RightCommonReducedBase RightCommonReducedTangent RightFisherForm
       RightM6ReducedSymplecticForm RightCompatiblePolarization RightPrequantumLine
       RightPrequantumConnection RightAdmittedArrow RightConnectionPreservingLift
       RightM8Receipt RightAdmittedCutStarAlgebra RightL2TauCompletion rightL2Norm
       RightMultiplierReceipt rightMultiply rightDagger rightUnit rightCoreEmbedding
       RightHilbert RightHilbertReadoutReceipt CompleteState RotationR1Arrow
-      PhaseLine UnitaryMap Amplitude AmplitudeReceipt PhaseScalar
-      PentagonCoherence historyCorrespondence rotationR1Phase
-      RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
+      RightPhaseLine RightUnitaryMap RightAmplitude RightAmplitudeReceipt
+      RightPhaseScalar RightPentagonCoherence rightHistoryCorrespondence
+      rightRotationR1Phase RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
       RightAdmittedBoundaryChartFrame RightIdentityResolution RightMultiCutError
   unifiedM9M10Receiving : UGSM9M10UnifiedOriginalReceiving
   leftOriginalAmplitudeNaturality :
