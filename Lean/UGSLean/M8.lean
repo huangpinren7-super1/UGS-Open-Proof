@@ -1,3 +1,4 @@
+import Mathlib
 import UGSLean.DRA03H
 import UGSLean.MInterfaces
 import UGSLean.Source
@@ -153,6 +154,13 @@ variable
     {unit : AdmittedCutStarAlgebra}
     {coreEmbedding : AdmittedCutStarAlgebra → L2TauCompletion}
     {PhysicalHilbert HilbertReadoutReceipt : Type*}
+    {multipliers :
+      UGSM8OriginalBoundedMultiplierAction SourceToken source Cut cut
+        AdmittedCutStarAlgebra L2TauCompletion L2Norm MultiplierReceipt
+        multiply dagger unit coreEmbedding}
+    {readout :
+      UGSM8SameCarrierHilbertReadout SourceToken source Cut cut
+        L2TauCompletion PhysicalHilbert HilbertReadoutReceipt}
     [NormedAddCommGroup L2TauCompletion]
     [InnerProductSpace ℂ L2TauCompletion]
     [NormedAddCommGroup PhysicalHilbert]
@@ -161,9 +169,7 @@ variable
       UGSM8BoundedMultiplierHilbertTransport SourceToken source Cut cut
         AdmittedCutStarAlgebra L2TauCompletion L2Norm MultiplierReceipt
         multiply dagger unit coreEmbedding PhysicalHilbert
-        HilbertReadoutReceipt
-        (by exact Classical.choice (by infer_instance))
-        (by exact Classical.choice (by infer_instance)))
+        HilbertReadoutReceipt multipliers readout)
 
 /-- The original left multiplication, now exposed as a complex-linear map
 on the original L2 completion. -/
