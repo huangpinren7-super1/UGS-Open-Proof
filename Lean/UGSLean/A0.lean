@@ -571,6 +571,82 @@ theorem a0InsertionCoordinateEquiv_measurePreserving
     a0InsertionIndexSumEquiv] using second.comp first
 
 
+/-- The original hard-core relation on h+m coordinates is precisely the
+conjunction of the inserted h-coordinate relation, the residual
+m-coordinate relation, and cross-avoidance between the two groups. -/
+theorem a0HardCoreAdmissible_insertionCoordinateEquiv_iff
+    (epsilon : ℝ≥0) (m h : ℕ)
+    (indices : A0OrderedInsertionIndices h (h + m))
+    (inserted : A0FiniteConfiguration h) (residual : A0FiniteConfiguration m) :
+    a0HardCoreAdmissible epsilon (h + m)
+        (a0InsertionCoordinateEquiv m h indices (inserted, residual)) ↔
+      a0HardCoreAdmissible epsilon h inserted ∧
+      a0HardCoreAdmissible epsilon m residual ∧
+      (inserted, residual) ∈ a0InsertionAvoidanceFiberEvent epsilon h m := by
+  classical
+  let sumIndex := a0InsertionIndexSumEquiv m h indices
+  have hAt (k : Fin (h + m)) :
+      a0InsertionCoordinateEquiv m h indices (inserted, residual) k =
+        Sum.elim inserted residual (sumIndex.symm k) := by
+    rw [← sumIndex.apply_symm_apply k]
+    exact a0InsertionCoordinateEquiv_atSum
+      m h indices inserted residual (sumIndex.symm k)
+  simp only [a0HardCoreAdmissible, a0InsertionAvoidanceFiberEvent]
+  constructor
+  · intro hfull
+    refine ⟨?_, ?_, ?_⟩
+    · intro i j hij
+      have hne : sumIndex (Sum.inl i) ≠ sumIndex (Sum.inl j) := by
+        intro heq
+        exact hij (sumIndex.injective heq)
+      have h := hfull (sumIndex (Sum.inl i)) (sumIndex (Sum.inl j)) hne
+      simpa [hAt] using h
+    · intro i j hij
+      have hne : sumIndex (Sum.inr i) ≠ sumIndex (Sum.inr j) := by
+        intro heq
+        exact hij (sumIndex.injective heq)
+      have h := hfull (sumIndex (Sum.inr i)) (sumIndex (Sum.inr j)) hne
+      simpa [hAt] using h
+    · intro i j
+      have hne : sumIndex (Sum.inl j) ≠ sumIndex (Sum.inr i) := by
+        intro heq
+        exact (Sum.inl_ne_inr j i) (sumIndex.injective heq)
+      have h := hfull (sumIndex (Sum.inl j)) (sumIndex (Sum.inr i)) hne
+      simpa [hAt] using h
+  · rintro ⟨hInserted, hResidual, hAvoid⟩ a b hab
+    let p := sumIndex.symm a
+    let q := sumIndex.symm b
+    have hpq : p ≠ q := by
+      intro hpq
+      apply hab
+      calc
+        a = sumIndex p := (sumIndex.apply_symm_apply a).symm
+        _ = sumIndex q := congrArg sumIndex hpq
+        _ = b := sumIndex.apply_symm_apply b
+    rw [hAt a, hAt b]
+    cases p with
+    | inl i =>
+        cases q with
+        | inl j =>
+            have hij : i ≠ j := by
+              intro hij
+              apply hpq
+              simp [hij]
+            simpa using hInserted i j hij
+        | inr j =>
+            exact hAvoid j i
+    | inr i =>
+        cases q with
+        | inl j =>
+            simpa [dist_comm] using hAvoid i j
+        | inr j =>
+            have hij : i ≠ j := by
+              intro hij
+              apply hpq
+              simp [hij]
+            simpa using hResidual i j hij
+
+
 /-- Finite-product Fubini identity for a measurable rectangle and a
 coordinatewise nonnegative density.  This is the ordered finite-product
 calculation used in the A0.3 insertion theorem. -/
