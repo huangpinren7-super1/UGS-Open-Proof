@@ -83,7 +83,6 @@ structure A5CompleteStageProbabilityRow
       completeStageKernel parent =
         Measure.map (fun point => totalDestinationMap (parent,point))
           (parentFibre.normalizedParentSourceMeasure parent)
-  completeStageKernelMarkov : IsMarkovKernel completeStageKernel
   destinationCell : A5StageDestinationKind → Set Destination
   destinationCellMeasurable : ∀ kind, MeasurableSet (destinationCell kind)
   destinationCellsExhaustive :
@@ -92,10 +91,6 @@ structure A5CompleteStageProbabilityRow
     ∀ left right, left ≠ right → ∀ destination,
       destination ∈ destinationCell left →
       destination ∈ destinationCell right → False
-  destinationKindMass : Parent → A5StageDestinationKind → ℝ≥0∞
-  completeRowTotalMass : ∀ parent, completeStageKernel parent Set.univ = 1
-  completeRowMassIsSumOfAllKinds :
-    ∀ parent, (∑ kind : A5StageDestinationKind, destinationKindMass parent kind) = 1
   isPhysicalDestination : Destination → Prop
   physicalDestinationSet : Set Destination
   physicalDestinationSetMeasurable : MeasurableSet physicalDestinationSet
@@ -103,12 +98,92 @@ structure A5CompleteStageProbabilityRow
   physicalSubkernelIsExactRestriction :
     ∀ parent, physicalSubkernelMeasure parent =
       (completeStageKernel parent).restrict physicalDestinationSet
-  physicalSubkernelMassLeOne :
-    ∀ parent, physicalSubkernelMeasure parent Set.univ ≤ 1
-  fullRowIsNotPhysicalConditioning :
-    ∀ parent,
-      physicalSubkernelMeasure parent Set.univ =
-        (completeStageKernel parent) physicalDestinationSet
+
+namespace A5CompleteStageProbabilityRow
+
+variable
+    {Parent : Type uP} {SourcePoint : Type uX}
+    {Destination : Type uD} {JointFlagSignature : Type uJ}
+    [MeasurableSpace Parent] [MeasurableSpace SourcePoint]
+    [MeasurableSpace Destination] [MeasurableSpace JointFlagSignature]
+    {parentFibre : A5ActualParentSourceFibre Parent SourcePoint}
+    (row : A5CompleteStageProbabilityRow Parent SourcePoint Destination
+      JointFlagSignature parentFibre)
+
+/-- The complete stage kernel is Markov because it is the pushforward of
+the normalized original parent-source fibre. -/
+theorem completeStageKernelMarkov : IsMarkovKernel row.completeStageKernel := by
+  refine ⟨fun parent => ?_⟩
+  refine ⟨?_⟩
+  rw [row.completeStageKernelIsExactParentPushforward parent]
+  rw [Measure.map_apply (row.parentwiseDestinationMapMeasurable parent)
+    MeasurableSet.univ]
+  simp [parentFibre.normalizedParentSourceMeasureHasMassOne parent]
+
+/-- The full row has total mass one, as the same pushforward preserves
+the normalized source-fibre mass. -/
+theorem completeRowTotalMass (parent : Parent) :
+    row.completeStageKernel parent Set.univ = 1 := by
+  have hProbability : IsProbabilityMeasure (row.completeStageKernel parent) :=
+    row.completeStageKernelMarkov.isProbabilityMeasure parent
+  exact hProbability.measure_univ
+
+/-- Destination-kind mass is the measure of that original destination cell
+under the complete row. -/
+def destinationKindMass (parent : Parent) (kind : A5StageDestinationKind) : ℝ≥0∞ :=
+  row.completeStageKernel parent (row.destinationCell kind)
+
+/-- The finite, exhaustive, disjoint destination classes split the
+complete probability row. -/
+theorem completeRowMassIsSumOfAllKinds (parent : Parent) :
+    (∑ kind : A5StageDestinationKind, row.destinationKindMass parent kind) = 1 := by
+  have hPairwise : Pairwise (Disjoint on row.destinationCell) := by
+    intro left right hne
+    exact Set.disjoint_left.mpr (fun destination hLeft hRight =>
+      row.destinationCellsPairwiseDisjoint left right hne destination hLeft hRight)
+  have hUnion :
+      (Set.univ : Set Destination) = ⋃ kind : A5StageDestinationKind,
+        row.destinationCell kind := by
+    ext destination
+    simp only [Set.mem_univ, Set.mem_iUnion, true_iff]
+    exact row.destinationCellsExhaustive destination
+  have hMass :
+      row.completeStageKernel parent Set.univ =
+        ∑' kind : A5StageDestinationKind,
+          row.completeStageKernel parent (row.destinationCell kind) := by
+    rw [hUnion]
+    exact MeasureTheory.measure_iUnion hPairwise row.destinationCellMeasurable
+  calc
+    (∑ kind : A5StageDestinationKind, row.destinationKindMass parent kind) =
+        ∑' kind : A5StageDestinationKind,
+          row.completeStageKernel parent (row.destinationCell kind) := by
+            simp [destinationKindMass]
+    _ = row.completeStageKernel parent Set.univ := hMass.symm
+    _ = 1 := row.completeRowTotalMass parent
+
+/-- Restricting a probability row to its physical destination set can only
+decrease mass; the physical subkernel is not renormalized. -/
+theorem physicalSubkernelMassLeOne (parent : Parent) :
+    row.physicalSubkernelMeasure parent Set.univ ≤ 1 := by
+  calc
+    row.physicalSubkernelMeasure parent Set.univ =
+        row.completeStageKernel parent row.physicalDestinationSet := by
+          rw [row.physicalSubkernelIsExactRestriction parent]
+          simp [Measure.restrict_apply_univ]
+    _ ≤ row.completeStageKernel parent Set.univ :=
+      measure_mono (Set.subset_univ _)
+    _ = 1 := row.completeRowTotalMass parent
+
+/-- The physical subkernel is precisely the unnormalized restriction of
+the full row, not a conditional probability law. -/
+theorem fullRowIsNotPhysicalConditioning (parent : Parent) :
+    row.physicalSubkernelMeasure parent Set.univ =
+      row.completeStageKernel parent row.physicalDestinationSet := by
+  rw [row.physicalSubkernelIsExactRestriction parent]
+  simp [Measure.restrict_apply_univ]
+
+end A5CompleteStageProbabilityRow
+
 
 /-- Countable measurable atom refinement of the complete destination row. -/
 structure A5CountableDestinationAtomPartition
