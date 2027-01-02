@@ -16,6 +16,7 @@ namespace UGSLean.M9M10RGPBridge
 open UGSLean.Source
 open UGSLean.M9
 open UGSLean.M10
+open UGSLean.M9M10Receiving
 
 universe uS uCutL uPrepL uAlgL uCoreL uHilL uRecL
   uCutR uPrepR uAlgR uCoreR uHilR uRecR
