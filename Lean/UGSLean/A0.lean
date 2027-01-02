@@ -454,74 +454,93 @@ noncomputable def a0MarkTupleVolume (h : ℕ) :
     Measure (A0FiniteConfiguration h) :=
   Measure.pi (fun _ : Fin h => a0MarkVolume)
 
+/-- The image of the ordered inserted-label embedding, enumerated by
+the original ordered Fin h labels. -/
+noncomputable def a0InsertionImageEquiv
+    (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
+    Fin h ≃ Set.range (indices : Fin h → Fin (h + m)) :=
+  Equiv.ofInjective
+    (fun i : Fin h => (⟨indices i, ⟨i, rfl⟩⟩ :
+      Set.range (indices : Fin h → Fin (h + m))))
+    indices.injective
+
+/-- The complement of the inserted labels has exactly m elements. -/
+theorem a0InsertionComplementCard
+    (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
+    Fintype.card
+        {k : Fin (h + m) // k ∉ Set.range (indices : Fin h → Fin (h + m))} = m := by
+  have hImageCard :
+      Fintype.card (Set.range (indices : Fin h → Fin (h + m))) = h := by
+    simpa using Set.card_range_of_injective indices.injective
+  rw [Fintype.card_subtype_compl, Fintype.card_fin, hImageCard]
+  omega
+
+/-- The residual labels are enumerated by the complement of the inserted
+labels. Their enumeration is an equivalence, not a quotient. -/
+noncomputable def a0InsertionComplementEquiv
+    (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
+    Fin m ≃
+      {k : Fin (h + m) // k ∉ Set.range (indices : Fin h → Fin (h + m))} :=
+  Fintype.equivOfCardEq (by
+    rw [Fintype.card_fin, a0InsertionComplementCard m h indices])
+
+/-- The disjoint-sum index equivalence combines the ordered inserted labels
+and the enumerated residual labels. -/
+noncomputable def a0InsertionIndexSumEquiv
+    (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
+    Fin h ⊕ Fin m ≃ Fin (h + m) :=
+  (Equiv.sumCongr
+    (a0InsertionImageEquiv m h indices)
+    (a0InsertionComplementEquiv m h indices)).trans
+      (Equiv.Set.sumCompl
+        (Set.range (indices : Fin h → Fin (h + m))))
+
 /-- The canonical coordinate equivalence associated with one ordered
-injection of the h inserted labels into h+m total labels.  The complement
-coordinates are enumerated by a finite equivalence; no quotient by
-permutations is introduced. -/
+injection of the h inserted labels into h+m total labels. -/
 noncomputable def a0InsertionCoordinateEquiv
     (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m)) :
     (A0FiniteConfiguration h × A0FiniteConfiguration m) ≃
-      A0FiniteConfiguration (h + m) := by
-  classical
-  let image : Set (Fin (h + m)) := Set.range (indices : Fin h → Fin (h + m))
-  let imageEquiv : Fin h ≃ image :=
-    Equiv.ofInjective (fun i : Fin h => (⟨indices i, ⟨i, rfl⟩⟩ : image))
-      (by
-        intro i j hij
-        exact indices.injective (Subtype.ext_iff.mp hij))
-  have hImageCard : Fintype.card image = h := by
-    simpa [image] using Set.card_range_of_injective indices.injective
-  have hComplementCard :
-      Fintype.card {k : Fin (h + m) // k ∉ image} = m := by
-    rw [Fintype.card_subtype_compl, Fintype.card_fin, hImageCard]
-    omega
-  let complementEquiv : Fin m ≃ {k : Fin (h + m) // k ∉ image} :=
-    Fintype.equivOfCardEq (by
-      rw [Fintype.card_fin, hComplementCard])
-  let sumEquiv : Fin h ⊕ Fin m ≃ Fin (h + m) :=
-    (Equiv.sumCongr imageEquiv complementEquiv).trans
-      (Equiv.Set.sumCompl image)
-  exact
-    (MeasurableEquiv.sumPiEquivProdPi
-      (fun _ : Fin h ⊕ Fin m => A0Mark)).symm.toEquiv.trans
-      (Equiv.piCongrLeft (fun _ : Fin (h + m) => A0Mark) sumEquiv)
+      A0FiniteConfiguration (h + m) :=
+  (MeasurableEquiv.sumPiEquivProdPi
+    (fun _ : Fin h ⊕ Fin m => A0Mark)).symm.toEquiv.trans
+      (Equiv.piCongrLeft (fun _ : Fin (h + m) => A0Mark)
+        (a0InsertionIndexSumEquiv m h indices))
 
-/-- The inserted coordinates are read in their original ordered-label order. -/
+/-- Under the coordinate equivalence, every inserted label is read in its
+original ordered-label position. -/
+theorem a0InsertionCoordinateEquiv_atSum
+    (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m))
+    (inserted : A0FiniteConfiguration h) (residual : A0FiniteConfiguration m)
+    (k : Fin h ⊕ Fin m) :
+    a0InsertionCoordinateEquiv m h indices (inserted, residual)
+        (a0InsertionIndexSumEquiv m h indices k) =
+      Sum.elim inserted residual k := by
+  simp [a0InsertionCoordinateEquiv, a0InsertionIndexSumEquiv,
+    Equiv.piCongrLeft_apply_apply,
+    Equiv.sumPiEquivProdPi_symm_apply]
+
 theorem a0InsertionCoordinateEquiv_inserted
     (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m))
     (inserted : A0FiniteConfiguration h) (residual : A0FiniteConfiguration m)
     (i : Fin h) :
-    a0InsertionCoordinateEquiv m h indices (inserted, residual) (indices i) =
-      inserted i := by
-  classical
-  simp [a0InsertionCoordinateEquiv, Equiv.piCongrLeft_apply_apply,
-    Equiv.sumPiEquivProdPi_symm_apply, Equiv.Set.sumCompl,
-    Equiv.ofInjective_apply]
+    a0InsertionCoordinateEquiv m h indices (inserted, residual)
+      (indices i) = inserted i := by
+  have hIndex :
+      a0InsertionIndexSumEquiv m h indices (Sum.inl i) = indices i := by
+    simp [a0InsertionIndexSumEquiv, a0InsertionImageEquiv,
+      Equiv.Set.sumCompl]
+  rw [← hIndex]
+  simpa using a0InsertionCoordinateEquiv_atSum
+    m h indices inserted residual (Sum.inl i)
 
-/-- The complementary coordinates are read as the original residual
-ordered configuration. -/
 theorem a0InsertionCoordinateEquiv_residual
     (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m))
     (inserted : A0FiniteConfiguration h) (residual : A0FiniteConfiguration m)
     (j : Fin m) :
     a0InsertionCoordinateEquiv m h indices (inserted, residual)
-      ((Fintype.equivOfCardEq (by
-        classical
-        let image : Set (Fin (h + m)) :=
-          Set.range (indices : Fin h → Fin (h + m))
-        have hImageCard : Fintype.card image = h := by
-          simpa [image] using Set.card_range_of_injective indices.injective
-        have hComplementCard :
-            Fintype.card {k : Fin (h + m) // k ∉ image} = m := by
-          rw [Fintype.card_subtype_compl, Fintype.card_fin, hImageCard]
-          omega
-        rw [Fintype.card_fin, hComplementCard])).toEquiv
-        ((Equiv.Set.sumCompl
-          (Set.range (indices : Fin h → Fin (h + m)))) (Sum.inr j)).val) =
-        residual j := by
-  classical
-  simp [a0InsertionCoordinateEquiv, Equiv.piCongrLeft_apply_apply,
-    Equiv.sumPiEquivProdPi_symm_apply, Equiv.Set.sumCompl]
+      ((a0InsertionIndexSumEquiv m h indices) (Sum.inr j)) = residual j := by
+  simpa using a0InsertionCoordinateEquiv_atSum
+    m h indices inserted residual (Sum.inr j)
 
 /-- Reordering the finite product coordinates by the insertion/complement
 equivalence preserves the original reference product measure. -/
@@ -530,39 +549,22 @@ theorem a0InsertionCoordinateEquiv_measurePreserving
     MeasurePreserving (a0InsertionCoordinateEquiv m h indices)
       ((a0MarkTupleVolume h).prod (a0MarkTupleVolume m))
       (a0MarkTupleVolume (h + m)) := by
-  classical
-  let image : Set (Fin (h + m)) := Set.range (indices : Fin h → Fin (h + m))
-  let imageEquiv : Fin h ≃ image :=
-    Equiv.ofInjective (fun i : Fin h => (⟨indices i, ⟨i, rfl⟩⟩ : image))
-      (by
-        intro i j hij
-        exact indices.injective (Subtype.ext_iff.mp hij))
-  have hImageCard : Fintype.card image = h := by
-    simpa [image] using Set.card_range_of_injective indices.injective
-  have hComplementCard :
-      Fintype.card {k : Fin (h + m) // k ∉ image} = m := by
-    rw [Fintype.card_subtype_compl, Fintype.card_fin, hImageCard]
-    omega
-  let complementEquiv : Fin m ≃ {k : Fin (h + m) // k ∉ image} :=
-    Fintype.equivOfCardEq (by
-      rw [Fintype.card_fin, hComplementCard])
-  let sumEquiv : Fin h ⊕ Fin m ≃ Fin (h + m) :=
-    (Equiv.sumCongr imageEquiv complementEquiv).trans
-      (Equiv.Set.sumCompl image)
   let first : MeasurePreserving
       ((MeasurableEquiv.sumPiEquivProdPi
         (fun _ : Fin h ⊕ Fin m => A0Mark)).symm)
       ((a0MarkTupleVolume h).prod (a0MarkTupleVolume m))
-      (Measure.pi (fun _ : Fin h ⊕ Fin m => a0MarkVolume)) :=
+      (Measure.pi (fun _ : Fin h ⊕ Fin m => a0MarkVolume) :=
     measurePreserving_sumPiEquivProdPi_symm (fun _ => a0MarkVolume)
   let second : MeasurePreserving
       (MeasurableEquiv.piCongrLeft
-        (fun _ : Fin (h + m) => A0Mark) sumEquiv)
+        (fun _ : Fin (h + m) => A0Mark)
+        (a0InsertionIndexSumEquiv m h indices))
       (Measure.pi (fun _ : Fin h ⊕ Fin m => a0MarkVolume))
       (a0MarkTupleVolume (h + m)) :=
-    measurePreserving_piCongrLeft (fun _ => a0MarkVolume) sumEquiv
-  simpa [a0InsertionCoordinateEquiv, a0MarkTupleVolume, imageEquiv,
-    complementEquiv, sumEquiv] using second.comp first
+    measurePreserving_piCongrLeft (fun _ => a0MarkVolume)
+      (a0InsertionIndexSumEquiv m h indices)
+  simpa [a0InsertionCoordinateEquiv, a0MarkTupleVolume,
+    a0InsertionIndexSumEquiv] using second.comp first
 
 
 /-- Finite-product Fubini identity for a measurable rectangle and a
