@@ -122,7 +122,6 @@ structure D37R3ParentDependentExtension
     (Parent : Type uP) (Child : Type uY)
     [MeasurableSpace Parent] [MeasurableSpace Child] where
   conditionalKernel : Kernel Parent Child
-  conditionalKernelMarkov : IsMarkovKernel conditionalKernel
   sourceFibreMeasure : Parent → Measure Child
   contextDenominator : Parent → ℝ≥0∞
   denominatorIsFibreMass :
@@ -133,6 +132,32 @@ structure D37R3ParentDependentExtension
       conditionalKernel parent =
         (contextDenominator parent)⁻¹ • sourceFibreMeasure parent
 
+
+
+namespace D37R3ParentDependentExtension
+
+variable
+    {Parent : Type uP} {Child : Type uY}
+    [MeasurableSpace Parent] [MeasurableSpace Child]
+    (extension : D37R3ParentDependentExtension Parent Child)
+
+/-- The conditional R3 kernel is Markov because it is exactly the
+normalized original parent-fibre measure. Markovness is a consequence of
+the nonzero fibre denominator and the denominator/fibre-mass identity. -/
+theorem conditionalKernelMarkov : IsMarkovKernel extension.conditionalKernel := by
+  refine ⟨fun parent => ?_⟩
+  refine ⟨?_⟩
+  calc
+    extension.conditionalKernel parent Set.univ =
+        (extension.contextDenominator parent)⁻¹ *
+          extension.sourceFibreMeasure parent Set.univ := by
+            rw [extension.rowIsNormalizedFibre parent, Measure.smul_apply]
+    _ = 1 := by
+          rw [← extension.denominatorIsFibreMass parent]
+          exact ENNReal.inv_mul_cancel
+            (extension.denominatorNonzero parent)
+
+end D37R3ParentDependentExtension
 
 
 /-- PSC-3 finite closure: every iterate uses one and the same full-row
