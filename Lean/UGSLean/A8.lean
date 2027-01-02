@@ -50,6 +50,73 @@ structure A8CanonicalCountableSourcePartition
     admittedSourceMeasure =
       Measure.restrict canonicalSourceMeasure admittedSourceDomain
 
+/-- Construct A8's countable source partition from a measurable,
+pairwise-disjoint family of destination cells that exhausts the admitted
+domain. Each cell measure is the restriction of the one canonical mother
+measure. Countable mass conservation is proved by measure_iUnion; it is not
+accepted as an independent receipt. -/
+def a8CanonicalCountableSourcePartitionOfExactCells
+    (CanonicalSourceQuotient DestinationKind : Type*)
+    [MeasurableSpace CanonicalSourceQuotient] [MeasurableSpace DestinationKind]
+    (canonicalSourceMeasure : Measure CanonicalSourceQuotient)
+    (admittedSourceDomain : Set CanonicalSourceQuotient)
+    (cell : ℕ → Set CanonicalSourceQuotient)
+    (cellDestinationKind : ℕ → DestinationKind)
+    (cellMeasurable : ∀ index, MeasurableSet (cell index))
+    (cellsPairwiseDisjoint :
+      ∀ i j, i ≠ j → ∀ x, x ∈ cell i → x ∈ cell j → False)
+    (cellsExhaustAdmittedSource :
+      ∀ x, x ∈ admittedSourceDomain ↔ ∃ index, x ∈ cell index)
+    (cellDestinationKindMeasurable : Measurable cellDestinationKind) :
+    A8CanonicalCountableSourcePartition CanonicalSourceQuotient DestinationKind
+      canonicalSourceMeasure admittedSourceDomain cell cellDestinationKind := by
+  have hUnion :
+      admittedSourceDomain = ⋃ index, cell index := by
+    ext x
+    simp only [Set.mem_iUnion]
+    exact cellsExhaustAdmittedSource x
+  have hPairwise : Pairwise (Disjoint on cell) := by
+    intro i j hij
+    exact Set.disjoint_left.mpr (fun x hxI hxJ =>
+      cellsPairwiseDisjoint i j hij x hxI hxJ)
+  have hCellMass :
+      canonicalSourceMeasure admittedSourceDomain =
+        ∑' index, (Measure.restrict canonicalSourceMeasure (cell index)) Set.univ := by
+    calc
+      canonicalSourceMeasure admittedSourceDomain =
+          canonicalSourceMeasure (⋃ index, cell index) := by
+            rw [hUnion]
+      _ = ∑' index, canonicalSourceMeasure (cell index) :=
+        MeasureTheory.measure_iUnion hPairwise cellMeasurable
+      _ = ∑' index,
+          (Measure.restrict canonicalSourceMeasure (cell index)) Set.univ := by
+            apply tsum_congr
+            intro index
+            rw [Measure.restrict_apply_univ]
+  exact
+    { admittedSourceDomainMeasurable := by
+        rw [hUnion]
+        exact MeasurableSet.iUnion cellMeasurable
+      cellMeasurable := cellMeasurable
+      everyCellIsAdmitted := by
+        intro index x hx
+        exact (cellsExhaustAdmittedSource x).2 ⟨index, hx⟩
+      cellsPairwiseDisjoint := cellsPairwiseDisjoint
+      cellsExhaustAdmittedSource := cellsExhaustAdmittedSource
+      cellDestinationKindMeasurable := cellDestinationKindMeasurable
+      cellSourceMeasure := fun index =>
+        Measure.restrict canonicalSourceMeasure (cell index)
+      admittedSourceMeasure := Measure.restrict canonicalSourceMeasure
+        admittedSourceDomain
+      allSourceMass := canonicalSourceMeasure admittedSourceDomain
+      countableSourceMassIsCellSum := by
+        simpa using hCellMass
+      cellMeasureIsSameMasterRestriction := by
+        intro index
+        rfl
+      admittedSourceMeasureIsSameRestriction := rfl }
+
+
 /-- Quotient map from the original ordered A0 mother carrier. -/
 structure A8CanonicalSourceQuotient
     (CanonicalSourceQuotient : Type uQ) (SourceToken : Type uS)
