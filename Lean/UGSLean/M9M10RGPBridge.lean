@@ -6,9 +6,11 @@ import UGSLean.M9M10Receiving
 # M9 R/G/P finite-Gram to M10 tensor-generator bridge
 
 This module binds the two original M9 finite-Gram witnesses to the actual
-M10 pure-tensor generator on one common boundary-pair index.  It proves
-equality of the complete finite Gram matrices entry by entry.  It does not
-claim the finite-sum quotient isometry or the product-GNS completion.
+M10 pure-tensor generator on original pair-indexed boundary occurrences.
+It derives the pairwise Gram receiving, the finite-sum product-form
+isometry, the exact representation-level zero-norm quotient, and the
+completion of the full component algebraic tensor into the original
+product-GNS Hilbert.
 -/
 
 namespace UGSLean.M9M10RGPBridge
