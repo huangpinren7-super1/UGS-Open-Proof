@@ -312,6 +312,101 @@ theorem sameMotherPathLaw_eq_originalM10ProductPathLaw :
     _ = m10Original.productPathSystem.productPathLaw :=
       m10Original.productPathSystem.productPathLawIsLiteralMeasureProduct.symm
 
+
+/-!
+## Finite algebraic span, its exact null kernel, and its Hilbert closure
+
+The index set is the pair of original M10 boundary readouts. A finitely
+supported coefficient family is sent by the actual M10 pure-tensor map to
+the M10 tensor Hilbert space. Its kernel is exactly the zero-norm subspace
+for the pulled-back Hilbert form, and the quotient is linearly equivalent
+to the concrete finite-tensor range. The closure of that range is the
+completion inside the already existing M10 Hilbert space.
+
+This does not identify the closure with the whole M10 Hilbert space:
+that requires the original product-GNS cyclic/density construction, which
+the current M10 source type does not expose. Nor does it yet identify this
+free span with the algebraic tensor product of the completed component
+Hilbert spaces; that requires the component quotient maps and their
+bilinearity relations.
+-/
+
+section FiniteAlgebraicTensor
+
+variable
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
+
+/-- The actual M10 pure tensor indexed by the two boundary readouts. -/
+def originalM10FiniteTensorGenerator
+    (left right : BoundarySystem) : TensorHilbert :=
+  productCutVector receiving left right
+
+/-- The finite algebraic span of the M10 pure tensors, before its
+zero-norm quotient. Finsupp.linearCombination supplies the genuine
+finite complex-linear combination operation. -/
+def originalM10FiniteTensorLinearMap :
+    (BoundarySystem × BoundarySystem →₀ ℂ) →ₗ[ℂ] TensorHilbert :=
+  Finsupp.linearCombination ℂ
+    (fun pair => originalM10FiniteTensorGenerator receiving pair.1 pair.2)
+
+/-- The null space of the pulled-back product Hilbert form. -/
+def originalM10FiniteTensorNullSubmodule :
+    Submodule ℂ (BoundarySystem × BoundarySystem →₀ ℂ) :=
+  LinearMap.ker (originalM10FiniteTensorLinearMap receiving)
+
+/-- The finite-tensor product form is the pullback of the actual M10
+Hilbert inner product along the finite-combination map. -/
+def originalM10FiniteTensorPairing
+    (left right : BoundarySystem × BoundarySystem →₀ ℂ) : ℂ :=
+  inner
+    (originalM10FiniteTensorLinearMap receiving left)
+    (originalM10FiniteTensorLinearMap receiving right)
+
+/-- Positivity of the finite product form follows from the actual M10
+Hilbert inner product, without a strict-positivity assumption. -/
+theorem originalM10FiniteTensorPairing_self_nonnegative
+    (vector : BoundarySystem × BoundarySystem →₀ ℂ) :
+    0 ≤ (originalM10FiniteTensorPairing receiving vector vector).re := by
+  exact inner_self_nonneg _
+
+/-- The zero-norm vectors of the pulled-back form are exactly the kernel
+of the finite-combination map. This is the quantum representation
+quotient; no UGS source or residual carrier is quotiented. -/
+theorem originalM10FiniteTensorZeroNorm_iff_memNull
+    (vector : BoundarySystem × BoundarySystem →₀ ℂ) :
+    originalM10FiniteTensorPairing receiving vector vector = 0 ↔
+      vector ∈ originalM10FiniteTensorNullSubmodule receiving := by
+  simp [originalM10FiniteTensorPairing,
+    originalM10FiniteTensorNullSubmodule,
+    originalM10FiniteTensorLinearMap, inner_self_eq_zero]
+
+/-- The algebraic zero-norm quotient is concretely represented by the
+finite-tensor range in the original M10 Hilbert space. -/
+def originalM10FiniteTensorQuotientEquivRange :
+    ((BoundarySystem × BoundarySystem →₀ ℂ) ⧸
+      originalM10FiniteTensorNullSubmodule receiving) ≃ₗ[ℂ]
+        LinearMap.range (originalM10FiniteTensorLinearMap receiving) :=
+  LinearMap.quotKerEquivRange (originalM10FiniteTensorLinearMap receiving)
+
+/-- The completion of the finite-tensor quotient, represented as the
+closed span of its actual M10 image inside the existing product Hilbert
+space. -/
+def originalM10FiniteTensorCompletion :
+    Submodule ℂ TensorHilbert :=
+  (LinearMap.range (originalM10FiniteTensorLinearMap receiving)).topologicalClosure
+
+/-- A single elementary tensor is sent to its actual M10 pure tensor. -/
+theorem originalM10FiniteTensor_single
+    (left right : BoundarySystem) (coefficient : ℂ) :
+    originalM10FiniteTensorLinearMap receiving
+        (Finsupp.single (left, right) coefficient) =
+      coefficient • originalM10FiniteTensorGenerator receiving left right := by
+  simp [originalM10FiniteTensorLinearMap,
+    originalM10FiniteTensorGenerator]
+
+end FiniteAlgebraicTensor
+
 end OriginalReceiving
 
 end UGSLean.M9M10Receiving
