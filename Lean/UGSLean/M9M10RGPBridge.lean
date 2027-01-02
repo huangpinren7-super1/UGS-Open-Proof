@@ -478,11 +478,13 @@ end FiniteGram
 Unlike a family of bare boundary values, this family retains for each
 index the actual original M10 independent literal-disjoint pair. Its left
 and right preparation maps are the pair-indexed maps constructed above.
-The M8 line-section record is instantiated on the original M10 boundary
-readout, so paper (24.15) becomes an explicit Hilbert-vector equality at
-each indexed component. The original M9 R/G/P witness and trace isometry
-then give the component Gram identities, and the original M10 tensor law
-gives their product tensor Gram identity.
+The M8 line-section carrier remains distinct from the M10 BoundarySystem
+carrier. On each original pair/component occurrence, an exact readout
+identity connects the M10 boundary-Hilbert readout to the Hilbert readout
+of the M8 line section; paper (24.15) then gives the concrete M9 vector.
+The original M9 R/G/P witness and trace isometry give the component Gram
+identities, and the original M10 tensor law gives their product tensor
+Gram identity.
 -/
 
 section OriginalM10PairFamily
