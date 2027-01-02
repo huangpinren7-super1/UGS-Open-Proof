@@ -456,3 +456,14 @@ These are universal source-law and pushforward consequences. No source model or 
 - The original A0 factorial-insertion identity remains a separate input. Its combinatorial/test-function content is not inferred from the finite-root estimate.
 
 These edits formalize the definitional owner-once counting and same-mother restriction exactly; they do not alter owner genealogy, first-generation assignment, or source mass. No Lean/Lake compilation is claimed.
+## 33. A4 Borel physical/residual totalization — 2027-01-02
+
+**The physical/exceptional partition is now derived from the original receipt classification.**
+- `A4BorelHistoryTotalization.physicalSourceDomain` is defined by the original `hasPhysicalSuccessorReceipt` predicate.
+- `exceptionalSourceDomain` is defined as the admitted domain minus the physical receipt set. It therefore retains every admitted point without a physical successor as an exceptional typed-residual source point.
+- The only Borel partition inputs retained are measurability of the admitted domain and physical-receipt set, plus the semantic condition that physical receipt implies admittedness. Physical/exceptional measurability, subset relations, no-physical-receipt on the exceptional branch, disjointness, and exhaustive decomposition are derived.
+- `physicalPointsHaveActualDestinations` is derived from `destinationReceiptIffPhysical` and `receiptDestinationIsPhysical`. The typed-residual condition and exact exceptional class/payload preservation remain original semantic inputs.
+
+**Complete transport measurability.** `A4CompleteBorelHistoryTransport.completeSourceToDestinationMeasurable` is now a theorem: the complete source-to-destination map is the composition of the measurable complete-state generator and measurable destination readout. The duplicated measurability field has been removed.
+
+No exceptional class, residual payload, source identity or destination is discarded; no new physical successor is created. The Borel receipt-set hypothesis remains the original A4 measurability requirement. No Lean/Lake compilation is claimed.
