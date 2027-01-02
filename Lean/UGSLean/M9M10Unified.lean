@@ -1,0 +1,213 @@
+import UGSLean.M8
+import UGSLean.M9
+import UGSLean.M10
+import UGSLean.M9M10Receiving
+import UGSLean.M9M10RGPBridge
+
+/-!
+# M9–M10 unified original receiving
+
+This module connects the original M8/M9 same-cut line-section vector
+identity to the original M10 boundary readout through the already typed
+M9/M10 finite-Gram boundary bridge. It then constructs the single M9–M10
+tensor-product receiving object using the very same M10 original
+construction, product-GNS Hilbert, independent pair, and same-mother path
+law.
+
+No second Hilbert space, new source, correlated-pair extension, or
+independent boundary inverse is introduced.
+-/
+
+namespace UGSLean.M9M10Unified
+
+open UGSLean.Source
+open UGSLean.M8
+open UGSLean.M9
+open UGSLean.M10
+open UGSLean.M9M10Receiving
+open UGSLean.M9M10RGPBridge
+
+universe uS
+
+section OriginalUnifiedReceiving
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {CutL PreparationL CutAlgebraL CoreL LeftHilbert ReceiptL : Type*}
+    {domainL : UGSM9OriginalPreparationDomain SourceToken source
+      CutL PreparationL CutAlgebraL}
+    {JSCutL : PreparationL → CoreL}
+    {coreToAlgebraL : CoreL → CutAlgebraL}
+    {algebraMultiplyL : CutAlgebraL → CutAlgebraL → CutAlgebraL}
+    {algebraDaggerL : CutAlgebraL → CutAlgebraL}
+    {tauLL : CutAlgebraL → ℂ}
+    {zetaLL : PreparationL → ℂ}
+    {PsiCutL : CoreL → LeftHilbert}
+    {cutInnerProductL : LeftHilbert → LeftHilbert → ℂ}
+    {leftM9 : UGSM9OriginalCutPairingRepresentation SourceToken source
+      CutL PreparationL CutAlgebraL CoreL LeftHilbert ℂ ReceiptL domainL
+      JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL tauLL zetaLL
+      PsiCutL cutInnerProductL}
+    {leftRGP : UGSM9OriginalRGPStatement SourceToken source
+      CutL PreparationL CutAlgebraL domainL zetaLL}
+    {CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR : Type*}
+    {domainR : UGSM9OriginalPreparationDomain SourceToken source
+      CutR PreparationR CutAlgebraR}
+    {JSCutR : PreparationR → CoreR}
+    {coreToAlgebraR : CoreR → CutAlgebraR}
+    {algebraMultiplyR : CutAlgebraR → CutAlgebraR → CutAlgebraR}
+    {algebraDaggerR : CutAlgebraR → CutAlgebraR}
+    {tauLR : CutAlgebraR → ℂ}
+    {zetaLR : PreparationR → ℂ}
+    {PsiCutR : CoreR → RightHilbert}
+    {cutInnerProductR : RightHilbert → RightHilbert → ℂ}
+    {rightM9 : UGSM9OriginalCutPairingRepresentation SourceToken source
+      CutR PreparationR CutAlgebraR CoreR RightHilbert ℂ ReceiptR domainR
+      JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR tauLR zetaLR
+      PsiCutR cutInnerProductR}
+    {rightRGP : UGSM9OriginalRGPStatement SourceToken source
+      CutR PreparationR CutAlgebraR domainR zetaLR}
+    {BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
+      TensorHilbert BoundaryTensor M10Receipt : Type*}
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
+    {Cobordism SourceSystem DynamicalVariable ReceiptM
+      LeftPath RightPath Amplitude LeftOperator RightOperator : Type*}
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    {ScalarProduct : Amplitude → Amplitude → Amplitude}
+    {unitAmplitude : Amplitude}
+    {admitted : Cobordism → Prop}
+    {sourceSystem : Cobordism → SourceSystem}
+    {boundarySystem : Cobordism → BoundarySystem}
+    {leftBoundaryHilbert : BoundarySystem → LeftBoundaryHilbert}
+    {rightBoundaryHilbert : BoundarySystem → RightBoundaryHilbert}
+    {leftOperatorAction : LeftOperator → LeftBoundaryHilbert → LeftBoundaryHilbert}
+    {rightOperatorAction : RightOperator → RightBoundaryHilbert → RightBoundaryHilbert}
+    {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
+    {sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop}
+    {closedPairingFinite : Cobordism → Prop}
+    {leftPathLaw : Measure LeftPath}
+    {rightPathLaw : Measure RightPath}
+    {amplitude : Cobordism → Amplitude}
+    {emptyCobordism : Cobordism}
+    {m10Original : UGSM10OriginalConstruction
+      Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
+      LeftPath RightPath LeftBoundaryHilbert RightBoundaryHilbert TensorHilbert
+      BoundaryTensor Amplitude LeftOperator RightOperator
+      ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+      leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
+      rightOperatorAction literalDisjointUnion sourceSystemsDisjoint
+      boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite leftPathLaw
+      rightPathLaw amplitude emptyCobordism}
+    {ParentState : Type*} [MeasurableSpace ParentState]
+    {tensorInnerProduct : TensorHilbert → TensorHilbert → ℂ}
+    {bridge : UGSM9M10FiniteGramBoundaryBridge
+      SourceToken source
+      CutL PreparationL CutAlgebraL CoreL LeftHilbert ReceiptL
+      domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
+      tauLL zetaLL PsiCutL cutInnerProductL leftM9 leftRGP
+      CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
+      domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
+      tauLR zetaLR PsiCutR cutInnerProductR rightM9 rightRGP
+      BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
+      TensorHilbert BoundaryTensor M10Receipt m10Original.hilbertGNSProduct
+      leftBoundaryHilbert rightBoundaryHilbert tensorInnerProduct}
+    {M8LineSectionL M8LineSectionR : Type*}
+    {leftM8M9 : UGSM9M8LineSectionIntertwining SourceToken source
+      CutL PreparationL CoreL M8LineSectionL LeftHilbert ReceiptL
+      JSCutL PsiCutL}
+    {rightM8M9 : UGSM9M8LineSectionIntertwining SourceToken source
+      CutR PreparationR CoreR M8LineSectionR RightHilbert ReceiptR
+      JSCutR PsiCutR}
+    {sameMotherProductPath :
+      UGSM10SameMotherResidualPreservingProductPathLaw
+        SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw}
+
+/-- The original M10 boundary Hilbert readout is the M8 same-cut
+line-section readout. This is derived by composing the M9/M10 boundary
+bridge with the actual M8/M9 vector identity (24.15); it is not a second
+readout-alignment receipt. -/
+theorem leftBoundaryReadoutIsOriginalM8LineSection
+    (boundary : BoundarySystem) :
+    leftBoundaryHilbert boundary =
+      leftM8M9.lineSectionToHilbert
+        (leftM8M9.M8LineSection (bridge.leftBoundaryPreparation boundary)) := by
+  calc
+    leftBoundaryHilbert boundary =
+        PsiCutL (JSCutL (bridge.leftBoundaryPreparation boundary)) :=
+      bridge.leftBoundaryHilbertIsM9Preparation boundary
+    _ = leftM8M9.lineSectionToHilbert
+          (leftM8M9.M8LineSection (bridge.leftBoundaryPreparation boundary)) :=
+      (leftM8M9.sameCutHilbertVector
+        (bridge.leftBoundaryPreparation boundary)).symm
+
+/-- The right factor has the same original M8/M9/M10 readout connection. -/
+theorem rightBoundaryReadoutIsOriginalM8LineSection
+    (boundary : BoundarySystem) :
+    rightBoundaryHilbert boundary =
+      rightM8M9.lineSectionToHilbert
+        (rightM8M9.M8LineSection (bridge.rightBoundaryPreparation boundary)) := by
+  calc
+    rightBoundaryHilbert boundary =
+        PsiCutR (JSCutR (bridge.rightBoundaryPreparation boundary)) :=
+      bridge.rightBoundaryHilbertIsM9Preparation boundary
+    _ = rightM8M9.lineSectionToHilbert
+          (rightM8M9.M8LineSection (bridge.rightBoundaryPreparation boundary)) :=
+      (rightM8M9.sameCutHilbertVector
+        (bridge.rightBoundaryPreparation boundary)).symm
+
+/-- Build the original M9–M10 tensor receiving from the one original M10
+construction and its M9 finite-Gram boundary bridge. The M10 product-GNS
+object is definitionally the same object in both inputs. The cut maps are
+the M9 source-native JSCut maps applied to the bridge's original boundary
+preparations. -/
+def originalTensorProductReceivingOfBoundaryBridge :
+    UGSM9M10OriginalTensorProductReceiving
+      SourceToken source
+      CutL PreparationL CutAlgebraL CoreL LeftHilbert ℂ ReceiptL
+      domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
+      tauLL zetaLL PsiCutL cutInnerProductL leftM9
+      CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
+      domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
+      tauLR zetaLR PsiCutR cutInnerProductR rightM9
+      Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
+      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude
+      LeftOperator RightOperator
+      ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+      leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
+      rightOperatorAction literalDisjointUnion sourceSystemsDisjoint
+      boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite leftPathLaw
+      rightPathLaw amplitude emptyCobordism m10Original ParentState
+      (fun x y => x * y) tensorInnerProduct :=
+  { sameMotherProductPath := sameMotherProductPath
+    leftBoundaryCut := fun boundary =>
+      JSCutL (bridge.leftBoundaryPreparation boundary)
+    rightBoundaryCut := fun boundary =>
+      JSCutR (bridge.rightBoundaryPreparation boundary)
+    leftBoundaryHilbertIsM9Cut := bridge.leftBoundaryHilbertIsM9Preparation
+    rightBoundaryHilbertIsM9Cut := bridge.rightBoundaryHilbertIsM9Preparation
+    tensorInnerProductIsOriginal := bridge.tensorInnerProductIsOriginal
+    leftComponentCut :=
+      JSCutL (bridge.leftBoundaryPreparation
+        (boundarySystem m10Original.independentPair.leftComponent))
+    rightComponentCut :=
+      JSCutR (bridge.rightBoundaryPreparation
+        (boundarySystem m10Original.independentPair.rightComponent))
+    leftComponentBoundaryCutIsIndexed := rfl
+    rightComponentBoundaryCutIsIndexed := rfl }
+
+/-- One same-source receiving object now contains the original M9/M10
+tensor receiving and the two M8-line-section readout identities derived
+from the same M9 boundary bridge. The product is an ordinary dependent
+tuple of the concrete receiving and its two proved compatibility families. -/
+def originalUnifiedReceiving :=
+  (originalTensorProductReceivingOfBoundaryBridge,
+    leftBoundaryReadoutIsOriginalM8LineSection,
+    rightBoundaryReadoutIsOriginalM8LineSection)
+
+end OriginalUnifiedReceiving
+
+end UGSLean.M9M10Unified
