@@ -231,9 +231,7 @@ def a5ActualParentSourceFibreOfSW1D37R3
       ∀ parent, IsFiniteMeasure (originalParentFibre parent))
     (denominatorIsNonzero : ∀ parent, d37R3.contextDenominator parent ≠ 0)
     (originalParentFibreIsD37Measure :
-      ∀ parent, d37R3.sourceFibreMeasure parent = originalParentFibre parent)
-    (normalizedFibreHasMassOne :
-      ∀ parent, d37R3.conditionalKernel parent Set.univ = 1) :
+      ∀ parent, d37R3.sourceFibreMeasure parent = originalParentFibre parent) :
     A5ActualParentSourceFibre Parent ContextCarrier :=
   { originalParentFibre := originalParentFibre
     originalParentFibreFinite := originalParentFibreFinite
@@ -249,7 +247,12 @@ def a5ActualParentSourceFibreOfSW1D37R3
         (congrArg (fun μ : Measure ContextCarrier =>
           (d37R3.contextDenominator parent)⁻¹ • μ)
           (originalParentFibreIsD37Measure parent))
-    normalizedParentSourceMeasureHasMassOne := normalizedFibreHasMassOne }
+    normalizedParentSourceMeasureHasMassOne := by
+      intro parent
+      have hProbability :
+          IsProbabilityMeasure (d37R3.conditionalKernel parent) :=
+        d37R3.conditionalKernelMarkov.isProbabilityMeasure parent
+      exact hProbability.measure_univ }
 
 /-- Exact A5 receiving carrier from the original SW1 weighted mother,
 D37 R3 parent fibre, A7 normalized context fibre, finite A5 fibre wrapper,
@@ -285,8 +288,6 @@ structure A5SW1D37SW3ParentFibreReceiving
       ∀ parent, IsFiniteMeasure (originalParentFibre parent))
     (originalParentFibreIsD37Measure :
       ∀ parent, d37R3.sourceFibreMeasure parent = originalParentFibre parent)
-    (normalizedFibreHasMassOne :
-      ∀ parent, d37R3.conditionalKernel parent Set.univ = 1)
     (contextToPrimitiveMark : ContextCarrier → PrimitiveMark)
     (sw3 :
       UGSLean.SW3.SW3WholeBCompleteKernel Parent Observation PrimitiveMark Destination)
@@ -306,7 +307,7 @@ structure A5SW1D37SW3ParentFibreReceiving
           ((a5ActualParentSourceFibreOfSW1D37R3
             Parent ContextCarrier d37R3 originalParentFibre
             originalParentFibreFinite denominatorIsNonzero
-            originalParentFibreIsD37Measure normalizedFibreHasMassOne).normalizedParentSourceMeasure parent) =
+            originalParentFibreIsD37Measure).normalizedParentSourceMeasure parent) =
           sw3.primitiveEntrance (sw3.internalObservation parent))
     (fullRowIsExactSourcePushforward :
       ∀ parent,
@@ -317,7 +318,7 @@ structure A5SW1D37SW3ParentFibreReceiving
             ((a5ActualParentSourceFibreOfSW1D37R3
               Parent ContextCarrier d37R3 originalParentFibre
               originalParentFibreFinite denominatorIsNonzero
-              originalParentFibreIsD37Measure normalizedFibreHasMassOne).normalizedParentSourceMeasure parent)) where
+              originalParentFibreIsD37Measure).normalizedParentSourceMeasure parent)) where
   a7ContextFibre :
     A7CanonicalContextFibre CanonicalSource ContextCarrier Parent ℝ≥0∞
       (CanonicalSource → ℝ≥0∞) (CanonicalSource → ContextCarrier) masterMeasure
@@ -337,7 +338,7 @@ structure A5SW1D37SW3ParentFibreReceiving
     a5ActualParentSourceFibre =
       a5ActualParentSourceFibreOfSW1D37R3
         Parent ContextCarrier d37R3 originalParentFibre originalParentFibreFinite denominatorIsNonzero
-        originalParentFibreIsD37Measure normalizedFibreHasMassOne
+        originalParentFibreIsD37Measure
   a7NormalizedContextFibreIsSW3PrimitiveEntrance :
     ∀ parent,
       Measure.map contextToPrimitiveMarkProjection
@@ -393,8 +394,6 @@ def a5SW1D37SW3ParentFibreReceivingOfD37
       ∀ parent, IsFiniteMeasure (originalParentFibre parent))
     (originalParentFibreIsD37Measure :
       ∀ parent, d37R3.sourceFibreMeasure parent = originalParentFibre parent)
-    (normalizedFibreHasMassOne :
-      ∀ parent, d37R3.conditionalKernel parent Set.univ = 1)
     (contextToPrimitiveMark : ContextCarrier → PrimitiveMark)
     (sw3 :
       UGSLean.SW3.SW3WholeBCompleteKernel Parent Observation PrimitiveMark Destination)
@@ -413,8 +412,7 @@ def a5SW1D37SW3ParentFibreReceivingOfD37
         Measure.map contextToPrimitiveMark
           ((a5ActualParentSourceFibreOfSW1D37R3
             Parent ContextCarrier d37R3 originalParentFibre
-            originalParentFibreFinite originalParentFibreIsD37Measure
-            normalizedFibreHasMassOne).normalizedParentSourceMeasure parent) =
+            originalParentFibreFinite denominatorIsNonzero originalParentFibreIsD37Measure).normalizedParentSourceMeasure parent) =
           sw3.primitiveEntrance (sw3.internalObservation parent))
     (fullRowIsExactSourcePushforward :
       ∀ parent,
@@ -424,15 +422,13 @@ def a5SW1D37SW3ParentFibreReceivingOfD37
               sw3.completeBorelTransducer (parent, contextToPrimitiveMark point))
             ((a5ActualParentSourceFibreOfSW1D37R3
               Parent ContextCarrier d37R3 originalParentFibre
-              originalParentFibreFinite originalParentFibreIsD37Measure
-              normalizedFibreHasMassOne).normalizedParentSourceMeasure parent)) :
+              originalParentFibreFinite denominatorIsNonzero originalParentFibreIsD37Measure).normalizedParentSourceMeasure parent)) :
     A5SW1D37SW3ParentFibreReceiving CanonicalSource Parent ContextCarrier
       Observation Destination PrimitiveMark masterMeasure parentMeasure
       sw1Context d37R3 parentProjection parentProjectionMeasurable
       parentFibreSourceDomain parentFibreSourceDomainMeasurable
       r3FibreIsExactSW1SourcePushforward denominatorIsNonzero
-      originalParentFibre originalParentFibreFinite originalParentFibreIsD37Measure
-      normalizedFibreHasMassOne contextToPrimitiveMark sw3
+      originalParentFibre originalParentFibreFinite originalParentFibreIsD37Measure contextToPrimitiveMark sw3
       a7KernelIsSW3PrimitiveEntrance a5NormalizedSourcePushforwardIsSW3Entrance
       fullRowIsExactSourcePushforward :=
   { a7ContextFibre :=
@@ -447,7 +443,7 @@ def a5SW1D37SW3ParentFibreReceivingOfD37
     a5ActualParentSourceFibre :=
       a5ActualParentSourceFibreOfSW1D37R3
         Parent ContextCarrier d37R3 originalParentFibre originalParentFibreFinite denominatorIsNonzero
-        originalParentFibreIsD37Measure normalizedFibreHasMassOne
+        originalParentFibreIsD37Measure
     a5FibreIsSameSW1D37R3Fibre := rfl
     a7NormalizedContextFibreIsSW3PrimitiveEntrance := a7KernelIsSW3PrimitiveEntrance
     a5NormalizedParentSourceMeasureIsSW3PrimitiveEntrance :=
