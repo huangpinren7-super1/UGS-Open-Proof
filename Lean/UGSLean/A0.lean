@@ -279,6 +279,15 @@ noncomputable def a0HardCoreStratumMeasure
 noncomputable def a0FactorialWeight (epsilon : ℝ≥0) (n : ℕ) : ℝ≥0 :=
   a0Activity epsilon ^ n / (n.factorial : ℝ≥0)
 
+/-- H1 and the positive finite-radius activity already imply the
+finite original A0 grand-canonical mother measure. -/
+noncomputable def a0RootFinitePositiveOfH1
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) :
+    A0RootPartitionFinitePositive epsilon f0 h1 :=
+  a0RootFinitePositiveOfFactorialMajorant epsilon f0 h1
+    (a0FactorialMajorantSeries_lt_top epsilon f0 h1)
+
+
 /-- Weighted n-stratum of the original grand-canonical source. -/
 noncomputable def a0WeightedStratumMeasure
     (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) (n : ℕ) :
@@ -681,6 +690,47 @@ theorem a0RootPartition_le_factorialMajorant
     rw [a0WeightedStratumMeasure, Measure.smul_apply]
     exact mul_le_mul_left'
       (a0HardCoreStratumMeasure_mass_le epsilon f0 h1 n) _
+
+
+/-- The factorial exponential majorant of the original A0 mother
+measure is finite for every source satisfying H1 and every hard-core
+radius.  Its terms are the exponential-series coefficients for
+x = M₀ ε⁻². -/
+theorem a0FactorialMajorantSeries_lt_top
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) :
+    (∑' n : ℕ, (a0FactorialWeight epsilon n : ℝ≥0∞) *
+      ((a0M0 f0 h1 : ℝ≥0∞) ^ n)) < ∞ := by
+  let x : ℝ≥0 := a0M0 f0 h1 * a0Activity epsilon
+  have hReal : Summable (fun n : ℕ => (x : ℝ) ^ n / (n.factorial : ℝ)) :=
+    Real.summable_pow_div_factorial (x : ℝ)
+  have hNNReal :
+      Summable (fun n : ℕ => x ^ n / (n.factorial : ℝ≥0)) := by
+    apply NNReal.summable_coe.mpr
+    simpa using hReal
+  have hCoeFinite :
+      (∑' n : ℕ, ((x ^ n / (n.factorial : ℝ≥0) : ℝ≥0) : ℝ≥0∞)) ≠ ∞ :=
+    ENNReal.tsum_coe_ne_top_iff_summable.mpr hNNReal
+  calc
+    (∑' n : ℕ, (a0FactorialWeight epsilon n : ℝ≥0∞) *
+        ((a0M0 f0 h1 : ℝ≥0∞) ^ n)) =
+      ∑' n : ℕ, ((x ^ n / (n.factorial : ℝ≥0) : ℝ≥0) : ℝ≥0∞) := by
+        apply tsum_congr
+        intro n
+        have hTerm :
+            a0FactorialWeight epsilon n * (a0M0 f0 h1) ^ n =
+              x ^ n / (n.factorial : ℝ≥0) := by
+          calc
+            a0FactorialWeight epsilon n * (a0M0 f0 h1) ^ n =
+                (a0Activity epsilon ^ n * (a0M0 f0 h1) ^ n) /
+                  (n.factorial : ℝ≥0) := by
+                    rfl
+            _ = ((a0Activity epsilon * a0M0 f0 h1) ^ n) /
+                  (n.factorial : ℝ≥0) := by
+                    rw [← mul_pow]
+            _ = x ^ n / (n.factorial : ℝ≥0) := by
+                    rfl
+        exact_mod_cast hTerm
+    _ < ∞ := lt_top_iff_ne_top.mpr hCoeFinite
 
 
 noncomputable def a0RootFinitePositiveOfFactorialMajorant
