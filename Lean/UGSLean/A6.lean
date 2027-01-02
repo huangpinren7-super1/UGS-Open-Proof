@@ -38,7 +38,6 @@ structure A6FiniteStagePathSystem
       pathExtensionKernel n path =
         Measure.map (fun next => appendNextState n (path,next))
           (completeStageKernel n (lastState n path))
-  pathExtensionKernelMarkov : ∀ n, IsMarkovKernel (pathExtensionKernel n)
   initialCompletePathMeasure : Measure (Path 0)
   initialPathMeasureIsProbability :
     initialCompletePathMeasure Set.univ = 1
@@ -54,8 +53,52 @@ structure A6FiniteStagePathSystem
   finitePathProjectiveCompatibility :
     ∀ m n (h : m ≤ n),
       Measure.map (prefixProjection m n h) (finitePathLaw n) = finitePathLaw m
-  everyFinitePathLawIsProbability :
-    ∀ n, finitePathLaw n Set.univ = 1
+
+namespace A6FiniteStagePathSystem
+
+variable
+    {State : ℕ → Type uX} {Path : ℕ → Type uP}
+    [∀ n, MeasurableSpace (State n)] [∀ n, MeasurableSpace (Path n)]
+    (system : A6FiniteStagePathSystem State Path)
+
+/-- Each lifted path-extension kernel is Markov because it is the
+pushforward of the original complete-stage probability row through the
+measurable append map. -/
+theorem pathExtensionKernelMarkov (n : ℕ) :
+    IsMarkovKernel (system.pathExtensionKernel n) := by
+  refine ⟨fun path => ?_⟩
+  refine ⟨?_⟩
+  rw [system.pathExtensionKernelIsExactFullRowLift n path]
+  rw [Measure.map_apply (system.appendNextStateMeasurable n) MeasurableSet.univ]
+  exact (system.completeStageKernelMarkov n).isProbabilityMeasure
+    (system.lastState n path) |>.measure_univ
+
+/-- Every finite path law remains a probability measure under the
+recursive extension by the full Markov path kernel. -/
+theorem everyFinitePathLawIsProbability :
+    ∀ n, system.finitePathLaw n Set.univ = 1 := by
+  intro n
+  induction n with
+  | zero =>
+      rw [system.finitePathLawZero]
+      exact system.initialPathMeasureIsProbability
+  | succ n ih =>
+      rw [system.finitePathLawSuccessor]
+      rw [system.pathLawExtensionIntegralFormula n (system.finitePathLaw n)
+        Set.univ MeasurableSet.univ]
+      calc
+        (∫⁻ path, system.pathExtensionKernel n path Set.univ
+            ∂system.finitePathLaw n) =
+            ∫⁻ _path, (1 : ℝ≥0∞) ∂system.finitePathLaw n := by
+              apply lintegral_congr
+              intro path
+              exact (system.pathExtensionKernelMarkov n).isProbabilityMeasure
+                path |>.measure_univ
+        _ = system.finitePathLaw n Set.univ := by simp
+        _ = 1 := ih
+
+end A6FiniteStagePathSystem
+
 
 /-- A countable path measure with exactly the prescribed finite marginals. -/
 structure A6CountablePathExtension
