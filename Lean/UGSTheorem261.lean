@@ -28,48 +28,43 @@ open UGSLean.M8
 open UGSLean.M12
 open UGSLean.M9M10Unified
 
-/-- The five original realization outputs named in Theorem 26.1. The type
-parameters are filled by the exact source-indexed chapter receiving objects,
-not by newly introduced theorem propositions. -/
+/-- The five original realization outputs named in Theorem 26.1.
+The first two outputs are projections from one source-indexed M1--M5
+same-source package; the final three are source-indexed original receiving
+objects for M6--M7, M8--M10, and M11--M12. -/
 structure UGSTheorem261FivePartSynthesis
     (SourceToken : Type*)
-    (Part1GeometryAndCausalDiamonds Part2OpticsAndCharacteristicCapCorner
-      Part3BoundaryPhaseSpaceAndNewton Part4AmplitudeHilbertAndFactorization
-      Part5PhysicalTimeAndSpectralStructure :
-        SourceIdentity SourceToken → Type*)
+    (Part12 Part1 Part2 Part3 Part4 Part5 :
+      SourceIdentity SourceToken → Type*)
+    (part1Of : Part12 source → Part1 source)
+    (part2Of : Part12 source → Part2 source)
     (source : SourceIdentity SourceToken) where
-  part1GeometryAndCausalDiamonds :
-    Part1GeometryAndCausalDiamonds source
-  part2OpticsAndCharacteristicCapCorner :
-    Part2OpticsAndCharacteristicCapCorner source
-  part3BoundaryPhaseSpaceAndNewtonCoupling :
-    Part3BoundaryPhaseSpaceAndNewton source
-  part4AmplitudeHilbertAndIndependentFactorization :
-    Part4AmplitudeHilbertAndFactorization source
-  part5PhysicalTimeAndSpectralStructure :
-    Part5PhysicalTimeAndSpectralStructure source
+  originalM1M5SameSourcePackage : Part12 source
+  part1GeometryAndCausalDiamonds : Part1 source :=
+    part1Of originalM1M5SameSourcePackage
+  part2OpticsAndCharacteristicCapCorner : Part2 source :=
+    part2Of originalM1M5SameSourcePackage
+  part3BoundaryPhaseSpaceAndNewtonCoupling : Part3 source
+  part4AmplitudeHilbertAndIndependentFactorization : Part4 source
+  part5PhysicalTimeAndSpectralStructure : Part5 source
 
-/-- Assemble the five outputs from five original source-indexed receiving
-objects. Every component is indexed by the very same SourceIdentity value;
-a component from a different source cannot inhabit the corresponding slot. -/
+/-- Assemble the five conclusions while retaining the exact M1--M5 package
+from which parts 1 and 2 are projected. The caller cannot substitute
+independent part-1 or part-2 values unrelated to that chain. -/
 def ugsTheorem261FivePartSynthesisOfOriginalReceivings
     {SourceToken : Type*}
-    {Part1GeometryAndCausalDiamonds Part2OpticsAndCharacteristicCapCorner
-      Part3BoundaryPhaseSpaceAndNewton Part4AmplitudeHilbertAndFactorization
-      Part5PhysicalTimeAndSpectralStructure :
-        SourceIdentity SourceToken → Type*}
+    {Part12 Part1 Part2 Part3 Part4 Part5 :
+      SourceIdentity SourceToken → Type*}
+    {part1Of : Part12 source → Part1 source}
+    {part2Of : Part12 source → Part2 source}
     (source : SourceIdentity SourceToken)
-    (part1 : Part1GeometryAndCausalDiamonds source)
-    (part2 : Part2OpticsAndCharacteristicCapCorner source)
-    (part3 : Part3BoundaryPhaseSpaceAndNewton source)
-    (part4 : Part4AmplitudeHilbertAndFactorization source)
-    (part5 : Part5PhysicalTimeAndSpectralStructure source) :
-    UGSTheorem261FivePartSynthesis SourceToken
-      Part1GeometryAndCausalDiamonds Part2OpticsAndCharacteristicCapCorner
-      Part3BoundaryPhaseSpaceAndNewton Part4AmplitudeHilbertAndFactorization
-      Part5PhysicalTimeAndSpectralStructure source :=
-  { part1GeometryAndCausalDiamonds := part1
-    part2OpticsAndCharacteristicCapCorner := part2
+    (originalM1M5SameSourcePackage : Part12 source)
+    (part3 : Part3 source)
+    (part4 : Part4 source)
+    (part5 : Part5 source) :
+    UGSTheorem261FivePartSynthesis SourceToken Part12 Part1 Part2 Part3
+      Part4 Part5 part1Of part2Of source :=
+  { originalM1M5SameSourcePackage := originalM1M5SameSourcePackage
     part3BoundaryPhaseSpaceAndNewtonCoupling := part3
     part4AmplitudeHilbertAndIndependentFactorization := part4
     part5PhysicalTimeAndSpectralStructure := part5 }
