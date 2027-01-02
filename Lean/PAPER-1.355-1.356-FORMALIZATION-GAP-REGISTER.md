@@ -478,3 +478,10 @@ No exceptional class, residual payload, source identity or destination is discar
 **UGS-II one-step history/residual totalization.** `UGSII_GlobalHistoryResidualMassConservation` now takes only the original exact admitted history/residual classification as its extra partition input. Its admitted, physical-history, and typed-residual measures are restrictions of one canonical mother measure; destination measure is the pushforward. `historyPlusResidualMotherMass` and `fullDestinationMassEqualsDAll` are derived from measure additivity and pushforward mass preservation. No residual mass is dropped or renormalized.
 
 The cell measurability, pairwise disjointness, exhaustion, original mother measure, and exact history/residual classification remain the source-faithful premises. No new source instance is required. No Lean/Lake compilation is claimed.
+## 35. A0 residual-partition probability ratio — 2027-01-02
+
+`a0ResidualPartition_ratio` is now a theorem. It starts from the original residual measure, which is the restriction of the unnormalized grand-canonical mother measure to the forbidden event. The mother measure's total mass is the original root partition. The vacuum stratum proves this mass is nonzero; `FiniteMeasure.normalize_eq_of_ne_zero` then gives exactly residual mass divided by root mass as the normalized forbidden-event probability.
+
+This is the precise normalized-measure identity used by the original A0 insertion argument (`a0ResidualPartition_ratio`). It is proved on the full measurable forbidden-event class and does not assume any insertion or source-instance receipt.
+
+**Remaining A0.3 boundary.** The universal factorial insertion identity `A0FactorialInsertionIdentityStatement` is still only stated as a proposition/receipt type and has not yet been proved from the finite-stratum expansion, ordered-embedding count, product-measure permutation/Fubini identities, and residual-partition ratio. The present result closes the normalization input only; it must not be reported as completing the factorial insertion identity.
