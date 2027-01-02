@@ -1308,6 +1308,83 @@ noncomputable def a0OrderedInsertionExpectation
     ∂(a0RootProbabilityMeasure epsilon f0 h1 bounds : Measure A0GrandCanonicalSpace)
 
 
+/-- The ordered insertion observable integrated against the unnormalized
+grand-canonical mother measure is the sum of its finite-stratum integrals.
+This is the countable disjoint-union decomposition of the original Sigma
+carrier, with the original factorial weight on each stratum. -/
+noncomputable def a0OrderedInsertionStratumIntegral
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (n h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞) : ℝ≥0∞ :=
+  ∫⁻ configuration in a0HardCoreSet epsilon n,
+    a0OrderedInsertionSum h (a0StratumInjection n configuration) Phi
+    ∂a0OrderedProductMeasure f0 h1 n
+
+theorem a0OrderedInsertionIntegral_eq_tsum_strata
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
+    (hPhi : Measurable Phi) :
+    (∫⁻ configuration, a0OrderedInsertionSum h configuration Phi
+      ∂a0GrandCanonicalMeasure epsilon f0 h1) =
+    ∑' n : ℕ,
+      (a0FactorialWeight epsilon n : ℝ≥0∞) *
+        a0OrderedInsertionStratumIntegral epsilon f0 h1 n h Phi := by
+  rw [a0GrandCanonicalMeasure, lintegral_sum_measure]
+  apply tsum_congr
+  intro n
+  rw [a0WeightedStratumMeasure, lintegral_smul_measure,
+    a0HardCoreStratumMeasure,
+    lintegral_map (a0OrderedInsertionSum_measurable h Phi hPhi)
+      (a0StratumInjection_measurable n)]
+  simp [a0OrderedInsertionStratumIntegral, a0OrderedInsertionSum,
+    a0StratumInjection, smul_eq_mul]
+
+/-- Normalizing the original finite grand-canonical mother source divides
+its nonnegative integral by the original root partition. -/
+theorem a0OrderedInsertionExpectation_eq_invRoot_lintegral
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (bounds : A0RootPartitionFinitePositive epsilon f0 h1)
+    (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
+    (hPhi : Measurable Phi) :
+    a0OrderedInsertionExpectation epsilon f0 h1 bounds h Phi =
+      (a0RootPartition epsilon f0 h1)⁻¹ *
+        ∫⁻ configuration, a0OrderedInsertionSum h configuration Phi
+          ∂a0GrandCanonicalMeasure epsilon f0 h1 := by
+  let mother := a0GrandCanonicalFiniteMeasure epsilon f0 h1 bounds
+  have hMass :
+      (mother.mass : ℝ≥0∞) = a0RootPartition epsilon f0 h1 := by
+    rw [FiniteMeasure.ennreal_mass, a0GrandCanonicalFiniteMeasure_root_mass]
+  have hRootPositive : 0 < a0RootPartition epsilon f0 h1 :=
+    lt_of_lt_of_le ENNReal.zero_lt_one (a0RootPartition_lower epsilon f0 h1)
+  have hMassNeZero : mother.mass ≠ 0 := by
+    intro hzero
+    have hroot : a0RootPartition epsilon f0 h1 = 0 := by
+      rw [← hMass]
+      exact_mod_cast hzero
+    exact (ne_of_gt hRootPositive) hroot
+  have hMotherNeZero : mother ≠ 0 :=
+    (mother.mass_ne_zero_iff).1 hMassNeZero
+  have hNormalize :
+      (mother.normalize : Measure A0GrandCanonicalSpace) =
+        mother.mass⁻¹ • (mother : Measure A0GrandCanonicalSpace) :=
+    mother.toMeasure_normalize_eq_of_ne_zero hMotherNeZero
+  calc
+    a0OrderedInsertionExpectation epsilon f0 h1 bounds h Phi =
+        ∫⁻ configuration, a0OrderedInsertionSum h configuration Phi
+          ∂(mother.normalize : Measure A0GrandCanonicalSpace) := rfl
+    _ = ∫⁻ configuration, a0OrderedInsertionSum h configuration Phi
+          ∂(mother.mass⁻¹ • (mother : Measure A0GrandCanonicalSpace)) := by
+            rw [hNormalize]
+    _ = mother.mass⁻¹ *
+          ∫⁻ configuration, a0OrderedInsertionSum h configuration Phi
+            ∂(mother : Measure A0GrandCanonicalSpace) := by
+          rw [lintegral_smul_measure, smul_eq_mul]
+    _ = (a0RootPartition epsilon f0 h1)⁻¹ *
+          ∫⁻ configuration, a0OrderedInsertionSum h configuration Phi
+            ∂a0GrandCanonicalMeasure epsilon f0 h1 := by
+          rw [← hMass]
+          rfl
+
+
 /-- The zero-particle hard-core stratum is the unique empty configuration. -/
 theorem a0VacuumHardCoreSet (epsilon : ℝ≥0) :
     a0HardCoreSet epsilon 0 = Set.univ := by
