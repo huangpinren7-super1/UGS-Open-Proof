@@ -240,3 +240,10 @@ These are universal measure-theoretic results and require no selected source mod
 **A7 / equation (3.4).** The original statement is an almost-everywhere identity on a genuine triple common-source overlap. `A7RNTripleCocycle` now carries the three pairwise RN density identities and mutual absolute-continuity conditions on the same common-reference restriction. `A7RNTripleCocycle.sourceRNTripleCocycle` derives the multiplicative density law using `MeasureTheory.withDensity_mul₀` and uniqueness of RN densities under a sigma-finite reference measure. It deliberately states `=ᵐ`, not pointwise equality, and excludes directed R3 transitions.
 
 These formalizations target the universal theorem and its exact measure-theoretic domain. They do not instantiate a particular source or chart. No Lean/Lake build is claimed.
+## 30. A6 finite-stage path measure consequences — 2027-01-02
+
+`A6FiniteStagePathSystem.pathExtensionKernelMarkov` is derived from the exact full-row pushforward formula and the complete-stage Markov kernel. `everyFinitePathLawIsProbability` follows inductively from the initial probability law, the extension integral formula and the lifted kernel's Markov property.
+
+The finite-history prefix maps now carry their defining identity, append-restriction and composition laws. `oneStepPrefixMarginal` proves that a one-stage extension pushes back to the previous finite law. `finitePathProjectiveCompatibility` derives every finite-depth projection equality by induction and `Measure.map_map`, rather than taking projective compatibility as a theorem input.
+
+The generic countable-path measure with exact finite marginals remains a separate Ionescu–Tulcea extension output. This A6 proof does not claim to construct it for arbitrary unrelated `Path n` types; the existing D37/UGSCore kernel construction is on the canonical dependent-product path carrier. No Lean/Lake compilation is claimed.
