@@ -380,6 +380,66 @@ theorem a0ResidualPartition_eq_root_event
   rw [a0ResidualPartition, a0ResidualMeasure,
     Measure.restrict_apply_univ hF]
 
+/-- The normalized root probability is the original forbidden-event
+mass divided by the mass of the one unnormalized grand-canonical mother
+measure. This is exactly the finite-measure normalization identity. -/
+theorem a0ResidualPartition_ratio
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (bounds : A0RootPartitionFinitePositive epsilon f0 h1)
+    (F : Set A0Position) (hF : MeasurableSet F) :
+    a0ResidualPartition epsilon f0 h1 F /
+        a0RootPartition epsilon f0 h1 =
+      (a0RootProbabilityMeasure epsilon f0 h1 bounds : Measure
+        A0GrandCanonicalSpace) (a0ForbiddenEvent F) := by
+  let mother := a0GrandCanonicalFiniteMeasure epsilon f0 h1 bounds
+  have hRootMass :
+      (mother.mass : ℝ≥0∞) = a0RootPartition epsilon f0 h1 := by
+    rw [FiniteMeasure.ennreal_mass,
+      a0GrandCanonicalFiniteMeasure_root_mass]
+  have hRootPositive : 0 < a0RootPartition epsilon f0 h1 :=
+    lt_of_lt_of_le zero_lt_one (a0RootPartition_lower epsilon f0 h1)
+  have hMotherMassNonzero : mother.mass ≠ 0 := by
+    intro hzero
+    have hroot : a0RootPartition epsilon f0 h1 = 0 := by
+      rw [← hRootMass]
+      exact_mod_cast hzero
+    exact (ne_of_gt hRootPositive) hroot
+  have hMotherNonzero : mother ≠ 0 :=
+    (mother.mass_ne_zero_iff).1 hMotherMassNonzero
+  have hNormalized := mother.normalize_eq_of_ne_zero hMotherNonzero
+    (a0ForbiddenEvent F)
+  have hNormalizedENN :
+      ((mother.normalize (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) =
+        ((mother.mass⁻¹ * mother (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) := by
+    exact_mod_cast hNormalized
+  have hProbabilityReadout :
+      (a0RootProbabilityMeasure epsilon f0 h1 bounds : Measure
+        A0GrandCanonicalSpace) (a0ForbiddenEvent F) =
+        ((mother.mass⁻¹ * mother (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) := by
+    simpa [a0RootProbabilityMeasure, mother] using hNormalizedENN
+  have hResidual :
+      a0ResidualPartition epsilon f0 h1 F =
+        (mother : Measure A0GrandCanonicalSpace) (a0ForbiddenEvent F) := by
+    rw [a0ResidualPartition_eq_root_event epsilon f0 h1 F
+      (a0ForbiddenEvent_measurable F hF)]
+    rfl
+  have hDivision :
+      mother (a0ForbiddenEvent F) / mother.mass =
+        mother.mass⁻¹ * mother (a0ForbiddenEvent F) := by
+    rw [div_eq_mul_inv, mul_comm]
+  calc
+    a0ResidualPartition epsilon f0 h1 F /
+        a0RootPartition epsilon f0 h1 =
+      ((mother (a0ForbiddenEvent F) / mother.mass : ℝ≥0) : ℝ≥0∞) := by
+        rw [hResidual, ← hRootMass]
+        rfl
+    _ = ((mother.mass⁻¹ * mother (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) := by
+        congr 1
+    _ = (a0RootProbabilityMeasure epsilon f0 h1 bounds : Measure
+          A0GrandCanonicalSpace) (a0ForbiddenEvent F) :=
+      hProbabilityReadout.symm
+
+
 /-- Forbidden events are antitone in the forbidden region. -/
 theorem a0ForbiddenEvent_antitone
     {F F' : Set A0Position} (hFF' : F ⊆ F') :
