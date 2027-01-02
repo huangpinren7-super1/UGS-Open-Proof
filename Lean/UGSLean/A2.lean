@@ -130,6 +130,89 @@ structure A2DisjointBorelSourcePartition
 
 
 
+/-- Construct the exact A2 history/residual partition from two
+measurable, disjoint source preimages whose union is the admitted domain.
+Both branch measures are restrictions of the same original mother measure,
+and the destination measure is the pushforward of the same admitted
+restriction. The two mass-conservation equations are derived, not supplied
+as receipt fields. -/
+def a2DisjointBorelSourcePartitionOfExactPreimages
+    (SourcePoint Destination : Type*)
+    [MeasurableSpace SourcePoint] [MeasurableSpace Destination]
+    [MeasurableSpace A2DestinationStatus]
+    (originalMotherMeasure : Measure SourcePoint)
+    (admittedDomain : Set SourcePoint)
+    (totalDestination : SourcePoint → Destination)
+    (destinationStatus : Destination → A2DestinationStatus)
+    (admittedDomainMeasurable : MeasurableSet admittedDomain)
+    (destinationEvaluationMeasurable : Measurable totalDestination)
+    (destinationStatusMeasurable : Measurable destinationStatus)
+    (activeHistoryPreimage typedResidualPreimage : Set SourcePoint)
+    (activeHistoryPreimageMeasurable : MeasurableSet activeHistoryPreimage)
+    (typedResidualPreimageMeasurable : MeasurableSet typedResidualPreimage)
+    (activeHistoryPreimageIsAdmitted : activeHistoryPreimage ⊆ admittedDomain)
+    (typedResidualPreimageIsAdmitted : typedResidualPreimage ⊆ admittedDomain)
+    (domainIsHistoryOrResidual :
+      ∀ x, x ∈ admittedDomain ↔
+        x ∈ activeHistoryPreimage ∨ x ∈ typedResidualPreimage)
+    (activePreimageResidualPreimagesDisjoint :
+      Disjoint activeHistoryPreimage typedResidualPreimage) :
+    A2DisjointBorelSourcePartition SourcePoint Destination originalMotherMeasure
+      admittedDomain totalDestination destinationStatus := by
+  let admittedSourceMeasure :=
+    Measure.restrict originalMotherMeasure admittedDomain
+  let activeHistorySourceMeasure :=
+    Measure.restrict originalMotherMeasure activeHistoryPreimage
+  let typedResidualSourceMeasure :=
+    Measure.restrict originalMotherMeasure typedResidualPreimage
+  let destinationMeasure :=
+    Measure.map totalDestination admittedSourceMeasure
+  have hDomain :
+      admittedDomain = activeHistoryPreimage ∪ typedResidualPreimage := by
+    ext x
+    exact domainIsHistoryOrResidual x
+  have hMass :
+      activeHistorySourceMeasure Set.univ +
+        typedResidualSourceMeasure Set.univ =
+          admittedSourceMeasure Set.univ := by
+    dsimp [activeHistorySourceMeasure, typedResidualSourceMeasure,
+      admittedSourceMeasure]
+    rw [Measure.restrict_apply_univ, Measure.restrict_apply_univ,
+      Measure.restrict_apply_univ, hDomain]
+    exact (Measure.measure_union activePreimageResidualPreimagesDisjoint
+      typedResidualPreimageMeasurable).symm
+  have hPushforwardMass :
+      destinationMeasure Set.univ = admittedSourceMeasure Set.univ := by
+    dsimp [destinationMeasure]
+    rw [Measure.map_apply destinationEvaluationMeasurable MeasurableSet.univ]
+    simp [admittedSourceMeasure, Measure.restrict_apply_univ]
+  exact
+    { admittedDomainMeasurable := admittedDomainMeasurable
+      destinationEvaluationMeasurable := destinationEvaluationMeasurable
+      destinationStatusMeasurable := destinationStatusMeasurable
+      activeHistoryPreimage := activeHistoryPreimage
+      typedResidualPreimage := typedResidualPreimage
+      activeHistoryPreimageMeasurable := activeHistoryPreimageMeasurable
+      typedResidualPreimageMeasurable := typedResidualPreimageMeasurable
+      activeHistoryPreimageIsAdmitted := activeHistoryPreimageIsAdmitted
+      typedResidualPreimageIsAdmitted := typedResidualPreimageIsAdmitted
+      domainIsHistoryOrResidual := domainIsHistoryOrResidual
+      activeResidualAreDisjoint := by
+        intro x hxActive hxResidual
+        exact (Set.disjoint_left.mp activePreimageResidualPreimagesDisjoint)
+          x hxActive hxResidual
+      admittedSourceMeasure := admittedSourceMeasure
+      activeHistorySourceMeasure := activeHistorySourceMeasure
+      typedResidualSourceMeasure := typedResidualSourceMeasure
+      destinationMeasure := destinationMeasure
+      admittedSourceMeasureIsExactMotherRestriction := rfl
+      activeHistoryMeasureIsExactMotherRestriction := rfl
+      typedResidualMeasureIsExactMotherRestriction := rfl
+      destinationMeasureIsExactAdmittedPushforward := rfl
+      activePlusResidualMassIsAdmittedMass := hMass
+      destinationPushforwardPreservesAdmittedMass := hPushforwardMass }
+
+
 /-- Source/owner/fibre/RN provenance on one fixed primitive mother measure.
 The owner ledger, state-conditioned denominator and RN change of measure are
 all explicit readouts on the same source-point carrier. -/
