@@ -185,16 +185,29 @@ structure A7RNTripleCocycle
     intermediateChartMeasure =
       (Measure.restrict motherReferenceMeasure tripleCommonSourceDomain).withDensity
         (fun x => rhoYZ (transitionXY x))
+  intermediateChartMeasureMutuallyAbsolutelyContinuous :
+    intermediateChartMeasure ≪
+      Measure.restrict motherReferenceMeasure tripleCommonSourceDomain ∧
+    Measure.restrict motherReferenceMeasure tripleCommonSourceDomain ≪
+      intermediateChartMeasure
   /-- The X-chart measure, obtained by applying the X-to-Y RN density to
   the same pulled-back intermediate chart measure. -/
   compositeChartMeasure : Measure ChartX
   compositeChartMeasureIsXYDensity :
     compositeChartMeasure = intermediateChartMeasure.withDensity rhoXY
+  compositeChartMeasureMutuallyAbsolutelyContinuousWithIntermediate :
+    compositeChartMeasure ≪ intermediateChartMeasure ∧
+      intermediateChartMeasure ≪ compositeChartMeasure
   /-- The same X-chart measure, obtained directly from the pulled-back
   Z-chart reference measure by the X-to-Z RN density. -/
   compositeChartMeasureIsXZDensity :
     compositeChartMeasure =
       (Measure.restrict motherReferenceMeasure tripleCommonSourceDomain).withDensity rhoXZ
+  compositeChartMeasureMutuallyAbsolutelyContinuousWithReference :
+    compositeChartMeasure ≪
+      Measure.restrict motherReferenceMeasure tripleCommonSourceDomain ∧
+    Measure.restrict motherReferenceMeasure tripleCommonSourceDomain ≪
+      compositeChartMeasure
 
 namespace A7RNTripleCocycle
 
