@@ -1,5 +1,6 @@
 import Mathlib.Probability.Kernel.Basic
 import UGSLean.MInterfaces
+import UGSLean.M8
 import Mathlib.MeasureTheory.Measure.Prod
 import Mathlib.Analysis.InnerProductSpace.TensorProduct
 import Mathlib.Analysis.InnerProductSpace.Completion
@@ -311,6 +312,178 @@ noncomputable def ugsM10FactorwiseActionOfBoundedComponents
     productOperatorActionIsFactorwise := by
       intro leftOperator rightOperator left right
       simp [ugsM10CanonicalPureTensor, TensorProduct.mapL_tmul] }
+
+
+/-!
+## Build one original M10 witness from the two original M8 multiplier actions
+
+This constructor fixes the factor Hilbert spaces to the exact same-carrier
+physical Hilbert spaces already read by the corresponding M8 components.
+The left/right M10 operator actions are not supplied independently: they
+are the continuous-linear transports of the original M8 bounded
+multipliers.  The product-GNS Hilbert is the canonical completion defined
+above.  All source-specific M10 data (independent pair, same-mother path
+law, product state/GNS data, amplitude factorization, monoidal unit and
+finite-closure trace input) remain explicit inputs.
+-/
+
+/-- The original M10 independent-pair construction whose component Hilbert
+spaces are exactly the two M8 same-carrier Hilbert readouts and whose
+factorwise operators are the continuous-linear transports of the original
+M8 bounded multipliers.  Its product-GNS Hilbert is the canonical Hilbert
+tensor completion of those two M9/M8 carriers. -/
+noncomputable def ugsM10OriginalConstructionOfM8BoundedMultipliers
+    {SourceToken : Type uS} {source : UGSLean.Source.SourceIdentity SourceToken}
+    {LeftCut RightCut : Type*} (leftCut : LeftCut) (rightCut : RightCut)
+    {LeftAdmittedCutStarAlgebra LeftL2TauCompletion LeftMultiplierReceipt
+      : Type*}
+    {leftL2Norm : LeftL2TauCompletion → ℝ}
+    {leftMultiply : LeftAdmittedCutStarAlgebra →
+      LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra}
+    {leftDagger : LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra}
+    {leftUnit : LeftAdmittedCutStarAlgebra}
+    {leftCoreEmbedding : LeftAdmittedCutStarAlgebra → LeftL2TauCompletion}
+    {LeftHilbert LeftHilbertReadoutReceipt : Type*}
+    {leftM8Multipliers :
+      UGSLean.M8.UGSM8OriginalBoundedMultiplierAction SourceToken source
+        LeftCut leftCut LeftAdmittedCutStarAlgebra LeftL2TauCompletion
+        leftL2Norm LeftMultiplierReceipt leftMultiply leftDagger leftUnit
+        leftCoreEmbedding}
+    {leftM8Readout :
+      UGSLean.M8.UGSM8SameCarrierHilbertReadout SourceToken source LeftCut
+        leftCut LeftL2TauCompletion LeftHilbert LeftHilbertReadoutReceipt}
+    [NormedAddCommGroup LeftHilbert] [InnerProductSpace ℂ LeftHilbert]
+    [CompleteSpace LeftHilbert]
+    (leftM8Transport :
+      UGSLean.M8.UGSM8BoundedMultiplierHilbertTransport SourceToken source
+        LeftCut leftCut LeftAdmittedCutStarAlgebra LeftL2TauCompletion
+        leftL2Norm LeftMultiplierReceipt leftMultiply leftDagger leftUnit
+        leftCoreEmbedding LeftHilbert LeftHilbertReadoutReceipt
+        leftM8Multipliers leftM8Readout)
+    {RightAdmittedCutStarAlgebra RightL2TauCompletion RightMultiplierReceipt
+      : Type*}
+    {rightL2Norm : RightL2TauCompletion → ℝ}
+    {rightMultiply : RightAdmittedCutStarAlgebra →
+      RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra}
+    {rightDagger : RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra}
+    {rightUnit : RightAdmittedCutStarAlgebra}
+    {rightCoreEmbedding : RightAdmittedCutStarAlgebra → RightL2TauCompletion}
+    {RightHilbert RightHilbertReadoutReceipt : Type*}
+    {rightM8Multipliers :
+      UGSLean.M8.UGSM8OriginalBoundedMultiplierAction SourceToken source
+        RightCut rightCut RightAdmittedCutStarAlgebra RightL2TauCompletion
+        rightL2Norm RightMultiplierReceipt rightMultiply rightDagger
+        rightUnit rightCoreEmbedding}
+    {rightM8Readout :
+      UGSLean.M8.UGSM8SameCarrierHilbertReadout SourceToken source RightCut
+        rightCut RightL2TauCompletion RightHilbert RightHilbertReadoutReceipt}
+    [NormedAddCommGroup RightHilbert] [InnerProductSpace ℂ RightHilbert]
+    [CompleteSpace RightHilbert]
+    (rightM8Transport :
+      UGSLean.M8.UGSM8BoundedMultiplierHilbertTransport SourceToken source
+        RightCut rightCut RightAdmittedCutStarAlgebra RightL2TauCompletion
+        rightL2Norm RightMultiplierReceipt rightMultiply rightDagger
+        rightUnit rightCoreEmbedding RightHilbert RightHilbertReadoutReceipt
+        rightM8Multipliers rightM8Readout)
+    (Cobordism SourceSystem BoundarySystem DynamicalVariable Receipt
+      LeftPath RightPath BoundaryTensor Amplitude : Type*)
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (ScalarProduct : Amplitude → Amplitude → Amplitude)
+    (unitAmplitude : Amplitude)
+    (admitted : Cobordism → Prop)
+    (sourceSystem : Cobordism → SourceSystem)
+    (boundarySystem : Cobordism → BoundarySystem)
+    (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
+    (rightBoundaryHilbert : BoundarySystem → RightHilbert)
+    (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
+    (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop)
+    (closedPairingFinite : Cobordism → Prop)
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (amplitude : Cobordism → Amplitude) (emptyCobordism : Cobordism)
+    (independentPair :
+      UGSM10OriginalIndependentLiteralDisjointPair Cobordism SourceSystem
+        BoundarySystem DynamicalVariable Receipt admitted sourceSystem
+        boundarySystem literalDisjointUnion sourceSystemsDisjoint
+        boundarySystemsDisjoint noSharedDynamicalVariables
+        noCrossComponentInteraction closedPairingFinite)
+    (sameMotherProductPath :
+      UGSM10SameMotherResidualPreservingProductPathLaw SourceToken ParentState
+        LeftPath RightPath source leftPathLaw rightPathLaw)
+    (ParentState : Type*) [MeasurableSpace ParentState]
+    (boundaryTensor :
+      UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert)
+    (canonicalBoundaryTensorReceipt productStateReceipt
+      productGNSRepresentationReceipt
+      sourceOwnerHistoryAndResidualCarriersNotQuotiented
+      disjointUnionOperatorTensorReceipt finiteClosedPairingTraceMultiplicativity
+      noExtensionToCorrelatedOrInteractingPairs
+      noGeneralUnboundedTraceClassExtension : Receipt)
+    (productNullQuotientOnlyAtRepresentationLevel : Prop)
+    (amplitudeFactorizationOnOriginalPair :
+      amplitude (literalDisjointUnion independentPair.leftComponent
+        independentPair.rightComponent) =
+        ScalarProduct (amplitude independentPair.leftComponent)
+          (amplitude independentPair.rightComponent))
+    (emptyCobordismIsAdmitted : admitted emptyCobordism)
+    (emptyCobordismAmplitudeIsMonoidalUnit :
+      amplitude emptyCobordism = unitAmplitude) :
+    UGSM10OriginalConstruction
+      Cobordism SourceSystem BoundarySystem DynamicalVariable Receipt
+      LeftPath RightPath LeftHilbert RightHilbert
+      (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
+      BoundaryTensor Amplitude LeftAdmittedCutStarAlgebra
+      RightAdmittedCutStarAlgebra
+      [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+      [InnerProductSpace ℂ (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)]
+      [CompleteSpace (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)]
+      ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+      leftBoundaryHilbert rightBoundaryHilbert
+      (fun operator vector => leftM8Transport.leftActionOnHilbert operator vector)
+      (fun operator vector => rightM8Transport.rightActionOnHilbert operator vector)
+      literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+      noSharedDynamicalVariables noCrossComponentInteraction closedPairingFinite
+      leftPathLaw rightPathLaw amplitude emptyCobordism := by
+  let productGNS :=
+    ugsM10OriginalHilbertGNSProductOfCanonicalCompletion
+      LeftHilbert RightHilbert Receipt boundaryTensor
+      canonicalBoundaryTensorReceipt productStateReceipt
+      productGNSRepresentationReceipt
+      sourceOwnerHistoryAndResidualCarriersNotQuotiented
+      productNullQuotientOnlyAtRepresentationLevel
+  let leftAction :
+      LeftAdmittedCutStarAlgebra →
+        LeftHilbert →L[ℂ] LeftHilbert :=
+    fun operator => leftM8Transport.leftActionOnHilbert operator
+  let rightAction :
+      RightAdmittedCutStarAlgebra →
+        RightHilbert →L[ℂ] RightHilbert :=
+    fun operator => rightM8Transport.rightActionOnHilbert operator
+  exact
+    { independentPair := independentPair
+      productPathSystem :=
+        ugsM10OriginalProductPathLawOfComponentLaws
+          LeftPath RightPath leftPathLaw rightPathLaw
+      hilbertGNSProduct := productGNS
+      factorwiseOperatorAction :=
+        ugsM10FactorwiseActionOfBoundedComponents
+          LeftHilbert RightHilbert
+          LeftAdmittedCutStarAlgebra RightAdmittedCutStarAlgebra
+          leftAction rightAction
+      disjointUnionOperatorTensorReceipt :=
+        disjointUnionOperatorTensorReceipt
+      amplitudeFactorizationOnOriginalPair :=
+        amplitudeFactorizationOnOriginalPair
+      emptyCobordismIsAdmitted := emptyCobordismIsAdmitted
+      emptyCobordismAmplitudeIsMonoidalUnit :=
+        emptyCobordismAmplitudeIsMonoidalUnit
+      finiteClosedPairingTraceMultiplicativity :=
+        finiteClosedPairingTraceMultiplicativity
+      noExtensionToCorrelatedOrInteractingPairs :=
+        noExtensionToCorrelatedOrInteractingPairs
+      noGeneralUnboundedTraceClassExtension :=
+        noGeneralUnboundedTraceClassExtension }
+
 
 /-- Original M10 construction on the independent literal-disjoint pair. -/
 structure UGSM10OriginalConstruction
