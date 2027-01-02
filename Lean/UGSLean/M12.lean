@@ -536,4 +536,51 @@ structure UGSM12SameStoneSpectralWindowChain
   allCutoffsUseTheSameStoneGenerator :
     recovery.allCutoffsUseSameStoneGenerator
 
+
+/-- The original M11--M12 source/cut receiving for Theorem 26.1 part 5.
+It keeps the M11 Stone evolution and M12 three-stage LQ5 construction on
+one physical Hilbert and Stone generator, and adds the existing same-Stone
+finite-window/strong-cutoff chain. -/
+structure UGSM11M12OriginalTheorem261Receiving
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cut : Type uC) (cut : Cut)
+    (PhysicalHilbert PhysicalTime UnitaryOperator StoneGenerator
+      M6CapHamiltonian M7PhysicalZero M11Receipt : Type*)
+    (ProjectionValuedMeasure HilbertSpectralMeasure AdmittedCutStarAlgebra
+      L2CutCompletion LeftVonNeumannClosure LorentzianTrace TraceReceipt
+      AdmittedCompatiblePairing : Type*)
+    (m11 : UGSLean.M11.UGSM11OriginalConstruction PhysicalHilbert
+      PhysicalTime UnitaryOperator StoneGenerator M6CapHamiltonian
+      M7PhysicalZero M11Receipt)
+    (m12 : UGSM12OriginalLQ5Construction source Cut cut PhysicalHilbert
+      StoneGenerator ProjectionValuedMeasure HilbertSpectralMeasure
+      AdmittedCutStarAlgebra L2CutCompletion LeftVonNeumannClosure
+      LorentzianTrace TraceReceipt AdmittedCompatiblePairing)
+    (stonePVMOf : StoneGenerator → ProjectionValuedMeasure)
+    (PositiveContractionOperator WindowProjection ContractionOperator : Type*)
+    (semigroup :
+      UGSM12ShiftedPositiveContractionSemigroup PhysicalHilbert StoneGenerator
+        PositiveContractionOperator)
+    (window :
+      ℕ → UGSM12FiniteEnergyWindowSpectralProjection PhysicalHilbert
+        StoneGenerator ProjectionValuedMeasure WindowProjection)
+    (recovery :
+      UGSM12StrongSpectralCutoffRecovery PhysicalHilbert StoneGenerator
+        ProjectionValuedMeasure WindowProjection ContractionOperator) where
+  sameStoneEvolutionReceiving :
+    UGSM11M12SameStoneEvolutionReceiving SourceToken source Cut cut
+      PhysicalHilbert PhysicalTime UnitaryOperator StoneGenerator
+      M6CapHamiltonian M7PhysicalZero M11Receipt ProjectionValuedMeasure
+      HilbertSpectralMeasure AdmittedCutStarAlgebra L2CutCompletion
+      LeftVonNeumannClosure LorentzianTrace TraceReceipt
+      AdmittedCompatiblePairing m11 m12 stonePVMOf
+  sameStoneSpectralWindowChain :
+    UGSM12SameStoneSpectralWindowChain SourceToken source Cut cut
+      PhysicalHilbert StoneGenerator ProjectionValuedMeasure
+      HilbertSpectralMeasure AdmittedCutStarAlgebra L2CutCompletion
+      LeftVonNeumannClosure LorentzianTrace TraceReceipt
+      AdmittedCompatiblePairing PositiveContractionOperator WindowProjection
+      ContractionOperator m12 semigroup window recovery
+
+
 end UGSLean.M12
