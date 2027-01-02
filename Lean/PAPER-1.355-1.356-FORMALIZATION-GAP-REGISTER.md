@@ -381,7 +381,7 @@ The original A2/UGS Theorem 2.2 uses the measurable disjoint decomposition of th
 **New universal constructor:** `a2DisjointBorelSourcePartitionOfExactPreimages` in `UGSLean/A2.lean`.
 - It accepts arbitrary measurable source and destination spaces, one mother measure, an admitted domain, and the two measurable disjoint preimages whose union is exactly that domain.
 - It defines all three source measures as restrictions of the same mother measure and the destination measure as the pushforward of the admitted restriction.
-- It derives `activePlusResidualMassIsAdmittedMass` with `Measure.measure_union`.
+- It derives `activePlusResidualMassIsAdmittedMass` with `MeasureTheory.measure_union`.
 - It derives `destinationPushforwardPreservesAdmittedMass` with `Measure.map_apply` on the universal destination set.
 - No residual branch is discarded or renormalized, and no concrete source model is selected.
 
@@ -397,3 +397,24 @@ The original A8 conclusion is countable additivity on the canonical source quoti
 **New SW5 theorem:** `SW5AllSourceDomainAtParent.D_allIsCountableDestinationMassSum` is no longer an input field. It is proved from `D_allIsAdmittedSourceMass`, the exhaustive disjoint destination-preimage family, and the exact restriction identity for each destination-source measure. The existing A8/SW5 constructors continue to call this theorem through the same field-style projection name; no source denominator or residual mass is changed.
 
 The A0 root finite-mass/exponential-majorant bounds remain distinct quantitative inputs, as in the original paper. Countable additivity itself is no longer assumed as an extra SW5 receipt. No Lean/Lake compilation is claimed.
+
+## 29. A5 probability-row consequences and A7 RN cocycle — 2027-01-02
+
+**A5 / normalized parent fibre inherited from D37.**
+- `a5ActualParentSourceFibreOfSW1D37R3` no longer accepts a separate proof that the normalized parent fibre has mass one. It obtains that fact from `d37R3.conditionalKernelMarkov.isProbabilityMeasure` and `measure_univ`.
+- The redundant `normalizedFibreHasMassOne` parameter was removed from the A5 SW1/D37/SW3 receiving structure and its constructor. The original parent-fibre measure, actual denominator, nonzero-denominator hypothesis, and exact D37 source-fibre equality remain unchanged.
+
+**A5 / complete row probability consequences.**
+- `A5CompleteStageProbabilityRow` no longer takes Markovness, total row mass, finite destination-class mass summation, or physical-subkernel mass bounds as fields.
+- `completeStageKernelMarkov` is proved because the complete row is the pushforward of the normalized D37 parent-source fibre.
+- `completeRowTotalMass` follows from the Markov property.
+- `completeRowMassIsSumOfAllKinds` follows from finite additivity over the finite measurable, pairwise-disjoint and exhaustive destination classes.
+- `physicalSubkernelMassLeOne` and `fullRowIsNotPhysicalConditioning` follow from the exact restriction equation. The physical part remains unnormalized; the complete physical-plus-residual row remains probability one.
+
+**A7 / Theorem 3.2 source-chart RN cocycle.**
+- The original v1.356 equation (3.4) is almost everywhere on a genuine triple overlap. The former pointwise `sourceRNTripleCocycle` structure field was removed.
+- `A7RNTripleCocycle` now carries the three pairwise RN density representations on one and the same triple-overlap restriction of a common reference measure, including the original mutual-absolute-continuity conditions for each chart pair.
+- `A7RNTripleCocycle.sourceRNTripleCocycle` is a theorem. It composes the intermediate density with `MeasureTheory.withDensity_mul₀`, compares it with the direct X-to-Z density, and uses `MeasureTheory.withDensity_eq_iff_of_sigmaFinite` to obtain equality of densities almost everywhere.
+- The conclusion is exactly `rhoXZ =ᵐ[tripleReferenceMeasure] rhoXY * (rhoYZ ∘ transitionXY)`. It is not strengthened to pointwise equality. The construction applies only to invertible same-source chart re-expression on the declared genuine overlap; it does not identify R3 parent-to-child kernels with chart transitions.
+
+These additions formalize universal measure-theoretic consequences under the original hypotheses; no particular chart, source model, parent, or cobordism is instantiated. The explicit common-reference measure is assumed sigma-finite on the declared triple overlap, as required by the RN density uniqueness step. No Lean/Lake compilation is claimed.
