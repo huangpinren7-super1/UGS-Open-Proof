@@ -467,3 +467,14 @@ These edits formalize the definitional owner-once counting and same-mother restr
 **Complete transport measurability.** `A4CompleteBorelHistoryTransport.completeSourceToDestinationMeasurable` is now a theorem: the complete source-to-destination map is the composition of the measurable complete-state generator and measurable destination readout. The duplicated measurability field has been removed.
 
 No exceptional class, residual payload, source identity or destination is discarded; no new physical successor is created. The Borel receipt-set hypothesis remains the original A4 measurability requirement. No Lean/Lake compilation is claimed.
+## 34. D37 R2 and UGS-II global-history measure conservation — 2027-01-02
+
+**D37 R2 cell measures.** `D37R2DisjointBorelPartition.cellMeasure` is now defined as the restriction of the one original mother measure to the selected cell. `cellMeasureIsMotherRestriction` is definitional (`rfl`); it is no longer an independently supplied equality receipt.
+
+**UGS-II countable history/residual refinement.** In `UGSII_CountableHistoryResidualRefinement`, `cellSourceMeasure` is defined by restricting the canonical source measure to each countable destination preimage. `countableMassConservation` is a theorem from measurable, pairwise-disjoint cells exhausting the admitted domain, using `MeasureTheory.measure_iUnion`.
+
+**UGS-II global history/residual ledger.** `UGSII_GlobalHistorySourcePreimageLedger` no longer stores an arbitrary `nuAlpha` family or its restriction identities; `nuAlpha` is a canonical restriction definition. `nuComplete` is the exact admitted-domain restriction, no longer a separately supplied measure/receipt. From countable additivity and the exhaustive active/residual index partition, `completeMeasureIsActivePlusResidual` is proved on every measurable source set. The active/residual component measures remain the original countable cell sums.
+
+**UGS-II one-step history/residual totalization.** `UGSII_GlobalHistoryResidualMassConservation` now takes only the original exact admitted history/residual classification as its extra partition input. Its admitted, physical-history, and typed-residual measures are restrictions of one canonical mother measure; destination measure is the pushforward. `historyPlusResidualMotherMass` and `fullDestinationMassEqualsDAll` are derived from measure additivity and pushforward mass preservation. No residual mass is dropped or renormalized.
+
+The cell measurability, pairwise disjointness, exhaustion, original mother measure, and exact history/residual classification remain the source-faithful premises. No new source instance is required. No Lean/Lake compilation is claimed.
