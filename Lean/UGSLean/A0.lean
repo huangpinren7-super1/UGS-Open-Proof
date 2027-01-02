@@ -1319,51 +1319,6 @@ noncomputable def a0OrderedInsertionStratumIntegral
     a0OrderedInsertionSum h (a0StratumInjection n configuration) Phi
     ∂a0OrderedProductMeasure f0 h1 n
 
-/-- On the (h+m)-particle stratum, summing over all ordered injections
-multiplies the fixed-injection Fubini integral by the exact falling-factorial
-number of ordered distinct labels. -/
-theorem a0OrderedInsertionStratumIntegral_eq_count_mul_fiber
-    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
-    (m h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
-    (hPhi : Measurable Phi) :
-    a0OrderedInsertionStratumIntegral epsilon f0 h1 (h + m) h Phi =
-      (a0OrderedDistinctLabelCount m h : ℝ≥0∞) *
-        (∫⁻ inserted in a0HardCoreSet epsilon h,
-          Phi inserted *
-            a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
-          ∂a0OrderedProductMeasure f0 h1 h) := by
-  classical
-  let indicesType := A0OrderedInsertionIndices h (h + m)
-  let μ := a0OrderedProductMeasure f0 h1 (h + m)
-  have hIndexMeas :
-      ∀ indices : indicesType, Measurable (fun configuration : A0FiniteConfiguration (h + m) =>
-        Phi (a0InsertionTuple h (h + m) configuration indices)) := by
-    intro indices
-    exact hPhi.comp (a0InsertionTuple_measurable h (h + m) indices)
-  rw [a0OrderedInsertionStratumIntegral, a0OrderedInsertionSum]
-  rw [MeasureTheory.lintegral_finsetSum Finset.univ (fun indices _ => hIndexMeas indices)]
-  calc
-    (∑ indices : indicesType,
-        ∫⁻ configuration in a0HardCoreSet epsilon (h + m),
-          Phi (a0InsertionTuple h (h + m) configuration indices)
-          ∂μ) =
-      ∑ indices : indicesType,
-        (∫⁻ inserted in a0HardCoreSet epsilon h,
-          Phi inserted *
-            a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
-          ∂a0OrderedProductMeasure f0 h1 h) := by
-            apply Finset.sum_congr rfl
-            intro indices hindices
-            exact a0InsertionFixedStratumFubini epsilon f0 h1 h m indices Phi hPhi
-    _ = (a0OrderedDistinctLabelCount m h : ℝ≥0∞) *
-        (∫⁻ inserted in a0HardCoreSet epsilon h,
-          Phi inserted *
-            a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
-          ∂a0OrderedProductMeasure f0 h1 h) := by
-            rw [← a0OrderedInsertionIndices_count m h]
-            simp [Fintype.sum_const, nsmul_eq_mul]
-
-
 theorem a0OrderedInsertionIntegral_eq_tsum_strata
     (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
     (h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
@@ -1802,6 +1757,51 @@ theorem a0InsertionActivityFactorialCancellation
   rw [← hfactorial, pow_add]
   field_simp [Nat.factorial_ne_zero]
   ring
+
+
+/-- On the (h+m)-particle stratum, summing over all ordered injections
+multiplies the fixed-injection Fubini integral by the exact falling-factorial
+number of ordered distinct labels. -/
+theorem a0OrderedInsertionStratumIntegral_eq_count_mul_fiber
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (m h : ℕ) (Phi : A0FiniteConfiguration h → ℝ≥0∞)
+    (hPhi : Measurable Phi) :
+    a0OrderedInsertionStratumIntegral epsilon f0 h1 (h + m) h Phi =
+      (a0OrderedDistinctLabelCount m h : ℝ≥0∞) *
+        (∫⁻ inserted in a0HardCoreSet epsilon h,
+          Phi inserted *
+            a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
+          ∂a0OrderedProductMeasure f0 h1 h) := by
+  classical
+  let indicesType := A0OrderedInsertionIndices h (h + m)
+  let μ := a0OrderedProductMeasure f0 h1 (h + m)
+  have hIndexMeas :
+      ∀ indices : indicesType, Measurable (fun configuration : A0FiniteConfiguration (h + m) =>
+        Phi (a0InsertionTuple h (h + m) configuration indices)) := by
+    intro indices
+    exact hPhi.comp (a0InsertionTuple_measurable h (h + m) indices)
+  rw [a0OrderedInsertionStratumIntegral, a0OrderedInsertionSum]
+  rw [MeasureTheory.lintegral_finsetSum Finset.univ (fun indices _ => hIndexMeas indices)]
+  calc
+    (∑ indices : indicesType,
+        ∫⁻ configuration in a0HardCoreSet epsilon (h + m),
+          Phi (a0InsertionTuple h (h + m) configuration indices)
+          ∂μ) =
+      ∑ indices : indicesType,
+        (∫⁻ inserted in a0HardCoreSet epsilon h,
+          Phi inserted *
+            a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
+          ∂a0OrderedProductMeasure f0 h1 h) := by
+            apply Finset.sum_congr rfl
+            intro indices hindices
+            exact a0InsertionFixedStratumFubini epsilon f0 h1 h m indices Phi hPhi
+    _ = (a0OrderedDistinctLabelCount m h : ℝ≥0∞) *
+        (∫⁻ inserted in a0HardCoreSet epsilon h,
+          Phi inserted *
+            a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
+          ∂a0OrderedProductMeasure f0 h1 h) := by
+            rw [← a0OrderedInsertionIndices_count m h]
+            simp [Fintype.sum_const, nsmul_eq_mul]
 
 
 /-- Ordered pair index with the distinct-label condition retained in its type. -/
