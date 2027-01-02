@@ -674,7 +674,6 @@ insertion measure, rather than to an independently named target measure. -/
 structure A3FreshOwnerJointFactorialLawAtA0Source
     (OwnerIndex : Type uI) (ownerMark : OwnerIndex → A0Mark)
     (epsilon : ℝ≥0) (source : A0OriginalSourceDatum)
-    (bounds : A0RootPartitionFinitePositive epsilon source.density source.density_h1)
     (h : ℕ) [MeasurableSpace OwnerIndex]
     [MeasurableSpace (A3DistinctFreshOwnerTuple OwnerIndex h)] where
   jointLaw : A3FreshOwnerJointFactorialLaw OwnerIndex ownerMark h
@@ -699,8 +698,6 @@ structure A3A1OwnerOnceSourceIntegrationWithA0
       ChronologyPayload InsertionProvenance AliasPayload IncidencePayload
       OwnerIndex OccurrenceIndex AliasIndex IncidenceIndex)
     (epsilon : ℝ≥0) (primitiveSource : A0OriginalSourceDatum)
-    (bounds : A0RootPartitionFinitePositive epsilon
-      primitiveSource.density primitiveSource.density_h1)
     [MeasurableSpace OwnerIndex] [MeasurableSpace OccurrenceIndex]
     [∀ h : ℕ, MeasurableSpace (A3DistinctFreshOwnerTuple OwnerIndex h)] where
   ownerOnceLedger :
@@ -710,11 +707,13 @@ structure A3A1OwnerOnceSourceIntegrationWithA0
       IncidencePayload OwnerIndex OccurrenceIndex AliasIndex IncidenceIndex registry
   originalA0FactorialInsertionIdentity :
     A0FactorialInsertionIdentityReceipt epsilon primitiveSource.density
-      primitiveSource.density_h1 bounds
+      primitiveSource.density_h1
+      (a0RootFinitePositiveOfH1 epsilon primitiveSource.density
+        primitiveSource.density_h1)
   sourceIndexedJointFactorialLaw :
     ∀ h, A3FreshOwnerJointFactorialLawAtA0Source OwnerIndex
       (fun owner => (registry.owners owner).provenance.primitiveMark)
-      epsilon primitiveSource bounds h
+      epsilon primitiveSource h
 
 /-- A1-provenance owner-once constructor with the original A0 parameters
 made explicit.  It assembles the registry ledger and retains, at every
@@ -732,10 +731,10 @@ noncomputable def a3OwnerOnceLedgerOfA1ProvenanceAtA0Source
     (chronologyStage : ChronologyPayload → ℕ)
     (epsilon : ℝ≥0) (hepsilon : epsilon ≠ 0)
     (primitiveSource : A0OriginalSourceDatum)
-    (bounds : A0RootPartitionFinitePositive epsilon
-      primitiveSource.density primitiveSource.density_h1)
     (factorialIdentity : A0FactorialInsertionIdentityReceipt epsilon
-      primitiveSource.density primitiveSource.density_h1 bounds)
+      primitiveSource.density primitiveSource.density_h1
+      (a0RootFinitePositiveOfH1 epsilon primitiveSource.density
+        primitiveSource.density_h1))
     (provenance :
       A3A1OwnerRegistryProvenanceCore SourceToken sourceIdentity OwnerToken
         OccurrenceToken GenealogyPayload SourceFamily InsertionPath CoordinateSlot
@@ -762,14 +761,14 @@ noncomputable def a3OwnerOnceLedgerOfA1ProvenanceAtA0Source
       ∀ h, A3FreshOwnerJointFactorialLawAtA0Source OwnerIndex
         (fun owner =>
           (provenance.registry.owners owner).provenance.primitiveMark)
-        epsilon primitiveSource bounds h) :
+        epsilon primitiveSource h) :
     A3A1OwnerOnceSourceIntegrationWithA0 SourceToken sourceIdentity
       OwnerToken OccurrenceToken GenealogyPayload
       (A3OwnerEntryProvenance SourceToken SourceFamily InsertionPath CoordinateSlot)
       OccurrencePayload ChronologyPayload chronologyStage
       InsertionProvenance AliasPayload IncidencePayload
       OwnerIndex OccurrenceIndex AliasIndex IncidenceIndex provenance.registry
-      epsilon primitiveSource bounds := by
+      epsilon primitiveSource := by
   have hledger :=
     a3OwnerOnceLedgerOfA1Provenance chronologyStage provenance
       singletonProjectionMeasurable occurrenceOwnerMeasurable
@@ -801,8 +800,6 @@ noncomputable def a3OwnerOnceLedgerOfCanonicalA1LiftPoint
     (chronologyStage : ChronologyPayload → ℕ)
     (epsilon : ℝ≥0) (hepsilon : epsilon ≠ 0)
     (primitiveSource : A0OriginalSourceDatum)
-    (bounds : A0RootPartitionFinitePositive epsilon
-      primitiveSource.density primitiveSource.density_h1)
     [MeasurableSpace OwnerIndex] [MeasurableSpace OccurrenceIndex]
     [∀ h : ℕ, MeasurableSpace (A3DistinctFreshOwnerTuple OwnerIndex h)]
     [MeasurableSpace
@@ -829,7 +826,9 @@ noncomputable def a3OwnerOnceLedgerOfCanonicalA1LiftPoint
         (fun n configuration => (⟨n, configuration⟩ : A0GrandCanonicalSpace))
         (fun _ =>
           A0FactorialInsertionIdentityReceipt epsilon primitiveSource.density
-            primitiveSource.density_h1 bounds))
+            primitiveSource.density_h1
+            (a0RootFinitePositiveOfH1 epsilon primitiveSource.density
+              primitiveSource.density_h1)))
     (omega : A0GrandCanonicalSpace)
     (singletonProjectionMeasurable :
       Measurable (a3OwnerOfSingletonTuple :
@@ -856,7 +855,7 @@ noncomputable def a3OwnerOnceLedgerOfCanonicalA1LiftPoint
         (fun owner =>
           (((lift.markedSourceLift omega).ownerProvenance.registry.owners owner)
             .provenance.primitiveMark))
-        epsilon primitiveSource bounds h) :
+        epsilon primitiveSource h) :
     A3A1OwnerOnceSourceIntegrationWithA0 SourceToken sourceIdentity
       OwnerToken OccurrenceToken GenealogyPayload
       (A3OwnerEntryProvenance SourceToken SourceFamily InsertionPath CoordinateSlot)
@@ -864,9 +863,9 @@ noncomputable def a3OwnerOnceLedgerOfCanonicalA1LiftPoint
       InsertionProvenance AliasPayload IncidencePayload
       OwnerIndex OccurrenceIndex AliasIndex IncidenceIndex
       (lift.markedSourceLift omega).ownerProvenance.registry
-      epsilon primitiveSource bounds := by
+      epsilon primitiveSource := by
   exact a3OwnerOnceLedgerOfA1ProvenanceAtA0Source
-    chronologyStage epsilon hepsilon primitiveSource bounds
+    chronologyStage epsilon hepsilon primitiveSource
     (lift.factorialInsertionLaw 0)
     (lift.markedSourceLift omega).ownerProvenance
     singletonProjectionMeasurable occurrenceOwnerMeasurable
