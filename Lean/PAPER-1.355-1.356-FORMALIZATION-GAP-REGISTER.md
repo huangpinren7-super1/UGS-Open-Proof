@@ -242,3 +242,31 @@ Extended M9M10RGPBridge.lean with UGSM9M10OriginalPairPreparationMaps and the co
 **Precise remaining join:** these are now concrete pair-indexed boundary-occurrence maps into the admitted M9 preparation class, but the existing generic UGSM9M10FiniteGramBoundaryBridge still asks for maps on arbitrary BoundarySystem families. To lift from the original pair to finite families, each family member must remain indexed by its own original M10 pair/component rather than by a bare boundary value. In addition, the current M10 receiving's boundary readout is still stated through leftBoundaryCut/rightBoundaryCut; the source-side equality identifying those readouts with JSCutL(leftM9Preparation) and JSCutR(rightM9Preparation) must be connected through the original same-cut M8/M9 intertwining. The map objects alone do not prove that Hilbert-readout identity, and no finite-sum isometry is claimed yet.
 
 No M9 or M10 theorem is reproved, no new physical assumption or strict-positivity requirement is introduced, and Theorem 26.1 remains unregistered as complete. No Lean build or compilation was run.
+
+
+## 22. M8/M9 Hilbert readout on original M10 pair-indexed finite families — 2027-01-02
+
+The original M8/M9 line-section record in M9.lean now exposes the vector identity from paper (24.15) directly:
+- lineSectionToHilbert (M8LineSection preparation) = existingCutRepresentation (JSCut preparation);
+- existingCutRepresentationIsPsiCut identifies the existing cut representation with the original M9 map PsiCut;
+- sameCutHilbertVector derives the concrete Hilbert-vector equality, while the old source/naturality receipt remains separately stored as sameCutVectorIntertwiningReceipt.
+
+Added the OriginalM10PairFamily receiving in M9M10RGPBridge.lean. Its finite family is Fin n-indexed by actual UGSM10OriginalIndependentLiteralDisjointPair witnesses, not bare boundary-system values. At each index:
+- the left/right M10 components are sent into the corresponding M9 admitted preparation classes by the pair-indexed maps from Section 21;
+- their M9 admittedness is derived from the original pair's leftIsAdmitted and rightIsAdmitted;
+- the M8 line-section and Hilbert-readout maps are tied by exact function equalities to the original M10 boundarySystem, leftBoundaryHilbert, and rightBoundaryHilbert maps. These are equality-level map identifications, not generic Receipt fields; they are reflexive when the M8/M9 structure is instantiated with these original M10 readout maps.
+
+From the M8/M9 vector identity (24.15), the code derives both component equations:
+\[
+\begin{aligned}
+\mathrm{leftBoundaryHilbert}(\mathrm{boundarySystem}(M_i))
+ &=\Psi_L(J_{s,\Sigma,L}(M_i)),\\
+\mathrm{rightBoundaryHilbert}(\mathrm{boundarySystem}(N_i))
+ &=\Psi_R(J_{s,\Sigma,R}(N_i)).
+\end{aligned}
+\]
+The original M9 R/G/P finite Gram matrices on the indexed component families are then shown entrywise equal to the corresponding M10 boundary-Hilbert inner-product matrices, using reflection gluing, the original scalar-to-\tau_L exchange, and the existing cut-core trace isometry. Finally, their entrywise product is identified with the M10 pure-tensor Gram matrix by the original elementary-tensor inner-product law.
+
+**Exact remaining boundary:** this is the pairwise finite-Gram receiving on original pair-indexed generators. The finite-sum sesquilinear-form equality, converse positive-semidefinite null implication, algebraic zero-norm quotient isometry, density/completion into the full product-GNS Hilbert space, and factorwise operator intertwining are not yet constructed. The map-alignment equalities in the pair-family receiver must be inhabited by the actual same-cut M8/M9 instance; the code makes them explicit and usable rather than hiding them in a receipt. Theorem 26.1 remains unregistered as complete.
+
+No M1–M7 or M11–M12 theorem is reworked. No M9/M10 theorem is reproved, no new physical assumption or strict-positivity requirement is introduced, and no Lean build or compilation was run.
