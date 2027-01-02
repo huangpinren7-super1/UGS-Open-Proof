@@ -109,17 +109,14 @@ theorem UGSM9M8LineSectionIntertwining.sameCutHilbertVector
 
 structure UGSM9OriginalRealityReflectionGram
     (SourceToken : Type uS) (source : SourceIdentity SourceToken)
-    (Cut Preparation CutAlgebra Scalar FiniteAdmittedFamily CoefficientVector Receipt : Type*)
+    (Cut Preparation CutAlgebra Scalar : Type*)
     (domain : UGSM9OriginalPreparationDomain SourceToken source Cut Preparation CutAlgebra)
     (zetaL : Preparation → Scalar)
     (scalarConjugate : Scalar → Scalar) where
+  /-- The original M9 reality law on every admitted preparation. -/
   originalRealityDagger :
     ∀ preparation, domain.admitted preparation →
       zetaL (domain.daggerPreparation preparation) = scalarConjugate (zetaL preparation)
-  everyFiniteAdmittedGramSemidefinite :
-    ∀ family : FiniteAdmittedFamily, ∀ coefficients : CoefficientVector, Receipt
-  nonzeroNullPreparationsPermitted : Receipt
-  noStrictPositiveDefinitenessAssumed : Receipt
 
 structure UGSM9QuantumNullQuotient
     (SourceToken : Type uS) (source : SourceIdentity SourceToken)
@@ -199,8 +196,7 @@ structure UGSM9OriginalConstruction
       PsiCut
   realityReflectionGram :
     UGSM9OriginalRealityReflectionGram SourceToken source Cut Preparation
-      CutAlgebra Scalar FiniteAdmittedFamily CoefficientVector Receipt
-      domain zetaL scalarConjugate
+      CutAlgebra Scalar domain zetaL scalarConjugate
   quantumNullQuotient :
     UGSM9QuantumNullQuotient SourceToken source Cut CutAlgebra HilbertVector
       NullIdeal Receipt tauLSquareZero PsiKernel
@@ -318,12 +314,11 @@ nonzero null vectors remain allowed and no strict positive-definiteness
 claim is introduced. -/
 def ugsM9OriginalRGPStatementOfReflectionGram
     (SourceToken : Type*) (source : SourceIdentity SourceToken)
-    (Cut Preparation CutAlgebra FiniteAdmittedFamily CoefficientVector Receipt : Type*)
+    (Cut Preparation CutAlgebra : Type*)
     (domain : UGSM9OriginalPreparationDomain SourceToken source Cut Preparation CutAlgebra)
     (zetaL : Preparation → ℂ)
     (realityGram : UGSM9OriginalRealityReflectionGram SourceToken source
-      Cut Preparation CutAlgebra ℂ FiniteAdmittedFamily CoefficientVector Receipt
-      domain zetaL star)
+      Cut Preparation CutAlgebra ℂ domain zetaL star)
     (gramWitness :
       ∀ n : ℕ, ∀ family : Fin n → Preparation,
         (∀ i, domain.admitted (family i)) →
@@ -364,8 +359,7 @@ assumed. -/
 def ugsM9OriginalRGPStatementOfCutPairingRepresentation
     (SourceToken : Type*)
     (source : UGSLean.Source.SourceIdentity SourceToken)
-    (Cut Preparation CutAlgebra FinitePairingCutCore HilbertVector
-      FiniteAdmittedFamily CoefficientVector Receipt : Type*)
+    (Cut Preparation CutAlgebra FinitePairingCutCore HilbertVector Receipt : Type*)
     [NormedAddCommGroup HilbertVector]
     [InnerProductSpace ℂ HilbertVector]
     (domain : UGSM9OriginalPreparationDomain
@@ -385,8 +379,7 @@ def ugsM9OriginalRGPStatementOfCutPairingRepresentation
     (cutInnerProductIsExistingHilbertInner :
       ∀ x y, cutInnerProduct x y = inner ℂ x y)
     (realityGram : UGSM9OriginalRealityReflectionGram
-      SourceToken source Cut Preparation CutAlgebra ℂ FiniteAdmittedFamily
-      CoefficientVector Receipt domain zetaL star)
+      SourceToken source Cut Preparation CutAlgebra ℂ domain zetaL star)
     (nonzeroNullPreparationsArePermitted
       noStrictPositiveDefinitenessRequirement
       nullQuotientIsOnlyAtHilbertRepresentationLevel : Prop) :
