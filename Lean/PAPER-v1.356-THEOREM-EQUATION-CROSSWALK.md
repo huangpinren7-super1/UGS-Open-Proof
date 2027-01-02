@@ -254,3 +254,8 @@ The generic countable-path measure with exact finite marginals remains a separat
 **A1.** The exact marked-source measure is a pushforward of the A0 mother measure and the primitive projection retracts the mark-lift. `a1MarkedSourceMeasureFrom_primitiveMarginal` derives the original primitive marginal by `Measure.map_map` and `Measure.map_id`. The generic and fixed A1 source structures no longer store primitive-marginal receipts; the equations are derived namespace theorems. The fixed A1 structure also no longer takes a separate root-bounds field and uses A0's H1-derived finite-root theorem.
 
 The original A0.3 factorial-insertion identity is not replaced by this marginal argument; it remains a separate theorem input. No concrete source density or source instance is required. No Lean/Lake compilation is claimed.
+## 32. A3 owner-once and same-mother measure definitions — 2027-01-02
+
+`A3OwnerOnceSourceIntegration.sourceIntegrationCount` is now the definition that assigns one first-insertion charge to each registered owner; `everyPrimitiveOwnerIntegratedExactlyOnce` is proved by `rfl`. `freshOwnerSourceMeasure` is defined as restriction of the one owner-source measure to the first-insertion generation domain, so its former equality receipt is now a definitional theorem. Registry chronology, disjoint/exhaustive fresh-owner domains, occurrence-owner and alias incidence, source identity, and primitive-mark measurability remain the substantive A3 inputs.
+
+The A3 original-source joint factorial receiving no longer accepts a separate A0 root-finiteness parameter. It uses the A0 H1-derived `a0RootFinitePositiveOfH1` result. The original test-function factorial-insertion identity remains separate and is not inferred from the finite-root bound.
