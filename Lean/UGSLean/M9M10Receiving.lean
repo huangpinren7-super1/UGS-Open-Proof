@@ -472,6 +472,50 @@ theorem originalM10FactorwiseAction_intertwinesFiniteTensor
     Finsupp.linearCombination_apply, productCutVector,
     m10Original.factorwiseOperatorAction.productOperatorActionIsFactorwise]
 
+/-- The algebraic tensor map on all pairs of component M9 Hilbert
+vectors, not merely boundary-labelled vectors. -/
+noncomputable def originalM10ComponentFiniteTensorLinearMap :
+    (LeftHilbert × RightHilbert →₀ ℂ) →ₗ[ℂ] TensorHilbert :=
+  Finsupp.linearCombination ℂ
+    (fun pair =>
+      m10Original.hilbertGNSProduct.pureTensor pair.1 pair.2)
+
+/-- The finite algebraic tensor map after applying the two original
+component operator actions. -/
+noncomputable def originalM10ComponentFactorwiseFiniteTensorLinearMap
+    (leftOperator : LeftOperator) (rightOperator : RightOperator) :
+    (LeftHilbert × RightHilbert →₀ ℂ) →ₗ[ℂ] TensorHilbert :=
+  Finsupp.linearCombination ℂ
+    (fun pair =>
+      m10Original.hilbertGNSProduct.pureTensor
+        (leftOperatorAction leftOperator pair.1)
+        (rightOperatorAction rightOperator pair.2)
+
+/-- The component product-GNS finite tensor core is dense in the full
+M10 product-GNS Hilbert, exactly by the pure-tensor completion field in
+the original M10 construction. -/
+theorem originalM10ComponentFiniteTensorMap_dense :
+    DenseRange originalM10ComponentFiniteTensorLinearMap := by
+  simpa [originalM10ComponentFiniteTensorLinearMap] using
+    m10Original.hilbertGNSProduct.pureTensorSpanDense
+
+/-- The M10 product operator intertwines with the two original component
+operators on every finite algebraic tensor, proving (24.34) on the dense
+algebraic core of the full product-GNS Hilbert. -/
+theorem originalM10FactorwiseAction_intertwinesComponentFiniteTensor
+    (leftOperator : LeftOperator) (rightOperator : RightOperator)
+    (coefficients : LeftHilbert × RightHilbert →₀ ℂ) :
+    m10Original.factorwiseOperatorAction.productOperatorAction
+        leftOperator rightOperator
+        (originalM10ComponentFiniteTensorLinearMap coefficients) =
+      originalM10ComponentFactorwiseFiniteTensorLinearMap
+        leftOperator rightOperator coefficients := by
+  classical
+  simp [originalM10ComponentFiniteTensorLinearMap,
+    originalM10ComponentFactorwiseFiniteTensorLinearMap,
+    Finsupp.linearCombination_apply,
+    m10Original.factorwiseOperatorAction.productOperatorActionIsFactorwise]
+
 end OriginalReceiving
 
 end UGSLean.M9M10Receiving
