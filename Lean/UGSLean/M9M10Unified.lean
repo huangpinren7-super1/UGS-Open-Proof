@@ -67,7 +67,7 @@ variable
       PsiCutR cutInnerProductR}
     {rightRGP : UGSM9OriginalRGPStatement SourceToken source
       CutR PreparationR CutAlgebraR domainR zetaLR}
-    {BoundarySystem TensorHilbert BoundaryTensor M10Receipt : Type*}
+    {BoundarySystem TensorHilbert BoundaryTensor : Type*}
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
     {Cobordism SourceSystem DynamicalVariable ReceiptM
@@ -111,7 +111,7 @@ variable
       domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
       tauLR zetaLR PsiCutR cutInnerProductR rightM9 rightRGP
       BoundarySystem LeftHilbert RightHilbert
-      TensorHilbert BoundaryTensor M10Receipt m10Original.hilbertGNSProduct
+      TensorHilbert BoundaryTensor ReceiptM m10Original.hilbertGNSProduct
       leftBoundaryHilbert rightBoundaryHilbert tensorInnerProduct}
     {M8LineSectionL M8LineSectionR : Type*}
     {leftM8M9 : UGSM9M8LineSectionIntertwining SourceToken source
@@ -321,7 +321,7 @@ def originalUnifiedReceivingOfM8BoundedM10Construction
         tauLR zetaLR PsiCutR cutInnerProductR rightM9 rightRGP
         BoundarySystem
         (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
-        BoundaryTensor M10Receipt m10Source.hilbertGNSProduct
+        BoundaryTensor ReceiptM m10Source.hilbertGNSProduct
         leftBoundaryHilbert rightBoundaryHilbert (fun x y => inner x y))
     (sameMotherProductPathSource :
       UGSM10SameMotherResidualPreservingProductPathLaw
