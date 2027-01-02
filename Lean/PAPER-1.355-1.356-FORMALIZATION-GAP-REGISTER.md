@@ -345,3 +345,33 @@ This increment follows the original product-GNS and operator statements in paper
 The constructor deliberately leaves the original product-state and GNS receipts, the source/owner/history/residual preservation input, and the selected boundary tensor explicit. The full `UGSM10OriginalConstruction` still additionally requires an actual original independent pair, same-mother product-path law, component boundary/operator maps, amplitude factorization, empty-cobordism unit and finite-closure trace-multiplicativity input. This increment does not manufacture those model-specific inhabitants, nor does it prove the original trace-multiplicativity theorem from Hilbert tensor density alone.
 
 The M8/M9/M10 boundary-readout alignment already derived in Section 24 is reused and was not reconstructed. M1–M7 and M11–M12 are not reopened. Theorem 26.1 remains incomplete until the original source-specific M8–M10 and other chapter receiving objects are instantiated and assembled. No Lean/Lake compilation is claimed in this entry.
+
+
+## 26. M8 multiplier → M9 carrier → canonical M10 construction → unified receiving — 2027-01-02
+
+This increment targets the remaining same-source instance join without rebuilding the finite Gram, finite-sum, null quotient, or density results from Sections 20–25.
+
+**M8 bounded-multiplier transport to the actual M9 Hilbert carriers.**
+- UGSM8BoundedMultiplierHilbertTransport is indexed by the same M8 source/cut, the actual original bounded-multiplier object, and the actual same-carrier physical-Hilbert readout.
+- It exposes the original L2 readout as a complex linear isometry, identifies the original L2Norm with the Hilbert norm, and records the concrete additivity and complex-homogeneity laws of the two original multiplier actions.
+- leftMultiplicationContinuousLinearMap and rightMultiplicationContinuousLinearMap are derived with LinearMap.mkContinuous using the original M8 multiplier-norm bounds. leftActionOnHilbert and rightActionOnHilbert are the conjugates of those same original L2 operators by the isometric same-carrier readout. No new multiplier, larger operator domain, or unbounded extension is introduced.
+
+**The M10 factors are now the actual M9 Hilbert carriers.**
+- UGSM9M10FiniteGramBoundaryBridge and the M9–M10 unified layer no longer keep separate LeftBoundaryHilbert/RightBoundaryHilbert type parameters. Their boundary readouts take values directly in the exact LeftHilbert/RightHilbert carriers of the two original M9 cut-pairing representations.
+- This removes the unnecessary type split between the M9 PsiCut vectors and M10 boundary Hilbert vectors. The equalities remain concrete value-level receiving equations; no identification of two unrelated Hilbert spaces is assumed.
+
+**One original M10 construction from those two M8 actions.**
+- ugsM10OriginalConstructionOfM8BoundedMultipliers fixes its component Hilbert factors to the same two M8 same-carrier/M9 Hilbert spaces.
+- Its product Hilbert is definitionally UGSM10CompletedHilbertTensor LeftHilbert RightHilbert, built by the existing canonical completion constructor.
+- Its left/right operator actions are definitionally the two CLM transports of the original M8 bounded multipliers; the M10 factorwise operator field is supplied by the existing bounded tensor-action constructor.
+- The original M10 independent pair, component boundary readouts, component path measures, product-state/GNS/provenance receipts, amplitude factorization, empty-cobordism unit, finite-closure trace multiplicativity, and no-extension scope receipts remain explicit inputs. In particular, tensor completion does not manufacture the original M10 trace theorem or a source model.
+
+**Connection into the existing unified receiver.**
+- originalUnifiedReceivingOfM8BoundedM10Construction accepts that exact original M10 construction, the M9 boundary/preparation bridge indexed by its very hilbertGNSProduct, and the same-mother residual-preserving product-path law. It then calls the existing originalUnifiedReceiving constructor with those same objects.
+- UGSM8M9M10OriginalTheoremReceiving now explicitly carries both M8→Hilbert transports, the left/right operator-label equivalences and action equalities, and the equality identifying the product Hilbert with the canonical completion of the two M9 carriers.
+- It also records the same-carrier L2 representatives of the original M8 line sections and derives the corresponding original M10 boundary readout equations through the unified M8/M9 vector identities.
+
+**Exact source-instance boundary.**
+This is now an actual constructor chain, not merely a statement that a future bridge should be written. A concrete source model must still populate the M8 linearity/norm/readout/isometry and line-section-to-L2 data, both original M9 cut representations/RGP objects, the original M10 independent pair and M9 boundary-preparation bridge, the same-mother product-path law, and the original M10 product-state/GNS, amplitude, monoidal-unit and finite-closure trace inputs. Those inputs are not currently instantiated by a single repository model. Theorem 26.1 remains open at the whole-source-instance and five-part assembly level.
+
+M1–M7 and M11–M12 are not reopened. No finite Gram, finite-sum, null-quotient, or dense-span proof is reconstructed. No Lean/Lake compilation is claimed for this increment.
