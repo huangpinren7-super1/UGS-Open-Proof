@@ -704,4 +704,84 @@ structure UGSM7OriginalSourceVariationalChain
   completeM6BoundaryAndEdgeCornerTermsRetained : Prop
 
 
+
+/-- The original Chapter-8/9 source-root receiving package for Theorem
+26.1 part 3. It keeps the M6 same-source M1--M5 projection, M6 original
+construction and Chapter-8 witness, and the M7 same-root Newton construction
+indexed by the actual M6 boundary-phase-space output at one admitted state. -/
+structure UGSM6M7SameSourceOriginalReceiving
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (CompleteState PrimitiveMark Coframe Connection MomentumBivector Curvature
+      M5BoundaryComplex PHAction PresymplecticPotential PresymplecticCurrent
+      RestrictedAffineTangent FullFirstOrderTangent ReferenceBoundaryFrame
+      RelativeLorentzFrame DressedConnection ExtendedPotential EdgeCurrent
+      LorentzParameter Orientation CornerCharge LocalPotentialShift
+      ReducedPhaseSpace CapHamiltonian Receipt CoframeRegularityReceipt : Type*)
+    (childState : CompleteState × PrimitiveMark → CompleteState)
+    (regularGeometryCarrier regularAffineFlatCarrier : Set CompleteState)
+    (projection :
+      UGSLean.M6.UGSM6M1M5StatewiseReceivingProjection SourceToken source
+        CompleteState regularGeometryCarrier M5BoundaryComplex Coframe
+        CoframeRegularityReceipt Receipt)
+    (coframeRegularityToReceipt : CoframeRegularityReceipt → Receipt)
+    (m6 : UGSLean.M6.UGSM6OriginalConstruction SourceToken source
+      CompleteState PrimitiveMark Coframe Connection MomentumBivector Curvature
+      M5BoundaryComplex PHAction PresymplecticPotential PresymplecticCurrent
+      RestrictedAffineTangent FullFirstOrderTangent ReferenceBoundaryFrame
+      RelativeLorentzFrame DressedConnection ExtendedPotential EdgeCurrent
+      LorentzParameter Orientation CornerCharge LocalPotentialShift
+      ReducedPhaseSpace CapHamiltonian Receipt childState regularAffineFlatCarrier)
+    (state : CompleteState) (stateIsRegularAffineFlat : state ∈ regularAffineFlatCarrier)
+    (SourceState SourceTangent OriginalA0MotherLaw MetricTangent HilbertTensor
+      FixedSourceRoot SameRootPhysicalConfiguration ConnectionConfiguration
+      ADMConfiguration PHResidual ConnectionResidual ADMResidual
+      M6BoundaryResidual : Type*)
+    (physicalConfiguration : SameRootPhysicalConfiguration)
+    (physicalZeroRoot : SameRootPhysicalConfiguration → FixedSourceRoot)
+    (n3Root :
+      UGSM7_N3FisherRieszNewtonCalibration SourceToken source SourceTangent Receipt →
+        FixedSourceRoot)
+    (phZero : PHResidual) (connectionZero : ConnectionResidual)
+    (admZero : ADMResidual) (m6BoundaryZero : M6BoundaryResidual) where
+  M6SameSourceM1M5Receiving :
+    UGSLean.M6.UGSM6SameSourceM1M5Receiving SourceToken source
+      CompleteState PrimitiveMark Coframe Connection MomentumBivector Curvature
+      M5BoundaryComplex PHAction PresymplecticPotential PresymplecticCurrent
+      RestrictedAffineTangent FullFirstOrderTangent ReferenceBoundaryFrame
+      RelativeLorentzFrame DressedConnection ExtendedPotential EdgeCurrent
+      LorentzParameter Orientation CornerCharge LocalPotentialShift
+      ReducedPhaseSpace CapHamiltonian Receipt CoframeRegularityReceipt
+      childState regularGeometryCarrier regularAffineFlatCarrier
+      projection coframeRegularityToReceipt m6
+  M6Chapter8OriginalTheoremWitness :
+    UGSLean.M6.UGSM6Chapter8OriginalTheoremWitness
+      (UGSLean.M6.UGSM6OriginalConstruction SourceToken source CompleteState
+        PrimitiveMark Coframe Connection MomentumBivector Curvature
+        M5BoundaryComplex PHAction PresymplecticPotential PresymplecticCurrent
+        RestrictedAffineTangent FullFirstOrderTangent ReferenceBoundaryFrame
+        RelativeLorentzFrame DressedConnection ExtendedPotential EdgeCurrent
+        LorentzParameter Orientation CornerCharge LocalPotentialShift
+        ReducedPhaseSpace CapHamiltonian Receipt childState regularAffineFlatCarrier)
+      Receipt PresymplecticPotential PresymplecticCurrent
+      RestrictedAffineTangent FullFirstOrderTangent m6
+  M7SameRootNewtonConstruction :
+    UGSM7OriginalSameRootNewtonConstruction SourceToken source
+      SourceState SourceTangent OriginalA0MotherLaw MetricTangent HilbertTensor
+      FixedSourceRoot SameRootPhysicalConfiguration Coframe
+      ConnectionConfiguration ADMConfiguration PHResidual ConnectionResidual
+      ADMResidual M6BoundaryResidual PHAction PresymplecticPotential
+      ReducedPhaseSpace RelativeLorentzFrame CornerCharge CapHamiltonian
+      Receipt physicalConfiguration physicalZeroRoot n3Root phZero
+      connectionZero admZero m6BoundaryZero
+      (UGSLean.M6.ugsM6BoundaryPhaseSpaceOfOriginalConstruction
+        SourceToken source CompleteState PrimitiveMark Coframe Connection
+        MomentumBivector Curvature M5BoundaryComplex PHAction
+        PresymplecticPotential PresymplecticCurrent RestrictedAffineTangent
+        FullFirstOrderTangent ReferenceBoundaryFrame RelativeLorentzFrame
+        DressedConnection ExtendedPotential EdgeCurrent LorentzParameter
+        Orientation CornerCharge LocalPotentialShift ReducedPhaseSpace
+        CapHamiltonian Receipt childState regularAffineFlatCarrier state
+        stateIsRegularAffineFlat m6)
+
+
 end UGSLean.M7
