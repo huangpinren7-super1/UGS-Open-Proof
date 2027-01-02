@@ -316,7 +316,7 @@ structure UGSM8M9M10OriginalTheoremReceiving
       LeftPrequantumConnection LeftAdmittedArrow LeftConnectionPreservingLift
       LeftM8Receipt LeftAdmittedCutStarAlgebra LeftL2TauCompletion leftL2Norm
       LeftMultiplierReceipt leftMultiply leftDagger leftUnit leftCoreEmbedding
-      LeftHilbert LeftHilbertReadoutReceipt CompleteState RotationR1Arrow
+      LeftHilbert LeftHilbertReadoutReceipt CompleteState LeftRotationR1Arrow
       LeftPhaseLine LeftUnitaryMap LeftAmplitude LeftAmplitudeReceipt
       LeftPhaseScalar LeftPentagonCoherence leftHistoryCorrespondence
       leftRotationR1Phase LeftAdmittedDiffeomorphism LeftAdmittedCutChange LeftAdmittedGluing
@@ -329,7 +329,7 @@ structure UGSM8M9M10OriginalTheoremReceiving
       RightPrequantumConnection RightAdmittedArrow RightConnectionPreservingLift
       RightM8Receipt RightAdmittedCutStarAlgebra RightL2TauCompletion rightL2Norm
       RightMultiplierReceipt rightMultiply rightDagger rightUnit rightCoreEmbedding
-      RightHilbert RightHilbertReadoutReceipt CompleteState RotationR1Arrow
+      RightHilbert RightHilbertReadoutReceipt CompleteState RightRotationR1Arrow
       RightPhaseLine RightUnitaryMap RightAmplitude RightAmplitudeReceipt
       RightPhaseScalar RightPentagonCoherence rightHistoryCorrespondence
       rightRotationR1Phase RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
