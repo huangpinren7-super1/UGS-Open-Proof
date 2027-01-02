@@ -561,6 +561,8 @@ variable
           rightM8M9.lineSectionToHilbert
             (rightM8M9.M8LineSection (pairFamily i).rightComponent))
     {TensorHilbert BoundaryTensor M10ProductReceipt : Type*}
+    [InnerProductSpace ℂ TensorHilbert]
+    [CompleteSpace TensorHilbert]
     (m10Product : UGSM10OriginalHilbertGNSProduct
       LeftHilbert RightHilbert TensorHilbert BoundaryTensor M10ProductReceipt)
     (tensorInnerProduct : TensorHilbert → TensorHilbert → ℂ)
@@ -569,6 +571,8 @@ variable
         LeftHilbert RightHilbert TensorHilbert ℂ
         cutInnerProductL cutInnerProductR (fun x y => x * y)
         tensorInnerProduct m10Product.pureTensor)
+    (tensorInnerProductIsHilbertInner :
+      ∀ x y, tensorInnerProduct x y = inner x y)
 
 def originalPairPreparationMaps (i : Fin n) :
     UGSM9M10OriginalPairPreparationMaps SourceToken source
@@ -776,6 +780,101 @@ theorem originalPairProductGram_eq_M10TensorGram (i j : Fin n) :
     (rightBoundaryHilbert (boundarySystem (pairFamily j).rightComponent))).symm
 
 end OriginalM10PairFamily
+
+/-
+## Finite algebraic tensor, product form, and its exact null quotient
+
+This is the finite-sum identity (24.33), not just its pairwise special
+case. The coefficient object is a finitely supported family on the
+original M10 pair/component indices. The product form is the original
+entrywise product of the two component M9 Gram pairings. Its pullback
+through the M10 pure-tensor linear combination map is the actual Hilbert
+inner product on the product GNS carrier.
+-/
+
+/-- The finite algebraic tensor vector associated with a finitely supported
+family of original M10 independent-pair occurrences. -/
+noncomputable def originalPairFiniteTensorLinearMap :
+    (Fin n →₀ ℂ) →ₗ[ℂ] TensorHilbert :=
+  Finsupp.linearCombination ℂ (originalPairM10TensorVector pairFamily)
+
+/-- The original product positive form on finite sums, written exactly as
+the double sum in paper (24.33). -/
+def originalPairFiniteProductForm
+    (left right : Fin n →₀ ℂ) : ℂ :=
+  left.sum (fun i a =>
+    right.sum (fun j b =>
+      star a *
+        (b *
+          (originalPairLeftGram pairFamily i j *
+            originalPairRightGram pairFamily i j))))
+
+/-- Finite-sum sesquilinear-form isometry (24.33): the original M9 product
+form equals the inner product of the corresponding finite M10 pure-tensor
+sums. -/
+theorem originalPairFiniteProductForm_eq_M10_inner
+    (left right : Fin n →₀ ℂ) :
+    originalPairFiniteProductForm pairFamily left right =
+      inner
+        (originalPairFiniteTensorLinearMap pairFamily left)
+        (originalPairFiniteTensorLinearMap pairFamily right) := by
+  classical
+  simp only [originalPairFiniteProductForm,
+    originalPairFiniteTensorLinearMap,
+    Finsupp.linearCombination_apply]
+  rw [Finsupp.sum_inner, Finsupp.inner_sum]
+  simp_rw [inner_smul_left, inner_smul_right]
+  simp_rw [← tensorInnerProductIsHilbertInner]
+  simp_rw [← originalPairProductGram_eq_M10TensorGram pairFamily]
+
+/-- The finite product form is positive semidefinite, with no strict
+positivity assumption. -/
+theorem originalPairFiniteProductForm_self_nonnegative
+    (coefficients : Fin n →₀ ℂ) :
+    0 ≤ (originalPairFiniteProductForm pairFamily coefficients coefficients).re := by
+  rw [originalPairFiniteProductForm_eq_M10_inner]
+  exact inner_self_nonneg _
+
+/-- The exact zero-norm submodule is the kernel of the finite M10
+pure-tensor sum map. -/
+def originalPairFiniteTensorNullSubmodule :
+    Submodule ℂ (Fin n →₀ ℂ) :=
+  LinearMap.ker (originalPairFiniteTensorLinearMap pairFamily)
+
+/-- The product positive form vanishes exactly on the finite M10 map
+kernel. Thus the source finite-sum form descends to its actual
+representation-level zero-norm quotient. -/
+theorem originalPairFiniteProductForm_zero_iff_memNull
+    (coefficients : Fin n →₀ ℂ) :
+    originalPairFiniteProductForm pairFamily coefficients coefficients = 0 ↔
+      coefficients ∈ originalPairFiniteTensorNullSubmodule pairFamily := by
+  rw [originalPairFiniteProductForm_eq_M10_inner]
+  simp [originalPairFiniteTensorNullSubmodule,
+    originalPairFiniteTensorLinearMap, inner_self_eq_zero]
+
+/-- The zero-norm quotient is linearly equivalent to the actual finite
+pure-tensor range in the original M10 product Hilbert space. -/
+def originalPairFiniteTensorQuotientEquivRange :
+    ((Fin n →₀ ℂ) ⧸ originalPairFiniteTensorNullSubmodule pairFamily) ≃ₗ[ℂ]
+      LinearMap.range (originalPairFiniteTensorLinearMap pairFamily) :=
+  LinearMap.quotKerEquivRange (originalPairFiniteTensorLinearMap pairFamily)
+
+/-- Completion of the finite algebraic tensor quotient inside the M10
+product Hilbert space. This is the closed span of this finite family's
+pure-tensor generators; a finite family alone is not silently promoted to
+a dense set in the full product-GNS Hilbert space. -/
+def originalPairFiniteTensorCompletion : Submodule ℂ TensorHilbert :=
+  (LinearMap.range (originalPairFiniteTensorLinearMap pairFamily)).topologicalClosure
+
+/-- The finite quotient map preserves the product sesquilinear form,
+expressed through its concrete representative in the finite tensor range. -/
+theorem originalPairFiniteProductForm_eq_inner_of_quotient_representatives
+    (left right : Fin n →₀ ℂ) :
+    originalPairFiniteProductForm pairFamily left right =
+      inner
+        (originalPairFiniteTensorLinearMap pairFamily left)
+        (originalPairFiniteTensorLinearMap pairFamily right) :=
+  originalPairFiniteProductForm_eq_M10_inner pairFamily left right
 
 
 end UGSLean.M9M10RGPBridge
