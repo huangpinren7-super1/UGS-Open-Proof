@@ -86,11 +86,32 @@ structure UGSM10OriginalHilbertGNSProduct
         (fun pair : LeftHilbert × RightHilbert =>
           pureTensor pair.1 pair.2))
 
+/-- Original M10 operator assignment on the tensor Hilbert space.
+The product operator is a concrete continuous linear map and agrees with
+the separate component actions on every elementary tensor. This is the
+operator identity (24.34), restricted to the original admissible
+independent-pair operator domains supplied by the caller. -/
+structure UGSM10OriginalFactorwiseOperatorAction
+    (LeftOperator RightOperator LeftHilbert RightHilbert TensorHilbert : Type*)
+    (pureTensor : LeftHilbert → RightHilbert → TensorHilbert)
+    (leftAction : LeftOperator → LeftHilbert → LeftHilbert)
+    (rightAction : RightOperator → RightHilbert → RightHilbert)
+    [InnerProductSpace ℂ TensorHilbert] where
+  productOperatorAction :
+    LeftOperator → RightOperator → TensorHilbert →L[ℂ] TensorHilbert
+  productOperatorActionIsFactorwise :
+    ∀ leftOperator rightOperator left right,
+      productOperatorAction leftOperator rightOperator
+        (pureTensor left right) =
+      pureTensor
+        (leftAction leftOperator left)
+        (rightAction rightOperator right)
+
 /-- Original M10 construction on the independent literal-disjoint pair. -/
 structure UGSM10OriginalConstruction
     (Cobordism SourceSystem BoundarySystem DynamicalVariable Receipt
       LeftPath RightPath LeftHilbert RightHilbert TensorHilbert BoundaryTensor
-      Amplitude : Type*)
+      Amplitude LeftOperator RightOperator : Type*)
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
@@ -101,6 +122,8 @@ structure UGSM10OriginalConstruction
     (boundarySystem : Cobordism → BoundarySystem)
     (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
     (rightBoundaryHilbert : BoundarySystem → RightHilbert)
+    (leftOperatorAction : LeftOperator → LeftHilbert → LeftHilbert)
+    (rightOperatorAction : RightOperator → RightHilbert → RightHilbert)
     (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
     (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
       noCrossComponentInteraction : Cobordism → Cobordism → Prop)
@@ -117,6 +140,10 @@ structure UGSM10OriginalConstruction
   hilbertGNSProduct :
     UGSM10OriginalHilbertGNSProduct LeftHilbert RightHilbert TensorHilbert
       BoundaryTensor Receipt
+  factorwiseOperatorAction :
+    UGSM10OriginalFactorwiseOperatorAction LeftOperator RightOperator
+      LeftHilbert RightHilbert TensorHilbert hilbertGNSProduct.pureTensor
+      leftOperatorAction rightOperatorAction
   disjointUnionOperatorTensorReceipt : Receipt
   amplitudeFactorizationOnOriginalPair :
     amplitude (literalDisjointUnion independentPair.leftComponent independentPair.rightComponent) =
@@ -131,7 +158,7 @@ structure UGSM10OriginalConstruction
 def ugsM10InterfaceOfOriginalConstruction
     (Cobordism SourceSystem BoundarySystem DynamicalVariable Receipt
       LeftPath RightPath LeftHilbert RightHilbert TensorHilbert BoundaryTensor
-      Amplitude : Type*)
+      Amplitude LeftOperator RightOperator : Type*)
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
@@ -142,6 +169,8 @@ def ugsM10InterfaceOfOriginalConstruction
     (boundarySystem : Cobordism → BoundarySystem)
     (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
     (rightBoundaryHilbert : BoundarySystem → RightHilbert)
+    (leftOperatorAction : LeftOperator → LeftHilbert → LeftHilbert)
+    (rightOperatorAction : RightOperator → RightHilbert → RightHilbert)
     (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
     (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
       noCrossComponentInteraction : Cobordism → Cobordism → Prop)
@@ -150,9 +179,10 @@ def ugsM10InterfaceOfOriginalConstruction
     (amplitude : Cobordism → Amplitude) (emptyCobordism : Cobordism)
     (construction : UGSM10OriginalConstruction Cobordism SourceSystem BoundarySystem
       DynamicalVariable Receipt LeftPath RightPath LeftHilbert RightHilbert
-      TensorHilbert BoundaryTensor Amplitude ScalarProduct unitAmplitude admitted
-      sourceSystem boundarySystem leftBoundaryHilbert rightBoundaryHilbert
-      literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+      TensorHilbert BoundaryTensor Amplitude LeftOperator RightOperator
+      ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+      leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
+      rightOperatorAction literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
       noSharedDynamicalVariables noCrossComponentInteraction closedPairingFinite
       leftPathLaw rightPathLaw amplitude emptyCobordism) :
     UGSM10DisjointUnionMonoidalFactorization BoundarySystem LeftHilbert
