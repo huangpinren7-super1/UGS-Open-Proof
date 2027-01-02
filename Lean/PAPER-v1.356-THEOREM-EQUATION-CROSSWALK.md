@@ -247,3 +247,10 @@ These formalizations target the universal theorem and its exact measure-theoreti
 The finite-history prefix maps now carry their defining identity, append-restriction and composition laws. `oneStepPrefixMarginal` proves that a one-stage extension pushes back to the previous finite law. `finitePathProjectiveCompatibility` derives every finite-depth projection equality by induction and `Measure.map_map`, rather than taking projective compatibility as a theorem input.
 
 The generic countable-path measure with exact finite marginals remains a separate Ionescu–Tulcea extension output. This A6 proof does not claim to construct it for arbitrary unrelated `Path n` types; the existing D37/UGSCore kernel construction is on the canonical dependent-product path carrier. No Lean/Lake compilation is claimed.
+## 31. A0 H1 finite-root bound and A1 primitive marginal — 2027-01-02
+
+**A0.** `a0FactorialMajorantSeries_lt_top` identifies the original stratum majorant with the nonnegative exponential series \\(\\sum_n (M_0\\epsilon^{-2})^n/n!\\), proves summability through `Real.summable_pow_div_factorial`, and concludes the ENNReal sum is finite. `a0RootFinitePositiveOfH1` therefore derives finiteness of the original grand-canonical mother measure from A0 H1 without an additional root-bound input.
+
+**A1.** The exact marked-source measure is a pushforward of the A0 mother measure and the primitive projection retracts the mark-lift. `a1MarkedSourceMeasureFrom_primitiveMarginal` derives the original primitive marginal by `Measure.map_map` and `Measure.map_id`. The generic and fixed A1 source structures no longer store primitive-marginal receipts; the equations are derived namespace theorems. The fixed A1 structure also no longer takes a separate root-bounds field and uses A0's H1-derived finite-root theorem.
+
+The original A0.3 factorial-insertion identity is not replaced by this marginal argument; it remains a separate theorem input. No concrete source density or source instance is required. No Lean/Lake compilation is claimed.
