@@ -89,7 +89,8 @@ structure UGSM9M10OriginalTensorProductReceiving
         domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
         tauLR zetaLR PsiCutR cutInnerProductR)
     (Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude : Type*)
+      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude
+      LeftOperator RightOperator : Type*)
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
@@ -100,6 +101,8 @@ structure UGSM9M10OriginalTensorProductReceiving
     (boundarySystem : Cobordism → BoundarySystem)
     (leftBoundaryHilbert : BoundarySystem → LeftHilbert)
     (rightBoundaryHilbert : BoundarySystem → RightHilbert)
+    (leftOperatorAction : LeftOperator → LeftHilbert → LeftHilbert)
+    (rightOperatorAction : RightOperator → RightHilbert → RightHilbert)
     (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
     (sourceSystemsDisjoint boundarySystemsDisjoint
       noSharedDynamicalVariables noCrossComponentInteraction :
@@ -113,9 +116,10 @@ structure UGSM9M10OriginalTensorProductReceiving
       UGSM10OriginalConstruction
         Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
         LeftPath RightPath LeftHilbert RightHilbert TensorHilbert
-        BoundaryTensor Amplitude ScalarProduct unitAmplitude admitted
-        sourceSystem boundarySystem leftBoundaryHilbert rightBoundaryHilbert
-        literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+        BoundaryTensor Amplitude LeftOperator RightOperator
+        ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+        leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
+        rightOperatorAction literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
         noSharedDynamicalVariables noCrossComponentInteraction
         closedPairingFinite leftPathLaw rightPathLaw amplitude emptyCobordism)
     (ParentState : Type*) [MeasurableSpace ParentState]
@@ -188,7 +192,8 @@ variable
         domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
         tauLR zetaLR PsiCutR cutInnerProductR}
     {Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude : Type*}
+      LeftPath RightPath TensorHilbert BoundaryTensor Amplitude
+      LeftOperator RightOperator : Type*}
     [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
@@ -199,6 +204,8 @@ variable
     {boundarySystem : Cobordism → BoundarySystem}
     {leftBoundaryHilbert : BoundarySystem → LeftHilbert}
     {rightBoundaryHilbert : BoundarySystem → RightHilbert}
+    {leftOperatorAction : LeftOperator → LeftHilbert → LeftHilbert}
+    {rightOperatorAction : RightOperator → RightHilbert → RightHilbert}
     {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
     {sourceSystemsDisjoint boundarySystemsDisjoint
       noSharedDynamicalVariables noCrossComponentInteraction :
@@ -212,9 +219,10 @@ variable
       UGSM10OriginalConstruction
         Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
         LeftPath RightPath LeftHilbert RightHilbert TensorHilbert
-        BoundaryTensor Amplitude ScalarProduct unitAmplitude admitted
-        sourceSystem boundarySystem leftBoundaryHilbert rightBoundaryHilbert
-        literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+        BoundaryTensor Amplitude LeftOperator RightOperator
+        ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+        leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
+        rightOperatorAction literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
         noSharedDynamicalVariables noCrossComponentInteraction
         closedPairingFinite leftPathLaw rightPathLaw amplitude emptyCobordism}
     {ParentState : Type*} [MeasurableSpace ParentState]
@@ -231,8 +239,10 @@ variable
         tauLR zetaLR PsiCutR cutInnerProductR rightM9
         Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
         LeftPath RightPath TensorHilbert BoundaryTensor Amplitude
+        LeftOperator RightOperator
         ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
-        leftBoundaryHilbert rightBoundaryHilbert literalDisjointUnion
+        leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
+        rightOperatorAction literalDisjointUnion
         sourceSystemsDisjoint boundarySystemsDisjoint
         noSharedDynamicalVariables noCrossComponentInteraction
         closedPairingFinite leftPathLaw rightPathLaw amplitude
