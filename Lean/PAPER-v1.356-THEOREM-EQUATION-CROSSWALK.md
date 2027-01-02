@@ -264,3 +264,10 @@ The A3 original-source joint factorial receiving no longer accepts a separate A0
 `A4BorelHistoryTotalization.physicalSourceDomain` is defined by the physical-successor receipt, while `exceptionalSourceDomain` is the admitted-domain complement of that receipt set. Under the original Borel measurability of the admitted and receipt sets and the condition that receipt implies admittedness, Lean now derives the physical/exceptional measurability, subset, disjointness, and exhaustive decomposition statements. Actual physical destination follows from the existing receipt-to-destination equivalence. Exceptional typed-residual status and exact class/payload preservation remain explicit source semantics.
 
 `A4CompleteBorelHistoryTransport.completeSourceToDestinationMeasurable` is derived by measurable composition of the complete-state generator and destination readout.
+## 34. D37 R2 and UGS-II countable/global history mass proofs — 2027-01-02
+
+`D37R2DisjointBorelPartition.cellMeasure` is a definition of the original mother-measure restriction; its former equality receipt is now an `rfl` theorem.
+
+`UGSII_CountableHistoryResidualRefinement` defines each cell measure by the master-source restriction and proves countable mass conservation from the Borel disjoint exhaustive partition. `UGSII_GlobalHistorySourcePreimageLedger` defines `nuAlpha` and `nuComplete` canonically and proves `completeMeasureIsActivePlusResidual` on every measurable source set by countable additivity and the active/residual index partition.
+
+`UGSII_GlobalHistoryResidualMassConservation` now derives the two-channel source mass identity and full destination pushforward mass from one mother measure and the exact history/residual partition. Its source and destination measures are not independent input objects.
