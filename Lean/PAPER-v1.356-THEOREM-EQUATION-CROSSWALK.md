@@ -232,3 +232,11 @@ No whole M8–M10 theorem or Theorem 26.1 part-4 closure is claimed at this stag
 **A8 / SW5.** `a8CanonicalCountableSourcePartitionOfExactCells` derives countable source-mass conservation from measurable, pairwise-disjoint destination cells exhausting the admitted source domain, using `MeasureTheory.measure_iUnion`. `SW5AllSourceDomainAtParent.D_allIsCountableDestinationMassSum` is now a theorem, not a structure field: it follows from the admitted-fibre mass identity and the exact destination-preimage partition. The A0 finite-mother and root-majorant controls remain separate quantitative conclusions and are not inferred from countable additivity alone.
 
 These are universal measure-theoretic results and require no selected source model. No additional destination class, denominator identification, residual deletion or normalization is introduced. No Lean/Lake compilation is claimed.
+
+## 29. A5 row normalization and A7 source-chart RN chain rule — 2027-01-02
+
+**A5 / complete probability row.** The D37 conditional-kernel Markov property supplies the normalized parent-source mass directly. `a5ActualParentSourceFibreOfSW1D37R3` now derives the mass-one statement instead of accepting a duplicate premise. For the complete row, pushforward of the normalized source fibre gives Markovness and total mass one; the finite measurable disjoint exhaustive destination partition gives the sum of destination-class masses; restricting the complete row to the physical subset gives the unnormalized physical mass bound and exact non-conditioning identity. These are theorem proofs in `A5.lean`, not new model instances.
+
+**A7 / equation (3.4).** The original statement is an almost-everywhere identity on a genuine triple common-source overlap. `A7RNTripleCocycle` now carries the three pairwise RN density identities and mutual absolute-continuity conditions on the same common-reference restriction. `A7RNTripleCocycle.sourceRNTripleCocycle` derives the multiplicative density law using `MeasureTheory.withDensity_mul₀` and uniqueness of RN densities under a sigma-finite reference measure. It deliberately states `=ᵐ`, not pointwise equality, and excludes directed R3 transitions.
+
+These formalizations target the universal theorem and its exact measure-theoretic domain. They do not instantiate a particular source or chart. No Lean/Lake build is claimed.
