@@ -156,3 +156,17 @@ This pass records the equation-level receiving of paper (24.28)–(24.34):
 - UGSM10OriginalFactorwiseOperatorAction records the original product operator as a continuous linear map, with its elementary-tensor action equal to the tensor of the two component actions. The receiving derives finite-sum intertwining both for original boundary labels and for the full component Hilbert tensor core via originalM10FactorwiseAction_intertwinesFiniteTensor and originalM10FactorwiseAction_intertwinesComponentFiniteTensor. The latter core is dense in the full product-GNS Hilbert.
 
 These are equation-level formalization results conditional on the original M10 construction carrying its product-GNS density and factorwise-operator outputs. The pair-indexed M10-to-M8 boundary-readout equalities remain explicit inputs to the original R/G/P Gram bridge and require the corresponding same-cut boundary instance. No unbounded-operator or trace-class extension is inferred. M1–M7 and M11–M12 are not reopened. Theorem 26.1 remains uncompleted and is not registered as closed.
+
+
+## 24. Unified M8–M9–M10 receiving and Theorem 26.1 synthesis — 2027-01-02
+
+The new UGSM9M10UnifiedOriginalReceiving composes one M9/M10 boundary-Gram bridge, the original M9 cut representations, the original M8/M9 line-section vector identities, one original M10 construction, and one same-mother product path law. It constructs a single UGSM9M10OriginalTensorProductReceiving. The two boundary-to-M8 line-section Hilbert readout identities are derived by transitivity through the same M9 PsiCut (JSCut preparation) vector, rather than assumed as separate receipts. The object is now indexed by the exact left/right cut values, and the M8–M9–M10 part-4 bundle uses those identical cut values in all three receiving layers.
+
+The chapter-level composition objects are now named:
+- UGSM1M5Theorem261Parts: projects the first two conclusions from one M1–M5 same-source chain and one M3/M4/M5 boundary system.
+- UGSM6M7SameSourceOriginalReceiving: carries the exact M6 statewise M1–M5 receiving, M6 original chapter witness, and M7 Newton construction indexed by the exact M6 phase-space output.
+- UGSM8M9M10OriginalTheoremReceiving: carries left and right M8 same-source/same-cut H1–H5 and amplitude-naturality receivers together with the unified M9–M10 tensor receiving.
+- UGSM11M12OriginalTheorem261Receiving: carries the M11/M12 same-Hilbert/same-Stone receiving and the corresponding spectral-window/strong-cutoff chain.
+- UGSTheorem261FivePartSynthesis: a source-indexed dependent assembly in which parts 1–2 are projected from one M1–M5 package, part 3 depends on that package, and parts 4–5 depend on the same M6–M7 receiving object.
+
+The root module imports UGSTheorem261.lean. This completes the five-part receiving assembly interface; it does not assert that each original source model has already supplied every inhabitant. In particular, no concrete UGSM10OriginalConstruction or UGSM8SameSourceCutChapter10Receiving instance is currently present in the repository, so the part-4 receiving still awaits those same-source/same-cut inputs together with its M9/M10 bridge and product path law. The top-level synthesis remains a receiving package, not a fabricated proof from the primitive UGS hypotheses. Theorem 26.1 is not marked complete; M1–M7 and M11–M12 are not re-proved.
