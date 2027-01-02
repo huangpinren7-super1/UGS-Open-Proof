@@ -103,13 +103,65 @@ structure SW5AllSourceDomainAtParent
     ∀ parent kind,
       destinationSourceMeasure parent kind =
         Measure.restrict canonicalSourceMeasure (destinationPreimage parent kind)
-  D_allIsCountableDestinationMassSum :
-    ∀ parent,
-      D_all parent =
-        ∑' kind, destinationSourceMeasure parent kind Set.univ
   D_allIsAdmittedSourceMass :
     ∀ parent, D_all parent =
       canonicalSourceMeasure (admittedSourceDomain parent)
+
+
+namespace SW5AllSourceDomainAtParent
+
+variable
+    {CanonicalSourceRecord : Type uQ} {Parent : Type uY}
+    {Destination : Type uD}
+    [MeasurableSpace CanonicalSourceRecord] [MeasurableSpace Parent]
+    [MeasurableSpace Destination]
+    {canonicalSourceMeasure : Measure CanonicalSourceRecord}
+    {destinationMap : CanonicalSourceRecord → Destination}
+    {admittedSourceDomain : Parent → Set CanonicalSourceRecord}
+    {belongsToParent : CanonicalSourceRecord → Parent → Prop}
+    {destinationCode : Destination → ℕ}
+    (sourceDomain : SW5AllSourceDomainAtParent CanonicalSourceRecord Parent
+      Destination canonicalSourceMeasure destinationMap admittedSourceDomain
+      belongsToParent destinationCode)
+
+/-- The SW5/A8 countable destination mass identity follows from the
+original destination-preimage partition of one admitted parent fibre.
+This is countable additivity of the canonical source measure, not a second
+mass-conservation receipt. -/
+theorem D_allIsCountableDestinationMassSum (parent : Parent) :
+    sourceDomain.D_all parent =
+      ∑' kind, sourceDomain.destinationSourceMeasure parent kind Set.univ := by
+  have hUnion :
+      admittedSourceDomain parent =
+        ⋃ kind, sourceDomain.destinationPreimage parent kind := by
+    ext record
+    simp only [Set.mem_iUnion]
+    exact sourceDomain.destinationPreimagesExhaustFullSourceDomain parent record
+  have hPairwise :
+      Pairwise (Disjoint on sourceDomain.destinationPreimage parent) := by
+    intro i j hij
+    exact Set.disjoint_left.mpr (fun record hLeft hRight =>
+      sourceDomain.destinationPreimagesPairwiseDisjoint parent i j hij
+        record hLeft hRight)
+  calc
+    sourceDomain.D_all parent =
+        canonicalSourceMeasure (admittedSourceDomain parent) :=
+      sourceDomain.D_allIsAdmittedSourceMass parent
+    _ = canonicalSourceMeasure
+        (⋃ kind, sourceDomain.destinationPreimage parent kind) := by
+          rw [hUnion]
+    _ = ∑' kind,
+        canonicalSourceMeasure (sourceDomain.destinationPreimage parent kind) :=
+      MeasureTheory.measure_iUnion hPairwise
+        (sourceDomain.destinationPreimageMeasurable parent)
+    _ = ∑' kind,
+        sourceDomain.destinationSourceMeasure parent kind Set.univ := by
+          apply tsum_congr
+          intro kind
+          rw [sourceDomain.destinationSourceMeasureIsExactRestriction parent kind]
+          simp [Measure.restrict_apply_univ]
+
+end SW5AllSourceDomainAtParent
 
 
 /-- A8 quotient receiving for the same SW5 canonical source selector. -/
