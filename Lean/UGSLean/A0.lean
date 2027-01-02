@@ -406,38 +406,39 @@ theorem a0ResidualPartition_ratio
     exact (ne_of_gt hRootPositive) hroot
   have hMotherNonzero : mother ≠ 0 :=
     (mother.mass_ne_zero_iff).1 hMotherMassNonzero
-  have hNormalized := mother.normalize_eq_of_ne_zero hMotherNonzero
-    (a0ForbiddenEvent F)
+  have hNormalized :
+      mother.normalize (a0ForbiddenEvent F) =
+        mother.mass⁻¹ * mother (a0ForbiddenEvent F) :=
+    mother.normalize_eq_of_ne_zero hMotherNonzero (a0ForbiddenEvent F)
   have hNormalizedENN :
       ((mother.normalize (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) =
         ((mother.mass⁻¹ * mother (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) := by
     exact_mod_cast hNormalized
-  have hProbabilityReadout :
-      (a0RootProbabilityMeasure epsilon f0 h1 bounds : Measure
-        A0GrandCanonicalSpace) (a0ForbiddenEvent F) =
+  have hNormalizedMeasure :
+      (mother.normalize : Measure A0GrandCanonicalSpace)
+          (a0ForbiddenEvent F) =
         ((mother.mass⁻¹ * mother (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) := by
-    simpa [a0RootProbabilityMeasure, mother] using hNormalizedENN
+    simpa using hNormalizedENN
   have hResidual :
       a0ResidualPartition epsilon f0 h1 F =
         (mother : Measure A0GrandCanonicalSpace) (a0ForbiddenEvent F) := by
     rw [a0ResidualPartition_eq_root_event epsilon f0 h1 F
       (a0ForbiddenEvent_measurable F hF)]
     rfl
-  have hDivision :
-      mother (a0ForbiddenEvent F) / mother.mass =
-        mother.mass⁻¹ * mother (a0ForbiddenEvent F) := by
-    rw [div_eq_mul_inv, mul_comm]
   calc
     a0ResidualPartition epsilon f0 h1 F /
         a0RootPartition epsilon f0 h1 =
       ((mother (a0ForbiddenEvent F) / mother.mass : ℝ≥0) : ℝ≥0∞) := by
-        rw [hResidual, ← hRootMass]
-        rfl
+        rw [hResidual, hRootMass,
+          ← mother.ennreal_coeFn_eq_coeFn_toMeasure]
+        exact (ENNReal.coe_div hMotherMassNonzero).symm
     _ = ((mother.mass⁻¹ * mother (a0ForbiddenEvent F) : ℝ≥0) : ℝ≥0∞) := by
         congr 1
+        rw [div_eq_mul_inv, mul_comm]
+    _ = (mother.normalize : Measure A0GrandCanonicalSpace)
+          (a0ForbiddenEvent F) := hNormalizedMeasure.symm
     _ = (a0RootProbabilityMeasure epsilon f0 h1 bounds : Measure
-          A0GrandCanonicalSpace) (a0ForbiddenEvent F) :=
-      hProbabilityReadout.symm
+          A0GrandCanonicalSpace) (a0ForbiddenEvent F) := rfl
 
 
 /-- Forbidden events are antitone in the forbidden region. -/
@@ -515,8 +516,9 @@ theorem a0H2_uses_original_spatial_density
 
 
 
-/-- Root finiteness/positivity receipt. The A0.1 exponential-series proof
-must supply this receipt; no finiteness is inferred from H1 alone here. -/
+/-- Root finiteness of the original grand-canonical mother measure.
+The constructor a0RootFinitePositiveOfH1 derives this property from the
+original H1 finite one-mark mass and the factorial exponential majorant. -/
 structure A0RootPartitionFinitePositive
     (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0) where
   motherMeasureIsFinite :
