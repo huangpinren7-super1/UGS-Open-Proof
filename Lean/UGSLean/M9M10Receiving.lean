@@ -436,7 +436,7 @@ noncomputable def originalM10FactorwiseFiniteTensorLinearMap
     (fun pair =>
       m10Original.hilbertGNSProduct.pureTensor
         (leftOperatorAction leftOperator (leftBoundaryHilbert pair.1))
-        (rightOperatorAction rightOperator (rightBoundaryHilbert pair.2))
+        (rightOperatorAction rightOperator (rightBoundaryHilbert pair.2)))
 
 /-- On each original elementary boundary tensor, the M10 product operator
 is exactly the tensor of the two component actions. -/
