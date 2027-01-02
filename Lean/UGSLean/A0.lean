@@ -671,6 +671,34 @@ theorem a0InsertionResidualFiberDensityIntegral_measurable
     (a0InsertionResidualPairSet_measurable epsilon h m).indicator hPairDensity)
 
 
+/-- The full coordinate-split domain: inserted labels are hard-core, and
+the residual labels are hard-core while avoiding every inserted ball. -/
+def a0InsertionFullPairSet (epsilon : ℝ≥0) (h m : ℕ) :
+    Set (A0FiniteConfiguration h × A0FiniteConfiguration m) :=
+  {p | p.1 ∈ a0HardCoreSet epsilon h ∧
+    p ∈ a0InsertionResidualPairSet epsilon h m}
+
+theorem a0InsertionFullPairSet_measurable
+    (epsilon : ℝ≥0) (h m : ℕ) :
+    MeasurableSet (a0InsertionFullPairSet epsilon h m) := by
+  exact ((a0HardCoreSet_measurable epsilon h).preimage measurable_fst).inter
+    (a0InsertionResidualPairSet_measurable epsilon h m)
+
+
+/-- The full coordinate-split domain: inserted labels are hard-core, and
+the residual labels are hard-core while avoiding every inserted ball. -/
+def a0InsertionFullPairSet (epsilon : ℝ≥0) (h m : ℕ) :
+    Set (A0FiniteConfiguration h × A0FiniteConfiguration m) :=
+  {p | p.1 ∈ a0HardCoreSet epsilon h ∧
+    p ∈ a0InsertionResidualPairSet epsilon h m}
+
+theorem a0InsertionFullPairSet_measurable
+    (epsilon : ℝ≥0) (h m : ℕ) :
+    MeasurableSet (a0InsertionFullPairSet epsilon h m) := by
+  exact ((a0HardCoreSet_measurable epsilon h).preimage measurable_fst).inter
+    (a0InsertionResidualPairSet_measurable epsilon h m)
+
+
 /-- The original hard-core relation on h+m coordinates is precisely the
 conjunction of the inserted h-coordinate relation, the residual
 m-coordinate relation, and cross-avoidance between the two groups. -/
