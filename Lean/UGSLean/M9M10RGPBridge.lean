@@ -471,4 +471,279 @@ theorem productGram_eq_M10_tensorGram {n : ℕ}
 
 end FiniteGram
 
+
+/-!
+## Finite families indexed by original M10 pair/component occurrences
+
+Unlike a family of bare boundary values, this family retains for each
+index the actual original M10 independent literal-disjoint pair. Its left
+and right preparation maps are the pair-indexed maps constructed above.
+The M8 line-section record is instantiated on the original M10 boundary
+readout, so paper (24.15) becomes an explicit Hilbert-vector equality at
+each indexed component. The original M9 R/G/P witness and trace isometry
+then give the component Gram identities, and the original M10 tensor law
+gives their product tensor Gram identity.
+-/
+
+section OriginalM10PairFamily
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt : Type*}
+    {admitted : Cobordism → Prop}
+    {sourceSystem : Cobordism → SourceSystem}
+    {boundarySystem : Cobordism → BoundarySystem}
+    {leftBoundaryHilbert : BoundarySystem → LeftHilbert}
+    {rightBoundaryHilbert : BoundarySystem → RightHilbert}
+    {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
+    {sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop}
+    {closedPairingFinite : Cobordism → Prop}
+    {CutL CutAlgebraL CoreL ReceiptL : Type*}
+    {domainL : UGSM9OriginalPreparationDomain SourceToken source
+      CutL Cobordism CutAlgebraL}
+    {JSCutL : Cobordism → CoreL}
+    {coreToAlgebraL : CoreL → CutAlgebraL}
+    {algebraMultiplyL : CutAlgebraL → CutAlgebraL → CutAlgebraL}
+    {algebraDaggerL : CutAlgebraL → CutAlgebraL}
+    {tauLL : CutAlgebraL → ℂ}
+    {zetaLL : Cobordism → ℂ}
+    {PsiCutL : CoreL → LeftHilbert}
+    {cutInnerProductL : LeftHilbert → LeftHilbert → ℂ}
+    {leftM9 : UGSM9OriginalCutPairingRepresentation SourceToken source
+      CutL Cobordism CutAlgebraL CoreL LeftHilbert ℂ ReceiptL domainL
+      JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL tauLL zetaLL
+      PsiCutL cutInnerProductL}
+    {leftRGP : UGSM9OriginalRGPStatement SourceToken source
+      CutL Cobordism CutAlgebraL domainL zetaLL}
+    {CutR CutAlgebraR CoreR ReceiptR : Type*}
+    {domainR : UGSM9OriginalPreparationDomain SourceToken source
+      CutR Cobordism CutAlgebraR}
+    {JSCutR : Cobordism → CoreR}
+    {coreToAlgebraR : CoreR → CutAlgebraR}
+    {algebraMultiplyR : CutAlgebraR → CutAlgebraR → CutAlgebraR}
+    {algebraDaggerR : CutAlgebraR → CutAlgebraR}
+    {tauLR : CutAlgebraR → ℂ}
+    {zetaLR : Cobordism → ℂ}
+    {PsiCutR : CoreR → RightHilbert}
+    {cutInnerProductR : RightHilbert → RightHilbert → ℂ}
+    {rightM9 : UGSM9OriginalCutPairingRepresentation SourceToken source
+      CutR Cobordism CutAlgebraR CoreR RightHilbert ℂ ReceiptR domainR
+      JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR tauLR zetaLR
+      PsiCutR cutInnerProductR}
+    {rightRGP : UGSM9OriginalRGPStatement SourceToken source
+      CutR Cobordism CutAlgebraR domainR zetaLR}
+    {leftM8M9 : UGSM9M8LineSectionIntertwining SourceToken source
+      CutL Cobordism CoreL BoundarySystem LeftHilbert ReceiptL JSCutL PsiCutL}
+    {rightM8M9 : UGSM9M8LineSectionIntertwining SourceToken source
+      CutR Cobordism CoreR BoundarySystem RightHilbert ReceiptR JSCutR PsiCutR}
+    (leftM8SectionIsOriginalM10Boundary :
+      ∀ preparation,
+        leftM8M9.M8LineSection preparation = boundarySystem preparation)
+    (leftM8ReadoutIsOriginalM10BoundaryHilbert :
+      leftM8M9.lineSectionToHilbert = leftBoundaryHilbert)
+    (rightM8SectionIsOriginalM10Boundary :
+      ∀ preparation,
+        rightM8M9.M8LineSection preparation = boundarySystem preparation)
+    (rightM8ReadoutIsOriginalM10BoundaryHilbert :
+      rightM8M9.lineSectionToHilbert = rightBoundaryHilbert)
+    (leftDomainUsesOriginalM10AdmittedClass : domainL.admitted = admitted)
+    (rightDomainUsesOriginalM10AdmittedClass : domainR.admitted = admitted)
+    {n : ℕ}
+    (pairFamily : Fin n →
+      UGSM10OriginalIndependentLiteralDisjointPair Cobordism SourceSystem
+        BoundarySystem DynamicalVariable M10Receipt admitted sourceSystem
+        boundarySystem literalDisjointUnion sourceSystemsDisjoint
+        boundarySystemsDisjoint noSharedDynamicalVariables
+        noCrossComponentInteraction closedPairingFinite)
+
+def originalPairPreparationMaps (i : Fin n) :
+    UGSM9M10OriginalPairPreparationMaps SourceToken source
+      Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt
+      admitted sourceSystem boundarySystem literalDisjointUnion
+      sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite (pairFamily i)
+      CutL Cobordism CutAlgebraL CoreL domainL JSCutL rfl
+      CutR Cobordism CutAlgebraR CoreR domainR JSCutR rfl :=
+  ugsM9M10OriginalPairPreparationMapsOfSameObjectClass
+    SourceToken source Cobordism SourceSystem BoundarySystem DynamicalVariable
+    M10Receipt admitted sourceSystem boundarySystem literalDisjointUnion
+    sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+    noCrossComponentInteraction closedPairingFinite (pairFamily i)
+    CutL CutAlgebraL CoreL domainL JSCutL
+    CutR CutAlgebraR CoreR domainR JSCutR
+    leftDomainUsesOriginalM10AdmittedClass
+    rightDomainUsesOriginalM10AdmittedClass
+
+/-- Left M10 component, transported to the M9 admitted preparation class
+through the original indexed boundary occurrence. -/
+def originalPairLeftPreparation (i : Fin n) : Cobordism :=
+  leftBoundaryToM9Preparation
+    (originalPairPreparationMaps i)
+    (leftOriginalBoundaryOccurrence (originalPairPreparationMaps i))
+
+/-- Right M10 component, transported to the M9 admitted preparation class. -/
+def originalPairRightPreparation (i : Fin n) : Cobordism :=
+  rightBoundaryToM9Preparation
+    (originalPairPreparationMaps i)
+    (rightOriginalBoundaryOccurrence (originalPairPreparationMaps i))
+
+theorem originalPairLeftPreparation_eq_component (i : Fin n) :
+    originalPairLeftPreparation pairFamily i = (pairFamily i).leftComponent := by
+  simp [originalPairLeftPreparation, originalPairPreparationMaps,
+    leftBoundaryToM9Preparation, leftM9Preparation,
+    leftOriginalBoundaryOccurrence,
+    ugsM9M10OriginalPairPreparationMapsOfSameObjectClass]
+
+theorem originalPairRightPreparation_eq_component (i : Fin n) :
+    originalPairRightPreparation pairFamily i = (pairFamily i).rightComponent := by
+  simp [originalPairRightPreparation, originalPairPreparationMaps,
+    rightBoundaryToM9Preparation, rightM9Preparation,
+    rightOriginalBoundaryOccurrence,
+    ugsM9M10OriginalPairPreparationMapsOfSameObjectClass]
+
+theorem originalPairLeftPreparation_isAdmitted (i : Fin n) :
+    domainL.admitted (originalPairLeftPreparation pairFamily i) :=
+  leftBoundaryToM9Preparation_isAdmitted
+    (originalPairPreparationMaps i)
+    (leftOriginalBoundaryOccurrence (originalPairPreparationMaps i))
+
+theorem originalPairRightPreparation_isAdmitted (i : Fin n) :
+    domainR.admitted (originalPairRightPreparation pairFamily i) :=
+  rightBoundaryToM9Preparation_isAdmitted
+    (originalPairPreparationMaps i)
+    (rightOriginalBoundaryOccurrence (originalPairPreparationMaps i))
+
+/-- The M10 left boundary Hilbert readout on the original pair/component
+occurrence is exactly the M9 vector generated from its admitted preparation.
+This is obtained by composing the original M8/M9 line-section identity
+(24.15) with the pair-indexed preparation map. -/
+theorem originalPairLeftBoundaryReadout_eq_M9Vector (i : Fin n) :
+    leftBoundaryHilbert (boundarySystem (pairFamily i).leftComponent) =
+      PsiCutL (JSCutL (originalPairLeftPreparation pairFamily i)) := by
+  calc
+    leftBoundaryHilbert (boundarySystem (pairFamily i).leftComponent) =
+        leftM8M9.lineSectionToHilbert
+          (leftM8M9.M8LineSection
+            (originalPairLeftPreparation pairFamily i)) := by
+              rw [← leftM8ReadoutIsOriginalM10BoundaryHilbert,
+                ← leftM8SectionIsOriginalM10Boundary,
+                originalPairLeftPreparation_eq_component]
+    _ = PsiCutL (JSCutL (originalPairLeftPreparation pairFamily i)) :=
+      leftM8M9.sameCutHilbertVector
+        (originalPairLeftPreparation pairFamily i)
+
+/-- The M10 right boundary Hilbert readout on the original pair/component
+occurrence is exactly its M9 cut-evaluation vector. -/
+theorem originalPairRightBoundaryReadout_eq_M9Vector (i : Fin n) :
+    rightBoundaryHilbert (boundarySystem (pairFamily i).rightComponent) =
+      PsiCutR (JSCutR (originalPairRightPreparation pairFamily i)) := by
+  calc
+    rightBoundaryHilbert (boundarySystem (pairFamily i).rightComponent) =
+        rightM8M9.lineSectionToHilbert
+          (rightM8M9.M8LineSection
+            (originalPairRightPreparation pairFamily i)) := by
+              rw [← rightM8ReadoutIsOriginalM10BoundaryHilbert,
+                ← rightM8SectionIsOriginalM10Boundary,
+                originalPairRightPreparation_eq_component]
+    _ = PsiCutR (JSCutR (originalPairRightPreparation pairFamily i)) :=
+      rightM8M9.sameCutHilbertVector
+        (originalPairRightPreparation pairFamily i)
+
+/-- The left R/G/P finite Gram matrix evaluated on the left components of
+one finite family of original M10 independent pairs. -/
+noncomputable def originalPairLeftGram :
+    Fin n → Fin n → ℂ :=
+  ugsM9OriginalFiniteGram leftRGP
+    (originalPairLeftPreparation pairFamily)
+    (originalPairLeftPreparation_isAdmitted pairFamily)
+
+/-- The right R/G/P finite Gram matrix on the same indexed M10 pair family. -/
+noncomputable def originalPairRightGram :
+    Fin n → Fin n → ℂ :=
+  ugsM9OriginalFiniteGram rightRGP
+    (originalPairRightPreparation pairFamily)
+    (originalPairRightPreparation_isAdmitted pairFamily)
+
+theorem originalPairLeftGram_eq_M10BoundaryInner (i j : Fin n) :
+    originalPairLeftGram pairFamily i j =
+      cutInnerProductL
+        (leftBoundaryHilbert (boundarySystem (pairFamily i).leftComponent))
+        (leftBoundaryHilbert (boundarySystem (pairFamily j).leftComponent)) := by
+  calc
+    originalPairLeftGram pairFamily i j =
+        leftRGP.originalCutPairing
+          (originalPairLeftPreparation pairFamily i)
+          (originalPairLeftPreparation pairFamily j) :=
+      ugsM9OriginalFiniteGram_eq_pairing leftRGP
+        (originalPairLeftPreparation pairFamily)
+        (originalPairLeftPreparation_isAdmitted pairFamily) i j
+    _ = zetaLL (domainL.reflectionGluing
+          (originalPairLeftPreparation pairFamily i)
+          (originalPairLeftPreparation pairFamily j)) :=
+      leftRGP.reflectionGluingPairing
+        (originalPairLeftPreparation pairFamily i)
+        (originalPairLeftPreparation pairFamily j)
+        (originalPairLeftPreparation_isAdmitted pairFamily i)
+        (originalPairLeftPreparation_isAdmitted pairFamily j)
+    _ = leftM9.originalTauLPairing
+          (JSCutL (originalPairLeftPreparation pairFamily i))
+          (JSCutL (originalPairLeftPreparation pairFamily j)) :=
+      leftM9.originalScalarToTraceExchange
+        (originalPairLeftPreparation pairFamily i)
+        (originalPairLeftPreparation pairFamily j)
+        (originalPairLeftPreparation_isAdmitted pairFamily i)
+        (originalPairLeftPreparation_isAdmitted pairFamily j)
+    _ = cutInnerProductL
+          (PsiCutL (JSCutL (originalPairLeftPreparation pairFamily i)))
+          (PsiCutL (JSCutL (originalPairLeftPreparation pairFamily j))) :=
+      leftM9.existingCutCoreTraceIsometry _ _
+    _ = cutInnerProductL
+          (leftBoundaryHilbert (boundarySystem (pairFamily i).leftComponent))
+          (leftBoundaryHilbert (boundarySystem (pairFamily j).leftComponent)) := by
+      rw [← originalPairLeftBoundaryReadout_eq_M9Vector pairFamily i,
+        ← originalPairLeftBoundaryReadout_eq_M9Vector pairFamily j]
+
+theorem originalPairRightGram_eq_M10BoundaryInner (i j : Fin n) :
+    originalPairRightGram pairFamily i j =
+      cutInnerProductR
+        (rightBoundaryHilbert (boundarySystem (pairFamily i).rightComponent))
+        (rightBoundaryHilbert (boundarySystem (pairFamily j).rightComponent)) := by
+  calc
+    originalPairRightGram pairFamily i j =
+        rightRGP.originalCutPairing
+          (originalPairRightPreparation pairFamily i)
+          (originalPairRightPreparation pairFamily j) :=
+      ugsM9OriginalFiniteGram_eq_pairing rightRGP
+        (originalPairRightPreparation pairFamily)
+        (originalPairRightPreparation_isAdmitted pairFamily) i j
+    _ = zetaLR (domainR.reflectionGluing
+          (originalPairRightPreparation pairFamily i)
+          (originalPairRightPreparation pairFamily j)) :=
+      rightRGP.reflectionGluingPairing
+        (originalPairRightPreparation pairFamily i)
+        (originalPairRightPreparation pairFamily j)
+        (originalPairRightPreparation_isAdmitted pairFamily i)
+        (originalPairRightPreparation_isAdmitted pairFamily j)
+    _ = rightM9.originalTauLPairing
+          (JSCutR (originalPairRightPreparation pairFamily i))
+          (JSCutR (originalPairRightPreparation pairFamily j)) :=
+      rightM9.originalScalarToTraceExchange
+        (originalPairRightPreparation pairFamily i)
+        (originalPairRightPreparation pairFamily j)
+        (originalPairRightPreparation_isAdmitted pairFamily i)
+        (originalPairRightPreparation_isAdmitted pairFamily j)
+    _ = cutInnerProductR
+          (PsiCutR (JSCutR (originalPairRightPreparation pairFamily i)))
+          (PsiCutR (JSCutR (originalPairRightPreparation pairFamily j))) :=
+      rightM9.existingCutCoreTraceIsometry _ _
+    _ = cutInnerProductR
+          (rightBoundaryHilbert (boundarySystem (pairFamily i).rightComponent))
+          (rightBoundaryHilbert (boundarySystem (pairFamily j).rightComponent)) := by
+      rw [← originalPairRightBoundaryReadout_eq_M9Vector pairFamily i,
+        ← originalPairRightBoundaryReadout_eq_M9Vector pairFamily j]
+
+end OriginalM10PairFamily
+
+
 end UGSLean.M9M10RGPBridge
