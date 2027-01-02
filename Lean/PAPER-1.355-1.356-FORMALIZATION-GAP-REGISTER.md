@@ -347,52 +347,42 @@ The constructor deliberately leaves the original product-state and GNS receipts,
 The M8/M9/M10 boundary-readout alignment already derived in Section 24 is reused and was not reconstructed. M1–M7 and M11–M12 are not reopened. Theorem 26.1 remains incomplete until the original source-specific M8–M10 and other chapter receiving objects are instantiated and assembled. No Lean/Lake compilation is claimed in this entry.
 
 
-## 26. M8 multiplier → M9 carrier → canonical M10 construction → unified receiving — 2027-01-02
+## 26. Universal M8–M9–M10 theorem chain — 2027-01-02
 
-This increment targets the remaining same-source instance join without rebuilding the finite Gram, finite-sum, null quotient, or density results from Sections 20–25.
+This section records the existing same-source type chain and keeps the formalization target at the level of the paper's universally quantified theorems. No particular model, pair, source root, path space or Hilbert space is required as an inhabitant.
 
-**M8 bounded-multiplier transport to the actual M9 Hilbert carriers.**
-- UGSM8BoundedMultiplierHilbertTransport is indexed by the same M8 source/cut, the actual original bounded-multiplier object, and the actual same-carrier physical-Hilbert readout.
-- It exposes the original L2 readout as a complex linear isometry, identifies the original L2Norm with the Hilbert norm, and records the concrete additivity and complex-homogeneity laws of the two original multiplier actions.
-- leftMultiplicationContinuousLinearMap and rightMultiplicationContinuousLinearMap are derived with LinearMap.mkContinuous using the original M8 multiplier-norm bounds. leftActionOnHilbert and rightActionOnHilbert are the conjugates of those same original L2 operators by the isometric same-carrier readout. No new multiplier, larger operator domain, or unbounded extension is introduced.
+**M8 bounded-multiplier transport.**
+- `UGSM8BoundedMultiplierHilbertTransport` connects the original M8 multiplier action, the original (L^2(\\tau_L)) completion and the same-carrier Hilbert readout.
+- Its continuity construction uses the original multiplier norm bounds once complex-linearity and equality of the (L^2) and Hilbert norms are available.
+- The current adapter still takes the additivity, complex homogeneity, isometric readout and line-section (L^2)-representative equations as explicit universal laws. These must be derived from the original M8 operator/readout theorem wherever its declared algebraic and Hilbert structure supplies them; they are not to be treated as a request for a selected source instance.
 
-**The M10 factors are now the actual M9 Hilbert carriers.**
-- UGSM9M10FiniteGramBoundaryBridge and the M9–M10 unified layer no longer keep separate LeftBoundaryHilbert/RightBoundaryHilbert type parameters. Their boundary readouts take values directly in the exact LeftHilbert/RightHilbert carriers of the two original M9 cut-pairing representations.
-- This removes the unnecessary type split between the M9 PsiCut vectors and M10 boundary Hilbert vectors. The equalities remain concrete value-level receiving equations; no identification of two unrelated Hilbert spaces is assumed.
+**M9 universal finite Gram positivity — now derived from the cut Hilbert pairing.**
+- `ugsM9HilbertFiniteGramQuadraticForm_eq_inner` proves for every finite family of vectors and complex coefficients that the Gram quadratic form is the self-inner-product of the corresponding finite linear combination.
+- `ugsM9OriginalRGPStatementOfCutPairingRepresentation` no longer accepts a separate finite-Gram witness. It chooses the Gram matrix from the existing M9 cut Hilbert vectors, obtains Hermiticity from `inner_conj_symm`, and obtains reality/nonnegativity from `inner_self_im` and `inner_self_nonneg`.
+- The only pairing identification retained as a premise is the paper's original cut-core identity: the cut pairing is the inner product of the already existing cut-Hilbert representation. No strict positive definiteness is introduced and no new GNS construction is made.
+- The alternative `ugsM9OriginalRGPStatementOfReflectionGram` remains a direct witness-taking adapter; it is not the primary cut-representation proof route.
 
-**One original M10 construction from those two M8 actions.**
-- ugsM10OriginalConstructionOfM8BoundedMultipliers fixes its component Hilbert factors to the same two M8 same-carrier/M9 Hilbert spaces.
-- Its product Hilbert is definitionally UGSM10CompletedHilbertTensor LeftHilbert RightHilbert, built by the existing canonical completion constructor.
-- Its left/right operator actions are definitionally the two CLM transports of the original M8 bounded multipliers; the M10 factorwise operator field is supplied by the existing bounded tensor-action constructor.
-- The original M10 independent pair, component boundary readouts, component path measures, product-state/GNS/provenance receipts, amplitude factorization, empty-cobordism unit, finite-closure trace multiplicativity, and no-extension scope receipts remain explicit inputs. In particular, tensor completion does not manufacture the original M10 trace theorem or a source model.
+**M10 universal product-path rectangle law — now derived from the product measure.**
+- `ugsM10OriginalProductPathLaw_rectangle` derives every rectangle/cylinder mass identity from the defining equation (\\mu_{AB}=\\mu_A\\otimes\\mu_B), using `Measure.prod_prod`.
+- `ugsM10SameMotherJointKernelRectangleLaw` derives the pointwise conditional rectangle identity from the original joint-kernel product equation at each parent and the same product-measure theorem.
+- `ugsM10_sameMother_finiteCylinder_integral_eq` then integrates that identity against the one mother measure. The duplicate `jointKernelHasSameMotherRectangleLaw` receipt and redundant rectangle measurability inputs have been removed.
+- The exact countable-path extension measure and its finite-cylinder marginal identities remain the output of the paper's countable extension theorem; they are not inferred from one-step product-kernel equality alone.
 
-**Connection into the existing unified receiver.**
-- originalUnifiedReceivingOfM8BoundedM10Construction accepts that exact original M10 construction, the M9 boundary/preparation bridge indexed by its very hilbertGNSProduct, and the same-mother residual-preserving product-path law. It then calls the existing originalUnifiedReceiving constructor with those same objects. The bridge's product-GNS receipt parameter is unified with the ReceiptM parameter of that same UGSM10OriginalConstruction; no parallel receipt carrier is introduced.
-- UGSM8M9M10OriginalTheoremReceiving now explicitly carries both M8→Hilbert transports, the left/right operator-label equivalences and action equalities, and the equality identifying the product Hilbert with the canonical completion of the two M9 carriers.
-- It also records the same-carrier L2 representatives of the original M8 line sections and derives the corresponding original M10 boundary readout equations through the unified M8/M9 vector identities.
+**M8–M9–M10 unified layer.**
+- The existing constructors continue to connect the original M8 actions, the two M9 cut Hilbert carriers, the canonical M10 Hilbert tensor completion, and the M9/M10 boundary-Gram bridge.
+- This is a universal, source-indexed theorem interface. It is not an instance task. The remaining work is to formalize the theorem-level implications currently represented by source-law or trace receipts, while retaining the paper's exact admitted domains.
 
-**Exact source-instance boundary.**
-This is now an actual constructor chain, not merely a statement that a future bridge should be written. A concrete source model must still populate the M8 linearity/norm/readout/isometry and line-section-to-L2 data, both original M9 cut representations/RGP objects, the original M10 independent pair and M9 boundary-preparation bridge, the same-mother product-path law, and the original M10 product-state/GNS, amplitude, monoidal-unit and finite-closure trace inputs. Those inputs are not currently instantiated by a single repository model. Theorem 26.1 remains open at the whole-source-instance and five-part assembly level.
+No M1–M7 or M11–M12 result is reopened. No finite Gram, finite-sum, null-quotient, tensor-density or bounded-factor-action proof is repeated. No Lean/Lake build is claimed for these edits.
 
-M1–M7 and M11–M12 are not reopened. No finite Gram, finite-sum, null-quotient, or dense-span proof is reconstructed. No Lean/Lake compilation is claimed for this increment.
+## 27. A2 mass conservation from one mother measure — 2027-01-02
 
+The original A2/UGS Theorem 2.2 uses the measurable disjoint decomposition of the admitted source domain into active physical history and typed residual destinations. Once both branch measures are the restrictions of the same mother measure, the mass identity is a direct consequence of finite additivity on a measurable disjoint union; the destination pushforward preserves total mass by the definition of `Measure.map`.
 
-## 27. Original-source audit of the remaining M8–M9–M10 instance — 2027-01-02
+**New universal constructor:** `a2DisjointBorelSourcePartitionOfExactPreimages` in `UGSLean/A2.lean`.
+- It accepts arbitrary measurable source and destination spaces, one mother measure, an admitted domain, and the two measurable disjoint preimages whose union is exactly that domain.
+- It defines all three source measures as restrictions of the same mother measure and the destination measure as the pushforward of the admitted restriction.
+- It derives `activePlusResidualMassIsAdmittedMass` with `Measure.measure_union`.
+- It derives `destinationPushforwardPreservesAdmittedMass` with `Measure.map_apply` on the universal destination set.
+- No residual branch is discarded or renormalized, and no concrete source model is selected.
 
-This audit checks whether the remaining fields of `UGSM8M9M10OriginalTheoremReceiving` can be populated from the original v1.356 statements and their controlling M9/M10 derivations, without adding a new model or hypothesis.
-
-**The original paper gives universal admitted-domain theorems, not a selected concrete component model.**
-- M9 §§24.8–24.13 quantify over the original admitted preparation class and finite admitted families. Equations (24.14)–(24.18) give the source-local cut map, its M8 line-section intertwining, the original scalar-to-`tau_L` identity, and the existing cut-core Hilbert representation identity. They do not name a concrete cut algebra, Hilbert carrier, cut-core representation map, or particular preparation family as Lean-level data.
-- M10 §24.2 quantifies over every originally admitted independent literally disjoint pair in the finite-closure pairing domain. Equations (24.5)–(24.9) state the product initial law/kernel, countable product path law, canonical Hilbert tensor product, operator tensor assignment, trace multiplicativity, and empty-boundary unit. They do not select a particular pair, component path types/measures, boundary preparation maps, or a concrete product-state/GNS record.
-- The controlling M10 derivation `GBC-U2-M10-ORIGINAL-DOMAIN-BACKSUBSTITUTION-02` explicitly records “No numerical or concrete component instantiation” and uses the theorem universally on its original admitted pair class. It also distinguishes M9 cut-pairing/GNS reuse on the M10 finite-pairing domain from the separate all-preparation M9 trace-density extension.
-- The controlling M10 source proof therefore supports reuse of the universal product-law, tensor/GNS, trace and unit theorems; it does not supply a concrete `UGSM10OriginalIndependentLiteralDisjointPair` inhabitant or the concrete maps/receipts required by `UGSM10OriginalConstruction`.
-
-**Field-by-field verdict.**
-- **M8 transport:** the original M8 boundedness estimates provide the operator-norm inequalities on the original L2 carrier. The current Lean transport additionally needs actual complex-additivity/scalar-homogeneity proofs, the same-carrier linear isometry, the L2-norm/Hilbert-norm identity, and the original line-section-to-L2 representative map. The original paper's theorem-level reuse of the M8 line/cut structure does not provide a selected Lean inhabitant of these typed structures. Do not infer these equalities merely from the norm bounds.
-- **M9 left/right cut representations and R/G/P:** the source gives the universal cut-generation, trace-pairing, existing cut-core representation and Gram-positivity conclusions. The current receiving still requires the actual two indexed `UGSM9OriginalCutPairingRepresentation` objects, their preparation domains/generators, R/G/P witnesses, and the boundary-to-preparation bridge. No concrete pair of cut carriers is specified by the original theorem.
-- **M10 independent pair and same-mother product path:** the product law follows for each pair satisfying the original independence/no-cross-interaction hypotheses. The source does not nominate a particular pair or provide a concrete `ParentState`, component path spaces/measures, or a Lean `UGSM10SameMotherResidualPreservingProductPathLaw` inhabitant. The theorem must not be turned into a fabricated pair witness.
-- **M10 product state/GNS, amplitude, unit and finite trace:** the original theorem establishes these universally on the stated finite-closure domain, and the canonical Hilbert tensor completion/density and bounded factor action are now formalized. But the current `UGSM10OriginalConstruction` record still expects the concrete pair-indexed boundary/operator maps and source-specific product-state/GNS, provenance, amplitude-factorization, unit and finite-trace data for one chosen typed model. The paper theorem is a proof over the class; it is not itself a concrete Lean model object unless a model and its interpretation maps are supplied.
-
-**Decision — no source-faithful instance can be added in this pass.** The repository's Lean tree contains the generic M8/M9/M10 declarations and constructors but no separate concrete M8/M9/M10 model module or full inhabitant of `UGSM10OriginalConstruction` / `UGSM8M9M10OriginalTheoremReceiving`. Constructing one now would require choosing types, maps, component objects, or receipts not selected by the original paper and controlling proof. That would violate the instruction to do only what the original source supplies.
-
-Accordingly, no Lean source was changed and no placeholder instance, axiom, theorem receipt, or extra receiving layer was introduced. The next mathematically legitimate route is not another generic constructor: it is to locate an existing original model with its concrete cut/Hilbert/source data, or to obtain an explicitly designated model instance. Until then, the M8–M9–M10 part-4 constructor chain is complete at the typed receiving level but uninhabited by a repository source model; Theorem 26.1 remains uninstantiated at that input.
+The partition/preimage hypotheses are the semantic A2 classification and exhaustion statement. The two mass equations are now consequences rather than additional receipt assumptions. The broader A2–A8/D37 chain still requires a per-theorem field audit; this entry does not declare all of those modules complete. No Lean/Lake compilation is claimed.
