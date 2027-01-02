@@ -246,6 +246,115 @@ def originalUnifiedReceiving (leftM8Cut : CutL) (rightM8Cut : CutR) :
       rightBoundaryReadoutIsOriginalM8LineSection }
 
 
+
+/-- Connect the M10 source constructor to the existing M8/M9/M10 unified
+receiver.  The supplied M10 witness must use the two continuous-linear
+operators obtained from the original same-source M8 bounded multipliers,
+and its Hilbert factor must be the completion of the very M9 Hilbert
+carriers used by the bridge.  The boundary bridge and same-mother path law
+are indexed by this exact M10 object. -/
+def originalUnifiedReceivingOfM8BoundedM10Construction
+    {LeftAdmittedCutStarAlgebra LeftL2TauCompletion LeftMultiplierReceipt
+      : Type*}
+    {leftL2Norm : LeftL2TauCompletion → ℝ}
+    {leftMultiply : LeftAdmittedCutStarAlgebra →
+      LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra}
+    {leftDagger : LeftAdmittedCutStarAlgebra → LeftAdmittedCutStarAlgebra}
+    {leftUnit : LeftAdmittedCutStarAlgebra}
+    {leftCoreEmbedding : LeftAdmittedCutStarAlgebra → LeftL2TauCompletion}
+    {leftM8Multipliers :
+      UGSM8OriginalBoundedMultiplierAction SourceToken source CutL leftCut
+        LeftAdmittedCutStarAlgebra LeftL2TauCompletion leftL2Norm
+        LeftMultiplierReceipt leftMultiply leftDagger leftUnit leftCoreEmbedding}
+    {leftM8Readout :
+      UGSM8SameCarrierHilbertReadout SourceToken source CutL leftCut
+        LeftL2TauCompletion LeftHilbert LeftHilbertReadoutReceipt}
+    (leftM8Transport :
+      UGSM8BoundedMultiplierHilbertTransport SourceToken source CutL leftCut
+        LeftAdmittedCutStarAlgebra LeftL2TauCompletion leftL2Norm
+        LeftMultiplierReceipt leftMultiply leftDagger leftUnit leftCoreEmbedding
+        LeftHilbert LeftHilbertReadoutReceipt leftM8Multipliers leftM8Readout)
+    {RightAdmittedCutStarAlgebra RightL2TauCompletion RightMultiplierReceipt
+      : Type*}
+    {rightL2Norm : RightL2TauCompletion → ℝ}
+    {rightMultiply : RightAdmittedCutStarAlgebra →
+      RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra}
+    {rightDagger : RightAdmittedCutStarAlgebra → RightAdmittedCutStarAlgebra}
+    {rightUnit : RightAdmittedCutStarAlgebra}
+    {rightCoreEmbedding : RightAdmittedCutStarAlgebra → RightL2TauCompletion}
+    {rightM8Multipliers :
+      UGSM8OriginalBoundedMultiplierAction SourceToken source CutR rightCut
+        RightAdmittedCutStarAlgebra RightL2TauCompletion rightL2Norm
+        RightMultiplierReceipt rightMultiply rightDagger rightUnit
+        rightCoreEmbedding}
+    {rightM8Readout :
+      UGSM8SameCarrierHilbertReadout SourceToken source CutR rightCut
+        RightL2TauCompletion RightHilbert RightHilbertReadoutReceipt}
+    (rightM8Transport :
+      UGSM8BoundedMultiplierHilbertTransport SourceToken source CutR rightCut
+        RightAdmittedCutStarAlgebra RightL2TauCompletion rightL2Norm
+        RightMultiplierReceipt rightMultiply rightDagger rightUnit
+        rightCoreEmbedding RightHilbert RightHilbertReadoutReceipt
+        rightM8Multipliers rightM8Readout)
+    (m10Source :
+      UGSM10OriginalConstruction
+        Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
+        LeftPath RightPath LeftHilbert RightHilbert
+        (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
+        BoundaryTensor Amplitude LeftAdmittedCutStarAlgebra
+        RightAdmittedCutStarAlgebra
+        ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
+        leftBoundaryHilbert rightBoundaryHilbert
+        (fun operator vector => leftM8Transport.leftActionOnHilbert operator vector)
+        (fun operator vector => rightM8Transport.rightActionOnHilbert operator vector)
+        literalDisjointUnion sourceSystemsDisjoint boundarySystemsDisjoint
+        noSharedDynamicalVariables noCrossComponentInteraction closedPairingFinite
+        leftPathLaw rightPathLaw amplitude emptyCobordism)
+    (bridgeSource :
+      UGSM9M10FiniteGramBoundaryBridge
+        SourceToken source
+        CutL PreparationL CutAlgebraL CoreL LeftHilbert ReceiptL
+        domainL JSCutL coreToAlgebraL algebraMultiplyL algebraDaggerL
+        tauLL zetaLL PsiCutL cutInnerProductL leftM9 leftRGP
+        CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
+        domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
+        tauLR zetaLR PsiCutR cutInnerProductR rightM9 rightRGP
+        BoundarySystem
+        (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
+        BoundaryTensor M10Receipt m10Source.hilbertGNSProduct
+        leftBoundaryHilbert rightBoundaryHilbert (fun x y => inner x y))
+    (sameMotherProductPathSource :
+      UGSM10SameMotherResidualPreservingProductPathLaw
+        SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw)
+    (leftM8Cut : CutL) (rightM8Cut : CutR) :
+    UGSM9M10UnifiedOriginalReceiving
+      (LeftOperator := LeftAdmittedCutStarAlgebra)
+      (RightOperator := RightAdmittedCutStarAlgebra)
+      (leftOperatorAction := fun operator vector =>
+        leftM8Transport.leftActionOnHilbert operator vector)
+      (rightOperatorAction := fun operator vector =>
+        rightM8Transport.rightActionOnHilbert operator vector)
+      (TensorHilbert := UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
+      (m10Original := m10Source)
+      (tensorInnerProduct := fun x y => inner x y)
+      (bridge := bridgeSource)
+      (sameMotherProductPath := sameMotherProductPathSource)
+      leftM8Cut rightM8Cut :=
+  originalUnifiedReceiving
+    (LeftOperator := LeftAdmittedCutStarAlgebra)
+    (RightOperator := RightAdmittedCutStarAlgebra)
+    (leftOperatorAction := fun operator vector =>
+      leftM8Transport.leftActionOnHilbert operator vector)
+    (rightOperatorAction := fun operator vector =>
+      rightM8Transport.rightActionOnHilbert operator vector)
+    (TensorHilbert := UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
+    (m10Original := m10Source)
+    (tensorInnerProduct := fun x y => inner x y)
+    (bridge := bridgeSource)
+    (sameMotherProductPath := sameMotherProductPathSource)
+    leftM8Cut rightM8Cut
+
+
 /-- The full fourth interface of Theorem 26.1: left/right M8 Chapter-10
 receivers are source-indexed on the corresponding original M9 cuts, and
 the M9/M10 tensor receiver is the unified object constructed above. Both
