@@ -61,6 +61,21 @@ def ugsM10OriginalProductPathLawOfComponentLaws
   { productPathLaw := Measure.prod leftPathLaw rightPathLaw
     productPathLawIsLiteralMeasureProduct := rfl }
 
+/-- Original M10 product path law on every pair of measurable component
+events: the joint rectangle mass is the product of the two component
+masses. This is the cylinder identity of the countable product path law. -/
+theorem ugsM10OriginalProductPathLaw_rectangle
+    (LeftPath RightPath : Type*)
+    [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (productPathLaw :
+      UGSM10OriginalProductPathLaw LeftPath RightPath leftPathLaw rightPathLaw)
+    (leftSet : Set LeftPath) (rightSet : Set RightPath) :
+    productPathLaw.productPathLaw (leftSet ×ˢ rightSet) =
+      leftPathLaw leftSet * rightPathLaw rightSet := by
+  rw [productPathLaw.productPathLawIsLiteralMeasureProduct]
+  exact Measure.prod_prod leftSet rightSet
+
 /-- The product-GNS Hilbert is the completion of the algebraic span
 of its original pure tensors. This is the concrete density content of the
 canonical Hilbert tensor-product construction in the original M10 result. -/
@@ -757,12 +772,25 @@ structure UGSM10SameMotherConditionalProductKernel
   motherSourceIdentity : ParentState → UGSLean.Source.SourceIdentity SourceToken
   motherSourceIdentityIsFixed :
     ∀ parent, motherSourceIdentity parent = source
-  jointKernelHasSameMotherRectangleLaw :
-    ∀ parent leftSet rightSet,
-      MeasurableSet leftSet → MeasurableSet rightSet →
-      productPathLaw.jointProductKernel parent (leftSet ×ˢ rightSet) =
-        productPathLaw.leftComponentKernel parent leftSet *
-          productPathLaw.rightComponentKernel parent rightSet
+
+/-- The pointwise same-mother rectangle identity is derived from the
+original product-kernel equality in the M10 path-law record and the
+rectangle formula for product measures. It is not a second source receipt. -/
+theorem ugsM10SameMotherJointKernelRectangleLaw
+    (SourceToken ParentState LeftPath RightPath : Type*)
+    (source : UGSLean.Source.SourceIdentity SourceToken)
+    [MeasurableSpace ParentState] [MeasurableSpace LeftPath]
+    [MeasurableSpace RightPath]
+    (leftPathLaw : Measure LeftPath) (rightPathLaw : Measure RightPath)
+    (productPathLaw : UGSM10SameMotherResidualPreservingProductPathLaw
+      SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw)
+    (parent : ParentState) (leftSet : Set LeftPath) (rightSet : Set RightPath) :
+    productPathLaw.jointProductKernel parent (leftSet ×ˢ rightSet) =
+      productPathLaw.leftComponentKernel parent leftSet *
+        productPathLaw.rightComponentKernel parent rightSet := by
+  rw [productPathLaw.jointKernelIsProductAtEveryParent parent]
+  exact Measure.prod_prod leftSet rightSet
+
 
 /-- The finite-cylinder mass induced by the existing M10 joint kernel,
 integrated against the one original mother measure. -/
@@ -793,8 +821,7 @@ theorem ugsM10_sameMother_finiteCylinder_integral_eq
       SourceToken ParentState LeftPath RightPath source leftPathLaw rightPathLaw)
     (joint : UGSM10SameMotherConditionalProductKernel SourceToken ParentState
       LeftPath RightPath source leftPathLaw rightPathLaw productPathLaw)
-    (leftSet : Set LeftPath) (rightSet : Set RightPath)
-    (hLeft : MeasurableSet leftSet) (hRight : MeasurableSet rightSet) :
+    (leftSet : Set LeftPath) (rightSet : Set RightPath) :
     (∫⁻ parent,
       productPathLaw.jointProductKernel parent (leftSet ×ˢ rightSet)
       ∂joint.motherSourceMeasure) =
@@ -804,8 +831,9 @@ theorem ugsM10_sameMother_finiteCylinder_integral_eq
       ∂joint.motherSourceMeasure) := by
   apply lintegral_congr
   intro parent
-  exact joint.jointKernelHasSameMotherRectangleLaw
-    parent leftSet rightSet hLeft hRight
+  exact ugsM10SameMotherJointKernelRectangleLaw
+    SourceToken ParentState LeftPath RightPath source
+    leftPathLaw rightPathLaw productPathLaw parent leftSet rightSet
 
 /-- Same-mother finite-cylinder identity and its countable-path receiving.
 The countable extension is still an explicit input, but its cylinder masses
@@ -866,8 +894,6 @@ def ugsM10SameMotherFiniteCylinderExtensionOfKernel
       LeftPath RightPath source leftPathLaw rightPathLaw productPathLaw)
     (finiteCylinderLeft : ℕ → Set LeftPath)
     (finiteCylinderRight : ℕ → Set RightPath)
-    (hLeftMeasurable : ∀ n, MeasurableSet (finiteCylinderLeft n))
-    (hRightMeasurable : ∀ n, MeasurableSet (finiteCylinderRight n))
     (countablePairPathMeasure : Measure CountablePairPath)
     (finiteCylinderReadout : ℕ → CountablePairPath → Prop)
     (hCountablePathHasExactFiniteCylinderMass :
@@ -900,7 +926,6 @@ def ugsM10SameMotherFiniteCylinderExtensionOfKernel
         SourceToken ParentState LeftPath RightPath source
         leftPathLaw rightPathLaw productPathLaw joint
         (finiteCylinderLeft n) (finiteCylinderRight n)
-        (hLeftMeasurable n) (hRightMeasurable n)
     countablePairPathMeasure := countablePairPathMeasure
     finiteCylinderReadout := finiteCylinderReadout
     countablePathHasExactFiniteCylinderMass := by
