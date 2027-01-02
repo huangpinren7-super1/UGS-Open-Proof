@@ -270,3 +270,31 @@ The original M9 R/G/P finite Gram matrices on the indexed component families are
 **Exact remaining boundary:** this is the pairwise finite-Gram receiving on original pair-indexed generators. The finite-sum sesquilinear-form equality, converse positive-semidefinite null implication, algebraic zero-norm quotient isometry, density/completion into the full product-GNS Hilbert space, and factorwise operator intertwining are not yet constructed. The pair-indexed M10-to-M8 readout compatibility equalities are explicit inputs and must be instantiated from the original same-cut M8/M10 boundary construction; once those exact identities are supplied, the displayed M10-to-M9 vector equalities follow from the M8/M9 theorem field. Theorem 26.1 remains unregistered as complete.
 
 No M1–M7 or M11–M12 theorem is reworked. No M9/M10 theorem is reproved, no new physical assumption or strict-positivity requirement is introduced, and no Lean build or compilation was run.
+
+
+## 23. M9–M10 finite tensor isometry, product-GNS completion, and factorwise operators — 2027-01-02
+
+This pass follows the original paper's equations (24.28)–(24.34). It does not identify either component M9 Hilbert with the M10 product-GNS Hilbert, and it does not extend the theorem beyond the original independent literally disjoint M10 domain.
+
+**Finite-sum sesquilinear form (24.33).**
+- On a finite family of original M10 independent-pair occurrences, originalPairFiniteProductForm is the double finite sum of the left and right M9 R/G/P Gram entries. originalPairFiniteProductForm_eq_M10_inner identifies it with the M10 Hilbert inner product of the corresponding finite pure-tensor sums.
+- On the full Cartesian product of the two component M9 Hilbert carriers, originalM9M10ComponentFiniteProductForm_eq_M10_inner gives the same finite-sum identity for every finitely supported algebraic tensor, using the original elementary-tensor law and the explicit identification of the M10 tensor pairing with the Hilbert inner product.
+
+**Positive form and representation-level quotient.**
+- originalPairFiniteProductForm_self_nonnegative and originalM9M10ComponentFiniteProductForm_self_nonnegative derive positivity from the actual M10 Hilbert inner product; no strict positivity is imposed.
+- originalPairFiniteProductForm_zero_iff_memNull and originalM9M10ComponentFiniteProductForm_zero_iff_memNull identify the product zero-norm subspace exactly with the kernel of the corresponding finite-tensor map.
+- originalPairFiniteTensorQuotientEquivRange and originalM9M10ComponentFiniteTensorQuotientEquivRange identify the algebraic zero-norm quotient with its actual finite-tensor range. The finite-sum form/inner-product identity above is the representative-level isometry statement; the quotient equivalences do not quotient either UGS source carrier or typed-residual record.
+
+**Completion to the full product-GNS Hilbert.**
+- UGSM10OriginalHilbertGNSProduct now exposes pureTensorSpanDense as the concrete dense-generation conclusion for the original product-GNS Hilbert, together with the Hilbert inner-product and completeness structure.
+- originalM10ComponentFiniteTensorMap_dense transports that original M10 dense-generation conclusion to the full-component algebraic tensor map.
+- originalM9M10ProductGNSCompletion_eq_top proves that the closed span of the product zero-norm quotient is the whole M10 product-GNS Hilbert. A single finite family remains only a finite range/closed span; it is not mislabelled as dense by itself.
+
+**Factorwise operator assignment (24.34).**
+- UGSM10OriginalFactorwiseOperatorAction records the original M10 product operator as a continuous linear map on the product-GNS Hilbert and gives its exact action on every elementary tensor as the tensor of the two component actions.
+- originalM10FactorwiseAction_intertwinesFiniteTensor proves the corresponding finite-sum intertwining on boundary-labelled tensors.
+- originalM10FactorwiseAction_intertwinesComponentFiniteTensor proves the same identity on the full algebraic tensor core of the component M9 Hilbert carriers. That core is dense by originalM10ComponentFiniteTensorMap_dense; the product action is already the continuous operator in the original M10 receiving.
+
+The new M10 fields are the explicit typed outputs of the original M10 tensor-completion and operator-factorization theorem, not newly added physical hypotheses. They must be populated by the same original M10 construction instance; the previous M8 generic L2Norm/receipt interface alone is not silently treated as a concrete operator instance. Similarly, the M10-to-M8 boundary-readout compatibility equalities in OriginalM10PairFamily remain explicit inputs to the pair-indexed R/G/P bridge and must come from the original same-cut boundary construction.
+
+**Status boundary:** the four requested mathematical layers now have explicit finite-sum, null-quotient, dense-completion, and factorwise-intertwining declarations and equation-level derivations. This is not a compiled verification and does not manufacture a particular source instance for the M10 completion/operator outputs or the M10-to-M8 boundary-readout alignment. No M9/M10 theorem is reproved, no correlated/interacting pair is admitted, no unbounded-operator extension or general trace-class claim is added, and Theorem 26.1 remains unregistered as complete. No Lean build or compilation was run.
