@@ -418,3 +418,14 @@ The A0 root finite-mass/exponential-majorant bounds remain distinct quantitative
 - The conclusion is exactly `rhoXZ =ᵐ[tripleReferenceMeasure] rhoXY * (rhoYZ ∘ transitionXY)`. It is not strengthened to pointwise equality. The construction applies only to invertible same-source chart re-expression on the declared genuine overlap; it does not identify R3 parent-to-child kernels with chart transitions.
 
 These additions formalize universal measure-theoretic consequences under the original hypotheses; no particular chart, source model, parent, or cobordism is instantiated. The explicit common-reference measure is assumed sigma-finite on the declared triple overlap, as required by the RN density uniqueness step. No Lean/Lake compilation is claimed.
+## 30. A6 finite-stage path probability and projective compatibility — 2027-01-02
+
+**Path-extension kernel is Markov.** `A6FiniteStagePathSystem.pathExtensionKernelMarkov` is now a theorem. It follows because each path-extension row is exactly the pushforward of the complete-stage Markov row under the measurable append map. The former `pathExtensionKernelMarkov` input field is removed.
+
+**Every finite path law is a probability measure.** `A6FiniteStagePathSystem.everyFinitePathLawIsProbability` is now proved by induction from the initial probability law, the recursive extension integral formula, and the Markov property of the lifted path kernel. The former `everyFinitePathLawIsProbability` field is removed.
+
+**Finite projective compatibility.** The generic `prefixProjection` family now explicitly carries its defining history-prefix laws: identity at equal depths, compatibility with appending one successor, and composition of successive prefix restrictions. Under these path-definition laws, `oneStepPrefixMarginal` proves that the one-step extension projects back to the prior finite path law. `finitePathProjectiveCompatibility` then follows for every pair of depths by induction and `Measure.map_map`; it is no longer an independent field.
+
+**Remaining A6 extension boundary.** `A6CountablePathExtension` still records a countable path measure with its exact finite marginals. Constructing that measure in the fully generic `Path n` interface still requires an explicit adapter to the dependent-product path carrier used by Mathlib's Ionescu–Tulcea `Kernel.traj` construction. The existing D37/UGSCore countable-path kernel is reusable on that canonical carrier; this A6 edit does not claim a general construction for arbitrary unrelated path types.
+
+The three prefix laws are the semantic definition of finite-history truncation, not physical hypotheses. No mother denominator, complete-row mass, typed residual, or stage kernel is changed. No Lean/Lake compilation is claimed.
