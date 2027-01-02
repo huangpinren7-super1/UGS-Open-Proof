@@ -135,3 +135,12 @@ The generic bridge still accepts maps on arbitrary boundary-system values, but S
 The original M10 pair's left and right component objects are now mapped into the original M9 admitted preparation class by pair-indexed boundary-occurrence maps in M9M10RGPBridge.lean. The component admission proofs are inherited directly from M10's original pair. This uses the original common component/preparation object class; it does not choose an inverse of the component-to-boundary map.
 
 The correspondence is pair-indexed rather than a global function on every abstract boundary-system value. The M10 boundary Hilbert readout must still be identified with the image of the corresponding M9 source-native JSCut map through the original same-cut M8/M9 intertwining. Only after that exact readout identification can the pairwise Gram receiving be lifted over finite families and finite sums. This update does not register Theorem 26.1 as complete.
+
+
+## 22. M8/M9 boundary readout and pair-indexed M9–M10 Gram receiving — 2027-01-02
+
+The M9 line-section intertwining now carries the concrete Hilbert readout equality of paper (24.15), rather than representing that equality only by a Receipt. Its sameCutHilbertVector theorem identifies the Hilbert readout of the original M8 line section with the M9 PsiCut (JSCut preparation) vector.
+
+M9M10RGPBridge.lean now uses finite families of original M10 independent-pair witnesses, retaining each pair's left/right component identity. The new component preparation maps carry the actual M10 admittedness proofs into the two M9 preparation domains. Exact map equalities identify the same-cut M8 line-section/readout maps with the M10 boundary-system and boundary-Hilbert readout maps on those component occurrences. From these and the original M8/M9 vector theorem, both requested left/right boundary readout equations are derived.
+
+The two original R/G/P component Gram matrices are shown entrywise equal to the actual M10 boundary-Hilbert Gram matrices. Their entrywise product is then identified with the M10 pure-tensor Gram matrix by the original elementary-tensor identity. This closes the pairwise finite-Gram join on the original pair-indexed family; it does not yet prove the finite-sum quotient isometry, the full product-GNS completion, or factorwise operator action. Theorem 26.1 remains uncompleted.
