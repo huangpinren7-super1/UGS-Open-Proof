@@ -320,3 +320,28 @@ This pass adds a same-source composition layer and the five-part receiving assem
 **Status boundary and non-claims.** These are real constructors and same-source dependency links between the original typed objects. They do not by themselves instantiate the original input objects for a particular physical/source model. In particular, this repository still has no concrete inhabitant of UGSM10OriginalConstruction or UGSM8SameSourceCutChapter10Receiving; the unified receiver and part-4 receiver are constructors waiting for those original same-source/same-cut instances, the M9/M10 boundary bridge and the same-mother path-law instance. Likewise, the five-part assembly takes the original M1–M5, M6–M7, M8–M10 and M11–M12 receiving objects as inputs; no fresh M1–M7 or M11–M12 proof is attempted here.
 
 Therefore Theorem 26.1 is NOT registered as complete. No scope is extended beyond the original source and admissible carriers; no connected/correlated M10 pair, general unbounded-operator extension, additional physical assumption, or second source root is introduced. No Lean/Lake build or compilation was run.
+
+
+## 25. Canonical M10 Hilbert tensor completion and bounded factor action — 2027-01-02
+
+This increment follows the original product-GNS and operator statements in paper §§24.23–24.24, while preserving the source-specific boundary of the existing M10 construction.
+
+**Canonical tensor carrier and dense completion.**
+- `UGSM10AlgebraicHilbertTensor` identifies the algebraic carrier with `TensorProduct ℂ H_L H_R`; `UGSM10CompletedHilbertTensor` is its Hausdorff completion. `ugsM10CanonicalPureTensor` is the canonical image of an elementary tensor.
+- `ugsM10AlgebraicPureTensorCombination` maps finitely supported coefficient families on (H_L\times H_R) to the algebraic tensor product.
+- `ugsM10AlgebraicPureTensorCombination_surjective` derives surjectivity from the universal spanning property of pure tensors and the Finsupp linear-combination criterion.
+- `ugsM10CanonicalPureTensorSpan_dense` composes this algebraic spanning result with the dense canonical embedding into the completion. This proves density for the full component Hilbert carriers, not for one fixed finite boundary family.
+- `ugsM10OriginalHilbertGNSProductOfCanonicalCompletion` builds the existing M10 Hilbert/GNS product record on that completion and supplies the density field by the preceding theorem.
+
+**Elementary tensor inner product.**
+- `ugsM10OriginalTensorHilbertInnerProductOfCanonicalCompletion` supplies the concrete M10 elementary-tensor inner-product law from the complex inner product on the completed Hilbert tensor product.
+- The existing M9 finite-sum product-form, null-kernel, quotient-to-range and full component-core density results remain the receiving layer; they are not redefined here.
+
+**Factorwise operator action.**
+- `ugsM10FactorwiseActionOfBoundedComponents` constructs the product action by `TensorProduct.mapL` and its continuous extension to the completed tensor product.
+- Its elementary-tensor identity is derived from the tensor-product map law. The constructor accepts actual bounded component operators as continuous linear maps. It does not extend the result to arbitrary unbounded operators or enlarge the original independent literally disjoint M10 domain.
+
+**Exact remaining source-specific inputs.**
+The constructor deliberately leaves the original product-state and GNS receipts, the source/owner/history/residual preservation input, and the selected boundary tensor explicit. The full `UGSM10OriginalConstruction` still additionally requires an actual original independent pair, same-mother product-path law, component boundary/operator maps, amplitude factorization, empty-cobordism unit and finite-closure trace-multiplicativity input. This increment does not manufacture those model-specific inhabitants, nor does it prove the original trace-multiplicativity theorem from Hilbert tensor density alone.
+
+The M8/M9/M10 boundary-readout alignment already derived in Section 24 is reused and was not reconstructed. M1–M7 and M11–M12 are not reopened. Theorem 26.1 remains incomplete until the original source-specific M8–M10 and other chapter receiving objects are instantiated and assembled. No Lean/Lake compilation is claimed in this entry.
