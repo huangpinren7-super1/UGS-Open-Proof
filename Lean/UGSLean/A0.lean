@@ -470,8 +470,7 @@ noncomputable def a0InsertionCoordinateEquiv
         intro i j hij
         exact indices.injective (Subtype.ext_iff.mp hij))
   have hImageCard : Fintype.card image = h := by
-    rw [← Set.card_range_of_injective indices.injective]
-    simp [image]
+    simpa [image] using Set.card_range_of_injective indices.injective
   have hComplementCard :
       Fintype.card {k : Fin (h + m) // k ∉ image} = m := by
     rw [Fintype.card_subtype_compl, Fintype.card_fin, hImageCard]
@@ -497,7 +496,7 @@ theorem a0InsertionCoordinateEquiv_inserted
   classical
   simp [a0InsertionCoordinateEquiv, Equiv.piCongrLeft_apply_apply,
     Equiv.sumPiEquivProdPi_symm_apply, Equiv.Set.sumCompl,
-    Equiv.ofInjective_apply, image]
+    Equiv.ofInjective_apply]
 
 /-- The complementary coordinates are read as the original residual
 ordered configuration. -/
@@ -511,8 +510,7 @@ theorem a0InsertionCoordinateEquiv_residual
         let image : Set (Fin (h + m)) :=
           Set.range (indices : Fin h → Fin (h + m))
         have hImageCard : Fintype.card image = h := by
-          rw [← Set.card_range_of_injective indices.injective]
-          simp [image]
+          simpa [image] using Set.card_range_of_injective indices.injective
         have hComplementCard :
             Fintype.card {k : Fin (h + m) // k ∉ image} = m := by
           rw [Fintype.card_subtype_compl, Fintype.card_fin, hImageCard]
@@ -540,8 +538,7 @@ theorem a0InsertionCoordinateEquiv_measurePreserving
         intro i j hij
         exact indices.injective (Subtype.ext_iff.mp hij))
   have hImageCard : Fintype.card image = h := by
-    rw [← Set.card_range_of_injective indices.injective]
-    simp [image]
+    simpa [image] using Set.card_range_of_injective indices.injective
   have hComplementCard :
       Fintype.card {k : Fin (h + m) // k ∉ image} = m := by
     rw [Fintype.card_subtype_compl, Fintype.card_fin, hImageCard]
