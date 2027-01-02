@@ -407,10 +407,6 @@ noncomputable def ugsM10OriginalConstructionOfM8BoundedMultipliers
         boundarySystem literalDisjointUnion sourceSystemsDisjoint
         boundarySystemsDisjoint noSharedDynamicalVariables
         noCrossComponentInteraction closedPairingFinite)
-    (sameMotherProductPath :
-      UGSM10SameMotherResidualPreservingProductPathLaw SourceToken ParentState
-        LeftPath RightPath source leftPathLaw rightPathLaw)
-    (ParentState : Type*) [MeasurableSpace ParentState]
     (boundaryTensor :
       UGSM10AlgebraicHilbertTensor LeftHilbert RightHilbert)
     (canonicalBoundaryTensorReceipt productStateReceipt
@@ -434,9 +430,6 @@ noncomputable def ugsM10OriginalConstructionOfM8BoundedMultipliers
       (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)
       BoundaryTensor Amplitude LeftAdmittedCutStarAlgebra
       RightAdmittedCutStarAlgebra
-      [MeasurableSpace LeftPath] [MeasurableSpace RightPath]
-      [InnerProductSpace ℂ (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)]
-      [CompleteSpace (UGSM10CompletedHilbertTensor LeftHilbert RightHilbert)]
       ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
       leftBoundaryHilbert rightBoundaryHilbert
       (fun operator vector => leftM8Transport.leftActionOnHilbert operator vector)
