@@ -470,14 +470,20 @@ theorem ugsM9FiniteGramKernel_quadratic_eq_zero {n : ℕ}
     (hNull : coefficients ∈ ugsM9FiniteGramKernel gram) :
     ugsM9FiniteGramQuadraticForm gram coefficients = 0 := by
   unfold ugsM9FiniteGramQuadraticForm
-  simp_rw [Finset.sum_eq_zero]
-  · simp
-  · intro i hi
-    simp_rw [Finset.sum_eq_zero]
-    · simp
-    · intro j hj
-      rw [← hNull i]
-      simp [ugsM9FiniteGramAction, Finset.mul_sum]
-      rfl
+  calc
+    (∑ i : Fin n, ∑ j : Fin n,
+        star (coefficients i) * gram i j * coefficients j)
+      =
+        ∑ i : Fin n,
+          star (coefficients i) *
+            (∑ j : Fin n, gram i j * coefficients j) := by
+          apply Finset.sum_congr rfl
+          intro i hi
+          rw [Finset.mul_sum]
+          apply Finset.sum_congr rfl
+          intro j hj
+          ring
+    _ = 0 := by
+      simp [ugsM9FiniteGramAction, hNull]
 
 end UGSLean.M9
