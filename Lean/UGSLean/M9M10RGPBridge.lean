@@ -187,12 +187,12 @@ def rightM9Preparation : PreparationR :=
   cast preparationRIsCobordism.symm m10Pair.rightComponent
 
 theorem leftM9Preparation_isAdmitted :
-    domainL.admitted (leftM9Preparation maps) := by
+    domainL.admitted (leftM9Preparation) := by
   rw [maps.leftM9AdmissibleClassIsTheOriginalM10Class]
   simpa [leftM9Preparation] using m10Pair.leftIsAdmitted
 
 theorem rightM9Preparation_isAdmitted :
-    domainR.admitted (rightM9Preparation maps) := by
+    domainR.admitted (rightM9Preparation) := by
   rw [maps.rightM9AdmissibleClassIsTheOriginalM10Class]
   simpa [rightM9Preparation] using m10Pair.rightIsAdmitted
 
@@ -208,51 +208,51 @@ abbrev RightOriginalBoundaryOccurrence :=
   { boundary : BoundarySystem //
       boundary = boundarySystem m10Pair.rightComponent }
 
-def leftOriginalBoundaryOccurrence : LeftOriginalBoundaryOccurrence maps :=
+def leftOriginalBoundaryOccurrence : LeftOriginalBoundaryOccurrence :=
   ⟨boundarySystem m10Pair.leftComponent, rfl⟩
 
-def rightOriginalBoundaryOccurrence : RightOriginalBoundaryOccurrence maps :=
+def rightOriginalBoundaryOccurrence : RightOriginalBoundaryOccurrence :=
   ⟨boundarySystem m10Pair.rightComponent, rfl⟩
 
 /-- Original left boundary occurrence to its M9 admitted preparation. -/
 def leftBoundaryToM9Preparation
-    (_boundary : LeftOriginalBoundaryOccurrence maps) : PreparationL :=
-  leftM9Preparation maps
+    (_boundary : LeftOriginalBoundaryOccurrence) : PreparationL :=
+  leftM9Preparation
 
 theorem leftBoundaryToM9Preparation_isAdmitted
-    (boundary : LeftOriginalBoundaryOccurrence maps) :
-    domainL.admitted (leftBoundaryToM9Preparation maps boundary) :=
+    (boundary : LeftOriginalBoundaryOccurrence) :
+    domainL.admitted (leftBoundaryToM9Preparation boundary) :=
   leftM9Preparation_isAdmitted maps
 
 /-- Original right boundary occurrence to its M9 admitted preparation. -/
 def rightBoundaryToM9Preparation
-    (_boundary : RightOriginalBoundaryOccurrence maps) : PreparationR :=
-  rightM9Preparation maps
+    (_boundary : RightOriginalBoundaryOccurrence) : PreparationR :=
+  rightM9Preparation
 
 theorem rightBoundaryToM9Preparation_isAdmitted
-    (boundary : RightOriginalBoundaryOccurrence maps) :
-    domainR.admitted (rightBoundaryToM9Preparation maps boundary) :=
+    (boundary : RightOriginalBoundaryOccurrence) :
+    domainR.admitted (rightBoundaryToM9Preparation boundary) :=
   rightM9Preparation_isAdmitted maps
 
 /-- The boundary-indexed maps feed the original M9 source-local cut
 generators, without selecting a preimage of the component-to-boundary map. -/
-def leftBoundaryToM9Cut (boundary : LeftOriginalBoundaryOccurrence maps) :
+def leftBoundaryToM9Cut (boundary : LeftOriginalBoundaryOccurrence) :
     CoreL :=
-  JSCutL (leftBoundaryToM9Preparation maps boundary)
+  JSCutL (leftBoundaryToM9Preparation boundary)
 
-def rightBoundaryToM9Cut (boundary : RightOriginalBoundaryOccurrence maps) :
+def rightBoundaryToM9Cut (boundary : RightOriginalBoundaryOccurrence) :
     CoreR :=
-  JSCutR (rightBoundaryToM9Preparation maps boundary)
+  JSCutR (rightBoundaryToM9Preparation boundary)
 
 theorem leftBoundaryToM9Cut_isOriginalGeneratorImage
-    (boundary : LeftOriginalBoundaryOccurrence maps) :
-    leftBoundaryToM9Cut maps boundary =
-      JSCutL (leftM9Preparation maps) := rfl
+    (boundary : LeftOriginalBoundaryOccurrence) :
+    leftBoundaryToM9Cut boundary =
+      JSCutL (leftM9Preparation) := rfl
 
 theorem rightBoundaryToM9Cut_isOriginalGeneratorImage
-    (boundary : RightOriginalBoundaryOccurrence maps) :
-    rightBoundaryToM9Cut maps boundary =
-      JSCutR (rightM9Preparation maps) := rfl
+    (boundary : RightOriginalBoundaryOccurrence) :
+    rightBoundaryToM9Cut boundary =
+      JSCutR (rightM9Preparation) := rfl
 
 end OriginalPairPreparationMaps
 
