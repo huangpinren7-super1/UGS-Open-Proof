@@ -203,7 +203,8 @@ def originalTensorProductReceivingOfBoundaryBridge :
 product object is constructed from the same M10 original construction and
 the same M9/M10 boundary bridge; its two line-section readout identities
 are derived from those bridge equations and M9's same-cut vector theorem. -/
-structure UGSM9M10UnifiedOriginalReceiving where
+structure UGSM9M10UnifiedOriginalReceiving
+    (leftM8Cut : CutL) (rightM8Cut : CutR) where
   tensorProductReceiving :
     UGSM9M10OriginalTensorProductReceiving
       SourceToken source
@@ -237,7 +238,8 @@ structure UGSM9M10UnifiedOriginalReceiving where
 /-- Construct the named unified M9/M10 receiver from one boundary bridge
 and the same-cut M8/M9 intertwining already carried by the two original
 M9 component representations. -/
-def originalUnifiedReceiving : UGSM9M10UnifiedOriginalReceiving :=
+def originalUnifiedReceiving (leftM8Cut : CutL) (rightM8Cut : CutR) :
+    UGSM9M10UnifiedOriginalReceiving leftM8Cut rightM8Cut :=
   { tensorProductReceiving := originalTensorProductReceivingOfBoundaryBridge
     leftBoundaryReadoutIsOriginalM8LineSection :=
       leftBoundaryReadoutIsOriginalM8LineSection
@@ -334,7 +336,8 @@ structure UGSM8M9M10OriginalTheoremReceiving
       RightPhaseScalar RightPentagonCoherence rightHistoryCorrespondence
       rightRotationR1Phase RightAdmittedDiffeomorphism RightAdmittedCutChange RightAdmittedGluing
       RightAdmittedBoundaryChartFrame RightIdentityResolution RightMultiCutError
-  unifiedM9M10Receiving : UGSM9M10UnifiedOriginalReceiving
+  unifiedM9M10Receiving :
+    UGSM9M10UnifiedOriginalReceiving leftCut rightCut
   leftOriginalAmplitudeNaturality :
     UGSM8OriginalAmplitudeNaturalityConclusion
       leftM8Chapter10.originalAmplitudeNaturality
