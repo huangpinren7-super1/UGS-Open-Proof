@@ -357,6 +357,22 @@ structure UGSM8M9M10OriginalTheoremReceiving
       RightHilbert RightHilbertReadoutReceipt
       rightM8Chapter10.originalBoundedMultiplierAction
       rightM8Chapter10.sameCarrierPhysicalHilbertReadout
+  /-- The M8 line-section carrier is mapped into the same original L2
+  completion on which the bounded M8 multipliers act. -/
+  leftM8LineSectionToOriginalL2 : M8LineSectionL → LeftL2TauCompletion
+  rightM8LineSectionToOriginalL2 : M8LineSectionR → RightL2TauCompletion
+  /-- The M8/M9 line-section Hilbert vector is the faithful same-carrier
+  readout of that exact L2 line-section vector. -/
+  leftM8LineSectionUsesSameCarrierReadout :
+    ∀ section,
+      leftM8M9.lineSectionToHilbert section =
+        leftM8MultiplierHilbertTransport.readoutIsometry
+          (leftM8LineSectionToOriginalL2 section)
+  rightM8LineSectionUsesSameCarrierReadout :
+    ∀ section,
+      rightM8M9.lineSectionToHilbert section =
+        rightM8MultiplierHilbertTransport.readoutIsometry
+          (rightM8LineSectionToOriginalL2 section)
   /-- Operator labels in the M10 witness are exactly the original M8
   admitted multiplier algebras, up to the displayed type equivalences. -/
   leftOperatorEquiv : LeftAdmittedCutStarAlgebra ≃ LeftOperator
