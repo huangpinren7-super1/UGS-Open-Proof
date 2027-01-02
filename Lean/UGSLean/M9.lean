@@ -351,4 +351,133 @@ def ugsM9OriginalRGPStatementOfCutPairingRepresentation
     nullQuotientIsOnlyAtHilbertRepresentationLevel :=
       nullQuotientIsOnlyAtHilbertRepresentationLevel }
 
+
+/-!
+## Finite-family Gram form and its algebraic kernel quotient
+
+This construction starts from the original R/G/P finite-Gram witness. It
+keeps the family fixed and admitted, and uses the exact Gram entries supplied
+by the original cut-pairing statement. The algebraic kernel quotient below
+is not identified with a zero-norm quotient unless the reverse
+positive-semidefinite null implication is separately established.
+-/
+
+/-- The exact finite Gram matrix selected by the original M9 R/G/P
+statement for one admitted preparation family. -/
+noncomputable def ugsM9OriginalFiniteGram
+    {SourceToken : Type*} {source : SourceIdentity SourceToken}
+    {Cut Preparation CutAlgebra : Type*}
+    {domain : UGSM9OriginalPreparationDomain SourceToken source
+      Cut Preparation CutAlgebra}
+    {zetaL : Preparation → ℂ}
+    (rgp : UGSM9OriginalRGPStatement SourceToken source
+      Cut Preparation CutAlgebra domain zetaL)
+    {n : ℕ} (family : Fin n → Preparation)
+    (admittedFamily : ∀ i, domain.admitted (family i)) :
+    Fin n → Fin n → ℂ :=
+  Classical.choose (rgp.finiteGramFamily n family admittedFamily)
+
+/-- Every selected Gram entry is the original R/G/P cut pairing. -/
+theorem ugsM9OriginalFiniteGram_eq_pairing
+    {SourceToken : Type*} {source : SourceIdentity SourceToken}
+    {Cut Preparation CutAlgebra : Type*}
+    {domain : UGSM9OriginalPreparationDomain SourceToken source
+      Cut Preparation CutAlgebra}
+    {zetaL : Preparation → ℂ}
+    (rgp : UGSM9OriginalRGPStatement SourceToken source
+      Cut Preparation CutAlgebra domain zetaL)
+    {n : ℕ} (family : Fin n → Preparation)
+    (admittedFamily : ∀ i, domain.admitted (family i))
+    (i j : Fin n) :
+    ugsM9OriginalFiniteGram rgp family admittedFamily i j =
+      rgp.originalCutPairing (family i) (family j) :=
+  (Classical.choose_spec
+    (rgp.finiteGramFamily n family admittedFamily)).1 i j
+
+/-- The original R/G/P witness supplies Hermiticity of the selected
+finite Gram matrix. -/
+theorem ugsM9OriginalFiniteGram_hermitian
+    {SourceToken : Type*} {source : SourceIdentity SourceToken}
+    {Cut Preparation CutAlgebra : Type*}
+    {domain : UGSM9OriginalPreparationDomain SourceToken source
+      Cut Preparation CutAlgebra}
+    {zetaL : Preparation → ℂ}
+    (rgp : UGSM9OriginalRGPStatement SourceToken source
+      Cut Preparation CutAlgebra domain zetaL)
+    {n : ℕ} (family : Fin n → Preparation)
+    (admittedFamily : ∀ i, domain.admitted (family i))
+    (i j : Fin n) :
+    ugsM9OriginalFiniteGram rgp family admittedFamily i j =
+      star (ugsM9OriginalFiniteGram rgp family admittedFamily j i) :=
+  (Classical.choose_spec
+    (rgp.finiteGramFamily n family admittedFamily)).2.1 i j
+
+/-- The finite quadratic form of the selected original Gram matrix is
+real and nonnegative, exactly as required by M9-P. -/
+theorem ugsM9OriginalFiniteGram_positive
+    {SourceToken : Type*} {source : SourceIdentity SourceToken}
+    {Cut Preparation CutAlgebra : Type*}
+    {domain : UGSM9OriginalPreparationDomain SourceToken source
+      Cut Preparation CutAlgebra}
+    {zetaL : Preparation → ℂ}
+    (rgp : UGSM9OriginalRGPStatement SourceToken source
+      Cut Preparation CutAlgebra domain zetaL)
+    {n : ℕ} (family : Fin n → Preparation)
+    (admittedFamily : ∀ i, domain.admitted (family i))
+    (coefficients : Fin n → ℂ) :
+    (ugsM9FiniteGramQuadraticForm
+      (ugsM9OriginalFiniteGram rgp family admittedFamily)
+      coefficients).im = 0 ∧
+    0 ≤ (ugsM9FiniteGramQuadraticForm
+      (ugsM9OriginalFiniteGram rgp family admittedFamily)
+      coefficients).re :=
+  (Classical.choose_spec
+    (rgp.finiteGramFamily n family admittedFamily)).2.2 coefficients
+
+/-- The Gram action on the finite coefficient space. -/
+def ugsM9FiniteGramAction {n : ℕ}
+    (gram : Fin n → Fin n → ℂ) (coefficients : Fin n → ℂ) :
+    Fin n → ℂ :=
+  fun i => ∑ j : Fin n, gram i j * coefficients j
+
+/-- The exact algebraic null submodule of the finite Gram action. -/
+def ugsM9FiniteGramKernel {n : ℕ}
+    (gram : Fin n → Fin n → ℂ) :
+    Submodule ℂ (Fin n → ℂ) where
+  carrier := {coefficients | ∀ i,
+    ugsM9FiniteGramAction gram coefficients i = 0}
+  zero_mem' := by
+    intro i
+    simp [ugsM9FiniteGramAction]
+  add_mem' := by
+    intro x y hx hy i
+    simp [ugsM9FiniteGramAction, Finset.sum_add_distrib, hx i, hy i]
+  smul_mem' := by
+    intro c x hx i
+    simp [ugsM9FiniteGramAction, Finset.mul_sum, hx i, mul_comm]
+
+/-- The algebraic quotient by the finite Gram-action kernel. The M9
+positive witness proves this kernel is contained in the zero set of the
+quadratic form; the converse is not silently assumed here. -/
+abbrev UGSM9FiniteGramAlgebraicQuotient {n : ℕ}
+    (gram : Fin n → Fin n → ℂ) :=
+  (Fin n → ℂ) ⧸ ugsM9FiniteGramKernel gram
+
+/-- Every vector in the Gram-action kernel has zero original Gram
+quadratic form. -/
+theorem ugsM9FiniteGramKernel_quadratic_eq_zero {n : ℕ}
+    (gram : Fin n → Fin n → ℂ) (coefficients : Fin n → ℂ)
+    (hNull : coefficients ∈ ugsM9FiniteGramKernel gram) :
+    ugsM9FiniteGramQuadraticForm gram coefficients = 0 := by
+  unfold ugsM9FiniteGramQuadraticForm
+  simp_rw [Finset.sum_eq_zero]
+  · simp
+  · intro i hi
+    simp_rw [Finset.sum_eq_zero]
+    · simp
+    · intro j hj
+      rw [← hNull i]
+      simp [ugsM9FiniteGramAction, Finset.mul_sum]
+      rfl
+
 end UGSLean.M9
