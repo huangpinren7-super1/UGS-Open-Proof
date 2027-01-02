@@ -529,6 +529,16 @@ structure UGSM1M5Theorem261Parts
       NullSecondFundamentalForm Expansion Shear WeylTidalMatrix RadiativeClock
       FlatClockReadout CharacteristicData CapData CornerData NullNormalData
       TransverseData InaffinityData m1Complete m2Complete m3 m4 m5) where
+  originalM1M5SameSourceChain :
+    UGSM1M5SameSourceReceivingChain SourceToken source CompleteState Geometry
+      RegularGeometryCarrier Receipt SignatureReceipt ChildRecomputationReceipt
+      SourceCellReceipt M3Receipt M4Receipt M5Receipt positiveSourceCell
+      Coframe PlebanskiBranch CoframeRegularityReceipt BranchSelectionReceipt
+      Diamond NullSheet SpacelikeCap CommonCorner EventChart D15AffineSegment
+      PositiveTimeWidth Velocity ScreenMetric NullSecondFundamentalForm
+      Expansion Shear WeylTidalMatrix RadiativeClock FlatClockReadout
+      CharacteristicData CapData CornerData NullNormalData TransverseData
+      InaffinityData m1Complete m2Complete m3 m4 m5 := chain
   part1Geometry :
     UGSM3Chapter6SameCarrierTheoremWitness SourceToken source CompleteState
       Geometry RegularGeometryCarrier Receipt SignatureReceipt
