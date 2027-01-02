@@ -90,6 +90,10 @@ structure UGSII_GlobalHistoryResidualTotalizer
 
 /-- Exact mass accounting on one admitted source domain. Both pieces are
 restrictions of the same mother measure and form an exhaustive partition. -/
+/-- Exact mass accounting on one admitted source domain. The source
+measures and total masses are defined from restrictions of the same mother
+measure; conservation is proved from the exhaustive disjoint history/residual
+partition, not stored as an independent input. -/
 structure UGSII_GlobalHistoryResidualMassConservation
     (CanonicalSource : Type uS) (HistoryPayload : Type uH)
     (TypedResidualPayload : Type uR) (SourceToken : Type uT)
@@ -109,41 +113,142 @@ structure UGSII_GlobalHistoryResidualMassConservation
     [MeasurableSpace CanonicalSource]
     [MeasurableSpace HistoryPayload]
     [MeasurableSpace TypedResidualPayload] where
-  admittedSourceDomainMeasurable : MeasurableSet admittedSourceDomain
+  /-- The physical and residual source domains form the exact admitted set. -/
   admittedDomainIsExactHistoryOrResidual :
     ∀ x, x ∈ admittedSourceDomain ↔
       x ∈ totalizer.physicalHistoryDomain ∨ x ∈ totalizer.typedResidualDomain
-  admittedSourceMeasure : Measure CanonicalSource
-  admittedSourceMeasureIsExactMotherRestriction :
-    admittedSourceMeasure =
-      Measure.restrict canonicalSourceMeasure admittedSourceDomain
-  physicalHistorySourceMeasure : Measure CanonicalSource
-  physicalHistorySourceMeasureIsExactMotherRestriction :
-    physicalHistorySourceMeasure =
-      Measure.restrict canonicalSourceMeasure totalizer.physicalHistoryDomain
-  typedResidualSourceMeasure : Measure CanonicalSource
-  typedResidualSourceMeasureIsExactMotherRestriction :
-    typedResidualSourceMeasure =
-      Measure.restrict canonicalSourceMeasure totalizer.typedResidualDomain
-  D_all : ℝ≥0∞
-  D_allIsAdmittedSourceMass : D_all = admittedSourceMeasure Set.univ
-  D_history : ℝ≥0∞
-  D_historyIsPhysicalHistorySourceMass :
-    D_history = physicalHistorySourceMeasure Set.univ
-  D_residual : ℝ≥0∞
-  D_residualIsTypedResidualSourceMass :
-    D_residual = typedResidualSourceMeasure Set.univ
-  exactHistoryPlusResidualMassConservation : D_history + D_residual = D_all
-  residualMassIsNonnegative : 0 ≤ D_residual
-  residualMassIsRetained :
-    D_residual = typedResidualSourceMeasure Set.univ
-  completeDestinationMeasure :
-    Measure (UGSII_HistoryOrResidual HistoryPayload TypedResidualPayload)
-  completeDestinationMeasureIsExactPushforward :
-    completeDestinationMeasure =
-      Measure.map totalizer.completeDestination admittedSourceMeasure
-  fullDestinationMassEqualsDAll :
-    completeDestinationMeasure Set.univ = D_all
+
+namespace UGSII_GlobalHistoryResidualMassConservation
+
+variable
+    {CanonicalSource : Type uS} {HistoryPayload : Type uH}
+    {TypedResidualPayload : Type uR} {SourceToken : Type uT}
+    {source : SourceIdentity SourceToken}
+    [MeasurableSpace CanonicalSource]
+    [MeasurableSpace HistoryPayload]
+    [MeasurableSpace TypedResidualPayload]
+    {admittedSourceDomain : Set CanonicalSource}
+    {canonicalSourceMeasure : Measure CanonicalSource}
+    {historyOfSource : CanonicalSource → HistoryPayload}
+    {residualOfSource : CanonicalSource → TypedResidualPayload}
+    {hasCompletePhysicalSuccessorReceipt : CanonicalSource → Prop}
+    {totalizer :
+      UGSII_GlobalHistoryResidualTotalizer CanonicalSource HistoryPayload
+        TypedResidualPayload SourceToken source admittedSourceDomain
+        historyOfSource residualOfSource hasCompletePhysicalSuccessorReceipt}
+    (ledger : UGSII_GlobalHistoryResidualMassConservation
+      CanonicalSource HistoryPayload TypedResidualPayload SourceToken source
+      admittedSourceDomain canonicalSourceMeasure historyOfSource
+      residualOfSource hasCompletePhysicalSuccessorReceipt totalizer)
+
+/-- The admitted source measure is the restriction of the original mother
+measure to the complete admitted domain. -/
+def admittedSourceMeasure : Measure CanonicalSource :=
+  Measure.restrict canonicalSourceMeasure admittedSourceDomain
+
+/-- Physical-history mass is measured on its original source preimage. -/
+def physicalHistorySourceMeasure : Measure CanonicalSource :=
+  Measure.restrict canonicalSourceMeasure totalizer.physicalHistoryDomain
+
+/-- Typed-residual mass is measured on its original source preimage. -/
+def typedResidualSourceMeasure : Measure CanonicalSource :=
+  Measure.restrict canonicalSourceMeasure totalizer.typedResidualDomain
+
+/-- The complete destination measure is the pushforward of the admitted
+source restriction through the total history/residual destination map. -/
+def completeDestinationMeasure :
+    Measure (UGSII_HistoryOrResidual HistoryPayload TypedResidualPayload) :=
+  Measure.map totalizer.completeDestination ledger.admittedSourceMeasure
+
+def D_all : ℝ≥0∞ := ledger.admittedSourceMeasure Set.univ
+
+def D_history : ℝ≥0∞ := ledger.physicalHistorySourceMeasure Set.univ
+
+def D_residual : ℝ≥0∞ := ledger.typedResidualSourceMeasure Set.univ
+
+theorem admittedSourceDomainMeasurable :
+    MeasurableSet admittedSourceDomain :=
+  totalizer.admittedSourceDomainMeasurable
+
+theorem admittedSourceMeasureIsExactMotherRestriction :
+    ledger.admittedSourceMeasure =
+      Measure.restrict canonicalSourceMeasure admittedSourceDomain := rfl
+
+theorem physicalHistorySourceMeasureIsExactMotherRestriction :
+    ledger.physicalHistorySourceMeasure =
+      Measure.restrict canonicalSourceMeasure totalizer.physicalHistoryDomain := rfl
+
+theorem typedResidualSourceMeasureIsExactMotherRestriction :
+    ledger.typedResidualSourceMeasure =
+      Measure.restrict canonicalSourceMeasure totalizer.typedResidualDomain := rfl
+
+theorem D_allIsAdmittedSourceMass :
+    ledger.D_all = ledger.admittedSourceMeasure Set.univ := rfl
+
+theorem D_historyIsPhysicalHistorySourceMass :
+    ledger.D_history = ledger.physicalHistorySourceMeasure Set.univ := rfl
+
+theorem D_residualIsTypedResidualSourceMass :
+    ledger.D_residual = ledger.typedResidualSourceMeasure Set.univ := rfl
+
+/-- On the exact admitted partition, the original mother measure is
+finitely additive across physical history and typed residual source cells. -/
+theorem historyPlusResidualMotherMass :
+    ledger.physicalHistorySourceMeasure Set.univ +
+      ledger.typedResidualSourceMeasure Set.univ =
+        ledger.admittedSourceMeasure Set.univ := by
+  have hDomain :
+      admittedSourceDomain =
+        totalizer.physicalHistoryDomain ∪ totalizer.typedResidualDomain := by
+    ext x
+    simp only [Set.mem_union]
+    exact ledger.admittedDomainIsExactHistoryOrResidual x
+  have hDisjoint :
+      Disjoint totalizer.physicalHistoryDomain
+        totalizer.typedResidualDomain := by
+    apply Set.disjoint_left.mpr
+    intro x hxPhysical hxResidual
+    exact totalizer.physicalHistoryDomainAndResidualAreDisjoint
+      x hxPhysical hxResidual
+  calc
+    ledger.physicalHistorySourceMeasure Set.univ +
+        ledger.typedResidualSourceMeasure Set.univ =
+      canonicalSourceMeasure totalizer.physicalHistoryDomain +
+        canonicalSourceMeasure totalizer.typedResidualDomain := by
+          simp [physicalHistorySourceMeasure, typedResidualSourceMeasure,
+            Measure.restrict_apply_univ]
+    _ = canonicalSourceMeasure admittedSourceDomain := by
+          rw [hDomain]
+          exact (MeasureTheory.measure_union hDisjoint
+            totalizer.typedResidualDomainMeasurable).symm
+    _ = ledger.admittedSourceMeasure Set.univ := by
+          simp [admittedSourceMeasure, Measure.restrict_apply_univ]
+
+theorem exactHistoryPlusResidualMassConservation :
+    ledger.D_history + ledger.D_residual = ledger.D_all := by
+  simpa [D_history, D_residual, D_all] using
+    ledger.historyPlusResidualMotherMass
+
+theorem residualMassIsNonnegative : 0 ≤ ledger.D_residual :=
+  zero_le _
+
+theorem residualMassIsRetained :
+    ledger.D_residual = ledger.typedResidualSourceMeasure Set.univ := rfl
+
+theorem completeDestinationMeasureIsExactPushforward :
+    ledger.completeDestinationMeasure =
+      Measure.map totalizer.completeDestination ledger.admittedSourceMeasure := rfl
+
+/-- The totalizer preserves total admitted mass because a measurable
+pushforward preserves the measure of the universal destination set. -/
+theorem fullDestinationMassEqualsDAll :
+    ledger.completeDestinationMeasure Set.univ = ledger.D_all := by
+  rw [completeDestinationMeasure,
+    Measure.map_apply totalizer.completeDestinationMeasurable MeasurableSet.univ]
+  simp [D_all, admittedSourceMeasure, Measure.restrict_apply_univ]
+
+end UGSII_GlobalHistoryResidualMassConservation
+
 
 /-- Countable measurable disjoint refinement of the same admitted domain,
 including typed residual destination cells. -/
