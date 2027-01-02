@@ -489,7 +489,7 @@ noncomputable def originalM10ComponentFactorwiseFiniteTensorLinearMap
     (fun pair =>
       m10Original.hilbertGNSProduct.pureTensor
         (leftOperatorAction leftOperator pair.1)
-        (rightOperatorAction rightOperator pair.2)
+        (rightOperatorAction rightOperator pair.2))
 
 /-- The component product-GNS finite tensor core is dense in the full
 M10 product-GNS Hilbert, exactly by the pure-tensor completion field in
