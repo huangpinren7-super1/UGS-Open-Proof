@@ -164,9 +164,24 @@ Theorem 26.1 has been re-read at its original statement and proof (v1.356 lines 
 - **M6:** `UGSM6SameSourceM1M5Receiving` in `M6.lean` binds the statewise M1/M2/M5 projection to one `UGSM6OriginalConstruction`; `UGSM6Chapter8OriginalTheoremWitness` records that the M6A–M6F/recursive-naturality object is that indexed construction.
 - **M7:** `UGSM7SameM6ConstructionReceiving` records equality of the actual M6 and M7 boundary-phase-space readouts; `UGSM7OriginalN3DiagonalPolarClosure` and `ugsM7N3FisherRieszNewtonCalibrationOfDiagonalPolarClosure` retain the same-root N3 response and Newton convention.
 - **M8–M9:** `UGSM8OriginalTheorem81TypedStatement` is indexed by one source and cut; `UGSM9OriginalConstruction` carries that source/cut and includes `UGSM9M8LineSectionIntertwining` on the same cut. The M9 finite Gram positivity witness remains an explicit original witness input, not a proved consequence of the M8 statement.
-- **M10:** `UGSM10SameMotherResidualPreservingProductPathLaw` and `UGSM10SameMotherFiniteCylinderExtension` retain one mother source identity, both component kernels, all four physical/residual sectors, and the countable-path cylinder masses. The product-GNS factorization record is separate from M9's existing cut-core Hilbert completion; no current declaration identifies these as one shared Hilbert object or supplies the tensor-factorization intertwiner from the M9 cut representation.
+- **M10:** `UGSM10SameMotherResidualPreservingProductPathLaw` and `UGSM10SameMotherFiniteCylinderExtension` retain one mother source identity, both component kernels, all four physical/residual sectors, and the countable-path cylinder masses. The M10 product-GNS Hilbert is not definitionally identical to either M9 component cut-core Hilbert. The subsequent `M9M10Receiving.lean` work adds an elementary pure-tensor pairing intertwining, but not yet the finite-sum quotient/completion intertwiner.
 - **M11–M12:** `UGSM11M12SameStoneEvolutionReceiving` explicitly equates the M11 Hilbert/Stone generator with M12 Stage I and identifies the Stage I/III PVM; `UGSM12SameStoneSpectralWindowChain` binds windows and strong recovery to that same Stone/PVM.
 
 **Theorem 26.1 synthesis declaration remains unimplemented.** In particular, it would be incorrect to manufacture a single M8–M10 Hilbert receiving by adding an arbitrary equality/`Prop` field or by treating M9's cut-core completion as definitionally identical to M10's product GNS Hilbert. The source paper requires M10's literal-disjoint tensor-product construction, not an invented same-Hilbert identification. The same-source and same-root chains that already exist above are not reopened. The next legitimate implementation step is to derive the M9-to-M10 tensor-product receiving from the actual M9 cut representation and M10 product construction, using only the paper's original literal-disjoint assumptions; until that exact construction is available, do not register a completed Theorem 26.1 object.
+
+No Lean build or compilation was run.
+
+
+## 17. M9→M10 elementary tensor receiving — 2027-01-02
+
+Added `Lean/UGSLean/M9M10Receiving.lean` and registered it in `Lean/UGSLean.lean`. This is a concrete source-indexed receiving declaration, not a generic `Prop` bundle:
+
+- The left and right `UGSM9OriginalCutPairingRepresentation` objects are both indexed by the same `SourceIdentity`.
+- The receiver contains the complete original `UGSM10OriginalConstruction`, so its literal-disjoint pair, product path system, and product-GNS tensor are taken from one M10 object rather than unrelated stand-alone fields.
+- The M10 component boundary Hilbert readouts are identified with the actual M9 `PsiCut` vectors through explicit boundary-to-cut maps; the two maps are checked on the exact left/right components of the original M10 independent pair.
+- `UGSM10OriginalTensorHilbertInnerProduct` records the defining elementary-tensor inner-product law used in paper (24.33). From this law and the two M9 `existingCutCoreTraceIsometry` equalities, `productCutPairing_eq_tensorInnerProduct` derives the exact equality between the product of original M9 pairings and the M10 pure-tensor inner product.
+- `sameMotherPathLaw_eq_originalM10ProductPathLaw` proves that the same-source product path law and the path law inside the original M10 construction are the same literal product measure.
+
+**Precise remaining boundary:** the current M9 representation types do not expose additive-group/module operations on finite linear combinations of cut vectors, and the M10 product-GNS receipt does not expose the completed quotient map as a concrete function. Therefore the finite algebraic-tensor extension, product zero-norm quotient isometry, dense-range/completion extension, and factorwise operator intertwining are not yet derived. The new module deliberately does not claim those stronger conclusions or identify a component M9 Hilbert with the product GNS Hilbert. These are the remaining exact ingredients needed before the M8–M10 part of Theorem 26.1 can be composed.
 
 No Lean build or compilation was run.
