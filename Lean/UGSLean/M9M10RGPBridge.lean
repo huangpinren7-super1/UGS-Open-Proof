@@ -165,7 +165,7 @@ theorem leftBoundaryGram_eq_M9_inner {n : ℕ}
         (leftBoundaryHilbert (leftFamily i))
         (leftBoundaryHilbert (leftFamily j)) := by
   calc
-    leftBoundaryGram bridge family i j =
+    leftBoundaryGram bridge leftFamily i j =
         leftRGP.originalCutPairing
           (bridge.leftBoundaryPreparation (leftFamily i))
           (bridge.leftBoundaryPreparation (leftFamily j)) :=
@@ -173,24 +173,24 @@ theorem leftBoundaryGram_eq_M9_inner {n : ℕ}
         (fun k => bridge.leftBoundaryPreparation (leftFamily k))
         (fun k => bridge.leftBoundaryPreparationAdmitted (leftFamily k)) i j
     _ = zetaLL (domainL.reflectionGluing
-          (bridge.leftBoundaryPreparation (family i))
-          (bridge.leftBoundaryPreparation (family j))) :=
+          (bridge.leftBoundaryPreparation (leftFamily i))
+          (bridge.leftBoundaryPreparation (leftFamily j))) :=
       leftRGP.reflectionGluingPairing
-        (bridge.leftBoundaryPreparation (family i))
-        (bridge.leftBoundaryPreparation (family j))
-        (bridge.leftBoundaryPreparationAdmitted (family i))
-        (bridge.leftBoundaryPreparationAdmitted (family j))
+        (bridge.leftBoundaryPreparation (leftFamily i))
+        (bridge.leftBoundaryPreparation (leftFamily j))
+        (bridge.leftBoundaryPreparationAdmitted (leftFamily i))
+        (bridge.leftBoundaryPreparationAdmitted (leftFamily j))
     _ = leftM9.originalTauLPairing
-          (JSCutL (bridge.leftBoundaryPreparation (family i)))
-          (JSCutL (bridge.leftBoundaryPreparation (family j))) :=
+          (JSCutL (bridge.leftBoundaryPreparation (leftFamily i)))
+          (JSCutL (bridge.leftBoundaryPreparation (leftFamily j))) :=
       leftM9.originalScalarToTraceExchange
-        (bridge.leftBoundaryPreparation (family i))
-        (bridge.leftBoundaryPreparation (family j))
-        (bridge.leftBoundaryPreparationAdmitted (family i))
-        (bridge.leftBoundaryPreparationAdmitted (family j))
+        (bridge.leftBoundaryPreparation (leftFamily i))
+        (bridge.leftBoundaryPreparation (leftFamily j))
+        (bridge.leftBoundaryPreparationAdmitted (leftFamily i))
+        (bridge.leftBoundaryPreparationAdmitted (leftFamily j))
     _ = cutInnerProductL
-          (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (family i))))
-          (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (family j)))) :=
+          (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (leftFamily i))))
+          (PsiCutL (JSCutL (bridge.leftBoundaryPreparation (leftFamily j)))) :=
       leftM9.existingCutCoreTraceIsometry _ _
     _ = cutInnerProductL
           (leftBoundaryHilbert (leftFamily i))
@@ -205,7 +205,7 @@ theorem rightBoundaryGram_eq_M9_inner {n : ℕ}
         (rightBoundaryHilbert (rightFamily i))
         (rightBoundaryHilbert (rightFamily j)) := by
   calc
-    rightBoundaryGram bridge family i j =
+    rightBoundaryGram bridge rightFamily i j =
         rightRGP.originalCutPairing
           (bridge.rightBoundaryPreparation (rightFamily i))
           (bridge.rightBoundaryPreparation (rightFamily j)) :=
@@ -213,24 +213,24 @@ theorem rightBoundaryGram_eq_M9_inner {n : ℕ}
         (fun k => bridge.rightBoundaryPreparation (rightFamily k))
         (fun k => bridge.rightBoundaryPreparationAdmitted (rightFamily k)) i j
     _ = zetaLR (domainR.reflectionGluing
-          (bridge.rightBoundaryPreparation (family i))
-          (bridge.rightBoundaryPreparation (family j))) :=
+          (bridge.rightBoundaryPreparation (rightFamily i))
+          (bridge.rightBoundaryPreparation (rightFamily j))) :=
       rightRGP.reflectionGluingPairing
-        (bridge.rightBoundaryPreparation (family i))
-        (bridge.rightBoundaryPreparation (family j))
-        (bridge.rightBoundaryPreparationAdmitted (family i))
-        (bridge.rightBoundaryPreparationAdmitted (family j))
+        (bridge.rightBoundaryPreparation (rightFamily i))
+        (bridge.rightBoundaryPreparation (rightFamily j))
+        (bridge.rightBoundaryPreparationAdmitted (rightFamily i))
+        (bridge.rightBoundaryPreparationAdmitted (rightFamily j))
     _ = rightM9.originalTauLPairing
-          (JSCutR (bridge.rightBoundaryPreparation (family i)))
-          (JSCutR (bridge.rightBoundaryPreparation (family j))) :=
+          (JSCutR (bridge.rightBoundaryPreparation (rightFamily i)))
+          (JSCutR (bridge.rightBoundaryPreparation (rightFamily j))) :=
       rightM9.originalScalarToTraceExchange
-        (bridge.rightBoundaryPreparation (family i))
-        (bridge.rightBoundaryPreparation (family j))
-        (bridge.rightBoundaryPreparationAdmitted (family i))
-        (bridge.rightBoundaryPreparationAdmitted (family j))
+        (bridge.rightBoundaryPreparation (rightFamily i))
+        (bridge.rightBoundaryPreparation (rightFamily j))
+        (bridge.rightBoundaryPreparationAdmitted (rightFamily i))
+        (bridge.rightBoundaryPreparationAdmitted (rightFamily j))
     _ = cutInnerProductR
-          (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (family i))))
-          (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (family j)))) :=
+          (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (rightFamily i))))
+          (PsiCutR (JSCutR (bridge.rightBoundaryPreparation (rightFamily j)))) :=
       rightM9.existingCutCoreTraceIsometry _ _
     _ = cutInnerProductR
           (rightBoundaryHilbert (rightFamily i))
@@ -256,10 +256,10 @@ theorem productGram_eq_M10_tensorGram {n : ℕ}
   rw [leftBoundaryGram_eq_M9_inner bridge leftFamily i j,
     rightBoundaryGram_eq_M9_inner bridge rightFamily i j]
   exact (bridge.tensorInnerProductIsOriginal.pureTensorInnerProduct
-    (leftBoundaryHilbert (family i))
-    (leftBoundaryHilbert (family j))
-    (rightBoundaryHilbert (family i))
-    (rightBoundaryHilbert (family j))).symm
+    (leftBoundaryHilbert (leftFamily i))
+    (leftBoundaryHilbert (leftFamily j))
+    (rightBoundaryHilbert (rightFamily i))
+    (rightBoundaryHilbert (rightFamily j))).symm
 
 end FiniteGram
 
