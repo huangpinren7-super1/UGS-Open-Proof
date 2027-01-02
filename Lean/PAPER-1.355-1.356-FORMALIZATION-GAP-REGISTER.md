@@ -443,3 +443,16 @@ The three prefix laws are the semantic definition of finite-history truncation, 
 - The fixed A1 record no longer takes a separate `rootBounds` field; its factorial-insertion expectation uses `a0RootFinitePositiveOfH1` directly. The original density, radius, factorial insertion law and ordered-label normalization are unchanged.
 
 These are universal source-law and pushforward consequences. No source model or numerical density is selected. The A0.3 factorial-insertion identity itself remains a separate original theorem input in the present Lean record; this entry only closes the finite-root normalization dependency and A1 marginal identity. No Lean/Lake compilation is claimed.
+## 32. A3 owner-once count and A0-derived finite source normalization — 2027-01-02
+
+**Owner-once count and generation measures are definitions, not receipts.**
+- `A3OwnerOnceSourceIntegration` no longer accepts `sourceIntegrationCount` plus a proof that it equals one. The namespace definition `sourceIntegrationCount` assigns one integration to each registered primitive owner, and `everyPrimitiveOwnerIntegratedExactlyOnce` is the corresponding `rfl` theorem. The charge remains attached to `registry.first_occurrence` and first-insertion chronology.
+- `freshOwnerSourceMeasure` is no longer an independently supplied family of measures with a restriction identity. It is defined as `Measure.restrict ledger.ownerSourceMeasure (ledger.freshOwnerDomain generation)`, and `freshOwnerMeasureIsSameMeasureRestriction` is definitional.
+- The genuine owner-once inputs are unchanged: the one registry, source identity, first-insertion chronology, Borel fresh domains, disjointness, exhaustion, occurrence-to-owner incidence, alias reuse and primitive mark measurability.
+
+**A3 no longer receives A0 root bounds.**
+- `A3FreshOwnerJointFactorialLawAtA0Source` and `A3A1OwnerOnceSourceIntegrationWithA0` no longer carry a separate `A0RootPartitionFinitePositive` parameter.
+- The A0 factorial-insertion receipt is now indexed by `a0RootFinitePositiveOfH1`, so every A3 source-law and pointwise A1-lift constructor obtains the needed finite normalization from the original A0 H1 source condition.
+- The original A0 factorial-insertion identity remains a separate input. Its combinatorial/test-function content is not inferred from the finite-root estimate.
+
+These edits formalize the definitional owner-once counting and same-mother restriction exactly; they do not alter owner genealogy, first-generation assignment, or source mass. No Lean/Lake compilation is claimed.
