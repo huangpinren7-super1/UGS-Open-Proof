@@ -685,18 +685,6 @@ theorem a0InsertionFullPairSet_measurable
     (a0InsertionResidualPairSet_measurable epsilon h m)
 
 
-/-- The full coordinate-split domain: inserted labels are hard-core, and
-the residual labels are hard-core while avoiding every inserted ball. -/
-def a0InsertionFullPairSet (epsilon : ℝ≥0) (h m : ℕ) :
-    Set (A0FiniteConfiguration h × A0FiniteConfiguration m) :=
-  {p | p.1 ∈ a0HardCoreSet epsilon h ∧
-    p ∈ a0InsertionResidualPairSet epsilon h m}
-
-theorem a0InsertionFullPairSet_measurable
-    (epsilon : ℝ≥0) (h m : ℕ) :
-    MeasurableSet (a0InsertionFullPairSet epsilon h m) := by
-  exact ((a0HardCoreSet_measurable epsilon h).preimage measurable_fst).inter
-    (a0InsertionResidualPairSet_measurable epsilon h m)
 
 
 /-- The original hard-core relation on h+m coordinates is precisely the
@@ -774,6 +762,209 @@ theorem a0HardCoreAdmissible_insertionCoordinateEquiv_iff
               simp [hij]
             simpa using hResidual i j hij
 
+
+/-- For each fixed ordered injection, the finite (h+m)-particle hard-core
+integral is exactly the iterated insertion/residual integral. The inserted
+coordinates keep their order; the residual coordinates are the complement
+of that injection; and cross-hard-core exclusion is the original forbidden
+ball condition. -/
+theorem a0InsertionFixedStratumFubini
+    (epsilon : ℝ≥0) (f0 : A0Mark → ℝ≥0∞) (h1 : A0H1 f0)
+    (h m : ℕ) (indices : A0OrderedInsertionIndices h (h + m))
+    (Phi : A0FiniteConfiguration h → ℝ≥0∞) (hPhi : Measurable Phi) :
+    (∫⁻ configuration : A0FiniteConfiguration (h + m) in
+      a0HardCoreSet epsilon (h + m),
+      Phi (a0InsertionTuple h (h + m) configuration indices)
+      ∂a0OrderedProductMeasure f0 h1 (h + m)) =
+    ∫⁻ inserted : A0FiniteConfiguration h in a0HardCoreSet epsilon h,
+      Phi inserted *
+        a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
+      ∂a0OrderedProductMeasure f0 h1 h := by
+  let insertedDensity (Z : A0FiniteConfiguration h) : ℝ≥0∞ :=
+    ∏ i : Fin h, f0 (Z i)
+  let residualDensity (Y : A0FiniteConfiguration m) : ℝ≥0∞ :=
+    ∏ i : Fin m, f0 (Y i)
+  let fullDensity (C : A0FiniteConfiguration (h + m)) : ℝ≥0∞ :=
+    ∏ i : Fin (h + m), f0 (C i)
+  let insertedBase := a0MarkTupleVolume h
+  let residualBase := a0MarkTupleVolume m
+  let fullBase := a0MarkTupleVolume (h + m)
+  let insertedHC := a0HardCoreSet epsilon h
+  let fullHC := a0HardCoreSet epsilon (h + m)
+  let pairSet := a0InsertionFullPairSet epsilon h m
+  let pairFunction (p : A0FiniteConfiguration h × A0FiniteConfiguration m) : ℝ≥0∞ :=
+    insertedDensity p.1 * Phi p.1 * residualDensity p.2
+  have hInsertedDensity : Measurable insertedDensity := by
+    apply Finset.measurable_prod
+    intro i hi
+    exact h1.1.comp (measurable_pi_apply i)
+  have hResidualDensity : Measurable residualDensity := by
+    apply Finset.measurable_prod
+    intro i hi
+    exact h1.1.comp (measurable_pi_apply i)
+  have hFullDensity : Measurable fullDensity := by
+    apply Finset.measurable_prod
+    intro i hi
+    exact h1.1.comp (measurable_pi_apply i)
+  have hTupleMeasurable :
+      Measurable (a0InsertionTuple h (h + m) · indices) :=
+    a0InsertionTuple_measurable h (h + m) indices
+  have hPhiTuple :
+      Measurable (fun C : A0FiniteConfiguration (h + m) =>
+        Phi (a0InsertionTuple h (h + m) C indices)) :=
+    hPhi.comp hTupleMeasurable
+  have hPairFunction : Measurable pairFunction := by
+    exact ((hInsertedDensity.comp measurable_fst).mul
+      (hPhi.comp measurable_fst)).mul (hResidualDensity.comp measurable_snd)
+  have hPairIntegrand : Measurable (pairSet.indicator pairFunction) :=
+    (a0InsertionFullPairSet_measurable epsilon h m).indicator hPairFunction
+  have hFullHC : MeasurableSet fullHC :=
+    a0HardCoreSet_measurable epsilon (h + m)
+  have hInsertedHC : MeasurableSet insertedHC :=
+    a0HardCoreSet_measurable epsilon h
+  have hCoordinateClass (p : A0FiniteConfiguration h × A0FiniteConfiguration m) :
+      a0InsertionCoordinateEquiv m h indices p ∈ fullHC ↔ p ∈ pairSet := by
+    change a0HardCoreAdmissible epsilon (h + m)
+        (a0InsertionCoordinateEquiv m h indices p) ↔ _
+    rw [a0HardCoreAdmissible_insertionCoordinateEquiv_iff]
+    simp [pairSet, a0InsertionFullPairSet, a0InsertionResidualPairSet,
+      a0HardCoreSet]
+  have hTupleValue (p : A0FiniteConfiguration h × A0FiniteConfiguration m) :
+      a0InsertionTuple h (h + m)
+          (a0InsertionCoordinateEquiv m h indices p) indices = p.1 := by
+    funext i
+    exact a0InsertionCoordinateEquiv_inserted m h indices p.1 p.2 i
+  have hDensityValue (p : A0FiniteConfiguration h × A0FiniteConfiguration m) :
+      fullDensity (a0InsertionCoordinateEquiv m h indices p) =
+        insertedDensity p.1 * residualDensity p.2 := by
+    exact a0InsertionCoordinateEquiv_density m h indices f0 p.1 p.2
+  have hIndicatorValue (p : A0FiniteConfiguration h × A0FiniteConfiguration m) :
+      fullHC.indicator
+        (fun C => fullDensity C *
+          Phi (a0InsertionTuple h (h + m) C indices))
+        (a0InsertionCoordinateEquiv m h indices p) =
+      pairSet.indicator pairFunction p := by
+    by_cases hp : p ∈ pairSet
+    · have hC : a0InsertionCoordinateEquiv m h indices p ∈ fullHC :=
+        (hCoordinateClass p).2 hp
+      simp [Set.indicator, hp, hC, hDensityValue, hTupleValue,
+        pairFunction, insertedDensity, residualDensity, fullDensity,
+        mul_assoc, mul_left_comm, mul_comm]
+    · have hC : a0InsertionCoordinateEquiv m h indices p ∉ fullHC := by
+        intro hmem
+        exact hp (hCoordinateClass p).1 hmem
+      simp [Set.indicator, hp, hC]
+  have hResidualSection (inserted : A0FiniteConfiguration h) :
+      ∫⁻ residual : A0FiniteConfiguration m,
+        pairSet.indicator pairFunction (inserted, residual)
+        ∂residualBase =
+      insertedHC.indicator
+        (fun Z => (insertedDensity Z * Phi Z) *
+          a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m Z)
+        inserted := by
+    by_cases hInserted : inserted ∈ insertedHC
+    · have hAvoidSection (residual : A0FiniteConfiguration m) :
+          pairSet.indicator pairFunction (inserted, residual) =
+            (a0InsertionResidualFiberSet epsilon h m inserted).indicator
+              (fun Y => (insertedDensity inserted * Phi inserted) *
+                residualDensity Y) residual := by
+        simp [Set.indicator, pairSet, a0InsertionFullPairSet,
+          a0InsertionResidualPairSet, a0InsertionResidualFiberSet,
+          hInserted, pairFunction, insertedDensity, residualDensity,
+          a0InsertionAvoidanceFiberEvent_iff_forbiddenFiberEvent]
+      have hFiberMeas : MeasurableSet
+          (a0InsertionResidualFiberSet epsilon h m inserted) :=
+        a0InsertionResidualFiberSet_measurable epsilon h m inserted
+      have hResidualIndicatorMeas : Measurable
+          ((a0InsertionResidualFiberSet epsilon h m inserted).indicator
+            residualDensity) :=
+        hFiberMeas.indicator hResidualDensity
+      have hPointwise :
+          (fun Y => (a0InsertionResidualFiberSet epsilon h m inserted).indicator
+            (fun Y =>
+              (insertedDensity inserted * Phi inserted) * residualDensity Y) Y) =
+          fun Y => (insertedDensity inserted * Phi inserted) *
+            (a0InsertionResidualFiberSet epsilon h m inserted).indicator
+              residualDensity Y := by
+        funext Y
+        by_cases hY : Y ∈ a0InsertionResidualFiberSet epsilon h m inserted
+        · simp [Set.indicator, hY, mul_assoc]
+        · simp [Set.indicator, hY]
+      calc
+        (∫⁻ residual, pairSet.indicator pairFunction (inserted, residual)
+            ∂residualBase) =
+          ∫⁻ residual,
+            (a0InsertionResidualFiberSet epsilon h m inserted).indicator
+              (fun Y =>
+                (insertedDensity inserted * Phi inserted) * residualDensity Y)
+              residual ∂residualBase := by
+                apply lintegral_congr
+                exact hAvoidSection
+        _ = (insertedDensity inserted * Phi inserted) *
+              (∫⁻ residual,
+                (a0InsertionResidualFiberSet epsilon h m inserted).indicator
+                  residualDensity residual ∂residualBase) := by
+                rw [hPointwise, lintegral_const_mul
+                  (insertedDensity inserted * Phi inserted) hResidualIndicatorMeas]
+        _ = (insertedDensity inserted * Phi inserted) *
+              a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted := by
+                rw [lintegral_indicator hFiberMeas]
+                rfl
+    · have hZero (residual : A0FiniteConfiguration m) :
+          pairSet.indicator pairFunction (inserted, residual) = 0 := by
+        simp [Set.indicator, pairSet, a0InsertionFullPairSet, hInserted]
+      simp [Set.indicator, hInserted, hZero]
+  calc
+    (∫⁻ configuration : A0FiniteConfiguration (h + m) in fullHC,
+        Phi (a0InsertionTuple h (h + m) configuration indices)
+        ∂a0OrderedProductMeasure f0 h1 (h + m)) =
+      ∫⁻ configuration in fullHC,
+        Phi (a0InsertionTuple h (h + m) configuration indices)
+        ∂fullBase.withDensity fullDensity := by
+          rw [a0OrderedProductMeasure_eq_withDensity f0 h1 (h + m)]
+    _ = ∫⁻ configuration in fullHC,
+          fullDensity configuration *
+            Phi (a0InsertionTuple h (h + m) configuration indices)
+          ∂fullBase := by
+            exact setLIntegral_withDensity_eq_lintegral_mul₀
+              hFullDensity.aemeasurable hPhiTuple.aemeasurable hFullHC
+    _ = ∫⁻ configuration,
+          fullHC.indicator
+            (fun C => fullDensity C *
+              Phi (a0InsertionTuple h (h + m) C indices)) configuration
+          ∂fullBase := by
+            rw [← lintegral_indicator hFullHC]
+    _ = ∫⁻ p, pairSet.indicator pairFunction p
+          ∂(insertedBase.prod residualBase) := by
+            symm
+            rw [← (a0InsertionCoordinateEquiv_measurePreserving m h indices).lintegral_comp_emb
+              (a0InsertionCoordinateEquiv m h indices).measurableEmbedding]
+            apply lintegral_congr
+            exact hIndicatorValue
+    _ = ∫⁻ inserted,
+          ∫⁻ residual, pairSet.indicator pairFunction (inserted, residual)
+            ∂residualBase ∂insertedBase := by
+            exact MeasureTheory.lintegral_prod _ hPairIntegrand.aemeasurable
+    _ = ∫⁻ inserted,
+          insertedHC.indicator
+            (fun Z => (insertedDensity Z * Phi Z) *
+              a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m Z)
+            inserted ∂insertedBase := by
+            apply lintegral_congr
+            exact hResidualSection
+    _ = ∫⁻ inserted in insertedHC,
+          Phi inserted *
+            a0InsertionResidualFiberDensityIntegral epsilon f0 h1 h m inserted
+          ∂a0OrderedProductMeasure f0 h1 h := by
+            rw [← lintegral_indicator hInsertedHC,
+              a0OrderedProductMeasure_eq_withDensity f0 h1 h]
+            symm
+            exact setLIntegral_withDensity_eq_lintegral_mul₀
+              hInsertedDensity.aemeasurable
+              (hPhi.mul
+                (a0InsertionResidualFiberDensityIntegral_measurable
+                  epsilon f0 h1 h m)).aemeasurable
+              hInsertedHC
 
 /-- Finite-product Fubini identity for a measurable rectangle and a
 coordinatewise nonnegative density.  This is the ordered finite-product
