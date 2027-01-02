@@ -67,8 +67,7 @@ variable
       PsiCutR cutInnerProductR}
     {rightRGP : UGSM9OriginalRGPStatement SourceToken source
       CutR PreparationR CutAlgebraR domainR zetaLR}
-    {BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
-      TensorHilbert BoundaryTensor M10Receipt : Type*}
+    {BoundarySystem TensorHilbert BoundaryTensor M10Receipt : Type*}
     [InnerProductSpace ℂ TensorHilbert]
     [CompleteSpace TensorHilbert]
     {Cobordism SourceSystem DynamicalVariable ReceiptM
@@ -79,10 +78,10 @@ variable
     {admitted : Cobordism → Prop}
     {sourceSystem : Cobordism → SourceSystem}
     {boundarySystem : Cobordism → BoundarySystem}
-    {leftBoundaryHilbert : BoundarySystem → LeftBoundaryHilbert}
-    {rightBoundaryHilbert : BoundarySystem → RightBoundaryHilbert}
-    {leftOperatorAction : LeftOperator → LeftBoundaryHilbert → LeftBoundaryHilbert}
-    {rightOperatorAction : RightOperator → RightBoundaryHilbert → RightBoundaryHilbert}
+    {leftBoundaryHilbert : BoundarySystem → LeftHilbert}
+    {rightBoundaryHilbert : BoundarySystem → RightHilbert}
+    {leftOperatorAction : LeftOperator → LeftHilbert → LeftHilbert}
+    {rightOperatorAction : RightOperator → RightHilbert → RightHilbert}
     {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
     {sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
       noCrossComponentInteraction : Cobordism → Cobordism → Prop}
@@ -93,7 +92,7 @@ variable
     {emptyCobordism : Cobordism}
     {m10Original : UGSM10OriginalConstruction
       Cobordism SourceSystem BoundarySystem DynamicalVariable ReceiptM
-      LeftPath RightPath LeftBoundaryHilbert RightBoundaryHilbert TensorHilbert
+      LeftPath RightPath LeftHilbert RightHilbert TensorHilbert
       BoundaryTensor Amplitude LeftOperator RightOperator
       ScalarProduct unitAmplitude admitted sourceSystem boundarySystem
       leftBoundaryHilbert rightBoundaryHilbert leftOperatorAction
@@ -111,7 +110,7 @@ variable
       CutR PreparationR CutAlgebraR CoreR RightHilbert ReceiptR
       domainR JSCutR coreToAlgebraR algebraMultiplyR algebraDaggerR
       tauLR zetaLR PsiCutR cutInnerProductR rightM9 rightRGP
-      BoundarySystem LeftBoundaryHilbert RightBoundaryHilbert
+      BoundarySystem LeftHilbert RightHilbert
       TensorHilbert BoundaryTensor M10Receipt m10Original.hilbertGNSProduct
       leftBoundaryHilbert rightBoundaryHilbert tensorInnerProduct}
     {M8LineSectionL M8LineSectionR : Type*}
