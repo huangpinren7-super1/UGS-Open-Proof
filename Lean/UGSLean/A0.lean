@@ -571,6 +571,38 @@ theorem a0InsertionCoordinateEquiv_measurePreserving
     a0InsertionIndexSumEquiv] using second.comp first
 
 
+/-- The source density factors into the inserted-label density and the
+residual-label density under the insertion/complement coordinate split. -/
+theorem a0InsertionCoordinateEquiv_density
+    (m h : ℕ) (indices : A0OrderedInsertionIndices h (h + m))
+    (f0 : A0Mark → ℝ≥0∞)
+    (inserted : A0FiniteConfiguration h) (residual : A0FiniteConfiguration m) :
+    (∏ k : Fin (h + m),
+      f0 (a0InsertionCoordinateEquiv m h indices (inserted, residual) k)) =
+      (∏ i : Fin h, f0 (inserted i)) *
+        ∏ j : Fin m, f0 (residual j) := by
+  let sumIndex := a0InsertionIndexSumEquiv m h indices
+  rw [Fintype.prod_equiv sumIndex.symm
+    (fun k : Fin (h + m) =>
+      f0 (a0InsertionCoordinateEquiv m h indices (inserted, residual) k))
+    (fun p : Fin h ⊕ Fin m =>
+      f0 (a0InsertionCoordinateEquiv m h indices (inserted, residual)
+        (sumIndex p))) (fun _ => rfl)]
+  simp [Fintype.prod_sum_type, a0InsertionCoordinateEquiv_atSum]
+
+/-- A residual finite configuration avoids the union of the inserted
+hard-core balls exactly when it satisfies the joint cross-avoidance relation. -/
+theorem a0InsertionAvoidanceFiberEvent_iff_forbiddenFiberEvent
+    (epsilon : ℝ≥0) (h m : ℕ)
+    (inserted : A0FiniteConfiguration h) (residual : A0FiniteConfiguration m) :
+    (inserted, residual) ∈ a0InsertionAvoidanceFiberEvent epsilon h m ↔
+      residual ∈
+        a0ForbiddenFiberEvent (a0InsertionForbiddenSet epsilon h inserted) m := by
+  simp [a0InsertionAvoidanceFiberEvent, a0ForbiddenFiberEvent,
+    a0InsertionForbiddenSet, a0HardCoreBallUnion, a0HardCoreBall,
+    dist_comm, not_le]
+
+
 /-- The original hard-core relation on h+m coordinates is precisely the
 conjunction of the inserted h-coordinate relation, the residual
 m-coordinate relation, and cross-avoidance between the two groups. -/
