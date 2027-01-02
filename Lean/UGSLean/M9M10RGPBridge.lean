@@ -90,6 +90,172 @@ structure UGSM9M10FiniteGramBoundaryBridge
       cutInnerProductL cutInnerProductR (fun x y => x * y)
       tensorInnerProduct m10Product.pureTensor
 
+/-
+## Original M10 boundary-occurrence maps into the M9 admitted class
+
+An M10 boundary system is an output of the component-to-boundary map; that
+map need not be injective and therefore has no generally defined inverse.
+The original M10 pair nevertheless carries the two component objects
+themselves. On the indexed occurrences of the left and right boundaries of
+that pair, the M9 preparation maps are the original component
+identifications, not a chosen inverse of the boundary-system map.
+
+The preparation type equalities below express the original identification
+of the M9 preparation object with the M10 cobordism/component object. The
+admissibility equalities identify the same original admitted class. No
+extra positivity, factorization, or physical-domain assumption is added.
+-/
+
+section OriginalPairPreparationMaps
+
+/-- The two original M10 components, viewed as M9 preparations. -/
+structure UGSM9M10OriginalPairPreparationMaps
+    (SourceToken : Type uS) (source : SourceIdentity SourceToken)
+    (Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt : Type*)
+    (admitted : Cobordism → Prop)
+    (sourceSystem : Cobordism → SourceSystem)
+    (boundarySystem : Cobordism → BoundarySystem)
+    (literalDisjointUnion : Cobordism → Cobordism → Cobordism)
+    (sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop)
+    (closedPairingFinite : Cobordism → Prop)
+    (m10Pair : UGSM10OriginalIndependentLiteralDisjointPair Cobordism
+      SourceSystem BoundarySystem DynamicalVariable M10Receipt admitted
+      sourceSystem boundarySystem literalDisjointUnion sourceSystemsDisjoint
+      boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite)
+    (CutL PreparationL CutAlgebraL CoreL : Type*)
+    (domainL : UGSM9OriginalPreparationDomain SourceToken source
+      CutL PreparationL CutAlgebraL)
+    (JSCutL : PreparationL → CoreL)
+    (preparationLIsCobordism : PreparationL = Cobordism)
+    (CutR PreparationR CutAlgebraR CoreR : Type*)
+    (domainR : UGSM9OriginalPreparationDomain SourceToken source
+      CutR PreparationR CutAlgebraR)
+    (JSCutR : PreparationR → CoreR)
+    (preparationRIsCobordism : PreparationR = Cobordism) where
+  leftM9AdmissibleClassIsTheOriginalM10Class :
+    domainL.admitted =
+      (fun preparation => admitted (cast preparationLIsCobordism preparation))
+  rightM9AdmissibleClassIsTheOriginalM10Class :
+    domainR.admitted =
+      (fun preparation => admitted (cast preparationRIsCobordism preparation))
+
+variable
+    {SourceToken : Type uS} {source : SourceIdentity SourceToken}
+    {Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt : Type*}
+    {admitted : Cobordism → Prop}
+    {sourceSystem : Cobordism → SourceSystem}
+    {boundarySystem : Cobordism → BoundarySystem}
+    {literalDisjointUnion : Cobordism → Cobordism → Cobordism}
+    {sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction : Cobordism → Cobordism → Prop}
+    {closedPairingFinite : Cobordism → Prop}
+    {m10Pair : UGSM10OriginalIndependentLiteralDisjointPair Cobordism
+      SourceSystem BoundarySystem DynamicalVariable M10Receipt admitted
+      sourceSystem boundarySystem literalDisjointUnion sourceSystemsDisjoint
+      boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite}
+    {CutL PreparationL CutAlgebraL CoreL : Type*}
+    {domainL : UGSM9OriginalPreparationDomain SourceToken source
+      CutL PreparationL CutAlgebraL}
+    {JSCutL : PreparationL → CoreL}
+    {preparationLIsCobordism : PreparationL = Cobordism}
+    {CutR PreparationR CutAlgebraR CoreR : Type*}
+    {domainR : UGSM9OriginalPreparationDomain SourceToken source
+      CutR PreparationR CutAlgebraR}
+    {JSCutR : PreparationR → CoreR}
+    {preparationRIsCobordism : PreparationR = Cobordism}
+    (maps : UGSM9M10OriginalPairPreparationMaps SourceToken source
+      Cobordism SourceSystem BoundarySystem DynamicalVariable M10Receipt
+      admitted sourceSystem boundarySystem literalDisjointUnion
+      sourceSystemsDisjoint boundarySystemsDisjoint noSharedDynamicalVariables
+      noCrossComponentInteraction closedPairingFinite m10Pair
+      CutL PreparationL CutAlgebraL CoreL domainL JSCutL
+      preparationLIsCobordism
+      CutR PreparationR CutAlgebraR CoreR domainR JSCutR
+      preparationRIsCobordism)
+
+/-- The left M10 component is the left M9 preparation under the original
+object-class identification. -/
+def leftM9Preparation : PreparationL :=
+  cast preparationLIsCobordism.symm m10Pair.leftComponent
+
+/-- The right M10 component is the right M9 preparation under the original
+object-class identification. -/
+def rightM9Preparation : PreparationR :=
+  cast preparationRIsCobordism.symm m10Pair.rightComponent
+
+theorem leftM9Preparation_isAdmitted :
+    domainL.admitted (leftM9Preparation maps) := by
+  rw [maps.leftM9AdmissibleClassIsTheOriginalM10Class]
+  simpa [leftM9Preparation] using m10Pair.leftIsAdmitted
+
+theorem rightM9Preparation_isAdmitted :
+    domainR.admitted (rightM9Preparation maps) := by
+  rw [maps.rightM9AdmissibleClassIsTheOriginalM10Class]
+  simpa [rightM9Preparation] using m10Pair.rightIsAdmitted
+
+/-- The exact left-boundary occurrence belonging to the original M10 pair.
+This is intentionally an indexed occurrence, not an inverse of the
+possibly non-injective component-to-boundary map. -/
+abbrev LeftOriginalBoundaryOccurrence :=
+  { boundary : BoundarySystem //
+      boundary = boundarySystem m10Pair.leftComponent }
+
+/-- The exact right-boundary occurrence belonging to the original M10 pair. -/
+abbrev RightOriginalBoundaryOccurrence :=
+  { boundary : BoundarySystem //
+      boundary = boundarySystem m10Pair.rightComponent }
+
+def leftOriginalBoundaryOccurrence : LeftOriginalBoundaryOccurrence maps :=
+  ⟨boundarySystem m10Pair.leftComponent, rfl⟩
+
+def rightOriginalBoundaryOccurrence : RightOriginalBoundaryOccurrence maps :=
+  ⟨boundarySystem m10Pair.rightComponent, rfl⟩
+
+/-- Original left boundary occurrence to its M9 admitted preparation. -/
+def leftBoundaryToM9Preparation
+    (_boundary : LeftOriginalBoundaryOccurrence maps) : PreparationL :=
+  leftM9Preparation maps
+
+theorem leftBoundaryToM9Preparation_isAdmitted
+    (boundary : LeftOriginalBoundaryOccurrence maps) :
+    domainL.admitted (leftBoundaryToM9Preparation maps boundary) :=
+  leftM9Preparation_isAdmitted maps
+
+/-- Original right boundary occurrence to its M9 admitted preparation. -/
+def rightBoundaryToM9Preparation
+    (_boundary : RightOriginalBoundaryOccurrence maps) : PreparationR :=
+  rightM9Preparation maps
+
+theorem rightBoundaryToM9Preparation_isAdmitted
+    (boundary : RightOriginalBoundaryOccurrence maps) :
+    domainR.admitted (rightBoundaryToM9Preparation maps boundary) :=
+  rightM9Preparation_isAdmitted maps
+
+/-- The boundary-indexed maps feed the original M9 source-local cut
+generators, without selecting a preimage of the component-to-boundary map. -/
+def leftBoundaryToM9Cut (boundary : LeftOriginalBoundaryOccurrence maps) :
+    CoreL :=
+  JSCutL (leftBoundaryToM9Preparation maps boundary)
+
+def rightBoundaryToM9Cut (boundary : RightOriginalBoundaryOccurrence maps) :
+    CoreR :=
+  JSCutR (rightBoundaryToM9Preparation maps boundary)
+
+theorem leftBoundaryToM9Cut_isOriginalGeneratorImage
+    (boundary : LeftOriginalBoundaryOccurrence maps) :
+    leftBoundaryToM9Cut maps boundary =
+      JSCutL (leftM9Preparation maps) := rfl
+
+theorem rightBoundaryToM9Cut_isOriginalGeneratorImage
+    (boundary : RightOriginalBoundaryOccurrence maps) :
+    rightBoundaryToM9Cut maps boundary =
+      JSCutR (rightM9Preparation maps) := rfl
+
+end OriginalPairPreparationMaps
+
 section FiniteGram
 
 variable
